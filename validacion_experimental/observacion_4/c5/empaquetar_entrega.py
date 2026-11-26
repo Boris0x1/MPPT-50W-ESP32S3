@@ -4,6 +4,9 @@ from zipfile import ZipFile,ZIP_DEFLATED
 import csv,hashlib,io,json,sys,urllib.request
 
 H=Path(__file__).resolve().parent;R=H.parents[2]
+import sys
+sys.path.insert(0,str(R/'reproducibilidad'))
+from rutas_documentos import relativo as ruta_relativa_documento
 W=Path(sys.argv[1]) if len(sys.argv)>1 else R/'entrega_obs4_c5'
 W.mkdir(parents=True,exist_ok=True)
 archive=W/'SUPLEMENTO_REPRODUCIBILIDAD_MPPT_20261118.zip'
@@ -26,15 +29,15 @@ for name in public.namelist():
 for p in (R/'ACTUALIZACION_REPOSITORIO').rglob('*'):
     if p.is_file():add_file(p,'proyecto/'+p.relative_to(R/'ACTUALIZACION_REPOSITORIO').as_posix(),'Complemento de documentación y correspondencias')
 for dirname in ['simulacion_unificada','validacion_experimental','figuras','secciones']:
-    for p in (R/dirname).rglob('*'):
+    for p in (R/ruta_relativa_documento(dirname)).rglob('*'):
         if p.is_relative_to(H) and p.name in {'manifiesto_entrega.csv','verificacion_entrega.json','verificacion_revision_4_C5.json'}:
             continue
         if p.is_file() and not any(q in {'__pycache__','.git'} for q in p.parts):
             add_file(p,'proyecto/'+p.relative_to(R).as_posix(),'Archivo local de investigación; conservar mediciones y resultados')
 for name in ['main','Respuestas_observaciones','Suplemento_R9','Suplemento_Campana_175','Suplemento_Incertidumbre','Suplemento_Presupuesto_Conservador','Informe_Verificacion_Campana_175']:
-    for suffix in ['.pdf','.tex']:add_file(R/(name+suffix),'proyecto/'+name+suffix,'Documento de la revisión del 18 de noviembre de 2026')
+    for suffix in ['.pdf','.tex']:add_file(R/(ruta_relativa_documento(name+suffix)),'proyecto/'+name+suffix,'Documento de la revisión del 18 de noviembre de 2026')
 for name in ['compilar.ps1','LEEME.txt','referencias.bib','referencias_vi.bib','elsarticle.cls','elsarticle-num.bst','ACTUALIZACION_REPOSITORIO.zip']:
-    add_file(R/name,'proyecto/'+name,'Fuentes y soporte de compilación y entrega')
+    add_file(R/ruta_relativa_documento(name),'proyecto/'+name,'Fuentes y soporte de compilación y entrega')
 for name in ['actualizar_localizadores.py','respuestas_menores.tex','respuestas_recomendaciones.tex','cuadro_verificacion.tex','verificacion.json']:
     add_file(R/'revision_editorial'/name,'proyecto/revision_editorial/'+name,'Fuentes del único documento de respuestas')
 

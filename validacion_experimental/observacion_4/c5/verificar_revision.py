@@ -5,17 +5,20 @@ import hashlib,json,re
 from pypdf import PdfReader
 
 H=Path(__file__).resolve().parent;R=H.parents[2]
+import sys
+sys.path.insert(0,str(R/'reproducibilidad'))
+from rutas_documentos import relativo as ruta_relativa_documento
 W=Path('C:/Users/dbori/.codex/visualizations/2026/11/10/01a1c582-2706-7613-a37a-b737a08fe2bd/obs4_c5_20261118')
 sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
 baseline=json.loads((H/'integridad_inicial.json').read_text(encoding='utf-8'))
-for name,digest in baseline.items():assert sha(R/name)==digest,('Protected original changed',name)
+for name,digest in baseline.items():assert sha(R/ruta_relativa_documento(name))==digest,('Protected original changed',name)
 with ZipFile(W/'fuentes_antes.zip') as z:
     numerical=[n for n in z.namelist() if (n.startswith('simulacion_unificada/') and ('tabla' in n or n.endswith('_manuscrito.tex'))) or ('/tabla_' in n and n.startswith('validacion_experimental/') and '/observacion_4/' not in n)]
-    for name in numerical:assert z.read(name)==(R/name).read_bytes(),('Numerical table changed',name)
+    for name in numerical:assert z.read(name)==(R/ruta_relativa_documento(name)).read_bytes(),('Numerical table changed',name)
 
 docs={}
 for stem in ['main','Respuestas_observaciones']:
-    p=R/(stem+'.pdf');pdf=PdfReader(p);pages=[q.extract_text() or '' for q in pdf.pages]
+    p=R/(ruta_relativa_documento(stem+'.pdf'));pdf=PdfReader(p);pages=[q.extract_text() or '' for q in pdf.pages]
     text='\n'.join(pages)
     assert '??' not in text
     if stem=='main':assert 'El depósito público con URL o DOI queda pendiente' not in re.sub(r'\s+',' ',text)
@@ -93,11 +96,11 @@ names.update(['secciones/03_configuracion_validacion.tex','secciones/04k_platafo
               'validacion_experimental/observacion_4/localizadores_respuesta_4.tex',
               'revision_editorial/actualizar_localizadores.py','revision_editorial/RESUMEN_CAMBIOS.txt','LEEME.txt'])
 names.update(p.relative_to(R).as_posix() for p in H.iterdir() if p.is_file() and p.name not in ['manifiesto_entrega.csv','verificacion_entrega.json'])
-names={n for n in names if (R/n).is_file()}
+names={n for n in names if (R/ruta_relativa_documento(n)).is_file()}
 with ZipFile(archive,'w',ZIP_DEFLATED,compresslevel=9) as z:
-    for n in sorted(names):z.write(R/n,n)
+    for n in sorted(names):z.write(R/ruta_relativa_documento(n),n)
 with ZipFile(archive) as z:
     assert z.testzip() is None
-    for n in z.namelist():assert z.read(n)==(R/n).read_bytes(),n
+    for n in z.namelist():assert z.read(n)==(R/ruta_relativa_documento(n)).read_bytes(),n
 print(json.dumps({'protected_unchanged':len(baseline),'numeric_tables_unchanged':len(numerical),
                   'documents':docs,'M4':report['M4_state'],'C5':report['C5_state']},ensure_ascii=False),flush=True)

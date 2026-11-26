@@ -1,4 +1,7 @@
 \documentclass[10pt,a4paper]{article}
+\makeatletter
+\def\input@path{{../../}}
+\makeatother
 \usepackage[T1]{fontenc}\usepackage[utf8]{inputenc}\usepackage{lmodern}
 \usepackage[spanish,es-tabla,es-nodecimaldot]{babel}
 \usepackage[margin=1.8cm]{geometry}\usepackage{amsmath,booktabs,graphicx,longtable,float,xurl,hyperref,microtype}
@@ -6,6 +9,7 @@
 \renewcommand{\thetable}{S2.\arabic{table}}
 \renewcommand{\thefigure}{S2.\arabic{figure}}
 \newcommand{\sfigcaption}[2]{\par\refstepcounter{figure}\label{#1}{\small\textbf{Figura~\thefigure.} #2\par}}
+\graphicspath{{../../}}
 \begin{document}
 \begin{center}{\Large\bfseries Suplemento S2. Campaña experimental de 175 corridas}\\Estadística y trazabilidad de los resultados experimentales\end{center}
 \textbf{Alcance.} La campaña experimental con ESP32-S3 comprende siete controladores, cinco perfiles y cinco repeticiones por combinación. Este suplemento reúne la estadística energética, las trazas disponibles, las curvas I--V/P--V y la comparación de ablación que sustenta la ampliación experimental de la Observación mayor 3.

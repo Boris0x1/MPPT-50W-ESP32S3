@@ -2,8 +2,9 @@ GUÍA DE CONSULTA POR OBSERVACIÓN
 
 Repositorio: https://github.com/Boris0x1/MPPT-50W-ESP32S3
 
-Descarga completa: Code > Download ZIP. Descomprima conservando las carpetas.
-Para un archivo individual: abra su enlace y pulse Download raw file.
+Descargue el repositorio completo: Code > Download ZIP.
+Los PDF están en docs/manuscrito, docs/respuestas, docs/suplementos y docs/verificacion.
+Las fuentes están en docs/fuentes_latex y los índices en reproducibilidad/indices.
 
 
 M1
@@ -25,9 +26,9 @@ M1
 - validacion_experimental/campana_175_revision/datos/1_Campana_175_Corridas.csv
   Compruebe que la eficiencia de cada ensayo corresponde a cien veces la energía capturada dividida por la energía GMPP de referencia.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/campana_175_revision/datos/1_Campana_175_Corridas.csv
-- main.pdf
+- docs/manuscrito/main.pdf
   Abra el manuscrito y contraste las secciones, ecuaciones, tablas o figuras indicadas en la ubicación de esta respuesta.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/main.pdf
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/manuscrito/main.pdf
 
 M2
 - simulacion_unificada/revision_docente/protocolo.json
@@ -54,9 +55,9 @@ M2
 - simulacion_unificada/mejora_control/resultados_completos.csv
   Conserva las eficiencias de las extensiones y los resultados de desarrollo, incluidos los casos desfavorables.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion_unificada/mejora_control/resultados_completos.csv
-- main.pdf
+- docs/manuscrito/main.pdf
   Abra el manuscrito y contraste las secciones, ecuaciones, tablas o figuras indicadas en la ubicación de esta respuesta.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/main.pdf
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/manuscrito/main.pdf
 
 M3
 - validacion_experimental/campana_175_revision/datos/1_Campana_175_Corridas.csv
@@ -92,12 +93,12 @@ M3
 - validacion_experimental/campana_175_revision/fuentes.json
   Conserva las huellas de los cuatro CSV originales para comprobar su identidad.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/campana_175_revision/fuentes.json
-- Suplemento_Campana_175.pdf
+- docs/suplementos/Suplemento_Campana_175.pdf
   Reúne las estadísticas, figuras y verificaciones de la campaña ampliada.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/Suplemento_Campana_175.pdf
-- main.pdf
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/suplementos/Suplemento_Campana_175.pdf
+- docs/manuscrito/main.pdf
   Abra el manuscrito y contraste las secciones, ecuaciones, tablas o figuras indicadas en la ubicación de esta respuesta.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/main.pdf
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/manuscrito/main.pdf
 - datos/8_Bitacora_Ejecucion_Firmware_175_Corridas-v2.csv
   Vincula cada ensayo con bloque, algoritmo, fuentes, configuración y referencia Git.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/datos/8_Bitacora_Ejecucion_Firmware_175_Corridas-v2.csv
@@ -124,30 +125,30 @@ M4
 - reproducibilidad/indices/GUIA_DE_CONSULTA_POR_OBSERVACION.txt
   Explica la organización y orienta la consulta por observación.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/reproducibilidad/indices/GUIA_DE_CONSULTA_POR_OBSERVACION.txt
-- LEEME.txt
+- docs/LEEME.txt
   Explica las dependencias, los materiales vigentes y el procedimiento de compilación.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/LEEME.txt
-- compilar.ps1
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/LEEME.txt
+- reproducibilidad/compilar.ps1
   Reconstruye los documentos LaTeX a partir del proyecto completo.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/compilar.ps1
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/reproducibilidad/compilar.ps1
 - validacion_experimental/observacion_4/c5/verificacion_repositorio.json
   Registra la revisión pública consultada, los archivos comprobados y su coincidencia con las versiones locales.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_4/c5/verificacion_repositorio.json
-- Suplemento_R9.pdf
+- docs/suplementos/Suplemento_R9.pdf
   Contiene la comprobación numérica adicional R9.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/Suplemento_R9.pdf
-- Suplemento_Campana_175.pdf
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/suplementos/Suplemento_R9.pdf
+- docs/suplementos/Suplemento_Campana_175.pdf
   Contiene la campaña ampliada y su verificación.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/Suplemento_Campana_175.pdf
-- Suplemento_Incertidumbre.pdf
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/suplementos/Suplemento_Campana_175.pdf
+- docs/suplementos/Suplemento_Incertidumbre.pdf
   Desarrolla el tratamiento estadístico y metrológico.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/Suplemento_Incertidumbre.pdf
-- Suplemento_Presupuesto_Conservador.pdf
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/suplementos/Suplemento_Incertidumbre.pdf
+- docs/suplementos/Suplemento_Presupuesto_Conservador.pdf
   Presenta los escenarios conservadores y sus condiciones de aplicación.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/Suplemento_Presupuesto_Conservador.pdf
-- main.pdf
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/suplementos/Suplemento_Presupuesto_Conservador.pdf
+- docs/manuscrito/main.pdf
   Abra el manuscrito y contraste las secciones, ecuaciones, tablas o figuras indicadas en la ubicación de esta respuesta.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/main.pdf
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/manuscrito/main.pdf
 - datos/8_Bitacora_Ejecucion_Firmware_175_Corridas-v2.csv
   Vincula cada ensayo con bloque, algoritmo, fuentes, configuración y referencia Git.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/datos/8_Bitacora_Ejecucion_Firmware_175_Corridas-v2.csv
@@ -180,9 +181,9 @@ C5
 - validacion_experimental/observacion_5/7_Registro_Procedimiento_Barridos_GMPP_por_Bloque.csv
   Identifica los bloques de ensayo y la asignación de sus referencias GMPP.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/7_Registro_Procedimiento_Barridos_GMPP_por_Bloque.csv
-- main.pdf
+- docs/manuscrito/main.pdf
   Abra el manuscrito y contraste las secciones, ecuaciones, tablas o figuras indicadas en la ubicación de esta respuesta.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/main.pdf
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/manuscrito/main.pdf
 
 M5
 - validacion_experimental/campana_175_revision/datos/1_Campana_175_Corridas.csv
@@ -227,18 +228,18 @@ M5
 - validacion_experimental/observacion_5/auditoria_integral.py
   Comprueba independientemente estadísticas, contrastes, trazas y curvas I–V.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/auditoria_integral.py
-- Suplemento_Campana_175.pdf
+- docs/suplementos/Suplemento_Campana_175.pdf
   Revise la tabla completa de los 35 grupos con medias, SD e IC95.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/Suplemento_Campana_175.pdf
-- Suplemento_Incertidumbre.pdf
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/suplementos/Suplemento_Campana_175.pdf
+- docs/suplementos/Suplemento_Incertidumbre.pdf
   Revise el presupuesto, las covarianzas y las tablas de contrastes con sus hipótesis.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/Suplemento_Incertidumbre.pdf
-- Suplemento_Presupuesto_Conservador.pdf
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/suplementos/Suplemento_Incertidumbre.pdf
+- docs/suplementos/Suplemento_Presupuesto_Conservador.pdf
   Revise las envolventes conservadoras y el dominio en que se aplican.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/Suplemento_Presupuesto_Conservador.pdf
-- main.pdf
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/suplementos/Suplemento_Presupuesto_Conservador.pdf
+- docs/manuscrito/main.pdf
   Abra el manuscrito y contraste las secciones, ecuaciones, tablas o figuras indicadas en la ubicación de esta respuesta.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/main.pdf
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/manuscrito/main.pdf
 
 M6
 - validacion_experimental/campana_175_revision/datos/4_Curvas_IV_1500_Puntos.csv
@@ -271,12 +272,12 @@ M6
 - validacion_experimental/observacion_6/verificacion_referencia_GMPP.json
   Registra las entradas, sus huellas y las comprobaciones de identificación.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/verificacion_referencia_GMPP.json
-- Suplemento_Incertidumbre.pdf
+- docs/suplementos/Suplemento_Incertidumbre.pdf
   La sección 8 desarrolla la sensibilidad por ventanas y distingue la referencia adoptada del presupuesto instrumental.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/Suplemento_Incertidumbre.pdf
-- main.pdf
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/suplementos/Suplemento_Incertidumbre.pdf
+- docs/manuscrito/main.pdf
   Abra el manuscrito y contraste las secciones, ecuaciones, tablas o figuras indicadas en la ubicación de esta respuesta.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/main.pdf
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/manuscrito/main.pdf
 
 M7
 - simulacion/modelos/MPPT_50W_Unificado.slx
@@ -348,9 +349,9 @@ M7
 - hardware_recibido/PCB_SENSORES/Sheet_1_2026-11-19.net
   Netlist exportada para consultar las conexiones.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/hardware_recibido/PCB_SENSORES/Sheet_1_2026-11-19.net
-- main.pdf
+- docs/manuscrito/main.pdf
   Abra el manuscrito y contraste las secciones, ecuaciones, tablas o figuras indicadas en la ubicación de esta respuesta.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/main.pdf
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/manuscrito/main.pdf
 
 M8
 - docs/diagramas/Diagramas_MPPT.pdf
@@ -422,9 +423,9 @@ M8
 - revision_trazabilidad_20261119/verificacion_correspondencias_firmware.json
   Registra las 85 fuentes cotejadas y el alcance de la comprobación.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/revision_trazabilidad_20261119/verificacion_correspondencias_firmware.json
-- main.pdf
+- docs/manuscrito/main.pdf
   Abra el manuscrito y contraste las secciones, ecuaciones, tablas o figuras indicadas en la ubicación de esta respuesta.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/main.pdf
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/manuscrito/main.pdf
 - datos/8_Bitacora_Ejecucion_Firmware_175_Corridas-v2.csv
   Vincula cada ensayo con bloque, algoritmo, fuentes, configuración y referencia Git.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/datos/8_Bitacora_Ejecucion_Firmware_175_Corridas-v2.csv
@@ -445,31 +446,31 @@ m1
 - secciones/02_modelado_metodologia.tex
   Revise la definición de kVI, sus unidades y la ecuación del paso V/I.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/secciones/02_modelado_metodologia.tex
-- main.pdf
+- docs/manuscrito/main.pdf
   Abra el manuscrito y contraste las secciones, ecuaciones, tablas o figuras indicadas en la ubicación de esta respuesta.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/main.pdf
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/manuscrito/main.pdf
 
 m2
 - secciones/02_modelado_metodologia.tex
   Revise la definición de Rn y su uso como resistencia nominal constante.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/secciones/02_modelado_metodologia.tex
-- main.pdf
+- docs/manuscrito/main.pdf
   Abra el manuscrito y contraste las secciones, ecuaciones, tablas o figuras indicadas en la ubicación de esta respuesta.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/main.pdf
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/manuscrito/main.pdf
 
 m3
-- main.tex
+- docs/fuentes_latex/main.tex
   Revise la configuración del formato numérico y los paquetes del manuscrito.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/main.tex
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/fuentes_latex/main.tex
 - secciones/04_resultados.tex
   Revise el formato decimal de los resultados numéricos.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/secciones/04_resultados.tex
 - secciones/04l_validacion_experimental.tex
   Revise el formato decimal de los resultados experimentales.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/secciones/04l_validacion_experimental.tex
-- main.pdf
+- docs/manuscrito/main.pdf
   Abra el manuscrito y contraste las secciones, ecuaciones, tablas o figuras indicadas en la ubicación de esta respuesta.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/main.pdf
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/manuscrito/main.pdf
 
 m4
 - secciones/04_resultados.tex
@@ -481,9 +482,9 @@ m4
 - simulacion_unificada/mejora_control/tabla_comparativa.tex
   Identifica la comparación ampliada que se distingue del banco de referencia.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion_unificada/mejora_control/tabla_comparativa.tex
-- main.pdf
+- docs/manuscrito/main.pdf
   Abra el manuscrito y contraste las secciones, ecuaciones, tablas o figuras indicadas en la ubicación de esta respuesta.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/main.pdf
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/manuscrito/main.pdf
 
 m5
 - secciones/02_modelado_metodologia.tex
@@ -495,9 +496,9 @@ m5
 - firmware/MPPT_ESP32-S3_7_algoritmos/main/mosfet_pwm.c
   Revise el temporizador y el mapeo físico de la consigna.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/firmware/MPPT_ESP32-S3_7_algoritmos/main/mosfet_pwm.c
-- main.pdf
+- docs/manuscrito/main.pdf
   Abra el manuscrito y contraste las secciones, ecuaciones, tablas o figuras indicadas en la ubicación de esta respuesta.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/main.pdf
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/manuscrito/main.pdf
 
 m6
 - firmware/MPPT_ESP32-S3_7_algoritmos/main/acquisition_worker.c
@@ -512,23 +513,23 @@ m6
 - hardware_recibido/PCB_MMPT_DC-DC_BOOST/SCH_MPPT_ESP32-S3_2026-11-19.json
   Consulte el esquemático de la cadena INA226, ESP32-S3, IR2110 y Boost.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/hardware_recibido/PCB_MMPT_DC-DC_BOOST/SCH_MPPT_ESP32-S3_2026-11-19.json
-- main.pdf
+- docs/manuscrito/main.pdf
   Abra el manuscrito y contraste las secciones, ecuaciones, tablas o figuras indicadas en la ubicación de esta respuesta.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/main.pdf
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/manuscrito/main.pdf
 
 3c
 - secciones/01_introduccion.tex
   Revise la tabla de posicionamiento de los mecanismos y sus citas bibliográficas.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/secciones/01_introduccion.tex
-- referencias.bib
+- docs/fuentes_latex/referencias.bib
   Contiene las referencias bibliográficas empleadas.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/referencias.bib
-- referencias_vi.bib
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/fuentes_latex/referencias.bib
+- docs/fuentes_latex/referencias_vi.bib
   Contiene las referencias de la réplica y de la instrumentación.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/referencias_vi.bib
-- main.pdf
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/fuentes_latex/referencias_vi.bib
+- docs/manuscrito/main.pdf
   Abra el manuscrito y contraste las secciones, ecuaciones, tablas o figuras indicadas en la ubicación de esta respuesta.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/main.pdf
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/manuscrito/main.pdf
 
 3d
 - secciones/04_resultados.tex
@@ -540,17 +541,17 @@ m6
 - revision_trazabilidad_20261119/INDICE_ARCHIVOS_JUSTIFICACION.csv
   Relaciona los datos, procedimientos y resultados que respaldan las afirmaciones.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/revision_trazabilidad_20261119/INDICE_ARCHIVOS_JUSTIFICACION.csv
-- main.pdf
+- docs/manuscrito/main.pdf
   Abra el manuscrito y contraste las secciones, ecuaciones, tablas o figuras indicadas en la ubicación de esta respuesta.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/main.pdf
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/manuscrito/main.pdf
 
 3e
 - secciones/06_conclusiones.tex
   Revise el párrafo de trabajo futuro y su distinción respecto de lo ya realizado.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/secciones/06_conclusiones.tex
-- main.pdf
+- docs/manuscrito/main.pdf
   Abra el manuscrito y contraste las secciones, ecuaciones, tablas o figuras indicadas en la ubicación de esta respuesta.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/main.pdf
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/manuscrito/main.pdf
 
 3f
 - secciones/01_introduccion.tex
@@ -562,9 +563,9 @@ m6
 - secciones/06_conclusiones.tex
   Revise el alcance de las conclusiones y los límites de generalización.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/secciones/06_conclusiones.tex
-- main.pdf
+- docs/manuscrito/main.pdf
   Abra el manuscrito y contraste las secciones, ecuaciones, tablas o figuras indicadas en la ubicación de esta respuesta.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/main.pdf
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/manuscrito/main.pdf
 
 A8.1
 - revision_trazabilidad_20261119/integrales_MAT_recalculadas.csv
@@ -576,17 +577,17 @@ A8.1
 - secciones/03_configuracion_validacion.tex
   Revise la definición y las variables de la ecuación de eficiencia.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/secciones/03_configuracion_validacion.tex
-- main.pdf
+- docs/manuscrito/main.pdf
   Abra el manuscrito y contraste las secciones, ecuaciones, tablas o figuras indicadas en la ubicación de esta respuesta.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/main.pdf
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/manuscrito/main.pdf
 
 A8.2
 - secciones/02_modelado_metodologia.tex
   Revise las unidades de kVI, Rn, el paso y el duty.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/secciones/02_modelado_metodologia.tex
-- main.pdf
+- docs/manuscrito/main.pdf
   Abra el manuscrito y contraste las secciones, ecuaciones, tablas o figuras indicadas en la ubicación de esta respuesta.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/main.pdf
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/manuscrito/main.pdf
 
 A8.3
 - simulacion_unificada/tabla_ablacion.tex
@@ -595,9 +596,9 @@ A8.3
 - simulacion_unificada/mejora_control/tabla_ablacion.tex
   Revise energía, rango de potencia y conteo de exploraciones de las extensiones.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion_unificada/mejora_control/tabla_ablacion.tex
-- main.pdf
+- docs/manuscrito/main.pdf
   Abra el manuscrito y contraste las secciones, ecuaciones, tablas o figuras indicadas en la ubicación de esta respuesta.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/main.pdf
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/manuscrito/main.pdf
 
 A8.4
 - validacion_experimental/campana_175_revision/datos/1_Campana_175_Corridas.csv
@@ -609,9 +610,9 @@ A8.4
 - validacion_experimental/observacion_5/contrastes_pareados_5_bloques.csv
   Revise los contrastes por bloques y sus intervalos.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/contrastes_pareados_5_bloques.csv
-- main.pdf
+- docs/manuscrito/main.pdf
   Abra el manuscrito y contraste las secciones, ecuaciones, tablas o figuras indicadas en la ubicación de esta respuesta.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/main.pdf
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/manuscrito/main.pdf
 
 A8.5
 - validacion_experimental/campana_175_revision/datos/3_Trazas_X1_X3_5002_Muestras.csv
@@ -623,9 +624,9 @@ A8.5
 - secciones/04l_validacion_experimental.tex
   Revise el pie que identifica las corridas individuales y su alineación temporal.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/secciones/04l_validacion_experimental.tex
-- main.pdf
+- docs/manuscrito/main.pdf
   Abra el manuscrito y contraste las secciones, ecuaciones, tablas o figuras indicadas en la ubicación de esta respuesta.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/main.pdf
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/manuscrito/main.pdf
 
 A8.6
 - simulacion_unificada/tabla_energia.tex
@@ -634,6 +635,6 @@ A8.6
 - simulacion_unificada/tabla_recuperacion.tex
   Contiene el pie de respuesta a máximos remotos que debe comprobarse visualmente.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion_unificada/tabla_recuperacion.tex
-- main.pdf
+- docs/manuscrito/main.pdf
   Abra el manuscrito y contraste las secciones, ecuaciones, tablas o figuras indicadas en la ubicación de esta respuesta.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/main.pdf
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/manuscrito/main.pdf

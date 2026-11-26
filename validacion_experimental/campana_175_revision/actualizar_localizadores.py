@@ -2,6 +2,9 @@ from pathlib import Path
 import json,re
 from pypdf import PdfReader
 R=Path(__file__).resolve().parents[2];H=Path(__file__).resolve().parent;B=R/'.build_campaign'
+import sys
+sys.path.insert(0,str(R/'reproducibilidad'))
+from rutas_documentos import relativo as ruta_relativa_documento
 aux=(B/'main.aux').read_text(encoding='utf-8')
 def label(key):
  m=re.search(r'\\newlabel\{'+re.escape(key)+r'\}\{\{([^{}]+)\}\{([^{}]+)\}',aux)
@@ -15,7 +18,7 @@ method_location=('página ' if method_end==p1 else 'páginas ')+pages(p1,method_
 tc,pc=label('tab:campana_contrastes');ts,ps=label('tab:correspondencia_ablacion');ta,pa=label('tab:exp_energia');f1,pf1=label('fig:campana_eficiencia');f2,pf2=label('fig:campana_ablacion');f3,pf3=label('fig:campana_trazas');f4,pf4=label('fig:campana_iv')
 lines=[r'\begin{itemize}',rf'\item Sección {s1}, {method_location}: siete controladores, 175 registros, ablación declarada e integración según la ecuación (10).',rf'\item Sección {s2}, páginas {pages(p2,p3)}; tabla {tc}, página {pc}: Sondeo previo y diferencias entre comparadores. Figuras {f1} y {f2}, página {pf1}: eficiencias y ablación con cinco registros por grupo.',rf'\item Sección {s3}, páginas {pages(p3,p4)}; tabla {ts}, página {ps}: correspondencia con la Tabla 10, exploraciones y E1 con causa no establecida.',rf'\item Sección {s4}, página {p4}: recuperación rectificada y disponibilidad temporal. Figura {f3}, página {pf3}: potencia/tensión de la repetición 3. Figura {f4}, página {pf4}: curvas I--V/P--V.',rf'\item Sección {s5} y tabla {ta}, página {pa}: antecedente base separado. Suplemento S2, páginas 1--{ns}: originales, tabla completa, correspondencia, intervalos y rectificación de recuperación.',r'\end{itemize}']
 (H/'localizadores_respuesta_3.tex').write_text('\n'.join(lines)+'\n',encoding='utf-8')
-p=R/'Respuestas_observaciones.tex';t=p.read_text(encoding='utf-8');t=re.sub(r'(\\path\{main\.pdf\}, )\d+( páginas)',lambda m:m[1]+str(len(full.pages))+m[2],t)
+p=R/ruta_relativa_documento('Respuestas_observaciones.tex');t=p.read_text(encoding='utf-8');t=re.sub(r'(\\path\{(?:docs/manuscrito/)?main\.pdf\}, )\d+( páginas)',lambda m:m[1]+str(len(full.pages))+m[2],t)
 math_pages=[i+1 for i,q in enumerate(full.pages) if 'trapezoidal' in re.sub(r'[-\s\u00ad]+','',q.extract_text())]
 assert math_pages
 anchor='La respuesta 1 remite al procedimiento de integración'

@@ -1,6 +1,9 @@
 from pathlib import Path
 import json
 H=Path(__file__).resolve().parent; R=H.parents[1]
+import sys
+sys.path.insert(0,str(R/'reproducibilidad'))
+from rutas_documentos import relativo as ruta_relativa_documento
 S=json.loads((H/'datos_figuras.json').read_text(encoding='utf-8')); A=json.loads((H/'auditoria.json').read_text(encoding='utf-8')); D=json.loads((H/'contrastes.json').read_text(encoding='utf-8'))
 def put(p,t): p.write_text(t,encoding='utf-8')
 def esc(s): return str(s).replace('&',r'\&').replace('_',r'\_').replace('%',r'\%')
@@ -15,7 +18,7 @@ for k in range(7):
  lines.append(esc(S['stats'][k]['algorithm'])+' & '+' & '.join(cells)+r'\\')
 put(H/'tabla_35_grupos.tex','\n'.join(lines+[r'\bottomrule\end{tabular}\end{table}'])+'\n')
 # Only scope statements outside experimental section are changed.
-p=R/'main.tex'; t=p.read_text(encoding='utf-8'); old='Las 5002 muestras experimentales conservadas corresponden al control base; la validación de las extensiones es numérica.'
+p=R/ruta_relativa_documento('main.tex'); t=p.read_text(encoding='utf-8'); old='Las 5002 muestras experimentales conservadas corresponden al control base; la validación de las extensiones es numérica.'
 new='Se conserva el antecedente físico de P\\&O/Combinación base y se analizan 175 registros recibidos, con siete controles y cinco perfiles. La final supera a la variante sin sondeo en 6,690 y 8,804 puntos en X1/X3, pero pierde 0,903 en X5. La procedencia física y el firmware de esta ampliación están pendientes de trazabilidad; sus intervalos no cuantifican incertidumbre instrumental.'
 assert old in t or new in t; put(p,t.replace(old,new))
 p=R/'secciones/01_introduccion.tex'; t=p.read_text(encoding='utf-8')
@@ -80,7 +83,7 @@ Para cerrar la ampliación se necesitan: (1) exportaciones primarias o registro 
 \textbf{Estado.} Cobertura documental y consistencia aritmética verificadas; ampliación experimental y equivalencia de ablación pendientes de evidencia primaria. No se afirma superioridad universal ni cierre de otras observaciones.
 \end{document}
 '''
-put(R/'Suplemento_Campana_175.tex',supp)
+put(R/ruta_relativa_documento('Suplemento_Campana_175.tex'),supp)
 report=PRE+r'''\begin{center}{\Large\bfseries Informe de verificación de la campaña MPPT}\\Observación mayor 3 --- 14 de noviembre de 2026\end{center}
 \section{Dictamen}
 La entrega incorpora los comparadores solicitados y permite recalcular las cifras y generar nuevas figuras. No permite todavía declarar «Corregida mediante ampliación experimental»: falta resolver la procedencia física ante evidencia contradictoria y verificar la equivalencia de las dos variantes ejecutadas en hardware. La declaración del autor sobre su compañero se conserva expresamente; no se atribuyen los datos a una nueva ejecución realizada durante esta revisión.
@@ -110,5 +113,5 @@ Los intervalos reflejan variabilidad entre registros bajo independencia; no vali
 \path{validacion_experimental/campana_175_revision/} contiene \path{datos/}, \path{fuentes.json}, \path{analizar_campana.py}, \path{generar_figuras_campana.m}, \path{estadisticas_recalculadas.csv}, \path{contrastes_descriptivos.csv}, \path{correspondencia_trazas.csv}, \path{auditoria.json} y \path{figuras/}. El suplemento S2 contiene la tabla completa y las curvas adicionales. Ejecutar el análisis con Python/NumPy y, después, \texttt{generar\_figuras\_campana} en MATLAB; no requiere Simulink ni una nueva simulación.
 \end{document}
 '''
-put(R/'Informe_Verificacion_Campana_175.tex',report)
+put(R/ruta_relativa_documento('Informe_Verificacion_Campana_175.tex'),report)
 print('Prepared two tables, scope updates, S2 and audit report. No original CSVs or controllers modified.')

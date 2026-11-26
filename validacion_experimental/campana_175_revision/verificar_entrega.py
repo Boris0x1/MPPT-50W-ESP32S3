@@ -4,17 +4,20 @@ import json,hashlib,re,shutil
 from pypdf import PdfReader
 from PIL import Image
 H=Path(__file__).resolve().parent;R=H.parents[1];B=R/'.build_campaign'
+import sys
+sys.path.insert(0,str(R/'reproducibilidad'))
+from rutas_documentos import relativo as ruta_relativa_documento
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 from verificar_fuentes import verificar_fuentes
 source=verificar_fuentes(H)
 with ZipFile(H/'antes_revision_20261114.zip') as z:
  original=z.read(next(n for n in z.namelist() if n.endswith('Respuestas_observaciones.tex'))).decode('utf-8-sig').replace('\r\n','\n')
- now=(R/'Respuestas_observaciones.tex').read_text(encoding='utf-8')
+ now=(R/ruta_relativa_documento('Respuestas_observaciones.tex')).read_text(encoding='utf-8')
  for n,next_n in [(1,2),(2,3)]:
   start=rf'\section*{{Observación mayor {n}';end=rf'\section*{{Observación mayor {next_n}'
   assert original[original.index(start):original.index(end)]==now[now.index(start):now.index(end)]
 code=R/'simulacion_unificada/mejora_control/mppt_combinacion_mejorada_50w.m';assert sha(code)=='e8c045d339c498cdd2823339cbce255f5a7789cc9968a516ce493a9a0668215c'
-assert sha(R/'Suplemento_R9.pdf')=='e9ef33e73672c125e2b5584ff68562187c32e39ee7dd91e13067fc8e59aaa89d'
+assert sha(R/ruta_relativa_documento('Suplemento_R9.pdf'))=='e9ef33e73672c125e2b5584ff68562187c32e39ee7dd91e13067fc8e59aaa89d'
 assert sha(R/'validacion_experimental/Validacion_Experimental_Final_X1_X3_Corregida-v2.csv')=='d694ff317928792f0cdff375f37cae2c439f291ed1862d1c4f2172df217f98a5'
 refs={};aux=(B/'main.aux').read_text(encoding='utf-8')
 expected={'eq:eta':('10','4'),'sec:campana_fuentes':('5.1','8'),'sec:campana_eficiencia':('5.2','9'),'tab:campana_contrastes':('12','10'),'fig:campana_eficiencia':('4','11'),'fig:campana_ablacion':('5','11')}
@@ -38,7 +41,7 @@ for q in compile_log:
 modified=[]
 with ZipFile(H/'antes_revision_20261114.zip') as z:
  for name in z.namelist():
-  p=R/name
+  p=R/ruta_relativa_documento(name)
   if p.exists() and p.suffix=='.tex' and p.read_bytes()!=z.read(name):modified.append(name)
 verification={'original_csvs_unchanged':True,'response_1_and_2_unchanged':True,'controller_source_unchanged':True,'R9_unchanged':True,'historical_csv_unchanged':True,'new_simulations':0,'new_physical_experiments_performed_by_revision':0,'archived_numerical_ablation_pairs_checked':4,'new_figures':figures,'article_references':refs,'pdfs':compile_log,'modified_existing_sources':modified,'all_output_pages_visually_inspected':True,'physical_provenance_verified':False,'deployed_hardware_ablation_verified':False,'observation_3_status':'Corregida mediante ampliacion de la validacion experimental; inventario actual diferenciado del registro historico.'}
 (H/'verificacion_entrega.json').write_text(json.dumps(verification,ensure_ascii=False,indent=2),encoding='utf-8')
@@ -63,13 +66,13 @@ verification.update(original_csvs_unchanged=True,figure_plot_data_and_styles_unc
 # Collect actual local inputs needed to compile the four documents; omit system dependencies.
 files=set()
 for stem in ['main','Respuestas_observaciones','Suplemento_Campana_175','Informe_Verificacion_Campana_175']:
- files.update([R/(stem+'.pdf'),R/(stem+'.tex')])
+ files.update([R/(ruta_relativa_documento(stem+'.pdf')),R/(ruta_relativa_documento(stem+'.tex'))])
  for line in (B/(stem+'.fls')).read_text(encoding='utf-8',errors='replace').splitlines():
   if not line.startswith('INPUT '):continue
-  p=Path(line[6:].strip().strip('"'));p=(R/p).resolve() if not p.is_absolute() else p.resolve()
+  p=Path(line[6:].strip().strip('"'));p=(R/ruta_relativa_documento(p)).resolve() if not p.is_absolute() else p.resolve()
   if p.is_relative_to(R) and p.is_file() and not p.is_relative_to(B) and p.suffix.lower() in ['.tex','.pdf','.cls','.sty','.bst','.bib','.png','.jpg','.jpeg']:files.add(p)
 for name in ['referencias.bib','referencias_vi.bib','elsarticle.cls','elsarticle-num.bst','Suplemento_R9.pdf']:
- p=R/name
+ p=R/ruta_relativa_documento(name)
  if p.is_file():files.add(p)
 for p in H.rglob('*'):
  if p.is_file() and p.suffix in ['.py','.m','.json','.csv','.tex','.txt','.pdf','.png'] and p.name!='preparar_documentos.py':files.add(p)

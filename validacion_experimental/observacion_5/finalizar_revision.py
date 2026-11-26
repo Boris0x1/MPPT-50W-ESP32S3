@@ -4,6 +4,9 @@ from zipfile import ZipFile, ZIP_DEFLATED
 import json,re,hashlib,sys,shutil
 from pypdf import PdfReader
 H=Path(__file__).resolve().parent;R=H.parents[1];B=R/'.build_campaign'
+import sys
+sys.path.insert(0,str(R/'reproducibilidad'))
+from rutas_documentos import relativo as ruta_relativa_documento
 DOCS=['main','Respuestas_observaciones','Suplemento_Campana_175','Suplemento_Incertidumbre','Suplemento_Presupuesto_Conservador']
 def label(stem,key):
     t=(B/(stem+'.aux')).read_text(encoding='utf-8')
@@ -58,7 +61,7 @@ def verify():
         if source.exists():assert sha(source)==digest
     # Existing responses retain their body text. Only their external page locator file changes.
     integrity=json.loads((H/'integridad_revision_integral.json').read_text(encoding='utf-8'))
-    new=(R/'Respuestas_observaciones.tex').read_text(encoding='utf-8')
+    new=(R/ruta_relativa_documento('Respuestas_observaciones.tex')).read_text(encoding='utf-8')
     for n in [1,2,3]:
         begin=rf'\section*{{Observación mayor {n}'
         finish=rf'\section*{{Observación mayor {n+1}' if n<3 else r'\end{document}'
@@ -67,7 +70,7 @@ def verify():
         assert hashlib.sha256(after.encode()).hexdigest()==integrity['responses_1_2_3_body_sha256'][str(n)],('Existing response changed',n)
     with ZipFile(R/'ENTREGA_ESP32S3_MPPT.zip') as delivery:
         for rel,digest in integrity['protected_files'].items():
-            p=R/rel
+            p=R/ruta_relativa_documento(rel)
             if p.exists():assert sha(p)==digest,rel
             else:
                 assert rel.startswith('ENTREGA_ESP32S3_MPPT/'),rel
@@ -80,10 +83,10 @@ def verify():
         assert 'Overfull' not in log and 'undefined' not in log.lower() and 'same identifier' not in log
         shutil.copyfile(p,R/p.name)
         report.append(dict(document=stem,pages=len(reader.pages),sha256=sha(p),compiled=True))
-        files.update([R/(stem+'.pdf'),R/(stem+'.tex')])
+        files.update([R/(ruta_relativa_documento(stem+'.pdf')),R/(ruta_relativa_documento(stem+'.tex'))])
         for line in (B/(stem+'.fls')).read_text(encoding='utf-8',errors='replace').splitlines():
             if not line.startswith('INPUT '):continue
-            q=Path(line[6:].strip().strip('"'));q=(R/q).resolve() if not q.is_absolute() else q.resolve()
+            q=Path(line[6:].strip().strip('"'));q=(R/ruta_relativa_documento(q)).resolve() if not q.is_absolute() else q.resolve()
             if q.is_relative_to(R) and q.is_file() and not q.is_relative_to(B) and q.suffix.lower() in ['.tex','.bib','.pdf','.png','.jpg','.jpeg','.cls','.bst','.sty']:files.add(q)
     figure_files=[R/'simulacion_unificada/figuras/arquitectura_unificada.pdf',*list((R/'simulacion_unificada/mejora_control/figuras').glob('*.pdf')),*list((R/'validacion_experimental/campana_175_revision/figuras').glob('*.pdf'))]
     for p in figure_files:
@@ -95,7 +98,7 @@ def verify():
     assert hashlib.sha256(normalize(after).encode()).hexdigest()==integrity['graficar_mejora_normalized_sha256']
     code=R/'simulacion_unificada/mejora_control/mppt_combinacion_mejorada_50w.m'
     assert sha(code)=='e8c045d339c498cdd2823339cbce255f5a7789cc9968a516ce493a9a0668215c'
-    assert sha(R/'Suplemento_R9.pdf')=='e9ef33e73672c125e2b5584ff68562187c32e39ee7dd91e13067fc8e59aaa89d'
+    assert sha(R/ruta_relativa_documento('Suplemento_R9.pdf'))=='e9ef33e73672c125e2b5584ff68562187c32e39ee7dd91e13067fc8e59aaa89d'
     result.update(final_documents=report,original_csvs_unchanged=True,existing_responses_1_2_3_unchanged=True,
                   numerical_control_unchanged=True,simulations_run=0,simulated_plot_changes='Labels translated to English only',all_figure_labels_english=True)
     continuation=H/'aclaracion_metrologica_20261115.json'
@@ -152,7 +155,7 @@ def verify():
     files.update([R/'simulacion_unificada/mejora_control/graficar_mejora.m',R/'simulacion_unificada/actualizar_arquitectura_s3.py'])
     # Preserve all section files and bibliography used in the manuscript.
     files.update((R/'secciones').glob('*.tex'))
-    for name in ['referencias.bib','referencias_vi.bib','elsarticle.cls','elsarticle-num.bst','LEEME.txt','compilar.ps1','Suplemento_R9.pdf','Suplemento_R9.tex','LIMPIEZA_PROYECTO_20261115.txt']:files.add(R/name)
+    for name in ['referencias.bib','referencias_vi.bib','elsarticle.cls','elsarticle-num.bst','LEEME.txt','compilar.ps1','Suplemento_R9.pdf','Suplemento_R9.tex','LIMPIEZA_PROYECTO_20261115.txt']:files.add(R/ruta_relativa_documento(name))
     archive=R/'Revision_Observacion_5.zip'
     with ZipFile(archive,'w',ZIP_DEFLATED,compresslevel=7) as z:
         for p in sorted(files):

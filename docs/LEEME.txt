@@ -2,7 +2,8 @@ CONSULTA Y DESCARGA
 https://github.com/Boris0x1/MPPT-50W-ESP32S3
 
 Code > Download ZIP descarga el conjunto completo. Descomprima y conserve las carpetas.
-La raíz contiene los PDF y las fuentes del manuscrito, respuestas y suplementos.
+Los PDF están en docs/manuscrito, docs/respuestas, docs/suplementos y docs/verificacion.
+Las fuentes editables, la bibliografía y los archivos de estilo están en docs/fuentes_latex.
 Los índices, enlaces individuales y SHA-256 están en reproducibilidad/indices/.
 
 INVESTIGACIÓN MPPT DE 50 W
@@ -10,14 +11,14 @@ Título del manuscrito: Diseño, implementación y evaluación experimental de a
 Edición de consulta en GitHub del 26 de noviembre de 2026
 
 DOCUMENTOS VIGENTES
-- main.pdf y main.tex: artículo principal y fuente LaTeX.
-- Respuestas_observaciones.pdf/.tex: respuestas al evaluador.
-- Suplemento_R9.pdf/.tex (S1): comprobación adicional R9.
-- Suplemento_Campana_175.pdf/.tex (S2): campaña física y tabla de 35 grupos.
-- Suplemento_Incertidumbre.pdf/.tex (S3): estadística, presupuesto y covarianzas.
-- Suplemento_Presupuesto_Conservador.pdf/.tex (S4): envolventes condicionales.
-- Informe_Verificacion_Campana_175.pdf/.tex: verificación de la ampliación.
-
+- docs/manuscrito/main.pdf: artículo principal.
+- docs/respuestas/Respuestas_observaciones.pdf: respuestas al evaluador.
+- docs/suplementos/Suplemento_R9.pdf (S1): comprobación adicional R9.
+- docs/suplementos/Suplemento_Campana_175.pdf (S2): campaña física y estadística.
+- docs/suplementos/Suplemento_Incertidumbre.pdf (S3): presupuesto y covarianzas.
+- docs/suplementos/Suplemento_Presupuesto_Conservador.pdf (S4): envolventes condicionales.
+- docs/verificacion/Informe_Verificacion_Campana_175.pdf: comprobaciones de la campaña.
+Las fuentes .tex, la bibliografía y los estilos están en docs/fuentes_latex/.
 La campaña vigente contiene 175 registros de siete controladores y cinco
 perfiles, con cinco repeticiones por grupo. Incluye Adaptive Meng, Adaptive Meng with probing
 final y su ablación sin sondeo. El antecedente de P&O y Meng with probing
@@ -56,7 +57,7 @@ addpath('simulacion_unificada/mejora_control');
 seleccionar_extension('Combinacion_ext','X1_escalones_y_carga');
 
 COMPILACIÓN
-compilar.ps1 reconstruye los documentos vigentes. Requiere MiKTeX y Python con
+reproducibilidad/compilar.ps1 reconstruye los documentos vigentes. Requiere MiKTeX y Python con
 pypdf. La opción -PythonCommand permite indicar la ruta de Python. Los archivos
 temporales se generan en .build_campaign/ y pueden eliminarse después de compilar.
 Las fuentes y los datos necesarios se conservan fuera de esa carpeta.

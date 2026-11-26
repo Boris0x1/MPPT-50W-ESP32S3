@@ -16,6 +16,9 @@ import math
 
 H = Path(__file__).resolve().parent
 R = H.parents[1]
+import sys
+sys.path.insert(0,str(R/'reproducibilidad'))
+from rutas_documentos import relativo as ruta_relativa_documento
 D = R / 'validacion_experimental/campana_175_revision/datos'
 FIVE = R / 'validacion_experimental/observacion_5'
 PROFILES = ['E1', 'U2', 'X1', 'X3', 'X5']
@@ -80,18 +83,18 @@ def protect_existing():
     target = H / 'integridad_previa.json'
     if not target.exists():
         files = [*D.glob('*.csv'), *FIVE.iterdir(), *list((R / 'secciones').glob('*.tex')),
-                 R / 'Suplemento_Campana_175.pdf', R / 'Suplemento_Presupuesto_Conservador.pdf',
-                 R / 'Suplemento_Campana_175.tex', R / 'Suplemento_Presupuesto_Conservador.tex',
-                 R / 'Suplemento_R9.pdf']
+                 R / ruta_relativa_documento('Suplemento_Campana_175.pdf'), R / ruta_relativa_documento('Suplemento_Presupuesto_Conservador.pdf'),
+                 R / ruta_relativa_documento('Suplemento_Campana_175.tex'), R / ruta_relativa_documento('Suplemento_Presupuesto_Conservador.tex'),
+                 R / ruta_relativa_documento('Suplemento_R9.pdf')]
         protected = {p.relative_to(R).as_posix(): sha(p) for p in files
                      if p.is_file() and p.name != 'localizadores_respuesta_5.tex'}
-        baseline = {p: sha(R / p) for p in ['main.tex', 'Suplemento_Incertidumbre.tex',
+        baseline = {p: sha(R / ruta_relativa_documento(p)) for p in ['main.tex', 'Suplemento_Incertidumbre.tex',
                                            'Respuestas_observaciones.tex', 'compilar.ps1']}
         target.write_text(json.dumps({'protected': protected, 'baseline_sources': baseline},
                                     ensure_ascii=False, indent=2), encoding='utf-8')
     report = json.loads(target.read_text(encoding='utf-8'))
     for name, digest in report['protected'].items():
-        assert sha(R / name) == digest, ('Protected file changed', name)
+        assert sha(R / ruta_relativa_documento(name)) == digest, ('Protected file changed', name)
     return report
 
 
@@ -302,7 +305,7 @@ def main():
     (H / 'tabla_referencias_GMPP.tex').write_text('\n'.join(table)+'\n', encoding='utf-8')
 
     for name, digest in hashes.items():
-        assert sha(R / name) == digest
+        assert sha(R / ruta_relativa_documento(name)) == digest
     protect_existing()
     report = dict(input_sha256=hashes, n_curves=15, points_per_curve=100,
                   n_blocks=25, assigned_runs=175, reference_integrals_rep3_J=ref_integrals,

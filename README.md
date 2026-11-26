@@ -4,10 +4,10 @@ Materiales del artículo **Diseño, implementación y evaluación experimental d
 
 ## Para revisar los resultados
 
-1. Abra [main.pdf](main.pdf) y [Respuestas_observaciones.pdf](Respuestas_observaciones.pdf).
+1. Abra [main.pdf](docs/manuscrito/main.pdf) y [Respuestas_observaciones.pdf](docs/respuestas/Respuestas_observaciones.pdf).
 2. Busque la observación en [la guía de consulta](reproducibilidad/indices/GUIA_DE_CONSULTA_POR_OBSERVACION.txt). Cada entrada identifica el archivo y lo que permite comprobar.
 3. Consulte [el índice de evidencias](reproducibilidad/indices/INDICE_ARCHIVOS_JUSTIFICACION.csv), [la matriz de requisitos](reproducibilidad/indices/MATRIZ_REQUISITOS_Y_EVIDENCIAS.csv) o [los 42 CSV de verificación](reproducibilidad/indices/INDICE_CSV_VALIDACION.csv).
-4. Para repetir los cálculos, descargue **Code > Download ZIP**, descomprima el conjunto y siga [LEEME.txt](LEEME.txt). Descargar un archivo aislado puede omitir dependencias.
+4. Para repetir los cálculos, descargue **Code > Download ZIP**, descomprima el conjunto y siga [LEEME.txt](docs/LEEME.txt). Descargar un archivo aislado puede omitir dependencias.
 
 | Carpeta | Contenido |
 |---|---|
@@ -16,6 +16,9 @@ Materiales del artículo **Diseño, implementación y evaluación experimental d
 | `simulacion/` | Modelos Simulink y controladores MATLAB. |
 | `simulacion_unificada/` | Configuración del estudio numérico, MAT originales, resultados y figuras. |
 | `firmware/MPPT_ESP32-S3_7_algoritmos/` | Firmware de los siete modos de control físicos. |
+| `docs/manuscrito/`, `docs/respuestas/` | Artículo y respuestas al evaluador. |
+| `docs/suplementos/`, `docs/verificacion/` | Suplementos S1–S4 e informe de verificación de campaña. |
+| `docs/fuentes_latex/` | Fuentes editables y bibliografía de todos los documentos. |
 | `docs/diagramas/` | Diagramas de flujo y correspondencias con código y estados. |
 | `hardware/` | Esquemático y vistas de las PCB. |
 | `hardware_recibido/` | BOM, Gerber con taladros, diseños editables y netlists de las dos PCB. |
@@ -26,6 +29,10 @@ Materiales del artículo **Diseño, implementación y evaluación experimental d
 Los cuatro CSV de campaña se conservan íntegros en su versión corregida de metadatos ESP32-S3. La bitácora contiene 175 vínculos documentales; las trazas temporales completas disponibles representan ocho corridas de X1/X3. Las estadísticas de repetición, el presupuesto físico y la referencia metodológica del 0,3 % se distinguen en los suplementos. La simulación MATLAB/Simulink se diferencia de la emulación de periféricos y de la validación física.
 
 La revisión `79ff909b13bace7604f7733f8a02c012274df6e1` identifica el depósito histórico del firmware. Los resultados y verificaciones archivados mantienen su fecha y alcance; su inclusión no supone una nueva ejecución completa de la campaña ni una compilación ESP-IDF verificada.
+
+## Compilación de los documentos
+
+Desde la raíz del repositorio, ejecute `./reproducibilidad/compilar.ps1`. El script utiliza las fuentes de `docs/fuentes_latex/`, actualiza las referencias y guarda cada PDF en su carpeta de documentación. Requiere MiKTeX y Python con `pypdf`.
 
 ## Integridad
 

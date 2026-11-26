@@ -3,6 +3,9 @@ from pathlib import Path
 import hashlib,json,ast,zipfile
 
 R=Path(__file__).resolve().parents[2]
+import sys
+sys.path.insert(0,str(R/'reproducibilidad'))
+from rutas_documentos import relativo as ruta_relativa_documento
 H=Path(__file__).resolve().parent
 sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
 before=json.loads((H/'integridad_antes_limpieza.json').read_text(encoding='utf-8'))
@@ -11,7 +14,7 @@ files=[p for p in R.rglob('*') if p.is_file()]
 by_hash={sha(p):p.relative_to(R).as_posix() for p in files if p.suffix.lower() in ext}
 duplicates=[];retained=0
 for name,digest in before['protected'].items():
-    p=R/name
+    p=R/ruta_relativa_documento(name)
     if p.exists():
         assert sha(p)==digest,('Changed research file',name)
         retained+=1
@@ -25,7 +28,7 @@ for stem,doc in report['pdfs'].items():assert sha(R/f'{stem}.pdf')==doc['sha256'
 for name in ['revision_editorial/actualizar_localizadores.py',
              'validacion_experimental/campana_175_revision/compilar_revision.py',
              'revision_editorial/cierre_final/verificar_integridad.py']:
-    ast.parse((R/name).read_text(encoding='utf-8'),filename=name)
+    ast.parse((R/ruta_relativa_documento(name)).read_text(encoding='utf-8'),filename=name)
 plan=json.loads((H/'limpieza_plan_verificado.json').read_text(encoding='utf-8'))
 assert all(not (R/q['path']).exists() for q in plan)
 after_bytes=sum(p.stat().st_size for p in files)
@@ -52,15 +55,15 @@ names.update(['main.tex','compilar.ps1','LEEME.txt',
               'revision_editorial/cierre_final/ESTADO_OBSERVACIONES.txt',
               'revision_editorial/cierre_final/VERIFICACION_FINAL.json',
               'validacion_experimental/campana_175_revision/compilar_revision.py'])
-names={n for n in names if (R/n).is_file()}
+names={n for n in names if (R/ruta_relativa_documento(n)).is_file()}
 report['source_files_in_zip']=len(names)
 for p in [H/'VERIFICACION_FINAL.json',R/'revision_editorial/VERIFICACION_FINAL.json']:
     p.write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
 with zipfile.ZipFile(archive,'w',zipfile.ZIP_DEFLATED,compresslevel=9) as z:
-    for n in sorted(names):z.write(R/n,n)
+    for n in sorted(names):z.write(R/ruta_relativa_documento(n),n)
 with zipfile.ZipFile(archive) as z:
     assert z.testzip() is None
-    for n in z.namelist():assert hashlib.sha256(z.read(n)).hexdigest()==sha(R/n),n
+    for n in z.namelist():assert hashlib.sha256(z.read(n)).hexdigest()==sha(R/ruta_relativa_documento(n)),n
 
 total=sum(p.stat().st_size for p in R.rglob('*') if p.is_file())
 clean_summary=f'''LIMPIEZA FINAL Y VERIFICACIÓN - 17 DE NOVIEMBRE DE 2026

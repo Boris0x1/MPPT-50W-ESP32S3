@@ -2,64 +2,78 @@
   {
     "document": "main",
     "pages": 38,
-    "bytes": 6872218,
-    "sha256": "cdc687a532c49105da6393cd395bcc6997533343292a8cef840a43f29fb22782",
+    "bytes": 6872687,
+    "sha256": "4603570eb4cd45a986e685a3fb2e02d24737dd2e52080fe0b638764fae7ea7ab",
     "passes": 3,
     "overfull_boxes": 0,
-    "undefined_references": 0
+    "undefined_references": 0,
+    "ruta_pdf": "docs/manuscrito/main.pdf",
+    "ruta_fuente": "docs/fuentes_latex/main.tex"
   },
   {
     "document": "Respuestas_observaciones",
     "pages": 38,
-    "bytes": 449289,
-    "sha256": "3c87d34c7d0343c5ecb64339a6f75446e436c9092bf0a35b6f38524817374a29",
+    "bytes": 449799,
+    "sha256": "bc5773c3e2d3fae1e3119a7c5afaa447708dfa3d7774795232b47622e692784f",
     "passes": 2,
     "overfull_boxes": 0,
-    "undefined_references": 0
+    "undefined_references": 0,
+    "ruta_pdf": "docs/respuestas/Respuestas_observaciones.pdf",
+    "ruta_fuente": "docs/fuentes_latex/Respuestas_observaciones.tex"
   },
   {
     "document": "Suplemento_R9",
     "pages": 2,
     "bytes": 312996,
-    "sha256": "c4118ca57824a9f01c033cae996b47cccb76702a5c0d6d1674480b1187dfe046",
+    "sha256": "78483312bc8b0e439a086f81751fd8a883d6486f703c1bdad057b0d7341d1841",
     "passes": 2,
     "overfull_boxes": 0,
-    "undefined_references": 0
+    "undefined_references": 0,
+    "ruta_pdf": "docs/suplementos/Suplemento_R9.pdf",
+    "ruta_fuente": "docs/fuentes_latex/Suplemento_R9.tex"
   },
   {
     "document": "Suplemento_Campana_175",
     "pages": 8,
-    "bytes": 1276075,
-    "sha256": "76feb7dc8d536be92f107862c9f54684c3d2e5f9b4d6a230232fb36d56e43522",
+    "bytes": 1276087,
+    "sha256": "8267eb48ba2519cbbe32e05893ac123e268e98503ccae978a4f9ae726a1d1f09",
     "passes": 2,
     "overfull_boxes": 0,
-    "undefined_references": 0
+    "undefined_references": 0,
+    "ruta_pdf": "docs/suplementos/Suplemento_Campana_175.pdf",
+    "ruta_fuente": "docs/fuentes_latex/Suplemento_Campana_175.tex"
   },
   {
     "document": "Informe_Verificacion_Campana_175",
     "pages": 2,
     "bytes": 136918,
-    "sha256": "bf83ba1b7796b639f763f799e0b3690665edbc03bfa782e5af15c31c19048fcd",
+    "sha256": "8d14bc319ef959a2e554e2080a0ded1aa9d23774095f8f6520be5c5b6a34e2a7",
     "passes": 2,
     "overfull_boxes": 0,
-    "undefined_references": 0
+    "undefined_references": 0,
+    "ruta_pdf": "docs/verificacion/Informe_Verificacion_Campana_175.pdf",
+    "ruta_fuente": "docs/fuentes_latex/Informe_Verificacion_Campana_175.tex"
   },
   {
     "document": "Suplemento_Incertidumbre",
     "pages": 17,
     "bytes": 451927,
-    "sha256": "b3f03e512e8a69414a415929485c013fea3e37cfc6a83550b150b4f9bb7d9e0f",
+    "sha256": "63495d648809cead54a9e440a3d5ab70f7701fe310abcd3aac2e190ed8424d0b",
     "passes": 3,
     "overfull_boxes": 0,
-    "undefined_references": 0
+    "undefined_references": 0,
+    "ruta_pdf": "docs/suplementos/Suplemento_Incertidumbre.pdf",
+    "ruta_fuente": "docs/fuentes_latex/Suplemento_Incertidumbre.tex"
   },
   {
     "document": "Suplemento_Presupuesto_Conservador",
     "pages": 3,
     "bytes": 283253,
-    "sha256": "06a994f5b9f64f53c590754b6230db450819099d6724747b503cd8ac40186846",
+    "sha256": "af26e6203885e92c5dd9611ae82680e2176812f03a5e69f506e577b979bb6ccf",
     "passes": 3,
     "overfull_boxes": 0,
-    "undefined_references": 0
+    "undefined_references": 0,
+    "ruta_pdf": "docs/suplementos/Suplemento_Presupuesto_Conservador.pdf",
+    "ruta_fuente": "docs/fuentes_latex/Suplemento_Presupuesto_Conservador.tex"
   }
 ]

@@ -401,7 +401,7 @@
     "Observaciones": "M6",
     "Ruta_relativa_proyecto": "validacion_experimental/observacion_6/analizar_referencia_gmpp.py",
     "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/analizar_referencia_gmpp.py",
-    "SHA256": "bd59e7ff526ad3df586e6391b7c597a047990afed2b2febef8253ec31c8a4c0c",
+    "SHA256": "f7d3fbcbc735eaf05310304f01592567a3c4224b407c646cbc41a44058880f07",
     "Alcance": "Sensibilidad de eficiencias y contrastes; excesos simulados sobre 100 % conservados."
   },
   {
@@ -788,7 +788,7 @@
     "Observaciones": "M4; M5; C5",
     "Ruta_relativa_proyecto": "validacion_experimental/observacion_4/c5/generar_tabla_c5.py",
     "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_4/c5/generar_tabla_c5.py",
-    "SHA256": "0d19fee2cb45e266c871892d18b396206560ca8be6dfaef22c78e7009012028e",
+    "SHA256": "07fe7d8815aa57d8c082a9bd69db5cf64a1fb1b6de0f6118c6c66faa67025037",
     "Alcance": "Fuentes de la tabla consolidada; no documentados fechas, serie y certificado individual del Fluke."
   },
   {

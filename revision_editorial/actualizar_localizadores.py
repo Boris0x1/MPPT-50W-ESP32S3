@@ -5,6 +5,9 @@ import io, json, re, runpy, sys
 from pypdf import PdfReader
 
 R=Path(__file__).resolve().parents[1]
+import sys
+sys.path.insert(0,str(R/'reproducibilidad'))
+from rutas_documentos import relativo as ruta_relativa_documento
 B=R/'.build_campaign'
 aux=(B/'main.aux').read_text(encoding='utf-8')
 def groups(s):
@@ -25,7 +28,7 @@ for line in aux.splitlines():
         if len(q)>=2:labels[m[1]]=(q[0],int(q[1]))
 def number(k):return labels[k][0]
 def page(k):return labels[k][1]
-def write(name,s):(R/name).write_text(s+'\n',encoding='utf-8')
+def write(name,s):(R/ruta_relativa_documento(name)).write_text(s+'\n',encoding='utf-8')
 def ul(items):return '\\begin{itemize}\n'+'\n'.join('\\item '+s for s in items)+'\n\\end{itemize}'
 def norm(s):return re.sub(r'[-\s\u00ad]+','',s).lower()
 pdf=PdfReader(B/'main.pdf')
@@ -33,8 +36,8 @@ integral_page=next(i+1 for i,p in enumerate(pdf.pages) if 'hay2001muestras' in n
 method_start=page('sec:campana_fuentes')
 method_range=f'{method_start}--{page("sec:campana_eficiencia")}'
 
-p=R/'Respuestas_observaciones.tex';text=p.read_text(encoding='utf-8')
-text=re.sub(r'(\\path\{main\.pdf\}, )\d+( páginas)',lambda m:m[1]+str(len(pdf.pages))+m[2],text)
+p=R/ruta_relativa_documento('Respuestas_observaciones.tex');text=p.read_text(encoding='utf-8')
+text=re.sub(r'(\\path\{(?:docs/manuscrito/)?main\.pdf\}, )\d+( páginas)',lambda m:m[1]+str(len(pdf.pages))+m[2],text)
 text=re.sub(r'La respuesta 1 remite al procedimiento de integración.*?página \d+\.',
     f'La respuesta 1 remite al procedimiento de integración de la sección {number("sec:campana_fuentes")}, cuya regla trapezoidal se describe en la página {integral_page}.',text,flags=re.S)
 text=re.sub(r'energética en la ecuación \(10\), página \d+\.',
@@ -61,12 +64,12 @@ write('validacion_experimental/campana_175_revision/localizadores_respuesta_3.te
 ]))
 for rel in ['validacion_experimental/observacion_5/finalizar_revision.py',
             'validacion_experimental/observacion_6/finalizar_revision.py']:
-    with redirect_stdout(io.StringIO()):runpy.run_path(str(R/rel))['locators']()
+    with redirect_stdout(io.StringIO()):runpy.run_path(str(R/ruta_relativa_documento(rel)))['locators']()
 sys.path.insert(0,str(R/'simulacion_unificada'))
 from nombres_controladores import latex
 for name in ['validacion_experimental/observacion_5/localizadores_respuesta_5.tex',
              'validacion_experimental/observacion_6/localizadores_respuesta_6.tex']:
-    write(name,latex((R/name).read_text(encoding='utf-8')).rstrip())
+    write(name,latex((R/ruta_relativa_documento(name)).read_text(encoding='utf-8')).rstrip())
 
 write('validacion_experimental/observacion_7/localizadores_respuesta_7.tex',ul([
     f'Secciones 2.1 y 3.1; figuras {number("fig:simulink_pv_boost")} y {number("fig:simulink_comparison_bench")}, páginas {page("fig:simulink_pv_boost")} y {page("fig:simulink_comparison_bench")}: planta conmutada y lazo común de Simulink, con un controlador por ejecución y la instancia final identificada.',

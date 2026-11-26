@@ -10,6 +10,9 @@ from pypdf import PdfReader
 
 H = Path(__file__).resolve().parent
 R = H.parents[1]
+import sys
+sys.path.insert(0,str(R/'reproducibilidad'))
+from rutas_documentos import relativo as ruta_relativa_documento
 B = R / '.build_campaign'
 DOCS = ['main', 'Respuestas_observaciones', 'Suplemento_Incertidumbre']
 
@@ -66,18 +69,18 @@ def locators():
 def verify():
     baseline = json.loads((H / 'integridad_previa.json').read_text(encoding='utf-8'))
     for name, digest in baseline['protected'].items():
-        assert sha(R / name) == digest, ('Protected scientific file changed', name)
+        assert sha(R / ruta_relativa_documento(name)) == digest, ('Protected scientific file changed', name)
     removals = {
         'main.tex': '\\input{secciones/04n_referencia_GMPP}\n',
         'Suplemento_Incertidumbre.tex': '\\input{validacion_experimental/observacion_6/referencia_GMPP_suplemento}\n',
     }
     for name, added_line in removals.items():
-        original = (R / name).read_text(encoding='utf-8').replace(added_line, '')
+        original = (R / ruta_relativa_documento(name)).read_text(encoding='utf-8').replace(added_line, '')
         # Baseline hashes use native CRLF where present, so compare both encodings.
         options = [original.encode(), original.replace('\n', '\r\n').encode()]
         assert baseline['baseline_sources'][name] in [hashlib.sha256(s).hexdigest() for s in options], name
     previous = json.loads((R / 'validacion_experimental/observacion_5/integridad_revision_integral.json').read_text(encoding='utf-8'))
-    response = (R / 'Respuestas_observaciones.tex').read_text(encoding='utf-8')
+    response = (R / ruta_relativa_documento('Respuestas_observaciones.tex')).read_text(encoding='utf-8')
     for n in [1, 2, 3]:
         begin = rf'\section*{{Observación mayor {n}'
         end = rf'\section*{{Observación mayor {n+1}' if n < 3 else r'\input{validacion_experimental/observacion_5/respuesta_5}'
@@ -85,7 +88,7 @@ def verify():
         assert hashlib.sha256(body.encode()).hexdigest() == previous['responses_1_2_3_body_sha256'][str(n)]
     with ZipFile(R / 'ENTREGA_ESP32S3_MPPT.zip') as delivery:
         for name, digest in previous['protected_files'].items():
-            path = R / name
+            path = R / ruta_relativa_documento(name)
             if path.exists():
                 assert sha(path) == digest, name
             else:
@@ -93,7 +96,7 @@ def verify():
                 assert hashlib.sha256(delivery.read(name)).hexdigest() == digest, name
     report = json.loads((H / 'verificacion_referencia_GMPP.json').read_text(encoding='utf-8'))
     for name, digest in report['input_sha256'].items():
-        assert sha(R / name) == digest
+        assert sha(R / ruta_relativa_documento(name)) == digest
     documents = []
     for stem in DOCS:
         path = B / (stem + '.pdf')
@@ -105,8 +108,8 @@ def verify():
         documents.append(dict(document=stem, pages=len(pdf.pages), sha256=sha(path),
                               unresolved_references=0, overfull_warnings=0))
     for d in documents:
-        shutil.copyfile(B / (d['document'] + '.pdf'), R / (d['document'] + '.pdf'))
-    responses_pdf = PdfReader(R / 'Respuestas_observaciones.pdf')
+        shutil.copyfile(B / (d['document'] + '.pdf'), R / (ruta_relativa_documento(d['document'] + '.pdf')))
+    responses_pdf = PdfReader(R / ruta_relativa_documento('Respuestas_observaciones.pdf'))
     response_start = next(i + 1 for i, p in enumerate(responses_pdf.pages)
                           if 'Observación mayor 6. Referencia GMPP' in p.extract_text())
     report.update(documents=documents, source_changes='Append Observation 6 sections and response; prior scientific sections unchanged',

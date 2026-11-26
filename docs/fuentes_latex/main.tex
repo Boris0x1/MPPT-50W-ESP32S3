@@ -1,5 +1,8 @@
 % Investigación MPPT: réplica, integración, ablación y validación experimental en 50 W.
 \documentclass[final,5p,times,twocolumn]{elsarticle}
+\makeatletter
+\def\input@path{{../../}}
+\makeatother
 \usepackage[T1]{fontenc}
 \usepackage{iftex}
 \ifPDFTeX\usepackage[utf8]{inputenc}\fi
@@ -8,7 +11,7 @@
 \usepackage{array,longtable}
 \usepackage{microtype,xurl,hyperref}
 \hypersetup{hidelinks,pdftitle={Diseño, implementación y evaluación experimental de algoritmos MPPT adaptativos basados en Meng mediante ESP32-S3 para sistemas fotovoltaicos de 50 W}}
-\graphicspath{{simulacion_unificada/mejora_control/figuras/}{simulacion_unificada/figuras/}{figuras/}}
+\graphicspath{{../../}{../../simulacion_unificada/mejora_control/figuras/}{../../simulacion_unificada/figuras/}{../../figuras/}}
 \sisetup{output-decimal-marker={,}}
 \biboptions{numbers,sort&compress}
 \raggedbottom

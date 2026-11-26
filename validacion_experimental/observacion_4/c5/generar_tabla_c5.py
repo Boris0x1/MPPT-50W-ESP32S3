@@ -4,6 +4,9 @@ import csv,hashlib,json,re,math
 
 H=Path(__file__).resolve().parent
 R=H.parents[2]
+import sys
+sys.path.insert(0,str(R/'reproducibilidad'))
+from rutas_documentos import relativo as ruta_relativa_documento
 D=R/'validacion_experimental/campana_175_revision/datos'
 O=R/'validacion_experimental/observacion_5'
 published_firmware=R/'firmware/MPPT_ESP32-S3_7_algoritmos/main'
@@ -68,7 +71,7 @@ tex += [r'\bottomrule\end{tabular}',r'\par\smallskip\begin{minipage}{.99\linewid
  r'F1: firmware identificado en la sección~\ref{sec:disponibilidad}; F2: campaña (CSV 1); F3: curvas I--V (CSV 4); F4: contraste Fluke (CSV 5); F5: caracterización del shunt (CSV 6); F6: barridos por bloque (CSV 7); F7: análisis metrológico de S3; F8: esquemático del apéndice A; F9: descripción metodológica del banco. La bitácora de ejecución se identifica aparte como F26. El inventario identifica las rutas y huellas de las fuentes.',
  r'\end{minipage}',r'\end{table*}']
 (H/'tabla_C5.tex').write_text('\n'.join(tex)+'\n',encoding='utf-8')
-report={'date':'2026-11-18','source_files':{n:sha(R/n) for names in sources.values() for n in names},'evidence_map':sources,
+report={'date':'2026-11-18','source_files':{n:sha(R/ruta_relativa_documento(n)) for names in sources.values() for n in names},'evidence_map':sources,
  'firmware_paths_in_delivery':['firmware/MPPT_ESP32-S3_7_algoritmos/main/'+p.name for p in [F/'mppt_config.h',F/'acquisition_worker.c',F/'mosfet_pwm.c']],
  'source_counts':{'campaign':len(campaign),'static_pairs':len(static),'thermal_cases':len(thermal),'blocks':len(blocks),'IV_points':len(iv)},
  'row_count':len(rows),'missing_method_fields':[k for k in ['illumination_tex','load_tex','calibration_traceability_tex'] if k not in clarifications],
