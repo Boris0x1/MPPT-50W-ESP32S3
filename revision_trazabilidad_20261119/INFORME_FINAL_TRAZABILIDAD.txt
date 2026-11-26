@@ -26,3 +26,10 @@ CORRECTO: Compilación limpia: Informe_Verificacion_Campana_175
 CORRECTO: Manifiesto previo de fuentes sigue siendo coherente
 
 Los índices de consulta se encuentran en reproducibilidad/indices/.
+
+PUBLICACIÓN VERIFICADA
+Revisión: 4cf4e7b162f4e569a6f2dc482796dda5eef8583f
+1069 archivos del árbol remoto coinciden con sus objetos Git locales.
+194 referencias de consulta, correspondientes a 128 rutas distintas, localizadas en GitHub.
+31 descargas públicas contrastadas por SHA-256, incluidos ambos PDF principales y los registros originales.
+Registro: reproducibilidad/indices/VERIFICACION_PUBLICACION_GITHUB.json

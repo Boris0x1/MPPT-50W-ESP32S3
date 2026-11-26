@@ -30,3 +30,5 @@ La revisión `79ff909b13bace7604f7733f8a02c012274df6e1` identifica el depósito 
 ## Integridad
 
 `reproducibilidad/indices/Inventario_SHA256.csv` contiene rutas, tamaños y SHA-256. Ejecute `python reproducibilidad/indices/verificar_integridad.py` para comprobar la descarga. El inventario excluye su propio archivo y los metadatos de Git.
+
+La comprobación de publicación del 26 de noviembre de 2026 está documentada en [VERIFICACION_PUBLICACION_GITHUB.json](reproducibilidad/indices/VERIFICACION_PUBLICACION_GITHUB.json): identifica la revisión comprobada, las rutas localizadas y las descargas públicas contrastadas.

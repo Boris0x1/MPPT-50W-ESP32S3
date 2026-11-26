@@ -300,5 +300,14 @@
       "detalle": []
     }
   ],
-  "tipo_de_verificacion": "Integridad local de los archivos y de las rutas de consulta de la entrega."
+  "tipo_de_verificacion": "Integridad local de los archivos y de las rutas de consulta de la entrega.",
+  "publicacion_verificada": {
+    "fecha_UTC": "2026-11-26T14:58:29.118502+00:00",
+    "commit": "4cf4e7b162f4e569a6f2dc482796dda5eef8583f",
+    "archivos": 1069,
+    "referencias": 194,
+    "rutas_distintas": 128,
+    "descargas_publicas_comprobadas": 31,
+    "registro": "reproducibilidad/indices/VERIFICACION_PUBLICACION_GITHUB.json"
+  }
 }
