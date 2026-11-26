@@ -184,5 +184,14 @@
   },
   "referencias_de_consulta": 194,
   "rutas_distintas": 128,
-  "archivos_catalogados": 101
+  "archivos_catalogados": 101,
+  "publicacion_verificada": {
+    "fecha_UTC": "2026-11-26T15:31:11.715020+00:00",
+    "commit_verificado": "24a6fb6720e1af24f76dadd5a96f7a54e8e6ec49",
+    "archivos_en_arbol_remoto": 1073,
+    "referencias_de_consulta": 194,
+    "rutas_localizadas": 128,
+    "descargas_publicas_comprobadas": 34,
+    "registro": "reproducibilidad/indices/VERIFICACION_PUBLICACION_GITHUB.json"
+  }
 }

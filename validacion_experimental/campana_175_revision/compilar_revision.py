@@ -25,7 +25,7 @@ for stem in docs:
  assert 'Overfull' not in text,(stem,'Overfull')
  assert 'undefined' not in text.lower(),(stem,'undefined')
  target=pdf(stem);target.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(B/(stem+'.pdf'),target)
- with target.open('rb') as f:digest=hashlib.file_digest(f,'sha256').hexdigest()
+ digest=hashlib.sha256(target.read_bytes()).hexdigest()
  item=dict(document=stem,pages=len(PdfReader(target).pages),bytes=target.stat().st_size,sha256=digest,passes=passes,overfull_boxes=0,undefined_references=0,ruta_pdf=target.relative_to(R).as_posix(),ruta_fuente=fuente(stem).relative_to(R).as_posix())
  log.append(item);print(stem,item['pages'],'pages; no overflow/undefined references',flush=True)
 log=sorted(log,key=lambda q:all_docs.index(q['document']))

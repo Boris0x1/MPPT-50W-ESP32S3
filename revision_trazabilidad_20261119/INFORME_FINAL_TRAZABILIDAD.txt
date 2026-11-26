@@ -11,3 +11,9 @@ Los índices y enlaces individuales están en reproducibilidad/indices.
 194 referencias verificadas; 128 rutas diferentes; 25 guías de consulta.
 537 archivos científicos protegidos sin diferencias. No se recalcularon ni modificaron los resultados.
 Compilación completa ejecutada correctamente; PDF sin referencias indefinidas ni desbordamientos.
+
+PUBLICACIÓN VERIFICADA
+Revisión: 24a6fb6720e1af24f76dadd5a96f7a54e8e6ec49
+1073 archivos coinciden con el árbol Git local; 128 rutas de consulta localizadas.
+34 descargas públicas contrastadas por SHA-256, incluidos los siete PDF.
+Registro: reproducibilidad/indices/VERIFICACION_PUBLICACION_GITHUB.json
