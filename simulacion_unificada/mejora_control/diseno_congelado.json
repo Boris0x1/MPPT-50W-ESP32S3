@@ -1,0 +1,68 @@
+{
+  "codigo_sha256": "6fb54ca0c6caa40a921162131cbf3ee5a48a5c19ce650d8a9c11e804e07dc257",
+  "protocolo_sha256": "fa49818ba71fc6b9e79d6f6790968f4906aae9760e4ccf5f016034215f2e753a",
+  "fecha_utc": "2026-11-13T04:44:38.085513+00:00",
+  "motivo": "Cierre del codigo tras cuatro pilotos de U2/X1 y antes del barrido formal. Se conservan los cuatro resultados piloto.",
+  "pilotos": [
+    {
+      "perfil": "U2_rampa",
+      "control": "Meng_ext",
+      "ganancia": 0.024,
+      "variante": "Completo",
+      "etapa": "pilotos",
+      "eta_E": 98.37873802298246,
+      "energia_J": 98.30241813304391,
+      "referencia_J": 99.92242237350035,
+      "eta_final": 100.04037956840088,
+      "rizado_W": 0.004533160471279274,
+      "exploraciones": 0,
+      "archivo": "datos/U2_rampa__Meng_ext__g24000__Completo__6fb54ca0.mat",
+      "sha256": "5eb02f767500706f5357e8abd54bf412e427365daf60fb3fd559467e2deaea9a"
+    },
+    {
+      "perfil": "U2_rampa",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Completo",
+      "etapa": "pilotos",
+      "eta_E": 98.66247135424015,
+      "energia_J": 98.58593135071763,
+      "referencia_J": 99.92242237350035,
+      "eta_final": 100.03522487308548,
+      "rizado_W": 0.00033825180924296205,
+      "exploraciones": 0,
+      "archivo": "datos/U2_rampa__Combinacion_ext__g24000__Completo__6fb54ca0.mat",
+      "sha256": "39f57c5b69720cad8a327b9b9bc5cb686e3aca630017960b4570181c8ccb160e"
+    },
+    {
+      "perfil": "X1_escalones_y_carga",
+      "control": "Meng_ext",
+      "ganancia": 0.024,
+      "variante": "Completo",
+      "etapa": "pilotos",
+      "eta_E": 87.72738360418828,
+      "energia_J": 86.90769132327586,
+      "referencia_J": 99.06563692288972,
+      "eta_final": 100.05114420413584,
+      "rizado_W": 0.004025340364520957,
+      "exploraciones": 0,
+      "archivo": "datos/X1_escalones_y_carga__Meng_ext__g24000__Completo__6fb54ca0.mat",
+      "sha256": "250ea576ae73984e7c2725a2ada82e6653fd679f039b1291e02fdbbbf16fafc3"
+    },
+    {
+      "perfil": "X1_escalones_y_carga",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Completo",
+      "etapa": "pilotos",
+      "eta_E": 87.82600231470545,
+      "energia_J": 87.00538857697482,
+      "referencia_J": 99.06563692288972,
+      "eta_final": 100.05001486203635,
+      "rizado_W": 0.00018502172741818868,
+      "exploraciones": 2,
+      "archivo": "datos/X1_escalones_y_carga__Combinacion_ext__g24000__Completo__6fb54ca0.mat",
+      "sha256": "efc99381fece77325db58d326455ef4b561d6b3b1d2452afb1e46c80a3b5b8a2"
+    }
+  ]
+}

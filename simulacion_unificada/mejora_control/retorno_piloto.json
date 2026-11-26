@@ -1,0 +1,15 @@
+{
+  "perfil": "X5_lobulos_secundarios",
+  "control": "Combinacion_ext",
+  "ganancia": 0.024,
+  "variante": "Completo",
+  "etapa": "retorno_piloto",
+  "eta_E": 98.80237387786309,
+  "energia_J": 75.452115587119437,
+  "referencia_J": 76.366703172933242,
+  "eta_final": 99.695417472384349,
+  "rizado_W": 0.00084532439933582282,
+  "exploraciones": 3,
+  "archivo": "datos_retorno/X5_lobulos_secundarios__Completo__4e7fdaa3.mat",
+  "sha256": "6f221914ce6f85b66d4d934d66c7a02a9f736390e98d5062f6851b34ce8d7487"
+}

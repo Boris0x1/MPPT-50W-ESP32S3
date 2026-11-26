@@ -1,0 +1,82 @@
+\clearpage
+\pdfbookmark[0]{Observaciones menores}{grupo-menores}
+\section*{Observaciones menores}
+Se mantiene la numeración del apartado 6 del documento del evaluador. Las referencias siguientes corresponden al manuscrito actualizado; las tablas y figuras de la versión evaluada pueden tener otra numeración. Se distingue una corrección nueva de una solución ya presente.
+
+\pdfbookmark[1]{Observación menor 1}{respuesta-m1}
+\subsection*{Observación menor 1. Notación del coeficiente V/I}
+
+\textbf{Solicitud.} Uniformar la escritura de $k_{VI}$ respecto de la ecuación del paso y declarar sus unidades.
+
+\textbf{Respuesta.} La versión actual ya utiliza $k_{VI}$ tanto en la ecuación como en la prosa. Se verificó $k_{VI}=0{,}002\,\Omega^{-1}$ y se distinguió de $h_0=0{,}002$, incremento adimensional. El producto $k_{VI}(V/I)$ es adimensional y coincide con el cálculo del código original. No fue necesario cambiar la expresión ni el parámetro.
+
+\textbf{Ubicación.} Sección 2.3; ecuación (4), página 2.
+
+\textbf{Estado.} Previamente corregida.
+
+\input{revision_trazabilidad_20261119/consultas_GitHub/menor_1}
+
+\pdfbookmark[1]{Observación menor 2}{respuesta-m2}
+\subsection*{Observación menor 2. Definición y escritura de la resistencia nominal}
+
+\textbf{Solicitud.} Revisar la notación de $R_n$ en la prosa y en su definición.
+
+\textbf{Respuesta.} El enunciado extraído del Word presenta dos escrituras aparentemente idénticas. Se contrastó el contexto: $R_n=V_m/I_m=6{,}6606\,\Omega$ se escribe de forma uniforme y permanece constante durante el ensayo. El cociente $(V/I)/R_n$ es adimensional. Se conserva la definición correcta sin introducir una modificación algebraica artificial.
+
+\textbf{Ubicación.} Sección 2.4; definición de $R_n$ y ecuación (6), página 4.
+
+\textbf{Estado.} Previamente corregida.
+
+\input{revision_trazabilidad_20261119/consultas_GitHub/menor_2}
+
+\pdfbookmark[1]{Observación menor 3}{respuesta-m3}
+\subsection*{Observación menor 3. Separador decimal y extremos de intervalos}
+
+\textbf{Solicitud.} Unificar el separador decimal del resumen, las ecuaciones y las tablas sin cambiar las cifras.
+
+\textbf{Respuesta.} Se mantiene la coma decimal del manuscrito en español y la configuración de \texttt{siunitx}. Se agruparon catorce comas decimales dentro de matemáticas para evitar su espaciado como puntuación, y se escribió el intervalo del duty como $[0;716/1024]$. Los valores y límites no cambian. Los puntos de las rutas, versiones, identificadores y código son sintaxis; los gráficos en inglés conservan su presentación original.
+
+\textbf{Ubicación.} Resumen, página 1; Tabla 2, página 3; Tabla 5, página 8; sección 4.5, páginas 8--10; sección 4.6, página 11.
+
+\textbf{Estado.} Corregida.
+
+\input{revision_trazabilidad_20261119/consultas_GitHub/menor_3}
+
+\pdfbookmark[1]{Observación menor 4}{respuesta-m4}
+\subsection*{Observación menor 4. Referencia del pie de la Figura 2}
+
+\textbf{Solicitud.} Precisar qué tabla de energía contiene Fixed-step Meng.
+
+\textbf{Respuesta.} El pie identifica ahora mediante una referencia cruzada la tabla del banco de seis estrategias, incluida Fixed-step Meng, y la distingue de la comparación ampliada. Se mantienen los controladores realmente representados y la descripción del promedio; no se añade una curva inexistente.
+
+\textbf{Ubicación.} Figura 4, página 10; Tabla 4, página 8; Tabla 9, página 10.
+
+\textbf{Estado.} Corregida.
+
+\input{revision_trazabilidad_20261119/consultas_GitHub/menor_4}
+
+\pdfbookmark[1]{Observación menor 5}{respuesta-m5}
+\subsection*{Observación menor 5. Frecuencia PWM y resolución de consigna}
+
+\textbf{Solicitud.} Separar ambas magnitudes en la tabla de parámetros y distinguir modelo y montaje.
+
+\textbf{Respuesta.} La tabla de parámetros ya presenta dos filas diferentes: frecuencia media PWM de 75 kHz y resolución de consigna de 10 bits. Se comprobó que son parámetros del banco numérico. La implementación física se describe por separado con MCPWM y su periodo en ticks. La Tabla 1 de la versión evaluada corresponde a la tabla de parámetros actual, no a la tabla de estado del arte.
+
+\textbf{Ubicación.} Tabla 2, página 3; sección 5.1, páginas 9--13; Tabla 12, página 12.
+
+\textbf{Estado.} Previamente corregida.
+
+\input{revision_trazabilidad_20261119/consultas_GitHub/menor_5}
+
+\pdfbookmark[1]{Observación menor 6}{respuesta-m6}
+\subsection*{Observación menor 6. Arquitectura electrónica y generación PWM}
+
+\textbf{Solicitud.} Aclarar la mención anterior de un DAC de 24 bits y su relación con la consigna.
+
+\textbf{Respuesta.} La descripción vigente corresponde al ESP32-S3, al ADC delta--sigma de 16 bits del INA226, MCPWM e IR2110. Se indican los pasos de 1,25 mV en tensión y 0,25 mA en corriente con el shunt de $0{,}01\,\Omega$, así como las conversiones nominales de 140 $\mu$s por canal. El firmware genera el PWM mediante temporizador y comparador; no se atribuye al DAC la actuación del convertidor. Se distinguen la consigna numérica de 10 bits, el núcleo MPPT, la etapa común y el mapeo físico a 2133 ticks por periodo. El periodo programado de 2 ms no se presenta como un tiempo máximo de ejecución medido.
+
+\textbf{Ubicación.} Sección 5.1, páginas 9--13; Tabla 12, página 12; apéndice A, páginas 22--24.
+
+\textbf{Estado.} Previamente corregida.
+
+\input{revision_trazabilidad_20261119/consultas_GitHub/menor_6}

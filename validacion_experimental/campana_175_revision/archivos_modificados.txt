@@ -1,0 +1,13 @@
+FUENTES EXISTENTES MODIFICADAS
+main.tex
+Respuestas_observaciones.tex
+secciones/01_introduccion.tex
+secciones/02_modelado_metodologia.tex
+secciones/04l_validacion_experimental.tex
+secciones/04_resultados.tex
+secciones/05_discusion.tex
+secciones/06_conclusiones.tex
+
+PDF finales actualizados en la raíz: main, Respuestas_observaciones, Suplemento_Campana_175 e Informe_Verificacion_Campana_175.
+Nuevos scripts, figuras y tablas: validacion_experimental/campana_175_revision.
+No se modifica ningún controlador, MAT, CSV original o archivo de R9.

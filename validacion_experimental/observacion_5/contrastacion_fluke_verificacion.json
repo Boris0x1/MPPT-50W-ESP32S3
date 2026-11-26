@@ -1,0 +1,21 @@
+{
+  "file": "5_Registros_Contrastacion_Fluke87V_vs_INA226.csv",
+  "source": "C:\\Users\\dbori\\Downloads\\5_Registros_Contrastacion_Fluke87V_vs_INA226.csv",
+  "source_original_checked": true,
+  "sha256": "755b6b39accb3480e060933d2a302422904db769797946c916ab4294319bc1de",
+  "rows": 4,
+  "declared_current_mode": "10 A range, HiRes 0.001 A; 20-digit correction applied",
+  "declared_voltage_analysis": "60 V range; effective digit term 0.01 V",
+  "manufacturer_source": "https://media.fluke.com/72b063d9-22bd-44a7-a91b-b2c100f399c5_original%20file.pdf",
+  "reference_conditions": "18-28 C, RH<=90%, one year after calibration per manual; applicability not established by the CSV",
+  "largest_abs_voltage_difference_V": 0.024999999999999467,
+  "largest_abs_current_difference_A": 0.00649999999999995,
+  "largest_abs_power_difference_pct": 0.738275576113756,
+  "all_observed_voltage_differences_within_point3_percent": false,
+  "all_observed_power_differences_within_point3_percent": false,
+  "conditional_nominal_joint_intervals_overlap_at_all_points": true,
+  "result": "Static comparison added; does not demonstrate uniform 0.3% coverage or unchanged manufacturer-level accuracy of the board",
+  "calibration_corrections_applied": false,
+  "prior_campaign_statistics_recomputed": false,
+  "original_csv_modified": false
+}

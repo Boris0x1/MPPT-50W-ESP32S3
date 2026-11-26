@@ -1,0 +1,11 @@
+\clearpage
+\section{Detalle del arreglo fotovoltaico en Simulink}\label{anexo:pv_array_simulink}
+La Fig.~\ref{fig:anexo_pv_array} amplía el interior del bloque \textit{PV array} de la Fig.~\ref{fig:simulink_pv_boost}. La representación por grupos permite aplicar irradiancias distintas a las partes del mismo módulo y estudiar el sombreado parcial, conforme al modelo de la sección~\ref{sec:metodo}.
+
+\setcounter{figure}{0}
+\renewcommand{\thefigure}{E.\arabic{figure}}
+\renewcommand{\theHfigure}{E.\arabic{figure}}
+\begin{figure}[!ht]\centering
+\includegraphics[width=\linewidth,height=.70\textheight,keepaspectratio]{modelo_simulink/Simulink_PV_array.pdf}
+\caption{Detalle del arreglo fotovoltaico de Simulink. Los tres bloques \textit{PV group} representan grupos de once celdas conectados en serie: en conjunto modelan un único panel de 33 celdas y \SI{50}{W}. Cada grupo dispone de una entrada de irradiancia y un diodo de bypass en el modelo. Se muestran también las mediciones de corriente y tensión del panel completo.}\label{fig:anexo_pv_array}
+\end{figure}

@@ -1,0 +1,351 @@
+[
+  {
+    "profile": "E1",
+    "simulation": null,
+    "full_mean_eta": 96.15708460973038,
+    "without_mean_eta": 95.41829629683541,
+    "full_sd_eta": 0.3818049964927419,
+    "without_sd_eta": 0.1549029114951075,
+    "delta_energy_J": 0.27553140000000553,
+    "welch": {
+      "delta": 0.7387883128949682,
+      "se": 0.18426609418798878,
+      "df": 5.282081913826674,
+      "t": 4.009355688308313,
+      "ci95_lower": 0.2726254349585422,
+      "ci95_upper": 1.2049511908313941,
+      "critical": 2.5298353448619,
+      "p_two_sided": 0.009146068625454085
+    },
+    "full_explorations": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "without_explorations": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "full_tau_reported": [
+      "No aplica",
+      "No aplica",
+      "No aplica",
+      "No aplica",
+      "No aplica"
+    ],
+    "without_tau_reported": [
+      "No aplica",
+      "No aplica",
+      "No aplica",
+      "No aplica",
+      "No aplica"
+    ],
+    "full_ids": [
+      "EXP-2026-036",
+      "EXP-2026-074",
+      "EXP-2026-081",
+      "EXP-2026-121",
+      "EXP-2026-137"
+    ],
+    "without_ids": [
+      "EXP-2026-071",
+      "EXP-2026-107",
+      "EXP-2026-140",
+      "EXP-2026-144",
+      "EXP-2026-153"
+    ]
+  },
+  {
+    "profile": "U2",
+    "simulation": {
+      "delta_eta_pp": 5.3574922276311554e-11,
+      "delta_energy_J": 5.3518078857450746e-11,
+      "full_eta": 98.66247135424015,
+      "without_eta": 98.66247135418658,
+      "full_explorations": 0,
+      "without_explorations": 0,
+      "sources": [
+        "datos_retorno/U2_rampa__Completo__e8c045d3.mat",
+        "datos_retorno/U2_rampa__Sin_sondeo__e8c045d3.mat"
+      ]
+    },
+    "full_mean_eta": 98.6406082778593,
+    "without_mean_eta": 98.67502838875176,
+    "full_sd_eta": 0.21451561579252224,
+    "without_sd_eta": 0.11638926431058509,
+    "delta_energy_J": -0.034199999999998454,
+    "welch": {
+      "delta": -0.034420110892455114,
+      "se": 0.10914523376272942,
+      "df": 6.167227675691155,
+      "t": -0.31536064110028766,
+      "ci95_lower": -0.29974325026587145,
+      "ci95_upper": 0.23090302848096123,
+      "critical": 2.4309182382640886,
+      "p_two_sided": 0.7628871010867238
+    },
+    "full_explorations": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "without_explorations": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "full_tau_reported": [
+      "No aplica",
+      "No aplica",
+      "No aplica",
+      "No aplica",
+      "No aplica"
+    ],
+    "without_tau_reported": [
+      "No aplica",
+      "No aplica",
+      "No aplica",
+      "No aplica",
+      "No aplica"
+    ],
+    "full_ids": [
+      "EXP-2026-014",
+      "EXP-2026-037",
+      "EXP-2026-054",
+      "EXP-2026-154",
+      "EXP-2026-172"
+    ],
+    "without_ids": [
+      "EXP-2026-001",
+      "EXP-2026-025",
+      "EXP-2026-027",
+      "EXP-2026-033",
+      "EXP-2026-141"
+    ]
+  },
+  {
+    "profile": "X1",
+    "simulation": {
+      "delta_eta_pp": 1.3942910066665632,
+      "delta_energy_J": 1.3812632663128,
+      "full_eta": 87.82600231470545,
+      "without_eta": 86.43171130803889,
+      "full_explorations": 2,
+      "without_explorations": 1,
+      "sources": [
+        "datos_retorno/X1_escalones_y_carga__Completo__e8c045d3.mat",
+        "datos_retorno/X1_escalones_y_carga__Sin_sondeo__e8c045d3.mat"
+      ]
+    },
+    "full_mean_eta": 92.64062593160509,
+    "without_mean_eta": 85.95023353312203,
+    "full_sd_eta": 0.3062627365588161,
+    "without_sd_eta": 0.3169964373357581,
+    "delta_energy_J": 6.604801800000004,
+    "welch": {
+      "delta": 6.690392398483056,
+      "se": 0.19712108212368257,
+      "df": 7.9905258690593595,
+      "t": 33.9405218681034,
+      "ci95_lower": 6.2357365375202765,
+      "ci95_upper": 7.145048259445835,
+      "critical": 2.3064801393364283,
+      "p_two_sided": 6.325246992844313e-10
+    },
+    "full_explorations": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "without_explorations": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "full_tau_reported": [
+      "0.262",
+      "0.299",
+      "0.306",
+      "0.276",
+      "0.284"
+    ],
+    "without_tau_reported": [
+      ">0.740",
+      ">0.740",
+      ">0.740",
+      ">0.740",
+      ">0.740"
+    ],
+    "full_ids": [
+      "EXP-2026-046",
+      "EXP-2026-058",
+      "EXP-2026-063",
+      "EXP-2026-066",
+      "EXP-2026-118"
+    ],
+    "without_ids": [
+      "EXP-2026-002",
+      "EXP-2026-029",
+      "EXP-2026-047",
+      "EXP-2026-106",
+      "EXP-2026-160"
+    ]
+  },
+  {
+    "profile": "X3",
+    "simulation": {
+      "delta_eta_pp": 6.780942441291302,
+      "delta_energy_J": 5.807251954707269,
+      "full_eta": 90.44280900209958,
+      "without_eta": 83.66186656080828,
+      "full_explorations": 4,
+      "without_explorations": 0,
+      "sources": [
+        "datos_retorno/X3_lobulo_remoto__Completo__e8c045d3.mat",
+        "datos_retorno/X3_lobulo_remoto__Sin_sondeo__e8c045d3.mat"
+      ]
+    },
+    "full_mean_eta": 93.35711926274782,
+    "without_mean_eta": 84.55289670357656,
+    "full_sd_eta": 0.1061950054095895,
+    "without_sd_eta": 0.19166075971231739,
+    "delta_energy_J": 7.536513999999997,
+    "welch": {
+      "delta": 8.80422255917125,
+      "se": 0.09799104651696033,
+      "df": 6.244476257151241,
+      "t": 89.84721433347904,
+      "ci95_lower": 8.566704357861681,
+      "ci95_upper": 9.04174076048082,
+      "critical": 2.4238765657886816,
+      "p_two_sided": 5.895461896443521e-11
+    },
+    "full_explorations": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "without_explorations": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "full_tau_reported": [
+      "1.208",
+      "1.314",
+      "1.316",
+      "1.228",
+      "1.278"
+    ],
+    "without_tau_reported": [
+      ">4.870",
+      ">4.870",
+      ">4.870",
+      ">4.870",
+      ">4.870"
+    ],
+    "full_ids": [
+      "EXP-2026-040",
+      "EXP-2026-044",
+      "EXP-2026-091",
+      "EXP-2026-104",
+      "EXP-2026-105"
+    ],
+    "without_ids": [
+      "EXP-2026-022",
+      "EXP-2026-052",
+      "EXP-2026-094",
+      "EXP-2026-130",
+      "EXP-2026-159"
+    ]
+  },
+  {
+    "profile": "X5",
+    "simulation": {
+      "delta_eta_pp": -0.7071960452854853,
+      "delta_energy_J": -0.5400623047538886,
+      "full_eta": 98.80237387786309,
+      "without_eta": 99.50956992314858,
+      "full_explorations": 3,
+      "without_explorations": 0,
+      "sources": [
+        "datos_retorno/X5_lobulos_secundarios__Completo__e8c045d3.mat",
+        "datos_retorno/X5_lobulos_secundarios__Sin_sondeo__e8c045d3.mat"
+      ]
+    },
+    "full_mean_eta": 98.14154889163534,
+    "without_mean_eta": 99.04476194043369,
+    "full_sd_eta": 0.30064010741666575,
+    "without_sd_eta": 0.12051063552305151,
+    "delta_energy_J": -0.6884317999999894,
+    "welch": {
+      "delta": -0.9032130487983494,
+      "se": 0.14484977560332918,
+      "df": 5.253074262183677,
+      "t": -6.235515692283822,
+      "ci95_lower": -1.2702299350228599,
+      "ci95_upper": -0.536196162573839,
+      "critical": 2.5337760082527536,
+      "p_two_sided": 0.0012971587538717078
+    },
+    "full_explorations": [
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "without_explorations": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "full_tau_reported": [
+      "No aplica",
+      "No aplica",
+      "No aplica",
+      "No aplica",
+      "No aplica"
+    ],
+    "without_tau_reported": [
+      "No aplica",
+      "No aplica",
+      "No aplica",
+      "No aplica",
+      "No aplica"
+    ],
+    "full_ids": [
+      "EXP-2026-020",
+      "EXP-2026-034",
+      "EXP-2026-043",
+      "EXP-2026-127",
+      "EXP-2026-151"
+    ],
+    "without_ids": [
+      "EXP-2026-061",
+      "EXP-2026-062",
+      "EXP-2026-098",
+      "EXP-2026-131",
+      "EXP-2026-167"
+    ]
+  }
+]

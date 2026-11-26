@@ -1,0 +1,52 @@
+\clearpage
+\section{Archivos de reproducción y verificación}\label{anexo:archivos}
+Las rutas de la Tabla~\ref{tab:archivos_verificacion} parten de la raíz del repositorio \url{https://github.com/Boris0x1/MPPT-50W-ESP32S3}. Abra las carpetas indicadas o consulte sus enlaces individuales en \path{reproducibilidad/indices/INDICE_ARCHIVOS_JUSTIFICACION.csv}; el índice relaciona observación, archivo, función y SHA-256. F22--F23 identifican los originales de fabricación en \path{hardware_recibido/}.
+\setcounter{table}{0}\renewcommand{\thetable}{D.\arabic{table}}\renewcommand{\theHtable}{D.\arabic{table}}
+\small\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}p{.75cm}p{3.05cm}p{13.05cm}@{}}
+\caption{Guía de archivos que respaldan el manuscrito y las respuestas. El CSV completo distingue datos, procedimientos, resultados y alcance de cada comprobación.}\label{tab:archivos_verificacion}\\
+\toprule ID & Evidencia y alcance & Archivos de consulta\\\midrule\endfirsthead
+\toprule ID & Evidencia y alcance & Archivos de consulta\\\midrule\endhead
+\bottomrule\endfoot
+F01 & Campaña original & \path{validacion_experimental/campana_175_revision/datos/1_Campana_175_Corridas.csv}\\[4pt]
+F02 & Estadística suministrada & \path{validacion_experimental/campana_175_revision/datos/2_Tabla_Estadistica.csv}\\[4pt]
+F03 & Trazas originales & \path{validacion_experimental/campana_175_revision/datos/3_Trazas_X1_X3_5002_Muestras.csv}\newline \path{validacion_experimental/campana_175_revision/metricas_recuperacion_rectificadas.csv}\\[4pt]
+F04 & Barridos I–V & \path{validacion_experimental/campana_175_revision/datos/4_Curvas_IV_1500_Puntos.csv}\\[4pt]
+F05 & Contrastación Fluke & \path{validacion_experimental/observacion_5/5_Registros_Contrastacion_Fluke87V_vs_INA226.csv}\\[4pt]
+F06 & Caracterización del shunt & \path{validacion_experimental/observacion_5/6_Caracterizacion_Termica_Shunt_R010.csv}\\[4pt]
+F07 & Asignación GMPP por bloque & \path{validacion_experimental/observacion_5/7_Registro_Procedimiento_Barridos_GMPP_por_Bloque.csv}\\[4pt]
+F08 & Modelos ejecutables & \path{simulacion/modelos/MPPT_50W_Unificado.slx}\newline \path{simulacion/modelos/MPPT_50W_Extendido.slx}\newline \path{simulacion/modelos/MPPT_50W_Combinacion_Mejorada.slx}\\[4pt]
+F09 & Banco numérico y resumen & \path{simulacion_unificada/manifiesto_final.json}\newline \path{simulacion_unificada/metricas.csv}\newline \path{simulacion_unificada/mejora_control/resultados_completos.csv}\\[4pt]
+F10 & Ajuste y comparación controlada & \path{simulacion_unificada/revision_mayor2/comparacion_principal.csv}\newline \path{simulacion_unificada/revision_mayor2/evolucion_retorno.csv}\\[4pt]
+F11 & Reintegración MAT & \path{revision_trazabilidad_20261119/integrales_MAT_recalculadas.csv}\newline \path{revision_trazabilidad_20261119/verificar_integrales_mat.m}\\[4pt]
+F12 & Conciliación de cifras & \path{revision_trazabilidad_20261119/conciliacion_cifras_publicadas.csv}\newline \path{revision_trazabilidad_20261119/verificar_cifras_publicadas.py}\\[4pt]
+F13 & Análisis experimental & \path{validacion_experimental/campana_175_revision/estadisticas_recalculadas.csv}\newline \path{validacion_experimental/campana_175_revision/comparacion_simulacion_experimentacion.csv}\\[4pt]
+F14 & Diferencias por bloque & \path{validacion_experimental/observacion_5/contrastes_pareados_5_bloques.csv}\\[4pt]
+F15 & Presupuesto y covarianzas & \path{validacion_experimental/observacion_5/presupuesto_actualizado_8_trazas.csv}\newline \path{validacion_experimental/observacion_5/presupuesto_actualizado_diferencias.csv}\newline \path{validacion_experimental/observacion_5/convencion_referencia_k2.json}\\[4pt]
+F16 & Máximos de referencia & \path{validacion_experimental/observacion_6/referencias_GMPP_15_ventanas.csv}\\[4pt]
+F17 & Sensibilidad GMPP & \path{validacion_experimental/observacion_6/analizar_referencia_gmpp.py}\newline \path{validacion_experimental/observacion_6/sensibilidad_diferencias_20_contrastes.csv}\newline \path{validacion_experimental/observacion_6/excesos_simulados_publicados.csv}\\[4pt]
+F18 & Diagramas y estados & \path{docs/diagramas/Correspondencia_diagramas_codigo.csv}\newline \path{docs/diagramas/Correspondencia_estados_firmware.csv}\\[4pt]
+F19 & Firmware y configuración & \path{firmware/MPPT_ESP32-S3_7_algoritmos/main/mppt_config.h}\newline \path{firmware/MPPT_ESP32-S3_7_algoritmos/CMakeLists.txt}\\[4pt]
+F20 & Pruebas de lógica archivadas & \path{reproducibilidad/evidencias/prueba_paquete_firmware.json}\newline \path{revision_trazabilidad_20261119/verificacion_correspondencias_firmware.json}\\[4pt]
+F21 & Comprobación Simulink & \path{revision_trazabilidad_20261119/verificacion_modelos_Simulink.json}\newline \path{revision_trazabilidad_20261119/verificar_modelos_simulink.m}\newline \path{revision_trazabilidad_20261119/prueba_ejecucion_simulink_40ms.mat}\\[4pt]
+F22 & Fabricación PCB\_MMPT\_DC-DC\_BOOST & \path{hardware_recibido/PCB_MMPT_DC-DC_BOOST/BOM_MPPT_ESP32-S3_2026-11-19.csv}\newline \path{hardware_recibido/PCB_MMPT_DC-DC_BOOST/Gerber_MPPT_ESP32-S3_PCB_MPPT_ESP32-S3_2026-11-19.zip}\\[4pt]
+F23 & Fabricación PCB\_SENSORES & \path{hardware_recibido/PCB_SENSORES/BOM_ADQUISICIoN-DE-DATOS-PANEL_2026-11-19.csv}\newline \path{hardware_recibido/PCB_SENSORES/Gerber_ADQUISICIoN-DE-DATOS-PANEL_PCB_ADQUISICIoN-DE-DATOS-PANEL_2026-11-19.zip}\\[4pt]
+F24 & Antecedente histórico & \path{validacion_experimental/campana_175_revision/tabla_antecedente_base.tex}\newline \path{revision_trazabilidad_20261119/antecedente_historico_conciliado.csv}\\[4pt]
+F25 & Configuración C5 & \path{validacion_experimental/observacion_4/c5/tabla_C5_configuracion_contrastacion.csv}\\[4pt]
+F26 & Bitácora de ejecución & \path{datos/8_Bitacora_Ejecucion_Firmware_175_Corridas-v2.csv}\newline \path{validacion_experimental/bitacora_ejecucion/verificar_bitacora.py}\newline \path{validacion_experimental/bitacora_ejecucion/verificacion_bitacora.json}\\[4pt]
+\end{longtable}\normalsize
+Los archivos de fabricación de la placa principal se consultan en \href{https://github.com/Boris0x1/MPPT-50W-ESP32S3/tree/main/hardware_recibido/PCB_MMPT_DC-DC_BOOST}{PCB\_MMPT\_DC-DC\_BOOST}; los de la placa auxiliar de adquisición, en \href{https://github.com/Boris0x1/MPPT-50W-ESP32S3/tree/main/hardware_recibido/PCB_SENSORES}{PCB\_SENSORES}. El registro \path{revision_trazabilidad_20261119/inventario_hardware.csv} identifica los nombres, rutas de GitHub y huellas de los catorce archivos recibidos. Los campos de proveedor de las BOM son información del diseño exportado, no certificados de calibración ni valores medidos de componentes.\label{fin:archivos}
+
+\begin{table}[!ht]\centering\small
+\caption{Correspondencia de la enumeración de la bitácora con los identificadores del firmware. El código original del CSV se conserva. El índice interno es el valor de \texttt{mppt\_kind\_t}; el protocolo serie se define en \texttt{main/mppt\_control.h}.}\label{tab:ids_bitacora}
+\begin{tabular}{lrrr}\toprule
+Algoritmo & Catálogo CSV8 & ID serie & Índice interno\\\midrule
+P\&O & 1 & 2 & 0\\
+INC & 2 & 5 & 3\\
+Meng V/I & 3 & 6 & 4\\
+Adaptive Meng & 4 & 3 & 1\\
+P\&O with probing & 5 & 7 & 5\\
+Adaptive Meng with probing & 6 & 4 & 2\\
+Adaptive Meng without periodic probing & 7 & 8 & 6\\\bottomrule
+\end{tabular}
+\end{table}

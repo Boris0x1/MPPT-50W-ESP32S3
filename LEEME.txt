@@ -1,0 +1,99 @@
+CONSULTA Y DESCARGA
+https://github.com/Boris0x1/MPPT-50W-ESP32S3
+
+Code > Download ZIP descarga el conjunto completo. Descomprima y conserve las carpetas.
+La raíz contiene los PDF y las fuentes del manuscrito, respuestas y suplementos.
+Los índices, enlaces individuales y SHA-256 están en reproducibilidad/indices/.
+
+INVESTIGACIÓN MPPT DE 50 W
+Título del manuscrito: Diseño, implementación y evaluación experimental de algoritmos MPPT adaptativos basados en Meng mediante ESP32-S3 para sistemas fotovoltaicos de 50 W
+Edición de consulta en GitHub del 26 de noviembre de 2026
+
+DOCUMENTOS VIGENTES
+- main.pdf y main.tex: artículo principal y fuente LaTeX.
+- Respuestas_observaciones.pdf/.tex: respuestas al evaluador.
+- Suplemento_R9.pdf/.tex (S1): comprobación adicional R9.
+- Suplemento_Campana_175.pdf/.tex (S2): campaña física y tabla de 35 grupos.
+- Suplemento_Incertidumbre.pdf/.tex (S3): estadística, presupuesto y covarianzas.
+- Suplemento_Presupuesto_Conservador.pdf/.tex (S4): envolventes condicionales.
+- Informe_Verificacion_Campana_175.pdf/.tex: verificación de la ampliación.
+
+La campaña vigente contiene 175 registros de siete controladores y cinco
+perfiles, con cinco repeticiones por grupo. Incluye Adaptive Meng, Adaptive Meng with probing
+final y su ablación sin sondeo. El antecedente de P&O y Meng with probing
+se presenta separado. La plataforma física utiliza ESP32-S3, ADC delta-sigma de 16 bits del INA226,
+shunt R010 de 0,01 ohm +/-1%, MCPWM e IR2110. Los pasos de medida son
+1,25 mV y 0,25 mA con ese shunt. La resolución ADC se distingue de la
+exactitud metrológica y de la resolución PWM.
+
+La estadística se verificó independientemente. Los IC95 describen variabilidad
+entre repeticiones; la referencia relativa adoptada del 0,3% y las contribuciones
+Tipo B se mantienen separadas. La Observación mayor 5 queda corregida mediante repetibilidad y evaluación
+explícita de incertidumbre para el dominio experimental declarado. El presupuesto
+conserva las distribuciones y los escenarios que definen su alcance.
+
+ANEXOS
+Incluyen el esquemático vectorial, las vistas 2D y 3D, la fotografía de la
+implementación completa y el módulo fotovoltaico. Placa_Implementada permanece
+en el cuerpo principal. Los originales gráficos se conservan en figuras/.
+
+REPRODUCIBILIDAD
+Los cuatro CSV de la campaña se conservan en:
+validacion_experimental/campana_175_revision/datos/
+Los cuatro CSV adicionales (contrastación Fluke, cálculo exploratorio,
+caracterización térmica y procedimiento por bloques) y sus derivados están en:
+validacion_experimental/observacion_5/
+La comprobación integral se ejecuta con auditoria_integral.py en esa carpeta;
+genera un informe TXT y un JSON sin sobrescribir las mediciones.
+
+Los algoritmos MATLAB/Simulink, las ablaciones y los MAT originales se conservan
+en simulacion_unificada/. La comparación principal de la Observación 2 mantiene
+el mismo presupuesto de selección escalar por controlador y separa el desarrollo
+del retorno final. No se presenta el banco conocido como validación independiente
+ni se afirma superioridad universal. R9 no se utiliza para reajustar parámetros.
+Para abrir la combinación final desde MATLAB:
+addpath('simulacion_unificada/mejora_control');
+seleccionar_extension('Combinacion_ext','X1_escalones_y_carga');
+
+COMPILACIÓN
+compilar.ps1 reconstruye los documentos vigentes. Requiere MiKTeX y Python con
+pypdf. La opción -PythonCommand permite indicar la ruta de Python. Los archivos
+temporales se generan en .build_campaign/ y pueden eliminarse después de compilar.
+Las fuentes y los datos necesarios se conservan fuera de esa carpeta.
+
+LIMPIEZA
+revision_editorial/cierre_final/ documenta la limpieza vigente, los archivos
+retirados y las comprobaciones de integridad. Los datos experimentales, modelos,
+MAT y controladores se conservan. Se retiraron cachés de compilación, copias
+de preparación y documentos históricos sustituidos, con el código único
+y las evidencias de verificación preservados.
+
+CIERRE DE LA OBSERVACIÓN MAYOR 5
+Los dos registros nuevos se verifican con integrar_registros_cierre.py. El archivo
+cierre_bloques_verificacion.json identifica los 25 bloques, 175 asignaciones,
+5 condiciones térmicas y la propagación actualizada con covarianzas.
+DICTAMEN_FINAL_OBSERVACION_5.txt es el dictamen vigente.
+
+CORRECCIÓN DE LA OBSERVACIÓN MAYOR 6
+La sección 5.7 del artículo y la sección 8 de S3 documentan la referencia GMPP,
+su independencia del seguimiento y la sensibilidad de las eficiencias.
+Las tablas derivadas, el script, el dictamen y la verificación vigente están en
+validacion_experimental/observacion_6/. Los PDF principales incorporan esa corrección.
+
+CONSULTA DE RESULTADOS Y ALCANCE
+El catálogo de evidencias identifica F01-F26. INDICE_CSV_VALIDACION.csv reúne
+los 42 CSV de verificación con sus enlaces individuales; MAPA_CONSULTA_RESPUESTAS.csv
+relaciona cada observación con sus archivos y explica qué comprobar.
+El inventario permite verificar todos los archivos publicados salvo el propio inventario.
+
+Los siete modos físicos se distinguen de las versiones de simulación y de las
+ablaciones. La bitácora CSV8 registra 175 corridas en 25 bloques y su vínculo con
+configuración y fuentes; las trazas completas conservadas abarcan ocho corridas.
+La revisión histórica 79ff909b13bace7604f7733f8a02c012274df6e1 corresponde al depósito
+del firmware. Sus fuentes no equivalen a una lectura del binario grabado en cada ensayo.
+
+La observación 7 incorpora la autorización del revisor para atender el requisito
+de simulación mediante MATLAB/Simulink. Se documentan siete modos preparados y una
+prueba funcional de 40 ms, distinta de la emulación de los periféricos del ESP32-S3.
+Las instrucciones y los resultados archivados especifican el alcance de cada prueba.
+La ficha técnica del panel no forma parte de esta entrega por indicación del autor.

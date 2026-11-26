@@ -1,0 +1,32 @@
+{
+  "main_pages": 34,
+  "S2_pages": 8,
+  "method": [
+    "5.1",
+    8
+  ],
+  "comparison_table": [
+    "15",
+    14
+  ],
+  "energy_table": [
+    "14",
+    12
+  ],
+  "historical_table": [
+    "16",
+    15
+  ],
+  "time_figure": [
+    "6",
+    14
+  ],
+  "IV_figure": [
+    "7",
+    15
+  ],
+  "integration_pages": [
+    10,
+    16
+  ]
+}

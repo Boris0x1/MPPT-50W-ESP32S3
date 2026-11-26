@@ -1,0 +1,46 @@
+OBSERVACIÓN MAYOR 6. REFERENCIA GMPP
+
+ALCANCE
+Se documentan los barridos por ventana externos a las trayectorias MPPT,
+se reutilizan las incertidumbres ya desarrolladas y se añade la sensibilidad
+cuantitativa de las eficiencias al denominador de referencia.
+
+REPRODUCCIÓN
+Ejecutar analizar_referencia_gmpp.py con Python 3 desde cualquier carpeta.
+Utiliza únicamente la biblioteca estándar. Lee los originales y las medias
+ya verificadas de la Observación 5. Conserva sus SHA-256 y no ejecuta modelos.
+compilar.ps1 reconstruye el artículo, los localizadores y las respuestas.
+La publicación y verificación específica corresponde a finalizar_revision.py.
+
+ARCHIVOS DERIVADOS
+- referencias_GMPP_15_ventanas.csv y tabla_referencias_GMPP.tex
+  Tabla de perfil, ventana, máximo, Q_IV original y referencia adoptada U_G.
+  En el PDF se reutiliza S3.2 para evitar duplicar quince filas.
+- sensibilidad_eta_E_35_grupos.csv
+  Extremos por referencia común y sensibilidad de malla ya calculada.
+- sensibilidad_diferencias_20_contrastes.csv
+  Diferencias con referencia común y alternativa de desajustes específicos.
+- sensibilidad_instantanea_8_trazas.csv
+  Máximos instantáneos, conteos superiores a 100%, eficiencia final y límites.
+- sensibilidad_diferencias_temporales.csv
+  Comparaciones por tiempo relativo y de la ventana final. No son simultáneas.
+- excesos_simulados_publicados.csv
+  Dos valores numéricos de la tabla de recuperación y sesgo equivalente.
+- verificacion_referencia_GMPP.json y verificacion_final.json
+  Entradas, integridad, comprobaciones y localizadores de los PDF.
+
+INTERPRETACIÓN
+El 0,3% es la componente expandida de referencia adoptada, k=2. Los intervalos
+de sensibilidad cambian solo el denominador y no son IC ni incertidumbre total.
+El presupuesto INA226-shunt previo permanece separado. Los valores Q_IV se
+conservan con cobertura total sin asignar. Las curvas completas son de r=3;
+los otros bloques conservan sus asignaciones agregadas.
+La sensibilidad cuadrática es hipotética. No cambia máximos ni eficiencias.
+eta_inst es el cociente puntual. eta_f mantiene la ventana final de 170 ms.
+El test numérico de 0,027% no es una incertidumbre de la campaña física.
+
+DICTAMEN
+Corregida para el procedimiento y las referencias documentadas. Se atienden
+los tres requisitos literales, conservando el alcance de los registros,
+las hipótesis de incertidumbre y los residuos numéricos cuantificados.
+Las respuestas y resultados de las observaciones 1, 2, 3 y 5 se conservan.

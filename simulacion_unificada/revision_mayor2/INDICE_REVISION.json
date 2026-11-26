@@ -1,0 +1,261 @@
+{
+  "fecha_utc": "2026-11-13T18:09:29.852727+00:00",
+  "observacion": 2,
+  "estado": "Corregida",
+  "alcance": "Alternativa de barrido y comparacion principal con presupuesto de ajuste escalar equivalente.",
+  "PDF": [
+    {
+      "archivo": "main.pdf",
+      "paginas": 13,
+      "sha256": "90462062da5e86ddb970be812664b5eb1a4afc1d6f1431e909c224fec69f8298"
+    },
+    {
+      "archivo": "Respuestas_observaciones.pdf",
+      "paginas": 3,
+      "sha256": "7cfd6324c9fd02a8a7d3e9a5659c3ab16b3511f41168114fd77ae21fe7c3e019"
+    }
+  ],
+  "simulaciones_nuevas_esta_reorganizacion": 0,
+  "archivos": [
+    {
+      "archivo": "antes_comparacion_controlada_20261113.zip",
+      "bytes": 2015329,
+      "sha256": "5111a60de27ea0039183dfb585c67179f5f91ccb034e13c2d6f9ecfac8c287f6"
+    },
+    {
+      "archivo": "archivos_protegidos.json",
+      "bytes": 48969,
+      "sha256": "c353ef86f5d6697bab03faedabc82809a4b1d0bac1ec73c8fd254f98e631a0ca"
+    },
+    {
+      "archivo": "auditar_mayor2.m",
+      "bytes": 10538,
+      "sha256": "4d4244dc6e3c76d1370582cf3ec6d770748179cbb3a6c1564cfd6afa0fd74ade"
+    },
+    {
+      "archivo": "auditoria_matlab.log",
+      "bytes": 227,
+      "sha256": "8c80a9a4c31966b63238e5e914aef5120999ff3ac33dda22f65bae3c8cdbae7b"
+    },
+    {
+      "archivo": "auditoria_original.json",
+      "bytes": 138057,
+      "sha256": "ee446023545771fd71eca39f5e6ff17808ff93da3f58992ce7dfd1e54ba1993a"
+    },
+    {
+      "archivo": "censo_desarrollo_conservado.json",
+      "bytes": 43002,
+      "sha256": "0b119618a4d28154260e1a0609e2d9ab5ebf8bb55328a343c6ce39d6632225c5"
+    },
+    {
+      "archivo": "cierre_comparacion_controlada.json",
+      "bytes": 1438,
+      "sha256": "65a2d5b22f867e6594d4584d61bcdb5f8c34c3afbcdc4ef1c8bc4b4a5d5d1c6b"
+    },
+    {
+      "archivo": "comparacion_controlada.json",
+      "bytes": 35460,
+      "sha256": "8930c7083b6611febe5b04743ba62f9ba4b535cc8302b384d6428b5ec713ae05"
+    },
+    {
+      "archivo": "comparacion_controlada.py",
+      "bytes": 25392,
+      "sha256": "e13ae95047a9aad57f53937cb12fc8a7596ee2df7d6b1f33901f6d1636497971"
+    },
+    {
+      "archivo": "comparacion_principal.csv",
+      "bytes": 849,
+      "sha256": "caed15e88c693b7967ae5dfd1b82487c3c060cd1e308a392cf23458c345970d6"
+    },
+    {
+      "archivo": "datos/PSC_moderado__g08000__barrido.mat",
+      "bytes": 1252480,
+      "sha256": "5e4a1e93b7f3b07685b8d5cc649703ce35b4615ddc75e057c3fee7523fabb20e"
+    },
+    {
+      "archivo": "datos/PSC_moderado__g16000__barrido.mat",
+      "bytes": 1245957,
+      "sha256": "bdf553fc8e71f65dcfeca107af60c3601690baa76fc25c62f7039d74d9b2aa55"
+    },
+    {
+      "archivo": "datos/PSC_moderado__g32000__barrido.mat",
+      "bytes": 1256007,
+      "sha256": "2e6adccd6405f78e51069055b30b2d9a696849ff3bd8266656a811286bf7a319"
+    },
+    {
+      "archivo": "datos/U2_rampa__g08000__barrido.mat",
+      "bytes": 1351761,
+      "sha256": "930552ff3636aece0ad7965f840c9151649c0bce55b444fb71835e54a395abe4"
+    },
+    {
+      "archivo": "datos/U2_rampa__g16000__barrido.mat",
+      "bytes": 1351604,
+      "sha256": "b2dd0dd375e33a76c0f2226ca4e690b036a79e83339f4b4d7f402abc433522f5"
+    },
+    {
+      "archivo": "datos/U2_rampa__g24000__regresion.mat",
+      "bytes": 1350747,
+      "sha256": "486116acf20aff3b4cee9fee404300b481a7ac7e5c6963a5a9a107a81e6c40b1"
+    },
+    {
+      "archivo": "datos/U2_rampa__g32000__barrido.mat",
+      "bytes": 1351150,
+      "sha256": "76fd3b34272cca6464217eaab04983167798cee64967e60bc66d64116c30aab6"
+    },
+    {
+      "archivo": "datos/X1_escalones_y_carga__g08000__barrido.mat",
+      "bytes": 1420188,
+      "sha256": "3c390478d9c5854772d71e9f1ca663a629bac67b9d5ef44f785b75780983f211"
+    },
+    {
+      "archivo": "datos/X1_escalones_y_carga__g16000__barrido.mat",
+      "bytes": 1381286,
+      "sha256": "4d0989f9d698b289cf5ffc208dd55270e12703e1de8f436ee4a5cc633af70e74"
+    },
+    {
+      "archivo": "datos/X1_escalones_y_carga__g32000__barrido.mat",
+      "bytes": 1419596,
+      "sha256": "0414819d3771b99be6f741bd558ee0a14d111ca1279d450ecec1486d61006271"
+    },
+    {
+      "archivo": "DICTAMEN_COMPARACION_CONTROLADA.md",
+      "bytes": 10050,
+      "sha256": "622eabc06ed0c766b1be63fc89dd91b53262953908e6ae26fea09effca3a229d"
+    },
+    {
+      "archivo": "estado.json",
+      "bytes": 53,
+      "sha256": "253ff3ef5633d673e9b6e2f3373c18a82cad45313cbb98f6205b7ff1cde4a08f"
+    },
+    {
+      "archivo": "evolucion_retorno.csv",
+      "bytes": 651,
+      "sha256": "c072898c41f27906e5dbbef385bb90ba81c859a4de4804278d0eb55434bc9e5e"
+    },
+    {
+      "archivo": "fuentes_obligatorias.json",
+      "bytes": 1425,
+      "sha256": "af9d6980e79e28aaee5504cc557689dc424316387d404006b1d2ada46c7e4be3"
+    },
+    {
+      "archivo": "fuentes_y_articulo_antes.zip",
+      "bytes": 1841754,
+      "sha256": "47d4085337a34663fa1e657129d0026acaccb95fed5d8731f75f77364744517c"
+    },
+    {
+      "archivo": "generar_informe.py",
+      "bytes": 11461,
+      "sha256": "dc0db445fe385d04312fbf66d9f0a3db81cccb8b4d8eeafaa42e229a6084da1c"
+    },
+    {
+      "archivo": "INFORME_OBSERVACION_MAYOR_2.md",
+      "bytes": 278,
+      "sha256": "b2ae390abc008ccac2c3167ca312466a015c8d86ec867e8d23365f42a8921226"
+    },
+    {
+      "archivo": "integridad_respuestas_1_y_3.json",
+      "bytes": 286,
+      "sha256": "0225a12d6933317803fee5f4866240fa46e1132872e83ee2c79513e032fb67f1"
+    },
+    {
+      "archivo": "modelos_verificados.json",
+      "bytes": 2115,
+      "sha256": "45ff29ae59dfbb2a30d8bbe5e70074b710670ce3aa2438b265465f0a5e3721ff"
+    },
+    {
+      "archivo": "protegidos_comparacion_controlada.json",
+      "bytes": 39541,
+      "sha256": "377c0c202c243be229adddf9bf9ec30eda81a9aecd7b24ff0438f80e82bcf4ff"
+    },
+    {
+      "archivo": "protocolo_comprobacion.json",
+      "bytes": 1315,
+      "sha256": "8ceb6048d98da836c8d991245094835fd3a4af76ce51c520af820e438fb0e5f1"
+    },
+    {
+      "archivo": "protocolo_futuro_opcional_no_ejecutado.json",
+      "bytes": 1215,
+      "sha256": "0821e0fa37fdb93ec84a8df4fb81a154ec968792261888fa2531f223c5d4fa2f"
+    },
+    {
+      "archivo": "regresion_combinacion_final.json",
+      "bytes": 620,
+      "sha256": "a2fe170eef789c900947765cdfc1a7e47c39c43beb3d9e613279a4604f66984b"
+    },
+    {
+      "archivo": "sensibilidad_combinacion_final.csv",
+      "bytes": 3858,
+      "sha256": "0c693a57a6aec44d38716744e185fb677a1f653f1c485c5b62f49cde7587ade4"
+    },
+    {
+      "archivo": "sensibilidad_combinacion_final.json",
+      "bytes": 5924,
+      "sha256": "8bbacf5c3e707308c4f834e81059b87df0334ba7c86588018c5c826ca29fe0a0"
+    },
+    {
+      "archivo": "sensibilidad_combinacion_final.m",
+      "bytes": 8128,
+      "sha256": "46af13b68f8b9163e2b74c2aa86e7985cd1a1dc39917047088da9fe6dad9a265"
+    },
+    {
+      "archivo": "tabla8_recalculada.csv",
+      "bytes": 269,
+      "sha256": "0e9a12cbd4c907b33a5619ad2fd3cd47c20441b91e5a01ef254d83949bc3847b"
+    },
+    {
+      "archivo": "tabla9_recalculada.csv",
+      "bytes": 1796,
+      "sha256": "dd20811427aae44f2013545e436fabc31ed6a3d4d44d7049517ecf2815235764"
+    },
+    {
+      "archivo": "tablas_verificadas.json",
+      "bytes": 3675,
+      "sha256": "c8df15de8d1dbb2c868c156aca5d08cc1448a5bb316f2c543613c80989f67c29"
+    },
+    {
+      "archivo": "verificacion_combinacion_final.json",
+      "bytes": 1141,
+      "sha256": "085ed59baebcf90ae1afbb391d60c416d1b0054babbb7e72c9e5ed8ec21d9511"
+    },
+    {
+      "archivo": "verificacion_documental.json",
+      "bytes": 1910,
+      "sha256": "9d8a3a775b09a8789473e46c82b9545ea63e6d8866c2528dbba66eab05b2466f"
+    },
+    {
+      "archivo": "verificacion_independiente_final.json",
+      "bytes": 351,
+      "sha256": "1d0fe9efaf401aebc8f84067ea557ef83e3edfc5e4eb2191f0fa12b598185840"
+    },
+    {
+      "archivo": "verificacion_independiente_matlab.log",
+      "bytes": 479,
+      "sha256": "e002e3955e1e53a8731d085f47bc8ecb12964a8f29de005fccd726a059aa9ea9"
+    },
+    {
+      "archivo": "verificacion_pdf.json",
+      "bytes": 1541,
+      "sha256": "084cad55c1e1ab3384ea8fe94e363f58a9454e3318bbec77fc26907f560d13fe"
+    },
+    {
+      "archivo": "verificacion_pdf_controlada.json",
+      "bytes": 1678,
+      "sha256": "8d2f16292cf9822ee9c04def7a72486afff2cb14fdc8e7ae515acc8e93542de6"
+    },
+    {
+      "archivo": "verificacion_y_sensibilidad_matlab.log",
+      "bytes": 2049,
+      "sha256": "ccde4de467e7e135fed9e1e6d43faca4d167161d26850109afb05f4a45d6c071"
+    },
+    {
+      "archivo": "verificar_comprobacion_mayor2.m",
+      "bytes": 2842,
+      "sha256": "73fbc1e12c12b312e1f4787f7ef1d45d6bad974b799c0849e33689cd1551cab2"
+    },
+    {
+      "archivo": "verificar_documentos_y_modelos.py",
+      "bytes": 9806,
+      "sha256": "dfae0546465189472d2e547e134e244b705f0cc79bb454e558cc95601083a1a0"
+    }
+  ]
+}

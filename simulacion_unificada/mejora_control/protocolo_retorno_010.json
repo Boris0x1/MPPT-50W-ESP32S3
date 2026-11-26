@@ -1,0 +1,13 @@
+{
+  "fecha_utc": "2026-11-13T06:10:31.887649+00:00",
+  "codigo_Meng_sha256": "6fb54ca0c6caa40a921162131cbf3ee5a48a5c19ce650d8a9c11e804e07dc257",
+  "codigo_Combinacion_sha256": "4e7fdaa3c7aab8a4ec76c0360e490c5f69e1767b9dbefd0fd3e3bd8571a17d9d",
+  "ganancia_Meng": 0.032,
+  "ganancia_Combinacion": 0.024,
+  "cambio": "Retorno de duty hasta 0.10 por llamada solo al volver a una referencia ya medida. Aproximacion a candidato nuevo se mantiene en 0.03; resto de reglas, ganancias y planta iguales a V1.",
+  "regla_ablacion": "cfg(1)=1 restaura el retorno original y reproduce V1.",
+  "estado": "Prototipo posterior al contraejemplo X5; pendiente validar, sin reinterpretar los diez perfiles como independientes.",
+  "revision_fecha_utc": "2026-11-13T06:29:11.682192+00:00",
+  "resultado_retorno_solo_eta_X5": 98.70128075,
+  "confirmacion_pico": "Prototipo descartado: no cambio el resultado X5 respecto a retorno 0.05. Fuente y traza conservadas."
+}

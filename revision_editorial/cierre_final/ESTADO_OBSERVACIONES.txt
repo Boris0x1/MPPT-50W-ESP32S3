@@ -1,0 +1,12 @@
+ESTADO DOCUMENTADO DE LAS RESPUESTAS
+
+Mayores 1, 2, 3, 4, 5, 6 y 8: corregidas en el alcance de sus respuestas.
+La evidencia de 4 y 8 incluye ACTUALIZACION_REPOSITORIO.zip. La modalidad
+original admite repositorio o paquete complementario. La sincronización
+remota no se afirma realizada.
+Mayor 7: respuesta técnica documentada que justifica la no inclusión de
+una simulación electrónica integral ejecutable. No se declara realizada.
+Menores y recomendaciones editoriales: 16 puntos atendidos.
+
+Se conservaron los resultados adversos, los alcances de las verificaciones
+y las hipótesis metrológicas; la revisión no aporta experimentos nuevos.

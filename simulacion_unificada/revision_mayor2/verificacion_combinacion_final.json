@@ -1,0 +1,38 @@
+{
+  "correcta": true,
+  "codigo_sha256": "e8c045d339c498cdd2823339cbce255f5a7789cc9968a516ce493a9a0668215c",
+  "modelo_sha256": "4f2b6e2c2dc8aaa54f0a500548163c81cd66b86a693a62a99d75d7efb17e1b3f",
+  "protocolo_sha256": "8ceb6048d98da836c8d991245094835fd3a4af76ce51c520af820e438fb0e5f1",
+  "matlab": "24.2.0.3361896 (R2024b) Update 10",
+  "puntuaciones": [
+    {
+      "ganancia": 0.008,
+      "media_eta_E": 89.673275068939574,
+      "celdas": 3
+    },
+    {
+      "ganancia": 0.016,
+      "media_eta_E": 94.816970123076544,
+      "celdas": 3
+    },
+    {
+      "ganancia": 0.024,
+      "media_eta_E": 95.0362134042479,
+      "celdas": 3
+    },
+    {
+      "ganancia": 0.032,
+      "media_eta_E": 90.035974591836862,
+      "celdas": 3
+    }
+  ],
+  "mejor_candidato_descriptivo": 0.024,
+  "ganancia_publicada_conservada": 0.024,
+  "celdas": 12,
+  "celdas_nuevas": 9,
+  "celdas_historicas_reutilizadas": 3,
+  "regresiones_adicionales": 1,
+  "regresion_correcta": true,
+  "R9_sin_reajuste": true,
+  "alcance": "Comprobacion descriptiva posterior al cierre. No sustituye resultados publicados ni demuestra equivalencia historica de desarrollo."
+}

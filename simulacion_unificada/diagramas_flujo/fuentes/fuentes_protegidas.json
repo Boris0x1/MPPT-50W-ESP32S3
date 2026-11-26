@@ -1,0 +1,11 @@
+{
+  "simulacion_unificada/mppt_unificado_50w.m": "03432af1d82c238e8e3f7e34e02c019ddaa3f725e8dc74ac545fb0db82335c5c",
+  "simulacion_unificada/mejora_control/mppt_combinacion_mejorada_50w.m": "e8c045d339c498cdd2823339cbce255f5a7789cc9968a516ce493a9a0668215c",
+  "simulacion_unificada/mejora_control/mppt_extendido_50w.m": "6fb54ca0c6caa40a921162131cbf3ee5a48a5c19ce650d8a9c11e804e07dc257",
+  "simulacion_unificada/mejora_control/ejecutar_mejora.m": "5196df0398f6d75381f713b4813159d6709b2be07dc2af0748e959c0e1ba24e1",
+  "simulacion_unificada/mejora_control/ejecutar_retorno.m": "d232f88f7da8cacedcf1e7805758a19bbf594a953b11a6abd2b3aad0c6a3567b",
+  "simulacion_unificada/ejecutar_lote.m": "eed579d3e2c3726e640d554b4cb55e7e463270b8fc262dcf0a5a6205c589af2b",
+  "simulacion_unificada/mejora_control/seleccion_congelada.json": "172db0f4fc1b423bb0836535b0cc2a76515908429dafd746f4ac2665bac21785",
+  "main.pdf": "0163b551d2e3210878525a5ce161964b16237200388f8b752e4f6d83f0d671c9",
+  "Respuestas_observaciones.pdf": "678cea321dd4476a4a4b322d3d8a8b49518a39bb8a64feb71d492136bd22d8e5"
+}

@@ -1,0 +1,50 @@
+graph 1 15.438 24.209
+node start 2.6712 23.839 4.3134 0.74011 "MPPT call / initialize once" filled oval #334A56 #DDEEF0
+node valid 2.6712 22.433 4.2604 1.2667 "Valid sample and\nalgorithm enabled?" filled diamond #334A56 #FFF5DE
+node keep 2.324 20.607 4.648 1.1408 "Return current outputs\nPreserve histories and state" filled oval #334A56 #DDEEF0
+node filter 7.0184 20.607 3.9824 0.80667 "Update filters\nAdvance S0 to S4 when t ≥ 20 ms" rounded,filled box #334A56 #F2F7F8
+node local 7.0184 19.267 2.432 0.73333 "State S4?" filled diamond #334A56 #FFF5DE
+node shared 4.824 17.677 4.1455 1.2011 "Execute the current shared state\nS0, S1, S2, S3 or S5\nSupervisor transitions in Diagram 5" filled box #334A56 #E7EFF8
+node window 9.2268 17.677 3.9036 0.52333 "Append V, P, D to 32-pair window" rounded,filled box #334A56 #F2F7F8
+node first 9.2268 16.307 4.3828 0.73333 "First local decision?" filled diamond #334A56 #FFF5DE
+node seed 8.0045 13.914 3.4051 0.80667 "s=−1; reset prior ΔP,\npaused and resume direction" rounded,filled box #334A56 #F2F7F8
+node direction 10.13 14.915 2.7488 0.80667 "P&O Boolean sign rule\nIf ΔP=0, set s=0" rounded,filled box #334A56 #F2F7F8
+node memory 10.463 12.95 4.0375 0.73333 "Memory enabled?" filled diamond #334A56 #FFF5DE
+node paused 10.463 11.594 5.7921 0.73333 "Previous decision paused?" filled diamond #334A56 #FFF5DE
+node resume 8.3656 9.274 4.0285 0.80667 "Clear pause\nIf s=0, use saved nonzero direction" rounded,filled box #334A56 #F2F7F8
+node prior 10.824 10.238 5.0254 0.73333 "Previous local ΔP ≤ 0?" filled diamond #334A56 #FFF5DE
+node pause 10.324 8.2729 2.7751 0.80667 "Save nonzero direction\ns=0; paused=true" rounded,filled box #334A56 #F2F7F8
+node step 10.324 6.9218 5.4588 1.09 "If adaptation enabled:\nh=clamp(0.002 (V/max(I,0.001))/Rn,0.002,0.006)\nOtherwise h=0.002" rounded,filled box #334A56 #F2F7F8
+node apply 10.324 5.5707 4.1268 0.80667 "Update prior ΔP and saved direction\nD←clamp(D+s h,0,716/1024)" rounded,filled box #334A56 #F2F7F8
+node quiet 10.324 4.1312 4.8277 1.2667 "32 samples, ≥120 ms\nand quietWindow?" filled diamond #334A56 #FFF5DE
+node hold 9.2684 2.4723 3.0507 0.80667 "Set Vref; D←Dcenter\nUpdate anchors; enter S3" rounded,filled box #334A56 #F2F7F8
+node history 10.977 1.4045 4.4946 0.52333 "Update histories and diagnostic outputs" rounded,filled box #334A56 #F2F7F8
+node out 10.977 0.37005 4.833 0.74011 "Return D; next call after 2 ms" filled oval #334A56 #DDEEF0
+edge start valid 4 2.6712 23.463 2.6712 23.38 2.6712 23.29 2.6712 23.198 solid #526B77
+edge valid keep 4 2.5565 21.825 2.5244 21.659 2.4893 21.477 2.4562 21.305 No 2.6323 21.488 solid #526B77
+edge valid filter 4 3.5509 22.055 4.2409 21.769 5.2045 21.371 5.9408 21.066 Yes 5.2726 21.488 solid #526B77
+edge filter local 4 7.0184 20.196 7.0184 20.06 7.0184 19.908 7.0184 19.767 solid #526B77
+edge local shared 4 6.6658 19.002 6.421 18.828 6.0824 18.587 5.7622 18.359 No 6.3703 18.589 solid #526B77
+edge local window 7 7.337 18.993 7.6152 18.766 7.975 18.472 7.975 18.472 7.975 18.472 8.3633 18.23 8.7073 18.015 Yes 8.1426 18.589 solid #526B77
+edge shared history 10 4.8838 17.069 5.0975 14.947 5.8101 7.8695 5.8101 7.8695 5.8101 7.8695 7.5601 2.069 7.5601 2.069 7.5601 2.069 8.5814 1.8745 9.5073 1.6982 solid #526B77
+edge window first 4 9.2268 17.411 9.2268 17.24 9.2268 17.008 9.2268 16.803 solid #526B77
+edge first seed 7 9.0094 15.969 8.8195 15.685 8.574 15.318 8.574 15.318 8.574 15.318 8.3773 14.838 8.2152 14.442 Yes 9.026 15.63 solid #526B77
+edge first direction 4 9.4407 15.97 9.5479 15.808 9.6801 15.608 9.8 15.427 No 9.8565 15.63 solid #526B77
+edge seed step 10 7.5357 13.505 6.9682 13.027 6.0879 12.286 6.0879 12.286 6.0879 12.286 6.0879 12.286 6.0879 8.259 6.0879 8.259 7.3407 7.8676 8.4837 7.5106 solid #526B77
+edge direction memory 4 10.198 14.504 10.251 14.194 10.326 13.76 10.382 13.432 solid #526B77
+edge memory paused 4 10.463 12.576 10.463 12.429 10.463 12.255 10.463 12.097 Yes 10.63 12.272 solid #526B77
+edge memory step 13 11.186 12.707 12.097 12.419 13.546 11.961 13.546 11.961 13.546 11.961 14.088 11.608 14.088 11.608 14.088 11.608 14.088 11.608 14.088 8.259 14.088 8.259 12.984 7.8708 11.971 7.5149 No 14.212 10.238 solid #526B77
+edge paused resume 10 9.8005 11.303 9.1106 11.015 8.1295 10.605 8.1295 10.605 8.1295 10.605 8.1295 9.8718 8.1295 9.8718 8.1295 9.8718 8.1411 9.8432 8.1591 9.7986 Yes 9.3141 10.916 solid #526B77
+edge paused prior 4 10.558 11.231 10.6 11.076 10.651 10.89 10.696 10.723 No 10.789 10.916 solid #526B77
+edge resume step 7 8.476 8.8653 8.591 8.4542 8.7545 7.8695 8.7545 7.8695 8.7545 7.8695 9.008 7.7187 9.3111 7.5383 solid #526B77
+edge prior pause 4 10.735 9.8781 10.658 9.5808 10.546 9.1479 10.459 8.8086 Yes 10.844 9.274 solid #526B77
+edge prior step 10 11.051 9.8962 11.365 9.4417 11.893 8.6762 11.893 8.6762 11.893 8.6762 11.893 7.8695 11.893 7.8695 11.893 7.8695 11.64 7.7187 11.337 7.5383 No 12.018 8.2729 solid #526B77
+edge pause step 4 10.324 7.862 10.324 7.7801 10.324 7.6918 10.324 7.6033 solid #526B77
+edge step apply 4 10.324 6.3696 10.324 6.2821 10.324 6.1916 10.324 6.1046 solid #526B77
+edge apply quiet 4 10.324 5.1598 10.324 5.0768 10.324 4.9867 10.324 4.8957 solid #526B77
+edge quiet hold 4 9.9784 3.5832 9.8547 3.3922 9.7159 3.1776 9.594 2.9893 Yes 9.9637 3.1868 solid #526B77
+edge quiet history 7 10.614 3.5655 10.788 3.2339 10.977 2.8757 10.977 2.8757 10.977 2.8757 10.977 2.2302 10.977 1.7985 No 11.101 2.4723 solid #526B77
+edge hold history 4 9.9191 2.0623 10.095 1.9549 10.284 1.8401 10.453 1.7376 solid #526B77
+edge history out 4 10.977 1.1366 10.977 1.0557 10.977 0.96334 10.977 0.87165 solid #526B77
+edge out valid 28 12.025 0.71131 12.683 0.91671 13.407 1.1429 13.407 1.1429 13.407 1.1429 14.366 7.8695 14.366 7.8695 14.366 7.8695 14.421 9.8718 14.421 9.8718 14.421 9.8718 14.421 10.605 14.421 10.605 14.421 10.605 14.352 11.033 14.352 11.033 14.352 11.033 14.102 11.961 14.102 11.961 14.102 11.961 11.366 18.278 11.366 18.278 11.366 18.278 9.199 21.177 9.199 21.177 9.199 21.177 6.0007 21.785 4.0815 22.15 "Next update" 14.914 10.916 solid #526B77
+stop

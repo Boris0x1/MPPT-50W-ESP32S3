@@ -1,0 +1,31 @@
+{
+  "fecha_revision": "2026-11-19",
+  "trazas_MAT_reintegradas": 208,
+  "filas_de_resumen_numerico_cotejadas": 181,
+  "celdas_controladas_con_SHA": 86,
+  "tablas_numericas_con_celdas_cotejadas": [
+    "simulacion_unificada/tabla_energia.tex",
+    "simulacion_unificada/tabla_recuperacion.tex",
+    "simulacion_unificada/tabla_ablacion.tex",
+    "simulacion_unificada/tabla_sensibilidad.tex",
+    "simulacion_unificada/revision_docente/tabla_barrido.tex",
+    "simulacion_unificada/mejora_control/tabla_comparativa.tex",
+    "simulacion_unificada/mejora_control/tabla_ablacion.tex",
+    "validacion_experimental/campana_175_revision/tabla_contrastes.tex"
+  ],
+  "corridas_originales": 175,
+  "grupos_de_cinco_repeticiones": 35,
+  "contrastes_pareados": 20,
+  "contrastes_Welch": 20,
+  "resumenes_historicos_conciliados_aritmeticamente": 4,
+  "muestras_temporales": 5002,
+  "curvas_IV": 15,
+  "puntos_IV": 1500,
+  "bloques_referencia": 25,
+  "comprobaciones_totales": 9845,
+  "discrepancias": [],
+  "CSV_originales_modificados": false,
+  "nuevas_mediciones": 0,
+  "criterio_redondeo_cocientes_CSV": "Energies and eta rounded to six decimals: compare using 100*(A±0.5e-6)/(B∓0.5e-6) and eta rounding ±0.5e-6; not an instrumental uncertainty.",
+  "antecedente_historico": "Published rounded energy summaries are retained separately; this run does not claim reintegration of unavailable historical acquisition traces."
+}

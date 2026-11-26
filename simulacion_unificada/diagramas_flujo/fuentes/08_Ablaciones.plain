@@ -1,0 +1,21 @@
+graph 1 9.6633 7.9041
+node start 5.975 7.534 7.3766 0.74011 "Choose controller family and evaluated variant" filled oval #334A56 #DDEEF0
+node family 5.975 6.3945 3.6907 0.73333 "Controller family" filled diamond #334A56 #FFF5DE
+node base 2.2667 5.0023 4.5333 0.80667 "Base Combination / previous supervisor\nMode 6; h0=0.002; step cap=0.006" rounded,filled box #334A56 #F2F7F8
+node meng 5.975 5.0023 2.1387 0.80667 "Meng V/I+\nMode 7; κ=0.032" rounded,filled box #334A56 #F2F7F8
+node plus 8.4889 5.0023 2.1387 0.80667 "Combination+\nMode 8; κ=0.024" rounded,filled box #334A56 #F2F7F8
+node flags 5.975 3.7929 3.8514 0.80667 "Set M, A, S and F as applicable\nUse the configuration table below" rounded,filled box #334A56 #F2F7F8
+node freeze 5.975 2.7251 5.6491 0.52333 "Freeze configuration and reset all persistent states" rounded,filled box #334A56 #F2F7F8
+node run 5.975 1.6018 5.4185 0.91778 "Run the corresponding controller diagram\nwith common inputs, limits and sampling period" filled box #334A56 #E7EFF8
+node out 5.975 0.37005 5.187 0.74011 "Log controller outputs and state" filled oval #334A56 #DDEEF0
+edge start family 4 5.975 7.1561 5.975 7.0727 5.975 6.9828 5.975 6.8952 solid #526B77
+edge family base 4 5.3375 6.1461 4.8239 5.9571 4.0873 5.6861 3.4643 5.4569 Base 4.6746 5.7168 solid #526B77
+edge family meng 4 5.975 6.0222 5.975 5.8739 5.975 5.699 5.975 5.5371 "Meng+" 6.275 5.7168 solid #526B77
+edge family plus 4 6.4597 6.1176 6.7962 5.935 7.2532 5.6869 7.6483 5.4724 "Combination+" 7.9851 5.7168 solid #526B77
+edge base flags 4 3.5118 4.5917 3.8634 4.4796 4.2479 4.3571 4.6064 4.2429 solid #526B77
+edge meng flags 4 5.975 4.595 5.975 4.5102 5.975 4.4192 5.975 4.3303 solid #526B77
+edge plus flags 4 7.6448 4.5917 7.4168 4.4845 7.1684 4.3677 6.9346 4.2578 solid #526B77
+edge flags freeze 4 5.975 3.3858 5.975 3.2997 5.975 3.2087 5.975 3.123 solid #526B77
+edge freeze run 4 5.975 2.4571 5.975 2.3772 5.975 2.2853 5.975 2.1924 solid #526B77
+edge run out 4 5.975 1.1396 5.975 1.0524 5.975 0.96069 5.975 0.87233 solid #526B77
+stop

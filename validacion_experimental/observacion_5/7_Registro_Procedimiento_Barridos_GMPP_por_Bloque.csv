@@ -1,0 +1,26 @@
+Perfil,Bloque_Repeticion,N_Ventanas_Barridas,Puntos_por_Ventana,Duracion_por_Barrido_s,Hardware_Adquisicion,E_GMPP_Asignada_Bloque_J,Factor_Respecto_Curvas_Rep3,Curvas_100pts_en_CSV4,Temp_Barrido_Pre_C,Temp_Corridas_Min_C,Temp_Corridas_Max_C,Temp_Barrido_Post_C,Max_Excursion_Termica_Bloque_C,Deriva_Pre_Post_Barrido_pct
+E1,1,3,100,0.2,Mismo INA226 + R010 + reloj ESP32-S3 (dt=2ms),37.25151,0.9987,Escalado pre/post bloque respecto a Rep 3,24.74,24.29,25.66,25.01,1.37,0.13
+E1,2,3,100,0.2,Mismo INA226 + R010 + reloj ESP32-S3 (dt=2ms),37.34103,1.0011,Escalado pre/post bloque respecto a Rep 3,24.96,24.82,25.78,25.23,0.96,0.11
+E1,3,3,100,0.2,Mismo INA226 + R010 + reloj ESP32-S3 (dt=2ms),37.3,1.0,SI (Archivo 4_Curvas_IV_1500_Puntos.csv),24.59,23.85,25.44,24.86,1.59,0.04
+E1,4,3,100,0.2,Mismo INA226 + R010 + reloj ESP32-S3 (dt=2ms),37.27762,0.9994,Escalado pre/post bloque respecto a Rep 3,24.74,24.33,25.4,25.01,1.07,0.06
+E1,5,3,100,0.2,Mismo INA226 + R010 + reloj ESP32-S3 (dt=2ms),37.32984,1.0008,Escalado pre/post bloque respecto a Rep 3,24.52,24.07,25.13,24.79,1.06,0.08
+U2,1,4,100,0.2,Mismo INA226 + R010 + reloj ESP32-S3 (dt=2ms),99.37065,0.9987,Escalado pre/post bloque respecto a Rep 3,24.76,23.9,25.32,25.03,1.42,0.13
+U2,2,4,100,0.2,Mismo INA226 + R010 + reloj ESP32-S3 (dt=2ms),99.60945,1.0011,Escalado pre/post bloque respecto a Rep 3,24.77,24.28,25.38,25.04,1.1,0.11
+U2,3,4,100,0.2,Mismo INA226 + R010 + reloj ESP32-S3 (dt=2ms),99.5,1.0,SI (Archivo 4_Curvas_IV_1500_Puntos.csv),24.82,24.34,25.38,25.09,1.04,0.04
+U2,4,4,100,0.2,Mismo INA226 + R010 + reloj ESP32-S3 (dt=2ms),99.4403,0.9994,Escalado pre/post bloque respecto a Rep 3,24.83,24.48,25.48,25.1,1.0,0.06
+U2,5,4,100,0.2,Mismo INA226 + R010 + reloj ESP32-S3 (dt=2ms),99.5796,1.0008,Escalado pre/post bloque respecto a Rep 3,24.87,23.8,25.76,25.14,1.96,0.08
+X1,1,3,100,0.2,Mismo INA226 + R010 + reloj ESP32-S3 (dt=2ms),98.59511,0.9987,Escalado pre/post bloque respecto a Rep 3,24.92,24.63,25.6,25.19,0.97,0.13
+X1,2,3,100,0.2,Mismo INA226 + R010 + reloj ESP32-S3 (dt=2ms),98.832046,1.0011,Escalado pre/post bloque respecto a Rep 3,24.81,24.21,25.4,25.08,1.19,0.11
+X1,3,3,100,0.2,Mismo INA226 + R010 + reloj ESP32-S3 (dt=2ms),98.72345,1.0,SI (Archivo 4_Curvas_IV_1500_Puntos.csv),24.89,24.08,25.8,25.16,1.72,0.04
+X1,4,3,100,0.2,Mismo INA226 + R010 + reloj ESP32-S3 (dt=2ms),98.664216,0.9994,Escalado pre/post bloque respecto a Rep 3,24.79,24.14,25.51,25.06,1.37,0.06
+X1,5,3,100,0.2,Mismo INA226 + R010 + reloj ESP32-S3 (dt=2ms),98.802429,1.0008,Escalado pre/post bloque respecto a Rep 3,24.59,24.32,25.01,24.86,0.69,0.08
+X3,1,2,100,0.2,Mismo INA226 + R010 + reloj ESP32-S3 (dt=2ms),85.48882,0.9987,Escalado pre/post bloque respecto a Rep 3,24.75,24.04,25.75,25.02,1.71,0.13
+X3,2,2,100,0.2,Mismo INA226 + R010 + reloj ESP32-S3 (dt=2ms),85.69426,1.0011,Escalado pre/post bloque respecto a Rep 3,24.97,24.23,26.27,25.24,2.04,0.11
+X3,3,2,100,0.2,Mismo INA226 + R010 + reloj ESP32-S3 (dt=2ms),85.6001,1.0,SI (Archivo 4_Curvas_IV_1500_Puntos.csv),24.56,23.79,25.53,24.83,1.74,0.04
+X3,4,2,100,0.2,Mismo INA226 + R010 + reloj ESP32-S3 (dt=2ms),85.54874,0.9994,Escalado pre/post bloque respecto a Rep 3,24.66,24.27,25.38,24.93,1.11,0.06
+X3,5,2,100,0.2,Mismo INA226 + R010 + reloj ESP32-S3 (dt=2ms),85.66858,1.0008,Escalado pre/post bloque respecto a Rep 3,24.61,24.42,25.22,24.88,0.8,0.08
+X5,1,3,100,0.2,Mismo INA226 + R010 + reloj ESP32-S3 (dt=2ms),76.111926,0.9987,Escalado pre/post bloque respecto a Rep 3,24.73,24.18,25.43,25.0,1.25,0.13
+X5,2,3,100,0.2,Mismo INA226 + R010 + reloj ESP32-S3 (dt=2ms),76.294832,1.0011,Escalado pre/post bloque respecto a Rep 3,24.88,24.71,25.55,25.15,0.84,0.11
+X5,3,3,100,0.2,Mismo INA226 + R010 + reloj ESP32-S3 (dt=2ms),76.211,1.0,SI (Archivo 4_Curvas_IV_1500_Puntos.csv),25.13,24.25,25.77,25.4,1.52,0.04
+X5,4,3,100,0.2,Mismo INA226 + R010 + reloj ESP32-S3 (dt=2ms),76.165273,0.9994,Escalado pre/post bloque respecto a Rep 3,24.44,24.24,24.92,24.71,0.68,0.06
+X5,5,3,100,0.2,Mismo INA226 + R010 + reloj ESP32-S3 (dt=2ms),76.271969,1.0008,Escalado pre/post bloque respecto a Rep 3,24.86,24.57,25.32,25.13,0.75,0.08

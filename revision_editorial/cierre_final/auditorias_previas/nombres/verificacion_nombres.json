@@ -1,0 +1,14 @@
+{
+  "protected_records": 439,
+  "changes": [
+    "simulacion_unificada\\diagramas_flujo\\Configuraciones_ablacion.csv",
+    "simulacion_unificada\\diagramas_flujo\\Correspondencia_diagramas_codigo.csv",
+    "simulacion_unificada\\diagramas_flujo\\Verificacion_diagramas.json",
+    "simulacion_unificada\\mejora_control\\graficar_mejora.m",
+    "simulacion_unificada\\diagramas_flujo\\fuentes\\diagramas.json",
+    "validacion_experimental\\campana_175_revision\\compilacion_verificada.json",
+    "validacion_experimental\\campana_175_revision\\generar_figuras_campana.m",
+    "validacion_experimental\\campana_175_revision\\localizadores_verificados.json"
+  ],
+  "measurements_and_controllers_unchanged": true
+}

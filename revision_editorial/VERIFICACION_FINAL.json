@@ -1,0 +1,131 @@
+{
+  "review_date": "2026-11-17",
+  "protected_files_checked_before_cleanup": 672,
+  "scientific_files_unchanged": true,
+  "original_experimental_runs": 175,
+  "original_statistical_groups": 35,
+  "matlab_controller_or_firmware_changes": false,
+  "numerical_result_changes": false,
+  "new_simulations": 0,
+  "new_experiments": 0,
+  "ESP_IDF_build_performed": false,
+  "new_remote_repository_verification": false,
+  "reviewed_editorial_items": 16,
+  "minor_corrections": 5,
+  "previously_corrected_minor_items": 11,
+  "pending_minor_items": 0,
+  "observation_states": {
+    "1": "Corregida",
+    "2": "Corregida",
+    "3": "Corregida mediante ampliación experimental",
+    "4": "Corregida mediante repositorio y paquete complementario adjunto",
+    "5": "Corregida mediante repetibilidad y evaluación explícita de incertidumbre",
+    "6": "Corregida",
+    "7": "Respuesta técnica documentada; simulación electrónica integral no incluida",
+    "8": "Corregida mediante documentación y archivos entregados"
+  },
+  "ADC": {
+    "native_bits": 16,
+    "architecture": "delta-sigma",
+    "bus_LSB_V": 0.00125,
+    "shunt_LSB_V": 2.5e-06,
+    "nominal_shunt_ohm": 0.01,
+    "current_step_A": 0.00025,
+    "fast_configuration": "0x4003",
+    "nominal_conversion_time_per_channel_us": 140,
+    "source": "TI INA226 SBOS547C and supplied acquisition_worker.c"
+  },
+  "pdfs": {
+    "main": {
+      "pages": 33,
+      "sha256": "c234df3468d79c9a959db630f778d103c140949bf7cbe10bc3bf0432066cd89d",
+      "adc_pages": [
+        1,
+        8,
+        11,
+        16
+      ],
+      "latex_errors": 0,
+      "broken_references": 0,
+      "title": "Diseño, implementación y evaluación experimental de algoritmos MPPT adaptativos basados en Meng mediante ESP32-S3 para sistemas fotovoltaicos de 50 W"
+    },
+    "Respuestas_observaciones": {
+      "pages": 18,
+      "sha256": "a1ebd8a17e55202923bfc4080af5c22e89d5f4febf68e9608177dac66f52df89",
+      "adc_pages": [
+        5,
+        6,
+        14
+      ],
+      "latex_errors": 0,
+      "broken_references": 0
+    }
+  },
+  "latex_overfull": 0,
+  "latex_undefined": 0,
+  "visual_review": {
+    "main_pages": 33,
+    "response_pages": 18,
+    "result": "All page contact sheets and changed pages inspected; no overlap or clipping"
+  },
+  "modified_existing_tex_bib": [
+    "main.tex",
+    "Respuestas_observaciones.tex",
+    "revision_editorial/cuadro_verificacion.tex",
+    "revision_editorial/respuestas_menores.tex",
+    "revision_editorial/respuestas_recomendaciones.tex",
+    "secciones/01_introduccion.tex",
+    "secciones/04k_plataforma_esp32.tex",
+    "secciones/04l_validacion_experimental.tex",
+    "secciones/04m_incertidumbre_experimental.tex",
+    "secciones/04n_referencia_GMPP.tex",
+    "secciones/06_conclusiones.tex",
+    "validacion_experimental/campana_175_revision/localizadores_respuesta_3.tex",
+    "validacion_experimental/observacion_4/localizadores_respuesta_4.tex",
+    "validacion_experimental/observacion_4/respuesta_4.tex",
+    "validacion_experimental/observacion_5/respuesta_5.tex",
+    "validacion_experimental/observacion_6/localizadores_respuesta_6.tex",
+    "validacion_experimental/observacion_7/respuesta_7.tex",
+    "validacion_experimental/observacion_8/respuesta_8.tex"
+  ],
+  "historical_unique_code_preserved": "reproducibilidad/archivo_historico_observacion_5/",
+  "supplementary_package_crc_valid": true,
+  "supplementary_mapping_and_instrument_records_present": true,
+  "protected_files_retained_at_original_paths": 645,
+  "removed_staging_copies_with_identical_originals": 27,
+  "protected_original_content_preserved": true,
+  "cleanup": {
+    "before_bytes": 507200707,
+    "after_bytes_before_final_packaging": 435388605,
+    "removed_files": 820,
+    "removed_bytes_including_temporary_QA": 83239511,
+    "removed_paths": [
+      ".build_actualizacion_repositorio",
+      ".build_anexos",
+      ".build_campaign",
+      ".build_nombres",
+      ".build_observaciones_menores",
+      ".build_reproducibilidad",
+      "PARA_GITHUB_SIMULACION",
+      "Revision_Observacion_5.zip",
+      "PARA_GITHUB_REPRODUCIBILIDAD",
+      "texput.log",
+      "Respuesta_observaciones.tex",
+      "tmp/cierre_final"
+    ]
+  },
+  "python_source_syntax_valid": true,
+  "source_files_in_zip": 37,
+  "responses_single_pdf": true,
+  "minor_response_pages": [
+    13,
+    14
+  ],
+  "additional_recommendations_pages": [
+    15,
+    16,
+    17
+  ],
+  "editorial_verification_page": 18,
+  "manuscript_title_updated": true
+}

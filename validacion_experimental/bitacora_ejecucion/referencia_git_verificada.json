@@ -1,0 +1,434 @@
+{
+  "commit": "79ff909b13bace7604f7733f8a02c012274df6e1",
+  "consulta_realizada": true,
+  "commit_fecha": "2026-11-17T16:51:24Z",
+  "commit_autor_fecha": "2026-11-17T16:51:24Z",
+  "archivos_firmware": [
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/CMakeLists.txt",
+      "git_blob_sha1": "45d2881613acd0cc0b1aae5ac855ce19bad68259",
+      "sha256": "c789f63a97edc9af3975a9f65145275dda4b20ce1cd5970ed6e4d90cd9ecac0e"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/CMakeLists.txt",
+      "git_blob_sha1": "ca9a4ae3b67d6747beab844ada96648ed46d7520",
+      "sha256": "b2bdc81ccdccb1949a5b860b04af2e3ce6458cf3e6ae040fe9533c97ec8d1623"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/minOrMax.c",
+      "git_blob_sha1": "2bf1e7817fa10bd72ae16c654383f80bee9bd0cb",
+      "sha256": "07ff3a76e31cf698afa41511aef7851e18299429b9741138844a4c1c80eebf43"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/minOrMax.h",
+      "git_blob_sha1": "f36334409fb9cd7c9905c4b998718acc2d683555",
+      "sha256": "b18c3e8f642726e093a162bf775a16a946e40c8eb45ac3359a4bc427d6ee79a6"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mod.c",
+      "git_blob_sha1": "bcd56a50e789f914bff566ca8932700a73e5f4ed",
+      "sha256": "47c8e47cac38985d5d5529c8c764f2d13dbeef5f7690d2dd0065f89e0f162fa8"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mod.h",
+      "git_blob_sha1": "5d9eeaef051b5b588a2f0dcf714073c9369632e7",
+      "sha256": "c80c13fdc859bc77fb2e365a3304ce3eff054127d0a05f555467166a4064d6ac"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_combinacion_mejorada_50w.c",
+      "git_blob_sha1": "a23bdb9fb454c9b7b7e5e484a9344462e3fe147b",
+      "sha256": "23877ed6cc593f22b62ca34ee4f2be02c59dd1c6a7df125cf9e9e4068c0054b6"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_combinacion_mejorada_50w.h",
+      "git_blob_sha1": "11d02701e2004982883193851afaa727ee2ea44b",
+      "sha256": "0dfd32434859ce84925feb0c255237faeff8cd4fc2649b5e5c95f13605d3efdd"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_extendido_50w.c",
+      "git_blob_sha1": "94a610040c13d0ac99d1d6f6ed6ce710c6e91199",
+      "sha256": "aa389b6b40a530183e58210bc89857c81514ac617d2e02c009be0a1ee196fdb1"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_extendido_50w.h",
+      "git_blob_sha1": "12cfbe34a29f70037b40a57ed420e604a171019c",
+      "sha256": "fe2936174e03e3c663d6f84553dc128849f626911ad3cc500a8f62b9afab665a"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference.c",
+      "git_blob_sha1": "a498e5edf0d01263692274bf697f92a229245304",
+      "sha256": "ee92d3389bc98709bb949306e1afdaa57189ec10c791977356b08dee4ad69daa"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference.h",
+      "git_blob_sha1": "7c80ec6ea78ec48577cea1bcc97ac33cb49b1efb",
+      "sha256": "4f6fbec9c90a514bebb6c3adf3726529d2db6c2f8fa21c36940c9145b1bd8838"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference_data.h",
+      "git_blob_sha1": "d80df0ce83e1759628d78c3c60fc39ae7e2d0e90",
+      "sha256": "2bf2694f0b2fe6b4fa62d3595095619dabeb844f24d081ce228374fc85b2ba8e"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference_initialize.c",
+      "git_blob_sha1": "420768a0c3155ca9909b56b202ce1c1724f78ae4",
+      "sha256": "db1f355acac41bdee40f5498016d17f083fc323f664af6ac256435296ab5e25e"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference_initialize.h",
+      "git_blob_sha1": "22b569a0cb50a4e977e5b173983bc6b96ac8ae9e",
+      "sha256": "325e6e9a6dc58f373f23dd652e19d77aef3961160cd4d8710a67269c03bff1c2"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference_terminate.c",
+      "git_blob_sha1": "eccf17fef6ebdcc2cf5a87d726f58ca1233a9464",
+      "sha256": "d24f16c65107276efa11f051c88839f788afa22ea3bed1a32f3bbd0d3c324c4c"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference_terminate.h",
+      "git_blob_sha1": "938ca35ebbc01f70bce26c62fa569f0260148987",
+      "sha256": "b3fb5ade232b3a36555171d5884a5045c620d40f93fe1b7f9fdbb1754b1089d0"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference_types.h",
+      "git_blob_sha1": "7d9e9feff95da16f1dc7a589b1ba07bfc428a06e",
+      "sha256": "d4a90ed7edf651203a355f15d470c02798644dd3d77262047e87e03949b41a3f"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_unificado_50w.c",
+      "git_blob_sha1": "6eab56946c7d93e3fb3fcd75d0a72f321e8e9b4c",
+      "sha256": "992bc18eb9ab85a80df59dcded676805b8a57f78ccdbcc87d33ff72577908f3a"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_unificado_50w.h",
+      "git_blob_sha1": "ca0abef35e6eddb089ed8622772e362fc9803ec2",
+      "sha256": "6d0fb2b4f39e0969fb78ebe4ea6602b111910f5c666117ae2aec54f42e982c58"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/rtGetInf.c",
+      "git_blob_sha1": "a7a65f31e84b16225a0f3ca767c19db81a080e64",
+      "sha256": "402b754dbea1989471eda8a5ce182442067d3015985d43d51592be9751771b9c"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/rtGetInf.h",
+      "git_blob_sha1": "8be5d616035bdc0ca60fd5d1991d92317d1a5579",
+      "sha256": "400323eb74e33ede4168022dbb8db6e420fcd00d0efbb016d93f4b843731f143"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/rtGetNaN.c",
+      "git_blob_sha1": "afc6b870b095561d66fcbca766a80aa3aa7df69a",
+      "sha256": "d40a6b01d58d454358031b8b59ebf2600342758bd679e41cde223932e7c10be1"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/rtGetNaN.h",
+      "git_blob_sha1": "667fb04e92768b666ed02979a6e1a5a7d988aaf6",
+      "sha256": "f6a2dc7cb749fa23dfd661098b880b598e429fc3f849f5b2c0fe5c3310ed4037"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/rt_nonfinite.c",
+      "git_blob_sha1": "7d6e964410075f5457ce8e4ce6e9852e4ef84ba9",
+      "sha256": "7fda6e8b4236508cf7c7034a57f5ed0e03d0fabbc2c3454bcbb9a538045e107a"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/rt_nonfinite.h",
+      "git_blob_sha1": "ccdfe3e7f6d3162ce034f4c461a3f872dc932382",
+      "sha256": "00cec6c944e8ae0dbd3a38716dcca571a02cfb188146b9b316681eeceab0ed96"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/rtwtypes.h",
+      "git_blob_sha1": "d4456df73db83fa89afb0c7e31fcf86a6b964737",
+      "sha256": "8e7de1effbb152585d26f232c7cdbf3f3e2ab18c3dd4cef312056a7df5911b37"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/adaptive_meng_mppt.h",
+      "git_blob_sha1": "fc876f4ed737b59244274e1e76039516f8107121",
+      "sha256": "a2f9aac82ee2480531daffe9e7ec3159c93743861c5f82210154efd2fd8ebe89"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/adaptive_meng_with_probing_mppt.h",
+      "git_blob_sha1": "03f3361e3189ae29050b138d9cccbdac5a98e2b0",
+      "sha256": "66d39d4d68712e48b126020532cfe3f9a1b390b83c773ccd6a4d9409dd651282"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/adaptive_meng_without_probing_mppt.h",
+      "git_blob_sha1": "e09ce4407b5edc8b0a8e0f6d49a454ddc4dc51a1",
+      "sha256": "91f0f441afb1d7a68be6a83dce232a1884e2bb22c9b9ca1cb642b6eecce8f755"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/additional_mppt.h",
+      "git_blob_sha1": "3e7fed2036d339d4b144749411bb30f1313bb51e",
+      "sha256": "4e5d4abbef160e79e24758f82d43f9989f3fe69e15477e97a356b067279b40f1"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/ina226_port.h",
+      "git_blob_sha1": "5db0498d1024cb6f7ef67169b496e1aba285ae5d",
+      "sha256": "7ae2079519af3e6fc5c62cb1e0164acdd1515c8bbe86e7097c53b00131fb5439"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/inc_mppt.h",
+      "git_blob_sha1": "bcfac57b779b25e317fec0986611807d77f6fb8b",
+      "sha256": "32279e7199d4e4a2e5eceff35e95c3796c335b9e6254210c835989d77c8c9170"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/meng_vi_mppt.h",
+      "git_blob_sha1": "d413a065de2d1d537904e688815e36df4ac47806",
+      "sha256": "e85f7fb5001f2a099f5261aea0e63e393c09efff08cc6d2ea393127a625a51e3"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/model_output.h",
+      "git_blob_sha1": "c0ee427ee431c1e5bb2dac28688cc46e60c9f041",
+      "sha256": "62449bb1fc881fc6cd3d5918d9718bce98df836ca5476d81990784c26cb38af2"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/mppt.h",
+      "git_blob_sha1": "e0be640ee6c107ff522fb90e6026ee5f36bd37fd",
+      "sha256": "e4b1f8a0bcc216fd5d74b7341cb276657af369ed87a5d0895289e01da64c4662"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/mppt_parameters.h",
+      "git_blob_sha1": "ef7283675f3163341c68a8a5de401b751f6c5f30",
+      "sha256": "15b3125297d650de89cfab660762ecb9193f46b6031ba26c184f233b9e55e887"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/po_mppt.h",
+      "git_blob_sha1": "520b62ef80385e1c4344f43ece5bca855011759e",
+      "sha256": "01830a313a37216ba35894ce87f3041d82d101f99b4c532cceb8539d7286b67a"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/po_with_probing_mppt.h",
+      "git_blob_sha1": "07c6cb3ba1009457af38a416b0de30a35b147310",
+      "sha256": "314a22625a07cfb71f86970f6479bdead3713c84be0a7b3a17c0cdcf93e31e0c"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/pwm_mapping.h",
+      "git_blob_sha1": "1325aef985d26be7f7773ae3ca8e0824443f524f",
+      "sha256": "b27595dc5d51b16fb2888dc311d5cdf1d7e34de2ad54ef44bcd9ff948999cee5"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/adaptive_meng_mppt.c",
+      "git_blob_sha1": "00ced38ab356725a3388c53812a5e47316e3b2a2",
+      "sha256": "68ff043fe6364f363a73b6d1db3cbcafcef4282aa81f8398799ced345a009cd5"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/adaptive_meng_with_probing_mppt.c",
+      "git_blob_sha1": "31bc110ab0901d085744c3e0153a748cd518530c",
+      "sha256": "8201d445bbbd0d8ace3834ffaf112c9a54d6e7df5bc03abbcd066468d268f9c2"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/adaptive_meng_without_probing_mppt.c",
+      "git_blob_sha1": "7a612a395b12e104402e403b19e86ae5966f9109",
+      "sha256": "f35f0c8b052b1269eaf549d201c7a7981573a5613fa00a1e098127593d9e5e26"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/ina226_port.c",
+      "git_blob_sha1": "f998f97e5a565946819649ab88e06bb9c2c9753e",
+      "sha256": "689c4e770552c81f5b3113721f4abfa569a553d50e7dd5321fe96c5cbf7cab9c"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/inc_mppt.c",
+      "git_blob_sha1": "56f8999e47cb2dd56eb18a76c6e92fa4a362dcf6",
+      "sha256": "f2e76e72fe9c5ce23fe3cc5ed448c8af109744722fc15ecbab7b54d4ce862d30"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/local_article.c",
+      "git_blob_sha1": "d16e195be353a2e2f1fabded08aee7e0327530d3",
+      "sha256": "c08e6302dec5a114f8f342010e614eeb53be24853945f6bcfd959c2aec9c225f"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/meng_vi_mppt.c",
+      "git_blob_sha1": "2089dac46d1d520b8baec5fbbdec01bd9b144521",
+      "sha256": "afd2be2d5bd126bc45b57a8df1ee474c649dc0aa9e706c1248f8114b859dcb48"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/model_output.c",
+      "git_blob_sha1": "19822c2dce0cb066deff604eced9de95da278bba",
+      "sha256": "df3badc64794751e53f5d6b3b393f3f18b70cf2c9615a08863cdc45465adec17"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/mppt.c",
+      "git_blob_sha1": "22d7c0d2e7963919e174f5b1b75a227de2467799",
+      "sha256": "74ebe076f71973aa37076d3d6ae5f7c215cde8de59c07d1595c96a58610e5068"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/po_mppt.c",
+      "git_blob_sha1": "a354ca162e709814480592c8e9107484eade81c7",
+      "sha256": "66e9a1138af9dc37bc0d8fcb5523821e852a103713ee178c23f175fca1294fc7"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/po_with_probing_mppt.c",
+      "git_blob_sha1": "84937f433fa6695f2c7308733316c188ead4481d",
+      "sha256": "4c5f1cab540a908629b83ac503e747b888e8c0cb9ff9887a206a8e5148007809"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/pwm_mapping.c",
+      "git_blob_sha1": "94593ef7e19c47dab7105eb7c8e5811d9e600aa3",
+      "sha256": "3e9a7e225e9c60960573bd84846eb2871399237e31b36b5fd90094328a2e4013"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/dependencies.lock",
+      "git_blob_sha1": "f6ce8f16f85cd404388cda958c4ec3a76d8d3617",
+      "sha256": "d5d140f540e9dd2c1c4219ed023cc4be1976e68aed92a631961d8a7857a64289"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/main/CMakeLists.txt",
+      "git_blob_sha1": "0370a3f52f4309f69cef4e1cec40fe4b0f0e3413",
+      "sha256": "428752a4f91c6db407d2263ec1a2d492ece380621de5197a29f55510c29f0d89"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/main/acquisition_gate.c",
+      "git_blob_sha1": "d7f58bdae309deeba1f41bf54e4a76c4dc047715",
+      "sha256": "703d00f8be152778e5dbdfabceb0a54a41f213f16cd08bb62abe15bed686ad20"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/main/acquisition_gate.h",
+      "git_blob_sha1": "49a2f4235704e2c769488ace7d99b77bf79e34c2",
+      "sha256": "786224085dafd6cdfbed04810a4b6efa647d7d4b90629fd6475983331e68f23a"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/main/acquisition_pipeline.c",
+      "git_blob_sha1": "f345a421ed1ba62b93a894ba683a1c7b9fae4a87",
+      "sha256": "e349bd368f1dc5d095f789b0ae3365a33fe5c31e8f5f238619d9e2142eef666b"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/main/acquisition_pipeline.h",
+      "git_blob_sha1": "1e2804a3ab18232a234716926966fc05083c08d5",
+      "sha256": "c67a4f29c3622de6c01a9bed6c92c14d44f237544943dfd74ec7b7fbff440166"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/main/acquisition_worker.c",
+      "git_blob_sha1": "73f700c080d41b7d73d0a6e8bfa095085318f358",
+      "sha256": "9e12ce1a6350e30899f11c23cc457efbbc5ac1ceda5b5051a62c7834be96c5ad"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/main/acquisition_worker.h",
+      "git_blob_sha1": "56e41f697f6425d59792ec80cdf6e26234136f35",
+      "sha256": "623452340696ac70a606f2e2ad58937b25c410a48c0cafbf950c232a41536372"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/main/environment_sensors.c",
+      "git_blob_sha1": "f0e38fc6aaceb85b8d34e9657aa1d3756d00340f",
+      "sha256": "00fbd8d6d4e103f8d3c4d9d68b0e1c299dd5d19d5872167fb2f672360218ec31"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/main/environment_sensors.h",
+      "git_blob_sha1": "01fc16d2e07464c71b0b5df1bcaf23db35b41ce2",
+      "sha256": "4a5f7ca76cc640190fe6b97701176ac6b9f78d7748cf80ed14f52fdbb9bf9238"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/main/environment_state.c",
+      "git_blob_sha1": "861a3a517b4e11893a75c345742be131cd742820",
+      "sha256": "5572197a5961a77086d6c8cc460b45ba07aed7d18fd00985e94e1a479d9e2289"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/main/environment_state.h",
+      "git_blob_sha1": "ab04511ec1546b7321ba958940dbecb1feee6d59",
+      "sha256": "a59f98c2d506cde41edbf6eaa316e641f22cfcb0e4042b6be89f9fb3a33d3af5"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/main/idf_component.yml",
+      "git_blob_sha1": "917cc7f60d1373229d12cf76d6706dbbe5a62ed0",
+      "sha256": "c4e5f3609611ea6f00b5c688028a6c3cba5428767a7a9ffb9191b48ed3a7b9a1"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/main/ina226_bus.c",
+      "git_blob_sha1": "f05c6ce69bcbf211c17dd5e77214d5843a79227c",
+      "sha256": "ae62d37d0cc272045de337c86895f4c463b379902b924387fd844b046923b1be"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/main/ina226_bus.h",
+      "git_blob_sha1": "d830edbb78a17eea3be0dfb65f360db1e5c7c694",
+      "sha256": "5943ba7d71a6759aa0026fe8fda88051026219216ace45f3b5a62a98e5d13c66"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/main/load_trial.c",
+      "git_blob_sha1": "e869c34dd49b4d2d25b9ecfdfe13e4e533c57c81",
+      "sha256": "f9cd21ed42baf514f777708fd1c040995b6420ce633f7600ca3008ee02730353"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/main/load_trial.h",
+      "git_blob_sha1": "1883a163d2f8ba78ac179519b67d3552203bfaad",
+      "sha256": "86e4bfc078c789b509f3354ba30a038c41a458ba2c9553c0a12be4115763ed04"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/main/load_trial_worker.c",
+      "git_blob_sha1": "1756eb8cd57883fcc768f33e4b9dc531857f5545",
+      "sha256": "1955944a2827640cd2c8ca0a197fdb455ed9bdac0c52a71470cc4148a54f22d5"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/main/load_trial_worker.h",
+      "git_blob_sha1": "e96332443464013daa917b6bc719f29318ce9291",
+      "sha256": "97b177fcbce8f404d5234c50ad75aff137630fce4a91a53d62ddbdd75fec9341"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/main/main.c",
+      "git_blob_sha1": "a21e23552abae933f0e8e1535c07f43875b7efc3",
+      "sha256": "4de7d55cc81a538dbe7c9017c9d0203c963ba7939e77e8731f2b7191efe33ab9"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/main/mosfet_pwm.c",
+      "git_blob_sha1": "3a00e8e93f28ea865c5a174c5de703a426e0f324",
+      "sha256": "7dcd0a1101d934b6cd2719509266dbedeeb2cd379a2e830d829137c6857914bc"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/main/mosfet_pwm.h",
+      "git_blob_sha1": "5ed0171163e920c5199767fc47fc037c342c3e52",
+      "sha256": "6a2946faaa88a462796f4f6ad1d3a377764417a0ef38edcc3e13531b730fd083"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/main/mppt_config.h",
+      "git_blob_sha1": "69fa1af2c7146350614735e859f559189c020d7f",
+      "sha256": "a1ec4ce830bba7d15f630601d223900c651a9ce9f89c9b0154bda32dfca6ef7b"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/main/mppt_control.c",
+      "git_blob_sha1": "093749ea77e0739a1b81ff9db6e2cc5ca5df543a",
+      "sha256": "e85f5bb1461c534f911e6e283e87bf42a0ee5b4cbbbefc974b13cb26f438d6c7"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/main/mppt_control.h",
+      "git_blob_sha1": "22a1cdfbce1e5c94e5e8af13d638a5348d5b2309",
+      "sha256": "392a8b81128b0233af5542d60fa25c740acd1f6bfc8811544f4c24f3fb631929"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/main/mppt_hot.lf",
+      "git_blob_sha1": "b63d4b56c20d21420ec604d04ba3620ed5e6c74d",
+      "sha256": "02f3fa40bad06c23f20242132b0dc85a47422f435a9b674a2fd97320d0dd4aa8"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/main/mppt_loads.c",
+      "git_blob_sha1": "b523700f730414589fcc120889c4dba479b20f48",
+      "sha256": "1ea8db9822ea4d6d6af0452fcebecf3c0f2d842138966fc7fe2da5dfb158a2dd"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/main/mppt_loads.h",
+      "git_blob_sha1": "c6da08dcb789183a9615f78861399b3e4e33f0d6",
+      "sha256": "39ac731b6f9ab796fa55dffcfcf2460173311736e2c16fca3b2fb454d41924e4"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/main/quiet_window.c",
+      "git_blob_sha1": "515e1494a192741c02302c7d08f63bef909204d5",
+      "sha256": "7d79d7e996b7e22e7581e4a4af2f92fb2f10a0dce71480f711e4a01e61e59ad7"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/main/serial_link.c",
+      "git_blob_sha1": "8ab3142217c618a03862eb7b206f231a71b46c88",
+      "sha256": "bb5a9d516d458461a9a2505709adab69a1f83ee8aa41953f5d811e6379d35542"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/main/serial_link.h",
+      "git_blob_sha1": "24c38a516d7a3b258ba7b55388ee21b906f475ab",
+      "sha256": "94a4eebbc512515f65ae545eede62c2026b91bff04dd6c72e06f37cf8793c47f"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/sdkconfig",
+      "git_blob_sha1": "f6631df4b6f38852311281562abe3e85410f9f21",
+      "sha256": "22fd4d7b3f179146e953ff1626350110436eca2928abe66e86229bcac0218bc2"
+    },
+    {
+      "archivo": "firmware/MPPT_ESP32-S3_7_algoritmos/sdkconfig.defaults",
+      "git_blob_sha1": "c92c4a73dfe6c2d671178f9b935e88b348088da5",
+      "sha256": "45d7b0353eb2fd130f76ed701c149240f2baf30cc4b4d23ebb20b60d0b9174c2"
+    }
+  ],
+  "coincidencias": 85
+}

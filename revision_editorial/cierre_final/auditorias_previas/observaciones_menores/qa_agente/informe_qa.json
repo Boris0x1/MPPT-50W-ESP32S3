@@ -1,0 +1,35 @@
+{
+  "visual_pages_reviewed": [
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "table_pages": 1,
+  "table_items": [
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "M6",
+    "3c",
+    "3d",
+    "3e",
+    "3f",
+    "A8.1",
+    "A8.2",
+    "A8.3",
+    "A8.4",
+    "A8.5",
+    "A8.6"
+  ],
+  "corrected_count": 5,
+  "previously_corrected_count": 11,
+  "first_12_pages_preserved_except_exact_5_page_locator_changes": true,
+  "clipped_or_overlapping_content": false,
+  "layout_note": "Minor5 heading and Solicitud at end of page13; Respuesta on14. Recommend a page break before Minor5 to keep the response together.",
+  "equation_4_page_2_verified_in_rendered_document_text": true
+}

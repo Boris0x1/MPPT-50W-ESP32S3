@@ -1,0 +1,30 @@
+AUDITADO originales: 74 celdas; acumulado 74 MAT unicos
+AUDITADO pasos: 38 celdas; acumulado 112 MAT unicos
+AUDITADO ganancias: 24 celdas; acumulado 136 MAT unicos
+AUDITADO evaluacion_previa: 14 celdas; acumulado 150 MAT unicos
+AUDITADO combinacion_final: 10 celdas; acumulado 160 MAT unicos
+AUDITADO R9: 4 celdas; acumulado 164 MAT unicos
+AUDITORIA_ORIGINAL_COMPLETA 164 MAT; delta maxima 1.18e-11 pp
+CORRIDA_REAL U2_rampa g=0.024 eta=98.662471354 elapsed=166.0s
+CORRIDA_REAL U2_rampa g=0.008 eta=98.220937623 elapsed=75.4s
+SENSIBILIDAD_FINAL 1/12 U2_rampa kappa=0.008 eta=98.220937623 nuevo
+CORRIDA_REAL PSC_moderado g=0.008 eta=98.530777121 elapsed=50.3s
+SENSIBILIDAD_FINAL 2/12 PSC_moderado kappa=0.008 eta=98.530777121 nuevo
+CORRIDA_REAL X1_escalones_y_carga g=0.008 eta=72.268110463 elapsed=97.4s
+SENSIBILIDAD_FINAL 3/12 X1_escalones_y_carga kappa=0.008 eta=72.268110463 nuevo
+CORRIDA_REAL U2_rampa g=0.016 eta=98.087105436 elapsed=76.3s
+SENSIBILIDAD_FINAL 4/12 U2_rampa kappa=0.016 eta=98.087105436 nuevo
+CORRIDA_REAL PSC_moderado g=0.016 eta=98.612926850 elapsed=57.4s
+SENSIBILIDAD_FINAL 5/12 PSC_moderado kappa=0.016 eta=98.612926850 nuevo
+CORRIDA_REAL X1_escalones_y_carga g=0.016 eta=87.750878083 elapsed=92.1s
+SENSIBILIDAD_FINAL 6/12 X1_escalones_y_carga kappa=0.016 eta=87.750878083 nuevo
+SENSIBILIDAD_FINAL 7/12 U2_rampa kappa=0.024 eta=98.662471354 reutilizado
+SENSIBILIDAD_FINAL 8/12 PSC_moderado kappa=0.024 eta=98.620166544 reutilizado
+SENSIBILIDAD_FINAL 9/12 X1_escalones_y_carga kappa=0.024 eta=87.826002315 reutilizado
+CORRIDA_REAL U2_rampa g=0.032 eta=98.682133442 elapsed=78.2s
+SENSIBILIDAD_FINAL 10/12 U2_rampa kappa=0.032 eta=98.682133442 nuevo
+CORRIDA_REAL PSC_moderado g=0.032 eta=98.800971961 elapsed=48.5s
+SENSIBILIDAD_FINAL 11/12 PSC_moderado kappa=0.032 eta=98.800971961 nuevo
+CORRIDA_REAL X1_escalones_y_carga g=0.032 eta=72.624818373 elapsed=109.0s
+SENSIBILIDAD_FINAL 12/12 X1_escalones_y_carga kappa=0.032 eta=72.624818373 nuevo
+COMPROBACION_FINAL_COMPLETA: 9 celdas nuevas, 3 reutilizadas y 1 regresion adicional.

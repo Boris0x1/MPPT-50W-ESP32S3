@@ -1,0 +1,25 @@
+AUDITORÍA DE ESTADÍSTICA E INCERTIDUMBRE EXPERIMENTAL
+15 de noviembre de 2026
+
+Se verificaron 175 cocientes de energía, 35 grupos de cinco repeticiones,
+sus medias, SD e IC95, y los 20 contrastes exploratorios de Welch.
+Una implementación independiente de la beta incompleta comprueba los
+cuantiles de Student y los intervalos del análisis anterior.
+
+Desacuerdo máximo con la tabla recibida: 1.48152065e-06 (redondeo).
+Desacuerdo máximo en los IC de Welch: 4.61902738e-12 pp.
+Diferencia máxima de datos estadísticos de las figuras: 1.42108547e-14.
+
+Se contrastaron las 5002 muestras y los 1500 puntos I-V con cada curva
+y referencia representada. Se comprobaron IDs, integrales, máximos y
+las tres fórmulas numéricas de incertidumbre. Los seis CSV no cambiaron.
+
+El presupuesto nominal usa el máximo de offset de bus correcto (7,5 mV).
+Se conservan separados SD, IC95 y referencia expandida adoptada.
+Los escenarios de covarianza son explícitos. Las contribuciones parciales
+no se presentan como incertidumbre física total ni se garantiza que
+todos los sesgos se cancelen por utilizar la misma instrumentación.
+
+ALCANCE: los cálculos y su correspondencia con los archivos quedan
+verificados. La cobertura física mantiene las condiciones y limitaciones
+ya declaradas; esta auditoría no aporta calibraciones ni nuevos ensayos.

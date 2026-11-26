@@ -1,0 +1,86 @@
+[
+  {
+    "path": ".build_actualizacion_repositorio",
+    "kind": "generated_build",
+    "bytes": 20121867,
+    "file_count": 226,
+    "absolute_path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_actualizacion_repositorio"
+  },
+  {
+    "path": ".build_anexos",
+    "kind": "generated_build",
+    "bytes": 3285488,
+    "file_count": 16,
+    "absolute_path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_anexos"
+  },
+  {
+    "path": ".build_campaign",
+    "kind": "generated_build",
+    "bytes": 10364490,
+    "file_count": 75,
+    "absolute_path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_campaign"
+  },
+  {
+    "path": ".build_nombres",
+    "kind": "generated_build",
+    "bytes": 261408,
+    "file_count": 54,
+    "absolute_path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_nombres"
+  },
+  {
+    "path": ".build_observaciones_menores",
+    "kind": "generated_build",
+    "bytes": 13530955,
+    "file_count": 74,
+    "absolute_path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_observaciones_menores"
+  },
+  {
+    "path": ".build_reproducibilidad",
+    "kind": "generated_build",
+    "bytes": 8096154,
+    "file_count": 286,
+    "absolute_path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad"
+  },
+  {
+    "path": "PARA_GITHUB_SIMULACION",
+    "kind": "exact_duplicate_staging",
+    "bytes": 1606278,
+    "file_count": 13,
+    "absolute_path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\PARA_GITHUB_SIMULACION"
+  },
+  {
+    "path": "Revision_Observacion_5.zip",
+    "kind": "superseded_package_unique_code_preserved",
+    "bytes": 16057603,
+    "file_count": 1,
+    "absolute_path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\Revision_Observacion_5.zip"
+  },
+  {
+    "path": "PARA_GITHUB_REPRODUCIBILIDAD",
+    "kind": "duplicate_staging_audit_preserved",
+    "bytes": 275378,
+    "file_count": 44,
+    "absolute_path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\PARA_GITHUB_REPRODUCIBILIDAD"
+  },
+  {
+    "path": "texput.log",
+    "kind": "obsolete_generated_or_alias",
+    "bytes": 862,
+    "file_count": 1,
+    "absolute_path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\texput.log"
+  },
+  {
+    "path": "Respuesta_observaciones.tex",
+    "kind": "obsolete_generated_or_alias",
+    "bytes": 169,
+    "file_count": 1,
+    "absolute_path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\Respuesta_observaciones.tex"
+  },
+  {
+    "path": "tmp/cierre_final",
+    "kind": "temporary_qa_and_work_files",
+    "bytes": 9638859,
+    "file_count": 29,
+    "absolute_path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\tmp\\cierre_final"
+  }
+]

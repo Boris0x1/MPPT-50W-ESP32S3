@@ -1,0 +1,48 @@
+% Investigación MPPT: réplica, integración, ablación y validación experimental en 50 W.
+\documentclass[final,5p,times,twocolumn]{elsarticle}
+\usepackage[T1]{fontenc}
+\usepackage{iftex}
+\ifPDFTeX\usepackage[utf8]{inputenc}\fi
+\usepackage[spanish,es-tabla,es-nodecimaldot]{babel}
+\usepackage{amsmath,amssymb,booktabs,graphicx,siunitx}
+\usepackage{array,longtable}
+\usepackage{microtype,xurl,hyperref}
+\hypersetup{hidelinks,pdftitle={Diseño, implementación y evaluación experimental de algoritmos MPPT adaptativos basados en Meng mediante ESP32-S3 para sistemas fotovoltaicos de 50 W}}
+\graphicspath{{simulacion_unificada/mejora_control/figuras/}{simulacion_unificada/figuras/}{figuras/}}
+\sisetup{output-decimal-marker={,}}
+\biboptions{numbers,sort&compress}
+\raggedbottom
+\setlength{\dblfloatsep}{3pt}
+\setlength{\dbltextfloatsep}{6pt}
+\setlength{\textfloatsep}{8pt}
+\AtBeginDocument{\abstracttitle{Resumen}\keywordtitle{Palabras clave}\renewcommand{\refname}{Referencias}}
+\begin{document}
+\begin{frontmatter}
+\title{Diseño, implementación y evaluación experimental de algoritmos MPPT adaptativos basados en Meng mediante ESP32-S3 para sistemas fotovoltaicos de 50 W}
+\author[af1]{Chambi Caceres Diego Boris}
+\author[af1]{Falcon Chavez Alejandro}
+\affiliation[af1]{organization={Universidad Nacional de San Agustín de Arequipa},city={Arequipa},country={Perú}}
+\begin{abstract}
+Se estudian dos extensiones de MPPT para un panel de 50,005 W. Se implementan en una plataforma orientada a bajo coste con ESP32-S3, adquisición INA226 de 16 bits y accionamiento mediante MCPWM e IR2110, con actualización programada cada 2 ms. Adaptive Meng emplea pendiente normalizada, contracción y memoria acotada. Adaptive Meng with probing añade retención y sondeo. La comparación principal evalúa cuatro candidatos sobre tres perfiles de ajuste por controlador e incluye Adaptive Meng with probing (conventional return). En los siete perfiles posteriores a esa selección, conocidos previamente, las medias de eficiencia energética son 94,605\% para Adaptive Meng y 95,783\% para Adaptive Meng with probing (conventional return), frente a 93,532\% de P\&O y 93,530\% de INC, con planta y adquisición de 2 ms comunes. El retorno de la versión final se desarrolla con X3/X5 y alcanza una media de 95,581\% en los diez perfiles. Esta evaluación corresponde al desarrollo posterior al ajuste principal. En su ablación, retirar sondeo reduce $\eta_E$ de 90,443\% a 83,662\% en X3 y la eleva de 98,802\% a 99,510\% en X5. Una comprobación adicional delimita la recuperación global de la versión final. Los resultados delimitan el beneficio y el coste de los mecanismos según el perfil de operación. En una campaña de 175 corridas experimentales, Adaptive Meng obtiene mayores medias que el original en cinco perfiles. Adaptive Meng with probing supera a P\&O en 6,884 y 8,151 puntos porcentuales en X1/X3. El beneficio del sondeo depende del perfil. Se documentan la repetibilidad, los intervalos de confianza y la propagación de incertidumbre con sus hipótesis de cobertura. La verificación de los tiempos de recuperación queda limitada a las trazas disponibles.
+\end{abstract}
+\begin{keyword}
+MPPT \sep sombreado parcial \sep P\&O de dos pasos \sep sondeo periódico \sep panel de 50 W \sep estudio de ablación
+\end{keyword}
+\end{frontmatter}
+\input{secciones/01_introduccion}
+\input{secciones/02_modelado_metodologia}
+\input{secciones/03_configuracion_validacion}
+\input{secciones/04_resultados}
+\input{secciones/04l_validacion_experimental}
+\input{secciones/04m_incertidumbre_experimental}
+\input{secciones/04n_referencia_GMPP}
+\input{secciones/05_discusion}
+\input{secciones/06_conclusiones}
+\input{secciones/07_disponibilidad}
+\bibliographystyle{elsarticle-num}
+\bibliography{referencias,referencias_vi}
+\input{secciones/07_anexos_placa}
+\input{secciones/08_anexos_algoritmos}
+\input{secciones/09_trazabilidad_archivos}
+\input{secciones/10_anexo_modelo_pv}
+\end{document}

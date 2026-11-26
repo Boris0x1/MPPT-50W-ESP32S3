@@ -1,0 +1,107 @@
+{
+  "fecha_revision": "2026-11-19",
+  "matlab": "24.2.0.3361896 (R2024b) Update 10",
+  "preparaciones": [
+    {
+      "controlador": "P&O",
+      "funcion": "po_mppt",
+      "modelo": "MPPT_50W_Unificado",
+      "panel_W": 50.005,
+      "celdas": 33,
+      "TsMPPT_s": 0.002,
+      "paso_electrico_s": 2E-6,
+      "preparacion_correcta": true
+    },
+    {
+      "controlador": "INC",
+      "funcion": "inc_mppt",
+      "modelo": "MPPT_50W_Unificado",
+      "panel_W": 50.005,
+      "celdas": 33,
+      "TsMPPT_s": 0.002,
+      "paso_electrico_s": 2E-6,
+      "preparacion_correcta": true
+    },
+    {
+      "controlador": "Meng V/I",
+      "funcion": "meng_vi_mppt",
+      "modelo": "MPPT_50W_Unificado",
+      "panel_W": 50.005,
+      "celdas": 33,
+      "TsMPPT_s": 0.002,
+      "paso_electrico_s": 2E-6,
+      "preparacion_correcta": true
+    },
+    {
+      "controlador": "Adaptive Meng",
+      "funcion": "adaptive_meng_mppt",
+      "modelo": "MPPT_50W_Extendido",
+      "panel_W": 50.005,
+      "celdas": 33,
+      "TsMPPT_s": 0.002,
+      "paso_electrico_s": 2E-6,
+      "preparacion_correcta": true
+    },
+    {
+      "controlador": "P&O with probing",
+      "funcion": "po_with_probing_mppt",
+      "modelo": "MPPT_50W_Unificado",
+      "panel_W": 50.005,
+      "celdas": 33,
+      "TsMPPT_s": 0.002,
+      "paso_electrico_s": 2E-6,
+      "preparacion_correcta": true
+    },
+    {
+      "controlador": "Adaptive Meng with probing",
+      "funcion": "adaptive_meng_with_probing_mppt",
+      "modelo": "MPPT_50W_Combinacion_Mejorada",
+      "panel_W": 50.005,
+      "celdas": 33,
+      "TsMPPT_s": 0.002,
+      "paso_electrico_s": 2E-6,
+      "preparacion_correcta": true
+    },
+    {
+      "controlador": "Adaptive Meng without periodic probing",
+      "funcion": "adaptive_meng_without_probing_mppt",
+      "modelo": "MPPT_50W_Combinacion_Mejorada",
+      "panel_W": 50.005,
+      "celdas": 33,
+      "TsMPPT_s": 0.002,
+      "paso_electrico_s": 2E-6,
+      "preparacion_correcta": true
+    }
+  ],
+  "modelos_originales": [
+    {
+      "archivo": "simulacion/modelos/MPPT_50W_Combinacion_Mejorada.slx",
+      "sha256": "4f2b6e2c2dc8aaa54f0a500548163c81cd66b86a693a62a99d75d7efb17e1b3f"
+    },
+    {
+      "archivo": "simulacion/modelos/MPPT_50W_Extendido.slx",
+      "sha256": "8dc61972fef3cea2d8b720487f8b36bbab32adc9cec633425e2cc94ade704ee9"
+    },
+    {
+      "archivo": "simulacion/modelos/MPPT_50W_Unificado.slx",
+      "sha256": "6896a867f7f5d21dd32057c8b6facd566c9a05261815bfaa18c0e15a1aea38c7"
+    }
+  ],
+  "ejecucion": {
+    "ejecutada": true,
+    "controlador": "Adaptive Meng with probing",
+    "modelo": "MPPT_50W_Combinacion_Mejorada",
+    "horizonte_s": 0.04,
+    "muestras_registradas": 401,
+    "TsMPPT_s": 0.002,
+    "paso_electrico_s": 2E-6,
+    "salidas_electricas_finitas": true,
+    "duty_min": 0,
+    "duty_max": 0.4020918624898962,
+    "resultado_usado_en_tablas_publicadas": false,
+    "alcance": "Short switched-plant execution test; no emulation of ESP32-S3 peripherals or new physical experiment."
+  },
+  "modelos_originales_modificados": false,
+  "mediciones_fisicas_nuevas": 0,
+  "emulacion_ESP32_S3_INA226_MCPWM_IR2110": false
+}

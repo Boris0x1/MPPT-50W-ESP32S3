@@ -1,0 +1,95 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}\usepackage[utf8]{inputenc}\usepackage{lmodern}
+\usepackage[spanish,es-tabla,es-nodecimaldot]{babel}
+\usepackage[margin=1.8cm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,longtable,float,graphicx,xurl,hyperref,microtype}
+\hypersetup{hidelinks}\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\renewcommand{\thetable}{S3.\arabic{table}}
+\begin{document}
+\begin{center}{\Large\bfseries Suplemento S3. Repetibilidad e incertidumbre experimental}\\Estadística, referencias GMPP y propagación metrológica\end{center}
+\section{Alcance, fuentes y rectificación de metadatos}
+Se analizan los cuatro CSV de \path{validacion_experimental/campana_175_revision/datos/}, conservados con sus SHA-256. El sistema es ESP32-S3 con INA226, shunt R010 SMD 2512 de $0{,}01\,\Omega\pm1\%$, MCPWM, IR2110 y Boost, sin DAC externo. La corrección de etiquetas de plataforma e incertidumbre no cambia valores de adquisición. Los textos de incertidumbre no cuantificada corresponden a errores de exportación. Se conservan las tres columnas numéricas y se distinguen de su justificación metrológica.
+
+El script original del presupuesto no figura entre los archivos disponibles. \path{verificar_incertidumbre.py} reconstruye las relaciones de cálculo documentadas y las contrasta con cada fila. Sus salidas se guardan en \path{validacion_experimental/observacion_5/}.
+
+\section{Repeticiones, estadística y lectura de las barras}
+La campaña contiene 175 identificadores únicos, siete controles, cinco perfiles y cinco repeticiones 1--5 por combinación. El protocolo establece repeticiones físicas independientes y orden aleatorizado dentro de cada bloque. Los identificadores permiten vincular los registros, sin codificar el orden de adquisición. Se promedia $\eta_i=100E_{PV,i}/E_{GMPP,i}$, sin sustituir la media de cocientes por un cociente de medias. Se verifican media y SD de energías y eficiencias, e IC de Student con $n=5$, cuatro grados de libertad y $t=2{,}776445105$. El máximo desacuerdo con los números de seis decimales del archivo 2 es $1{,}482\,10^{-6}$, atribuible al redondeo de entradas y salidas.
+
+La verificación individual de los 175 cocientes admite el redondeo a seis decimales tanto de las energías como de la eficiencia exportada: la discrepancia máxima es $1{,}740\,10^{-6}$ pp y todos los registros son compatibles con esos intervalos de redondeo. Una segunda implementación numérica, mediante beta incompleta en lugar de integración de la densidad t, confirma los 20 IC de Welch dentro de $4{,}62\,10^{-12}$ pp. Estas comprobaciones son de coherencia numérica, no nuevas fuentes de incertidumbre instrumental.
+
+La tabla de 35 grupos de S2 presenta $\bar\eta$ en \%, SD e IC en puntos porcentuales, $U_{rep}$ en puntos porcentuales. SD describe dispersión de una corrida; $s/\sqrt5$ es incertidumbre de tipo A de la media bajo ese modelo. IC95 añade el factor t. $U_{rep}$ es una escala expandida reportada con $k=2$. No se suman SD, IC y $U_{rep}$. La figura estadística de 35 grupos del manuscrito mantiene barras de IC95, sin presentarlas como incertidumbre instrumental total. Los contrastes históricos de S3.3 son exploratorios de Welch. La sección~\ref{sec:s3_cierre_bloques} añade el análisis por bloques acreditado por el nuevo registro. Ambos se conservan sin ajuste por multiplicidad.
+
+\section{Presupuesto de entradas y modelo de medida}
+La tabla siguiente usa especificaciones máximas y la tolerancia declarada como información tipo B. Adoptar una distribución rectangular expresa ausencia de información sobre la posición dentro de esos límites. No representa una calibración. Los límites dependen de las condiciones de TI \cite{viINA226}. La propagación se organiza según GUM \cite{jcgm100}. Los parámetros de PWM no se confunden con resolución del sensor ni con los 10 bits de consigna numérica.
+\input{validacion_experimental/observacion_5/presupuesto.tex}
+
+Para errores relativos pequeños y sin correlaciones entre las entradas del ejemplo, un modelo nominal es
+\begin{align}
+u_V^2&=(V u_{g_V})^2+u_{o_V}^2+q_V^2/12,\\
+u_I^2&=(I u_{g_S})^2+(u_{o_S}/R)^2+q_S^2/(12R^2)+(Iu_R/R)^2.
+\end{align}
+El signo de $\partial I/\partial R=-I/R$ se conserva al calcular covarianzas. Las ecuaciones corresponden a una evaluación condicional del modelo $I=V_s/R$ y permiten interpretar las contribuciones físicas a las incertidumbres reportadas. Una calibración específica puede reducir la contribución de tolerancia. En ese caso se usa la incertidumbre residual de la calibración en lugar de sumar ambas.
+
+Como comprobación dimensional y de orden de magnitud, en el punto nominal $V=18{,}25$ V, $I=2{,}74$ A y bajo las condiciones nominales de la tabla, se obtiene $u_V=0{,}011397$ V, $u_I=0{,}015909$ A, $u_P=0{,}292013$ W y $2u_P=0{,}584026$ W. Son resultados calculados bajo hipótesis de entradas independientes y sin deriva térmica. No son mediciones ni límites completos de esta campaña. El shunt por sí solo aporta $0{,}577\%$ relativo estándar a corriente si se utiliza su valor nominal sin calibración. Por ello un término relativo del 0,3\% no demuestra por sí solo que esa contribución esté cubierta. Una cancelación en el cociente requiere demostrar la cadena común.
+
+\section{Reconstrucción de las tres columnas numéricas}
+Se utiliza $Q$ para las escalas originales, cuya cobertura no puede inferirse únicamente de los números. La convención revisada se define por separado en la sección~\ref{sec:s3_convencion}. Las relaciones verificadas son
+\begin{align}
+Q_G&=0{,}003P_{GMPP},\label{eq:s3_qg}\\
+Q_{IV}&=\sqrt{(0{,}003P)^2+(0{,}00125\,{\rm V}\ I)^2+(0{,}00025\,{\rm A}\ V)^2},\label{eq:s3_qiv}\\
+U_{rep}&=0{,}003\sqrt2\,\bar\eta.\label{eq:s3_urep}
+\end{align}
+La segunda expresión es dimensionalmente una potencia. Los coeficientes 1,25 mV y 0,25 mA coinciden con pasos nominales de la cadena bus y shunt/$R$, pero su uso como incertidumbres estándar o expandidas no queda establecido por la coincidencia. Un paso de cuantización con error uniforme requeriría dividir por $\sqrt{12}$ para obtener su incertidumbre estándar. El término del 0,3\% tampoco queda desglosado en ganancias, offsets, resistencia y temperatura. No se le agrega de nuevo un presupuesto independiente sin conocer sus componentes.
+
+En 1500 puntos, el residuo máximo de la ecuación~\eqref{eq:s3_qiv} es $4{,}998\,10^{-7}$ W. En las 5002 filas temporales, el de \eqref{eq:s3_qg} es $6{,}94\,10^{-18}$ W. En los 35 grupos, la ecuación~\eqref{eq:s3_urep} reproduce $U_{rep}$ dentro de $4{,}551\,10^{-7}$ puntos, usando la media del archivo estadístico para comprobar su redondeo. Para $14{,}85$ W, $Q_G=0{,}04455$ W. Las relaciones son reproducibles. No determinan el factor de cobertura de $Q_G$ o $Q_{IV}$.
+
+\input{validacion_experimental/observacion_5/clasificacion_y_origen}
+\input{validacion_experimental/observacion_5/convencion_referencia_k2}
+
+\section{Barridos y referencias GMPP}
+Cada una de las quince curvas contiene cien puntos y pertenece a una condición y ventana distinta. Se verifica $P=VI$ hasta $1{,}366\,10^{-6}$ W. Se toma $P_{\max}=\max_jP_j$ de puntos existentes. Las curvas completas de S2 conservan esos puntos y las figuras del artículo muestran las ventanas seleccionadas. No se interpolan nuevos máximos ni se declara que el máximo discreto sea el GMPP físico exacto. La norma IEC 60904-1:2020 proporciona el marco para la medida I--V \cite{iec60904_1}. El procedimiento por bloques se documenta en la sección~\ref{sec:s3_cierre_bloques}, con el alcance de los registros disponibles.
+La indicación de cobertura no documentada de la tabla siguiente se refiere al procesamiento histórico. La convención revisada de la sección~\ref{sec:s3_convencion} define $k=2$ para $Q_G$ y solo para el término relativo de $Q_{IV}$.
+\input{validacion_experimental/observacion_5/tabla_C_15_referencias.tex}
+En la tabla, $Q_{IV}$ es el valor de \path{Incertidumbre_Combinada_W} en el máximo; $Q_{G,tr}$ es \path{u_GMPP_W} de la referencia temporal correspondiente, disponible en cinco ventanas X1/X3. La primera columna incluye términos dependientes de V e I, mientras la segunda representa el 0,3\% del GMPP. No se suman como fuentes independientes ni se usa su diferencia como calibración. La revisión asigna $k=2$ a la referencia relativa $Q_G$ y al término relativo de $Q_{IV}$. No se extiende esa cobertura a toda la segunda columna sin definir sus otros términos.
+
+$\Delta V$ es la separación mediana entre puntos. $\delta P_{vec}$ es la caída entre el máximo y el mejor de sus vecinos medidos. Esta magnitud describe la sensibilidad de la malla, con un alcance distinto al error del máximo continuo. Los quince barridos completos corresponden a la repetición 3, no a quince repeticiones de una referencia única. El registro adicional de la sección~\ref{sec:s3_cierre_bloques} documenta el ciclo nominal, la asignación a las 175 corridas y la deriva pre/post por bloque. No añade los puntos individuales de los otros veinte bloques.
+
+\section{Propagación a energía y eficiencia con correlaciones}
+Con $w_0=(t_1-t_0)/2$, $w_m=(t_m-t_{m-1})/2$ y $w_j=(t_{j+1}-t_{j-1})/2$ en el interior, la integración trapezoidal es $E=\boldsymbol w^\top\boldsymbol P$. La propagación de primer orden es
+\begin{equation}
+u_E^2=\boldsymbol w^\top\Sigma_P\boldsymbol w+
+\boldsymbol c_t^\top\Sigma_t\boldsymbol c_t+
+2\boldsymbol w^\top\Sigma_{P,t}\boldsymbol c_t,
+\end{equation}
+donde $c_{t,j}=\partial E/\partial t_j$. Un error multiplicativo común del reloj $b_t$ aporta $E^2u_{b_t}^2$. Si el mismo reloj escala numerador y denominador de modo idéntico, ese factor se cancela en el cociente. No se asigna una precisión de reloj o jitter ausente del registro. El modelo de tiempo fijo del Simulink no certifica el reloj físico.
+
+Se descompone $\Sigma_P$ en covarianzas de fluctuaciones y términos de parámetros comunes, por ejemplo $\sum_\ell u_{b_\ell}^2\boldsymbol s_\ell\boldsymbol s_\ell^\top$. La contribución del parámetro $b_\ell$ a la energía es $u_{b_\ell}^2(\sum_jw_js_{\ell,j})^2$, sin reducción artificial por $\sqrt{N}$. La covarianza entre V e I de la ecuación de potencia no se estima con la correlación de sus variaciones físicas durante el MPPT.
+
+Para la referencia por ventanas $B=\sum_r d_rG_r$, $u_B^2=\boldsymbol d^\top\Sigma_G\boldsymbol d$, con $d_r$ duración efectiva de cada nivel en la cuadratura. Con la convención revisada $U_{G,ref}=Q_G$, $k_G=2$, se usa $u_{G,ref}=Q_G/2$. La tabla presenta dos hipótesis temporales, correspondientes a ventanas no correlacionadas y a un factor común entre ventanas. La columna de factor común corresponde a la hipótesis de componente relativo constante durante la integral. La otra es una alternativa de sensibilidad temporal. Ninguna fija por sí sola la correlación captura/referencia.
+\input{validacion_experimental/observacion_5/filas_energia_referencia_k2.tex}
+Estas componentes estándar de referencia corresponden a la convención revisada y a los escenarios temporales indicados. Las referencias efectivas se toman del archivo de corridas. Para el bloque 3 son 37,30000 J (E1), 99,50000 J (U2), 98,72345 J (X1), 85,60010 J (X3) y 76,21100 J (X5). Las trazas verifican la cuadratura en X1/X3. El valor nominal de X5 en el archivo estadístico se conserva como metadato histórico y su diferencia se documenta en la sección~\ref{sec:s3_cierre_bloques}.
+
+Para $\eta=100A/B$, $u_\eta^2=(100/B)^2u_A^2+(100A/B^2)^2u_B^2-20000A\operatorname{Cov}(A,B)/B^3$. Si $A$ y $B$ tienen una contribución relativa común $b$, la sensibilidad del cociente a ese factor es cero. Si son independientes, permanece la suma cuadrática. Con incertidumbres relativas estándar iguales $s$, la expresión es $u_\eta/\eta=s\sqrt{2(1-\rho)}$. La cobertura de las columnas y el valor físico de $\rho$ no están determinados por sus nombres. Tampoco se infiere $\rho$ de que las medias de eficiencia sean parecidas.
+
+Para comparar dos controles, con sus escalas reportadas $U_1,U_2$ al mismo $k=2$, se calcula como sensibilidad $U_{\Delta,rep}(\rho)=\sqrt{U_1^2+U_2^2-2\rho U_1U_2}$. Los extremos son $|U_1-U_2|$ y $U_1+U_2$. Esta exploración no valida las escalas ni suma dos veces un error común, y se presenta separada de los IC estadísticos.
+\input{validacion_experimental/observacion_5/tabla_contrastes.tex}
+
+Las ventajas medias de Adaptive Meng son positivas en los cinco perfiles. Las de Adaptive Meng with probing frente a P\&O y P\&O with probing en X1/X3 conservan su importancia energética. El sondeo aporta 6,690 y 8,804 puntos en X1/X3 y cuesta 0,903 en X5. Los contrastes pequeños, como Adaptive Meng frente al original en X5 (0,117 puntos), no deben presentarse como separación metrológica demostrada. No se declara superioridad universal ni significación conjunta a partir de estos intervalos exploratorios.
+
+\input{validacion_experimental/observacion_5/correlacion_compartida}
+\input{validacion_experimental/observacion_5/propagacion_trazas}
+\input{validacion_experimental/observacion_5/contrastacion_fluke}
+\input{validacion_experimental/observacion_5/cierre_bloques}
+\section{Síntesis metrológica y reproducción}
+La Observación mayor 5 se registra como \textbf{corregida mediante repetibilidad y evaluación explícita de incertidumbre}. Se presentan cinco repeticiones por grupo, media, SD e IC95, la cadena instrumental correcta sin DAC, la referencia GMPP asignada por bloques y la propagación a energía y eficiencia con covarianzas. La caracterización térmica y las comprobaciones pre/post aportan entradas experimentales adicionales al presupuesto. Las fuentes, distribuciones y escenarios permiten interpretar por separado los IC estadísticos, la evaluación Tipo B y la referencia metodológica adoptada.
+
+La evaluación cubre las magnitudes y condiciones declaradas. La transferencia de la envolvente térmica, la variación dentro del bloque y la diferencia entre máximo discreto y continuo se tratan mediante hipótesis explícitas. La sección final de este suplemento desarrolla el análisis de referencia GMPP y sensibilidad correspondiente a la Observación mayor 6.
+
+La reproducción comienza ejecutando \path{validacion_experimental/observacion_5/verificar_incertidumbre.py} con Python 3 y NumPy desde el proyecto. El script comprueba los SHA-256 de las copias y de los originales de Descargas, genera tablas CSV/LaTeX y \path{verificacion.json}, y deja intactos los cuatro originales. No depende de datos nuevos o simulaciones. Los contrastes emplean el cálculo t de Welch ya disponible en \path{comparar_ablacion_campana.py}. La convención revisada se reproduce con \path{adoptar_referencia_k2.py}, usando las tablas derivadas ya verificadas, sin repetir estadísticas. La clasificación de cobertura y el análisis de correlación se reproducen con \path{aclarar_cobertura_correlacion.py}: genera solo escenarios analíticos y el registro de búsqueda, sin repetir las estadísticas de las 175 corridas.
+La contrastación estática adicional se reproduce con \path{validacion_experimental/observacion_5/analizar_contrastacion_fluke.py}. Conserva el quinto CSV, verifica su SHA-256 y genera las dos tablas de contraste, los escenarios de referencia y el registro de verificación, sin recalcular las estadísticas de la campaña.
+La reconstrucción de covarianzas se ejecuta con \path{validacion_experimental/observacion_5/propagar_gum_trazas.py}. Genera dos CSV, dos tablas y \path{propagacion_gum_verificacion.json}. Comprueba el sexto original, los identificadores, el redondeo, los Jacobianos por diferencias finitas y las identidades de propagación con covarianzas. No repite la estadística de la campaña.
+La comprobación integral se reproduce con \path{validacion_experimental/observacion_5/auditoria_integral.py}, que contrasta de forma independiente la estadística, los valores de las figuras y las relaciones numéricas, sin sobrescribir tablas ni mediciones.
+El cierre con los dos registros adicionales se reproduce con \path{validacion_experimental/observacion_5/integrar_registros_cierre.py}. Genera las tablas de caracterización, 25 bloques, contrastes emparejados, sensibilidad de malla y presupuesto actualizado; \path{cierre_bloques_verificacion.json} conserva las huellas y las hipótesis. No genera nuevos ensayos o simulaciones.
+\input{validacion_experimental/observacion_6/referencia_GMPP_suplemento}
+\bibliographystyle{plain}\bibliography{referencias_vi}
+\end{document}

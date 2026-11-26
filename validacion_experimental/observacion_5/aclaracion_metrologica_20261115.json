@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-15",
+  "repeated_statistical_verification": false,
+  "new_simulations": 0,
+  "preserved_statistics_and_previous_derived_tables": [
+    "tabla_A_35_grupos.csv",
+    "tabla_A_35_grupos.tex",
+    "tabla_C_15_referencias.csv",
+    "tabla_C_15_referencias.tex",
+    "contrastes_y_correlacion.csv",
+    "tabla_contrastes.tex",
+    "sensibilidad_correlacion_energia.csv",
+    "filas_energia.tex",
+    "verificacion.json"
+  ],
+  "original_hashes": {
+    "1_Campana_175_Corridas.csv": "80ca5a9b0bfd8dd635b8fd0a4c9a9fa462b532b65d26c8d8124005078a75de8e",
+    "2_Tabla_Estadistica.csv": "8ddfafa4cb69d0e789069b6b0d12efa06ec0d4e3e4873c766c161ab26c19984b",
+    "3_Trazas_X1_X3_5002_Muestras.csv": "3a3024792a51ce39e0f3c8c9724cfdb1568e9635f13f1669605f95ff3c9bded8",
+    "4_Curvas_IV_1500_Puntos.csv": "f8fc4ae98b707f35d542ad5c1fdb8a0aaa754878e5b3fbb08bccbebfd5b6218c"
+  },
+  "source_files_searched": 348,
+  "coefficient_status": "Reported processing parameter; physical origin not documented",
+  "k2_condition": "(k_eta/k_input)^2*(1-rho_E)=1 for the recorded relative term",
+  "compatible_k2_cases": [
+    "k_input=2,rho_E=0",
+    "k_input=1,rho_E=0.75"
+  ],
+  "standard_independent_case": "Numerically matches a standard output, not k=2 expansion",
+  "original_uncertainty_values_replaced": false,
+  "common_gain_cancellation_checked": true,
+  "conclusion": "Mathematical interpretations and sensitivity resolved; physical classification, coefficient origin and source covariance require experimental-processing documentation."
+}

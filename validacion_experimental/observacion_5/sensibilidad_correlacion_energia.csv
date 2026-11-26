@@ -1,0 +1,3 @@
+﻿profile,n,duration_s,E_GMPP_J,if_QG_standard_window_independent_uE_J,if_QG_standard_common_scale_uE_J,coverage
+X1,2001,4.0,98.72344999999983,0.1775730466807181,0.2961703499999996,Conditional standard-input scenarios only; not verified coverage
+X3,3001,6.0,85.60010000000001,0.22062217662072164,0.2568002999999997,Conditional standard-input scenarios only; not verified coverage

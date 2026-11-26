@@ -1,0 +1,26 @@
+{
+  "estado": "Propuesta opcional, no ejecutada",
+  "objetivo": "Fortalecer una comparacion adicional de codigos finales congelados; no necesaria para el cierre principal.",
+  "numero_minimo_perfiles_nuevos": 1,
+  "simulaciones_minimas": 4,
+  "opcion_con_version_previa": 5,
+  "controles": [
+    "PO_h004",
+    "INC_h004",
+    "Meng_mas_k0032",
+    "Combinacion_final_k0024"
+  ],
+  "presupuesto_adicional_ajuste_por_control": 0,
+  "codigos": {
+    "Meng_ext": "6fb54ca0c6caa40a921162131cbf3ee5a48a5c19ce650d8a9c11e804e07dc257",
+    "Combinacion_ext": "e8c045d339c498cdd2823339cbce255f5a7789cc9968a516ce493a9a0668215c"
+  },
+  "modelo_base_sha256": "6896a867f7f5d21dd32057c8b6facd566c9a05261815bfaa18c0e15a1aea38c7",
+  "reglas": [
+    "Congelar hashes, parametros, horizonte y metricas antes de generar el perfil.",
+    "Registrar dominio y semilla una sola vez y ejecutar todos los controles en la misma condicion.",
+    "No descartar ni volver a sortear condiciones por sus resultados.",
+    "Evaluar eta_E segun ecuacion (10); conservar resultados adversos y datos completos.",
+    "Una sola condicion adicional no prueba generalizacion ni iguala retrospectivamente el desarrollo."
+  ]
+}

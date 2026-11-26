@@ -1,0 +1,43 @@
+DICTAMEN TÉCNICO. OBSERVACIÓN MAYOR 6
+
+ESTADO
+Corregida para el procedimiento y las referencias documentadas.
+
+REQUISITO 1. BARRIDOS INDEPENDIENTES POR VENTANA
+El procedimiento aportado documenta barridos de cien puntos previos al
+bloque de siete algoritmos, máximo de la curva completa y comprobación
+posterior. La referencia se obtiene externamente al seguimiento MPPT.
+Se verificaron 15 curvas completas de r=3 y el enlace de las 25 referencias
+de bloque a las 175 corridas. Otros bloques conservan registros agregados.
+Compartir la cadena de medida no impide esa independencia procedimental;
+las covarianzas de medida se conservan en el presupuesto anterior.
+
+REQUISITO 2. INCERTIDUMBRE DE REFERENCIA
+Se reutiliza S3.2, página 4, y se entrega la tabla derivada de 15 ventanas.
+U_G,ref=0,003 G, k=2, es la componente adoptada. Q_IV original conserva
+su cobertura total sin asignar. El presupuesto físico permanece separado.
+
+REQUISITO 3. SESGO Y SENSIBILIDAD
+Se evalúan 35 medias, 20 contrastes y ocho series representativas.
+La perturbación común da eta(b)=eta(0)/(1+b). Se incluyen desajustes
+específicos como alternativa y se reutiliza la sensibilidad de malla.
+No hay muestras experimentales superiores al 100% en las trazas aportadas.
+Los dos excesos simulados publicados se conservan y se cuantifica el
+sesgo equivalente y el residuo tras el test numérico de referencia.
+La causa concreta de ese residuo no se identifica a partir de los resúmenes.
+
+UBICACIÓN VERIFICADA
+Manuscrito, sección 5.7, página 15.
+Tabla 15, página 16; ecuación (16), página 15.
+Suplemento S3, sección 8, página 15.
+Tablas S3.16 y S3.17, página 16.
+Respuesta al evaluador, páginas 8--9.
+
+INTEGRIDAD Y ALCANCE
+Los cuatro CSV de campaña permanecen intactos. No se generaron mediciones
+ni simulaciones. Las secciones científicas anteriores y las respuestas
+1, 2, 3 y 5 conservan sus resultados. Los intervalos nuevos son sensibilidad
+exclusiva a referencia, no IC ni incertidumbre instrumental total.
+eta_inst identifica el cociente puntual; eta_f conserva la ventana final
+de 170 ms para mantener la definición utilizada por los códigos originales.
+Los archivos JSON contienen los hashes, las hipótesis y las verificaciones.

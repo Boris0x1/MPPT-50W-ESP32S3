@@ -1,0 +1,53 @@
+graph 1 22.014 22.365
+node start 2.6712 21.995 4.3134 0.74011 "MPPT call / initialize once" filled oval #334A56 #DDEEF0
+node valid 2.6712 20.589 4.2604 1.2667 "Valid sample and\nalgorithm enabled?" filled diamond #334A56 #FFF5DE
+node keep 2.324 18.763 4.648 1.1408 "Return current outputs\nPreserve histories and state" filled oval #334A56 #DDEEF0
+node filter 7.0045 18.763 3.9557 0.52333 "Update filters; S0→S4 at t ≥20 ms" rounded,filled box #334A56 #F2F7F8
+node local 7.0045 17.423 2.432 0.73333 "State S4?" filled diamond #334A56 #FFF5DE
+node kernel 6.0462 14.906 4.9723 1.2011 "Call improved kernel (Diagram 4)\nκ=0.024; update ring and D\nIf quiet after ≥80 ms: D←Dcenter; enter S3" filled box #334A56 #E7EFF8
+node return 8.9768 16.068 2.432 0.73333 "State S2?" filled diamond #334A56 #FFF5DE
+node shared 8.9906 12.583 5.3529 1.2011 "Execute S0 / S1 / S3 / S5\nDiagram 5 supervisor; apply parameters below\nHold, event recovery, probes and audits" filled box #334A56 #E7EFF8
+node approach 12.268 13.745 5.4464 0.73333 "Approaching target duty?" filled diamond #334A56 #FFF5DE
+node fast 11.741 10.888 7.6692 1.8 "Final policy enabled,\nreturning to old measured reference,\nand targetD > D?" filled diamond #334A56 #FFF5DE
+node accelerated 9.5323 8.7323 3.2406 0.52333 "Return limit = 0.100 per call" rounded,filled box #334A56 #F2F7F8
+node ordinary 13.143 8.7323 3.2406 0.52333 "Return limit = 0.030 per call" rounded,filled box #334A56 #F2F7F8
+node move 10.199 6.5768 4.5778 0.80667 "D←D+clamp(targetD−D,−limit,+limit)\nKeep approach until |D−targetD|≤0.001" rounded,filled box #334A56 #F2F7F8
+node servo 17.991 10.888 4.074 1.09 "Voltage-lead servo\ngain 0.004; |ΔD|≤0.010\nUpdate settled-sample confirmation" rounded,filled box #334A56 #F2F7F8
+node done 17.991 8.7323 5.7172 1.2667 "8 settled samples\nor elapsed time ≥260 ms?" filled diamond #334A56 #FFF5DE
+node failed 16.032 6.5768 5.4199 1.8 "New candidate AND\n(unconfirmed OR\nimprovement ≤ margin)?" filled diamond #334A56 #FFF5DE
+node restore 12.282 3.1901 4.494 0.80667 "Restore incumbent reference / target\nReset approach, timer and confirmation" rounded,filled box #334A56 #F2F7F8
+node old 16.032 4.4212 6.2851 1.2667 "Previous reference confirmed\nand power within margin?" filled diamond #334A56 #FFF5DE
+node hold 12.546 2.3307 3.0377 0.52333 "Enter S3; update anchors" rounded,filled box #334A56 #F2F7F8
+node refine 16.185 2.3307 3.4833 0.52333 "Enter S4; restart local window" rounded,filled box #334A56 #F2F7F8
+node hist 10.074 1.4045 4.4546 0.52333 "Clamp D; update histories / diagnostics" rounded,filled box #334A56 #F2F7F8
+node out 10.074 0.37005 4.833 0.74011 "Return D; next call after 2 ms" filled oval #334A56 #DDEEF0
+edge start valid 4 2.6712 21.619 2.6712 21.537 2.6712 21.447 2.6712 21.355 solid #526B77
+edge valid keep 4 2.5565 19.982 2.5244 19.815 2.4893 19.633 2.4562 19.462 No 2.6323 19.645 solid #526B77
+edge valid filter 4 3.5533 20.209 4.3543 19.877 5.5219 19.392 6.2724 19.081 Yes 5.2648 19.645 solid #526B77
+edge filter local 4 7.0045 18.496 7.0045 18.334 7.0045 18.118 7.0045 17.923 solid #526B77
+edge local kernel 4 6.8812 17.089 6.7405 16.724 6.5059 16.114 6.3211 15.634 Yes 6.9476 16.746 solid #526B77
+edge local return 7 7.3461 17.154 7.6503 16.926 8.0476 16.629 8.0476 16.629 8.0476 16.629 8.2499 16.51 8.4657 16.383 No 8.1719 16.746 solid #526B77
+edge kernel hist 13 6.0462 14.301 6.0462 13.621 6.0462 12.597 6.0462 12.597 6.0462 12.597 6.0462 12.597 6.0462 2.3168 6.0462 2.3168 7.0601 2.069 7.0601 2.069 7.0601 2.069 7.95 1.8769 8.7627 1.7015 solid #526B77
+edge return shared 4 8.9782 15.697 8.9804 15.137 8.9848 14.042 8.9878 13.314 No 9.108 14.906 solid #526B77
+edge return approach 7 9.3064 15.796 9.928 15.31 11.211 14.306 11.211 14.306 11.211 14.306 11.391 14.213 11.602 14.103 Yes 11.379 14.906 solid #526B77
+edge shared hist 13 8.0222 11.977 7.844 11.868 7.7129 11.788 7.7129 11.788 7.7129 11.788 7.3379 9.6907 7.3379 9.6907 7.3379 9.6907 7.3379 9.6907 7.3379 2.3168 7.3379 2.3168 8.3756 1.9761 9.1729 1.7143 solid #526B77
+edge approach fast 4 12.203 13.378 12.133 13.005 12.02 12.4 11.923 11.881 Yes 12.322 12.583 solid #526B77
+edge approach servo 4 12.838 13.449 13.754 12.996 15.575 12.096 16.788 11.496 No 15.766 12.583 solid #526B77
+edge fast accelerated 4 10.999 10.16 10.624 9.7979 10.185 9.3756 9.8864 9.0874 Yes 10.738 9.6768 solid #526B77
+edge fast ordinary 4 12.251 10.1 12.476 9.7593 12.728 9.376 12.907 9.1045 No 12.692 9.6768 solid #526B77
+edge accelerated move 4 9.6114 8.466 9.7156 8.1334 9.9015 7.5402 10.036 7.1098 solid #526B77
+edge ordinary move 4 12.794 8.466 12.316 8.1205 11.449 7.4939 10.849 7.0607 solid #526B77
+edge move hist 10 10.166 6.1686 10.098 5.3608 9.949 3.5934 9.949 3.5934 9.949 3.5934 9.949 2.7868 9.949 2.7868 9.949 2.7868 10.003 2.1986 10.04 1.7935 solid #526B77
+edge servo done 4 17.991 10.337 17.991 10.084 17.991 9.778 17.991 9.5021 solid #526B77
+edge done failed 7 17.463 8.2122 17.29 8.0467 17.142 7.9045 17.142 7.9045 17.142 7.9045 16.935 7.6597 16.7 7.3814 Yes 17.309 7.7879 solid #526B77
+edge done hist 25 18.399 8.181 18.655 7.8455 18.935 7.4768 18.935 7.4768 18.935 7.4768 18.949 5.249 18.949 5.249 18.949 5.249 19.366 5.0545 19.366 5.0545 19.366 5.0545 19.366 3.7879 19.366 3.7879 19.366 3.7879 18.366 3.5934 18.366 3.5934 18.366 3.5934 18.116 2.069 18.116 2.069 18.116 2.069 12.935 1.8745 12.935 1.8745 12.935 1.8745 12.408 1.7904 11.806 1.6945 No 19.49 4.4212 solid #526B77
+edge failed restore 7 14.894 6.048 13.929 5.6111 12.699 5.0545 12.699 5.0545 12.699 5.0545 12.522 4.2682 12.399 3.7207 Yes 13.773 5.3657 solid #526B77
+edge failed old 4 16.032 5.6728 16.032 5.5127 16.032 5.3472 16.032 5.1913 No 16.157 5.3657 solid #526B77
+edge restore hist 7 11.299 2.7787 11.043 2.6753 10.838 2.5923 10.838 2.5923 10.838 2.5923 10.534 2.125 10.309 1.7801 solid #526B77
+edge old hold 7 15.593 3.8677 15.209 3.3963 14.713 2.7868 14.713 2.7868 14.713 2.7868 14.351 2.7129 13.923 2.6255 Yes 15.501 3.1901 solid #526B77
+edge old refine 4 16.078 3.7884 16.104 3.4426 16.135 3.0228 16.157 2.7252 No 16.276 3.1901 solid #526B77
+edge hold hist 4 11.844 2.0617 11.549 1.9546 11.204 1.8292 10.898 1.7177 solid #526B77
+edge refine hist 10 14.436 2.0923 14.324 2.0779 14.255 2.069 14.255 2.069 14.255 2.069 12.435 1.8745 12.435 1.8745 12.435 1.8745 12.012 1.7929 11.525 1.6987 solid #526B77
+edge hist out 4 10.074 1.1366 10.074 1.0557 10.074 0.96334 10.074 0.87165 solid #526B77
+edge out valid 22 11.511 0.67361 13.902 1.1554 18.435 2.069 18.435 2.069 18.435 2.069 19.699 3.7879 19.699 3.7879 19.699 3.7879 21.032 8.099 21.032 8.099 21.032 8.099 21.032 9.3657 21.032 9.3657 21.032 9.3657 20.213 11.788 20.213 11.788 20.213 11.788 9.1712 19.334 9.1712 19.334 9.1712 19.334 5.9909 19.941 4.0794 20.306 "Next update" 21.49 9.6768 solid #526B77
+stop

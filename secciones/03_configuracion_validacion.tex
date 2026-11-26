@@ -1,0 +1,61 @@
+\section{Diseño de la evaluación numérica}\label{sec:ensayos}
+\subsection{Perfiles y comparación común}
+Se ejecutan simulaciones conmutadas deterministas en MATLAB/Simulink R2024b Update 10 con Specialized Power Systems. La Tabla~\ref{tab:casos} reúne diez perfiles. E1--E3 trasladan las formas de irradiancia del artículo al panel de \SI{50}{W}. Los demás ensayan rampas amplias, bypass y máximos remotos. La carga es \SI{20}{\ohm}, excepto los cambios declarados de X1, y la temperatura permanece en \SI{25}{\celsius}.
+
+\begin{table*}[!t]\centering\small
+\caption{Banco principal de diez perfiles. Irradiancias en W/m$^2$, resistencias en $\Omega$ y tiempos en segundos. Un escalar de irradiancia se aplica a los tres grupos.}\label{tab:casos}
+\begin{tabular}{lp{11.6cm}r}\toprule
+Perfil & Irradiancia y carga & Duración\\\midrule
+E1 & $G:500\to1000\to800$ en $t=0{,}30;0{,}50$ & 1\\
+E2 & $G=1000$ hasta 0,30; rampa lineal a 1020 en $t=1$ & 1\\
+E3 & $G=1000$ hasta 0,30; rampa lineal a 1050 en $t=1$ & 1\\
+U2 & $G=400$ hasta 0,50; rampa a 1000 en 1,50 y a 600 en 2,50 & 3\\
+PSC-F & $G=[750,150,100]$ constante & 2\\
+PSC-M & $G=[700,220,100]$ constante & 2\\
+PSC-D & $G:[1000,1000,1000]\to[750,150,100]\to[1000,900,500]$ en $t=1;2$ & 3\\
+X1 & $G:[900,900,900]\to[850,185,115]\to[900,720,480]$ en $t=0{,}83;2{,}43$; $R:20\to30\to20$ en $t=1{,}67;3{,}17$ & 4\\
+X3 & $G:[380,350,100]\to[1000,350,100]$ en $t=1{,}13$ & 6\\
+X5 & $G:[850,100,75]\to[850,290,165]\to[850,210,180]$ en $t=1{,}19;2{,}71$ & 6\\\bottomrule
+\end{tabular}\end{table*}
+
+En E2 y E3, los extremos temporales de las gráficas determinan los incrementos de 20 y \SI{50}{W/m^2} ocurren en \SI{0.7}{s}. Las pendientes implementadas son aproximadamente \SI{28.57}{W/m^2/s} y \SI{71.43}{W/m^2/s}, sin equipararlas a las tasas nominales de 20 y 50 citadas en la descripción del artículo. Los perfiles se aplican con retención cada \SI{1}{ms}.
+
+Las seis estrategias del banco de referencia son P\&O, INC, Fixed-step Meng, Meng V/I, P\&O with probing y Meng with probing. Cada ensayo reinicia los estados eléctricos y de control. Se mantienen idénticos los perfiles, el ciclo de trabajo inicial, la adquisición y las ventanas de evaluación. El código de la integración base quedó fijado en un manifiesto tras los pilotos U2, PSC-M y X1. X3 y X5 se ejecutan sin reajuste de esta integración y forman parte del banco conocido durante el desarrollo.
+
+Las extensiones Adaptive Meng y Adaptive Meng with probing completan las ocho estrategias principales estudiadas en simulación. La versión con retorno convencional y las ablaciones se identifican por separado en sus comparaciones. La Fig.~\ref{fig:simulink_comparison_bench} muestra la estructura del lazo: en cada ejecución se conecta un controlador a la planta común. La instancia ilustrada corresponde a Adaptive Meng with probing en su versión final. Este conjunto numérico se distingue de las siete configuraciones de la campaña experimental descrita en la sección~\ref{sec:campana_fuentes}.
+
+\begin{figure*}[!t]\centering
+\includegraphics[width=\linewidth]{modelo_simulink/Simulink_MPPT_comparison_bench.pdf}
+\caption{Arquitectura común del lazo MPPT en Simulink, con un controlador por ejecución. El bloque \textit{MPPT controller} identifica la estrategia conectada; la instancia mostrada está configurada con Adaptive Meng with probing, versión final. Las decisiones utilizan $V_{pv}$ e $I_{pv}$, junto con el reloj y la configuración fija. Irradiancia $G$, temperatura $T$ y carga $R$ se aplican a la planta. La referencia GMPP se calcula por separado para evaluar el seguimiento.}\label{fig:simulink_comparison_bench}
+\end{figure*}
+
+\subsection{Métricas y ablación}
+La evaluación considera la energía capturada durante el horizonte completo \cite{hohm2003,brito2013}. La eficiencia energética de seguimiento se calcula con
+\begin{equation}
+\eta_E=100\frac{\int_0^{t_f}\overline P_{pv}(t)\,\mathrm dt}{\int_0^{t_f}P_{GMPP}(t)\,\mathrm dt}.
+\label{eq:eta}
+\end{equation}
+Aquí $P_{pv,raw}(t)=V_{pv}(t)I_{pv}(t)$ es la potencia eléctrica capturada antes de la adquisición. $\overline P_{pv}(t)$ es su promedio retenido de \SI{1}{ms}, y $P_{GMPP}(t)$ la potencia máxima de la referencia externa para el patrón aplicado. $t_f$ es la duración del perfil. El numerador integra la potencia efectivamente capturada y el denominador la energía de referencia. Incluye el arranque, los recorridos, el retorno y el refinamiento. La métrica expresa el aprovechamiento energético en el lado fotovoltaico. La potencia eléctrica del modelo se promedia en bloques de \SI{1}{ms} y ese valor retenido se registra cada \SI{0.1}{ms}. La integración utiliza esa misma convención para todos los controles. También se archiva el déficit positivo $E_+=\int\max(P_{GMPP}-\overline P_{pv},0)\,\mathrm dt$.
+
+La recuperación $\tau_{95}$ es el comienzo del primer intervalo que mantiene al menos el 95\% del GMPP durante \SI{50}{ms}, excluyendo el primer milisegundo posterior al evento. Si no ocurre antes del siguiente evento o del fin, la observación queda censurada. La eficiencia final $\eta_f$ utiliza $[t_f-0{,}18;t_f-0{,}01]$ s. En la misma ventana se calcula el rango pico a pico de $P_{pv,raw}-P_{GMPP}$ con potencia sin promediar, registrada cada \SI{2}{\micro\second} en todos los ensayos. En una rampa ese rango incluye deriva de seguimiento, además de oscilación. El recuento de exploraciones incluye los inicios en $[0,t_f)$, cuyo recorrido puede observarse durante el horizonte de evaluación.
+
+La ablación evalúa la retirada individual de (i) la memoria de dos incrementos, (ii) la adaptación del paso, reemplazándola por 0,002, y (iii) el sondeo programado. La última conserva recuperación y auditorías globales, de modo que no equivale a un controlador puramente local. P\&O with probing retira memoria y adaptación conjuntamente y completa las cuatro combinaciones de esos dos factores con sondeo activo. Las cuatro variantes y el integrado se contrastan en U2, X1, X3 y X5, sin cambiar la planta ni reajustar parámetros por perfil. Los efectos son netos y condicionales porque también cambia la secuencia temporal del supervisor.
+
+El banco comprende 60 comparaciones principales y doce ablaciones individuales, para un total de 72 ejecuciones con paso eléctrico de \SI{2}{\micro\second}. Dos repeticiones del integrado, en U2 y X1, utilizan \SI{0.5}{\micro\second}, manteniendo los promedios de \SI{1}{ms} y la adquisición de \SI{2}{ms}. Las 74 ejecuciones corresponden a simulaciones deterministas. Cada MAT conserva código, parámetros, perfiles, versión de MATLAB y trazas. Sus huellas permiten reconstruir las tablas y figuras sin transcribir resultados manualmente.
+
+\subsection{Sensibilidad y selección del paso de los comparadores}\label{sec:ajuste_paso}
+Para evitar que la comparación dependa únicamente de $h=0{,}002$, se declara antes de las ejecuciones adicionales el conjunto $h\in\{0{,}001;0{,}002;0{,}004;0{,}008\}$. P\&O e INC utilizan los mismos cuatro candidatos y los mismos perfiles de ajuste, U2, PSC-M y X1, que también participaron en el desarrollo histórico de la integración. Se selecciona un único paso por controlador maximizando la media aritmética de $\eta_E$ en esos tres perfiles, con igual peso por perfil. Un empate a $10^{-9}$ puntos porcentuales se resuelve con el menor paso. Los umbrales de INC y todos los parámetros de la planta permanecen fijos.
+
+El paso seleccionado se fija antes de ejecutar los siete perfiles restantes y se mantiene en todos ellos. Se preservan los resultados a 0,002 y se verifican sus huellas antes de reutilizarlos. La sección 3.5 delimita la comparación de ajuste común con las extensiones. Los perfiles eran conocidos durante el desarrollo. Su separación reserva los siete restantes para evaluar el ajuste seleccionado dentro del mismo banco.
+
+El barrido comprende doce celdas por comparador, correspondientes a cuatro candidatos por tres perfiles. De las 24 celdas, seis reutilizan trazas originales y 18 son nuevas. Los siete perfiles restantes añaden catorce ejecuciones. Una repetición de E1 con P\&O a 0,002 verifica el ejecutor, completando 33 simulaciones adicionales. La reintegración de los MAT según la ecuación~\eqref{eq:eta} reproduce las Tablas~\ref{tab:barrido_pasos} y~\ref{tab:pasos_evaluacion} al redondeo publicado. Se conservan ventanas, paso eléctrico de \SI{2}{\micro\second} y adquisición de \SI{2}{ms}.
+
+\subsection{Trazabilidad del material de simulación}\label{sec:trazabilidad_simulacion}
+El repositorio público y la versión identificada en la sección~\ref{sec:disponibilidad} contienen los modelos y controladores de referencia. La carpeta \path{simulacion_unificada/}, en la raíz del repositorio, conserva los MAT de entradas, resultados y trazas. El subdirectorio \path{revision_docente/} identifica el ajuste de los clásicos, y \path{revision_mayor2/}, la comparación controlada. El~\ref{anexo:archivos} relaciona datos, procedimientos y resultados mediante los identificadores F01--F26 y sus rutas exactas.
+
+La conciliación adicional reintegra 208 trazas archivadas de MATLAB; los dos MAT auxiliares de entrada se identifican aparte. \path{integrales_MAT_recalculadas.csv} conserva las energías, eficiencias, tiempos y huellas por archivo; \path{conciliacion_cifras_publicadas.csv} contrasta las cifras tabuladas con esas integrales y los CSV experimentales. Ambos se encuentran en \path{revision_trazabilidad_20261119/} (F11--F12). Los procedimientos \path{verificar_integrales_mat.m} y \path{verificar_cifras_publicadas.py} documentan las tolerancias numéricas y el redondeo de exportación. La comprobación utiliza las trazas existentes y conserva los controles y resultados publicados.
+
+\subsection{Selección y comprobación de las extensiones}
+Se distinguen Adaptive Meng with probing (conventional return) y Adaptive Meng with probing. La primera corresponde al código vinculado a la selección inicial archivada. Tras cuatro pilotos documentados en U2/X1 se cierra ese código. Cada extensión evalúa $\kappa\in\{0{,}008;0{,}016;0{,}024;0{,}032\}$ en U2, PSC-M y X1, con la misma media de $\eta_E$ y ponderación que los clásicos. La comparación principal comprende P\&O, INC, Adaptive Meng y Adaptive Meng with probing (conventional return), con doce celdas de ajuste escalar por control, 48 en total. Los códigos y parámetros se conservan en los siete perfiles posteriores, 28 celdas existentes. La Tabla~\ref{tab:pasos_evaluacion} identifica el ajuste A y la evaluación posterior E. Ambos grupos pertenecen al banco conocido durante el desarrollo.
+
+El desarrollo posterior utiliza X5 y X3. La aceleración del retorno en ambas direcciones perjudica X3, por lo que la regla final acelera únicamente el aumento de duty hacia una referencia medida. Se conserva esa versión, con ganancia 0,024, y sus diez ejecuciones como desarrollo separado del presupuesto principal. La comprobación posterior de cuatro ganancias sobre el código final es descriptiva. R9 se evalúa tras el cierre final y sin reajuste (suplemento S1). La versión previa carece de una ejecución en R9. La reconstrucción de los resultados y los cierres de código se documentan en \texttt{revision\_mayor2}. La comprobación previa de X5 a \SI{1}{\micro\second} se conserva.

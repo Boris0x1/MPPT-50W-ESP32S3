@@ -1,0 +1,290 @@
+{
+  "sec:intro": [
+    "1",
+    1
+  ],
+  "sec:metodo": [
+    "2",
+    2
+  ],
+  "eq:pv": [
+    "1",
+    2
+  ],
+  "eq:memoria": [
+    "3",
+    2
+  ],
+  "eq:meng_paso": [
+    "4",
+    2
+  ],
+  "tab:posicionamiento": [
+    "1",
+    3
+  ],
+  "fig:arquitectura_unificada": [
+    "1",
+    3
+  ],
+  "tab:planta": [
+    "2",
+    3
+  ],
+  "eq:paso_integrado": [
+    "6",
+    4
+  ],
+  "sec:extension": [
+    "2.5",
+    4
+  ],
+  "eq:paso_extension": [
+    "9",
+    4
+  ],
+  "sec:ensayos": [
+    "3",
+    4
+  ],
+  "tab:casos": [
+    "3",
+    5
+  ],
+  "eq:eta": [
+    "10",
+    5
+  ],
+  "sec:ajuste_paso": [
+    "3.3",
+    5
+  ],
+  "sec:resultados": [
+    "4",
+    6
+  ],
+  "eq:interaccion": [
+    "11",
+    6
+  ],
+  "tab:energia_final": [
+    "4",
+    7
+  ],
+  "tab:remotos": [
+    "5",
+    7
+  ],
+  "tab:ablacion_integrada": [
+    "6",
+    7
+  ],
+  "tab:sensibilidad": [
+    "7",
+    7
+  ],
+  "sec:resultados_ajuste": [
+    "4.5",
+    7
+  ],
+  "tab:barrido_pasos": [
+    "8",
+    8
+  ],
+  "sec:validacion_experimental": [
+    "5",
+    8
+  ],
+  "sec:campana_fuentes": [
+    "5.1",
+    8
+  ],
+  "tab:pasos_evaluacion": [
+    "9",
+    9
+  ],
+  "fig:extensiones": [
+    "2",
+    9
+  ],
+  "fig:rango_extensiones": [
+    "3",
+    10
+  ],
+  "tab:ablacion_extension": [
+    "10",
+    10
+  ],
+  "sec:campana_eficiencia": [
+    "5.2",
+    10
+  ],
+  "tab:evidencia": [
+    "11",
+    11
+  ],
+  "tab:componentes_prototipo": [
+    "12",
+    11
+  ],
+  "tab:campana_contrastes": [
+    "13",
+    11
+  ],
+  "fig:campana_eficiencia": [
+    "4",
+    12
+  ],
+  "sec:campana_correspondencia": [
+    "5.3",
+    12
+  ],
+  "sec:campana_trazas": [
+    "5.4",
+    12
+  ],
+  "fig:campana_ablacion": [
+    "5",
+    13
+  ],
+  "tab:correspondencia_ablacion": [
+    "14",
+    13
+  ],
+  "sec:campana_antecedente": [
+    "5.5",
+    13
+  ],
+  "tab:exp_energia": [
+    "15",
+    13
+  ],
+  "sec:incertidumbre_exp": [
+    "5.6",
+    13
+  ],
+  "fig:campana_trazas": [
+    "6",
+    14
+  ],
+  "eq:estadistica_exp": [
+    "12",
+    14
+  ],
+  "eq:inc_potencia": [
+    "13",
+    14
+  ],
+  "eq:inc_energia": [
+    "14",
+    14
+  ],
+  "fig:campana_iv": [
+    "7",
+    15
+  ],
+  "fig:placa_implementada": [
+    "8",
+    15
+  ],
+  "eq:inc_eficiencia": [
+    "15",
+    15
+  ],
+  "sec:gmpp_referencia_exp": [
+    "5.7",
+    16
+  ],
+  "eq:gmpp_sens": [
+    "16",
+    16
+  ],
+  "sec:discusion": [
+    "6",
+    16
+  ],
+  "tab:gmpp_sensibilidad": [
+    "16",
+    17
+  ],
+  "sec:conclusiones": [
+    "7",
+    17
+  ],
+  "sec:disponibilidad": [
+    "8",
+    18
+  ],
+  "fig:anexo_esquematico": [
+    "A.1",
+    20
+  ],
+  "fig:anexo_placa_2d": [
+    "A.2",
+    21
+  ],
+  "fig:anexo_placa_3d": [
+    "A.3",
+    21
+  ],
+  "fig:anexo_implementacion_completa": [
+    "A.4",
+    22
+  ],
+  "fig:anexo_modulo_fotovoltaico": [
+    "A.5",
+    22
+  ],
+  "fig:anexo_PO": [
+    "B.1",
+    23
+  ],
+  "fig:anexo_INC": [
+    "B.2",
+    24
+  ],
+  "fig:anexo_Meng_original": [
+    "B.3",
+    25
+  ],
+  "fig:anexo_Adaptive_Meng": [
+    "B.4",
+    26
+  ],
+  "fig:anexo_supervisor": [
+    "B.5",
+    27
+  ],
+  "fig:anexo_Meng_probing": [
+    "B.6",
+    28
+  ],
+  "fig:anexo_Adaptive_probing": [
+    "B.7",
+    29
+  ],
+  "fig:anexo_config_ablacion": [
+    "B.8",
+    30
+  ],
+  "tab:pseudo_clasicos": [
+    "C.1",
+    31
+  ],
+  "tab:pseudo_adaptativo": [
+    "C.2",
+    31
+  ],
+  "tab:pseudo_supervisor": [
+    "C.3",
+    32
+  ],
+  "tab:pseudo_ablaciones": [
+    "C.4",
+    33
+  ],
+  "tab:pseudo_fuentes": [
+    "C.5",
+    33
+  ]
+}

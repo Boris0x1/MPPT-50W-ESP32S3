@@ -1,0 +1,8 @@
+# Preserve original measurement and archive bytes across platforms.
+* -text
+*.pdf binary
+*.mat binary
+*.slx binary
+*.zip binary
+*.png binary
+*.jpg binary

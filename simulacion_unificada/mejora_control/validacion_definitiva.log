@@ -1,0 +1,46 @@
+PRUEBA_RETORNO: M+ identico; con ambas retiradas, C+ reproduce V1 exactamente.
+RETORNO 1/10 E1_escalones_articulo Completo eta=95.93276631 rango=0.00115548 W N=0
+RETORNO 2/10 E2_rampa20_articulo Completo eta=96.68244474 rango=0.055645566 W N=0
+RETORNO 3/10 E3_rampa50_articulo Completo eta=96.67507207 rango=0.062599735 W N=0
+RETORNO 4/10 U2_rampa Completo eta=98.66247135 rango=0.00033825181 W N=0
+RETORNO 5/10 PSC_fuerte Completo eta=98.29342873 rango=0.00077610197 W N=1
+RETORNO 6/10 PSC_moderado Completo eta=98.62016654 rango=0.00048796494 W N=1
+RETORNO 7/10 PSC_dinamico Completo eta=93.87259233 rango=0.00034218485 W N=2
+RETORNO 8/10 X1_escalones_y_carga Completo eta=87.82600231 rango=0.00018502173 W N=2
+RETORNO 9/10 X3_lobulo_remoto Completo eta=90.44280900 rango=0.0007411103 W N=4
+RETORNO 10/10 X5_lobulos_secundarios Completo eta=98.80237388 rango=0.0008453244 W N=3
+ETAPA_RETORNO_COMPLETA completo
+RETORNO 1/11 U2_rampa Sin_memoria eta=98.54340263 rango=0.00020860555 W N=0
+RETORNO 2/11 U2_rampa Paso_fijo eta=97.91976738 rango=0.00026945861 W N=0
+RETORNO 3/11 U2_rampa Sin_sondeo eta=98.66247135 rango=0.00033825181 W N=0
+RETORNO 4/11 U2_rampa Sin_memoria_adaptacion eta=97.79753755 rango=0.0010241108 W N=0
+RETORNO 5/11 X1_escalones_y_carga Sin_memoria eta=87.85682807 rango=0.0014498811 W N=2
+RETORNO 6/11 X1_escalones_y_carga Paso_fijo eta=76.76105174 rango=0.0056289252 W N=3
+RETORNO 7/11 X1_escalones_y_carga Sin_sondeo eta=86.43171131 rango=0.00020765993 W N=1
+RETORNO 8/11 X1_escalones_y_carga Sin_memoria_adaptacion eta=76.75364221 rango=0.036864611 W N=3
+RETORNO 9/11 X3_lobulo_remoto Sin_sondeo eta=83.66186656 rango=8.8909602e-05 W N=0
+RETORNO 10/11 X5_lobulos_secundarios Sin_sondeo eta=99.50956992 rango=0.0008009802 W N=0
+RETORNO 11/11 X5_lobulos_secundarios Retorno_original_regresion eta=98.58960180 rango=0.00084532644 W N=3
+ETAPA_RETORNO_COMPLETA ablacion
+LISTO 1/4 U2_rampa Meng_ext Sin_memoria g=0.0320 eta=98.45962829 rango=0.00892068 W N=0 elapsed=44.1s
+LISTO 2/4 U2_rampa Meng_ext Paso_fijo g=0.0320 eta=97.63147395 rango=0.130545 W N=0 elapsed=42.4s
+LISTO 3/4 X1_escalones_y_carga Meng_ext Sin_memoria g=0.0320 eta=87.70038909 rango=0.00663903 W N=0 elapsed=46.4s
+LISTO 4/4 X1_escalones_y_carga Meng_ext Paso_fijo g=0.0320 eta=86.50663180 rango=0.392574 W N=0 elapsed=46.1s
+ETAPA_COMPLETA ablacion_meng 4 casos
+R9 1/4 PO eta=95.76691196 rango=0.0019035836 W N=0 auditorias=0
+R9 2/4 INC eta=95.74063273 rango=0.00091621117 W N=0 auditorias=0
+R9 3/4 Meng_ext eta=96.20899276 rango=0.0025235432 W N=0 auditorias=0
+R9 4/4 Combinacion_ext eta=94.75495791 rango=9.2153826e-05 W N=2 auditorias=1
+RESERVADO_FINAL_COMPLETO
+SENSIBILIDAD 1/2 PO X5 paso 1 us eta=98.79510401
+SENSIBILIDAD 2/2 Combinacion_ext X5 paso 1 us eta=98.99351656
+SENSIBILIDAD_FINAL_COMPLETA delta 1us=0.19841255 pp
+VERIFICACION_MEJORA_COMPLETA: delta maxima 1.18e-11 pp
+[Warning: Vectorized content might take a long time to create, or it might contain unexpected results. Set 'ContentType' to 'image' for better performance. <a
+href="matlab:warning('off', 'MATLAB:print:ContentTypeImageSuggested')">Click here</a> to not see this message again.] 
+{Unrecognized field name "raw".
+
+Error in graficar_mejora (line 41)
+q=load(fullfile(root,'revision_docente',row.archivo),'data');allData{1}=struct('t',q.data.raw.t,'P',q.data.raw.y(:,1));
+                                                                                   ^^^^^^^^^^^^
+} 

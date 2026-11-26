@@ -1,0 +1,53 @@
+\subsection{Caracterización del shunt y referencias por bloque}\label{sec:s3_cierre_bloques}
+La documentación adicional comprende \path{6_Caracterizacion_Termica_Shunt_R010.csv} y \path{7_Registro_Procedimiento_Barridos_GMPP_por_Bloque.csv}. Se conservan sus nombres y SHA-256 sin confundir el primero con \path{6_Calculo_Propagacion_Incertidumbre_GUM_X1_X3.csv}, incorporado antes. El script \path{integrar_registros_cierre.py} vincula los 25 bloques a los 175 ensayos y reconstruye las contribuciones que antes se presentaban únicamente como sensibilidad.
+
+\paragraph{Shunt y variación térmica registrada.}
+Las cinco condiciones de corriente y duración producen las diferencias de la tabla~\ref{tab:s3_termico}. En 6 s, la variación máxima observada de resistencia es 0,015981\%; en 60 s, 0,049940\%. La elevación de temperatura correspondiente es 1,72 y 5,43\,$^\circ$C. El valor $I^2R$ nominal alcanza 77,841 mW a 2,79 A. La potencia nominal calculada no se sustituye por una medición térmica ni se usa para inferir la temperatura del INA226.
+\input{validacion_experimental/observacion_5/tabla_termica_cierre}
+
+Se incorporan los intervalos de redondeo de las resistencias expresadas a cuatro decimales en m$\Omega$. La evaluación adopta una envolvente empírica redondeada de $b_R=0{,}00051$ relativo (0,051\%) y distribución rectangular, $u_{R,t,rel}=b_R/\sqrt3$. Es una entrada Tipo B basada en la caracterización suministrada y transferida al dominio ensayado; no es la SD de cinco repeticiones del mismo punto ni un TCR certificado. La tolerancia estática de $\pm1\%$ permanece en la matriz de entradas: no se corrige retrospectivamente ninguna lectura con los valores absolutos de resistencia de esta tabla.
+
+Se revisaron las referencias comerciales de la documentación aportada. La hoja CRM2512 de Bourns consultada especifica resistencias desde 0,047 $\Omega$, por lo que no sustenta la identificación propuesta de 0,010 $\Omega$. La ficha oficial de Yageo RL2512FK-070R01L publica un TCR de $\pm1500$ ppm/$^\circ$C, no $\pm200$ \cite{bourns_crm2512,yageo_RL2512_R010}. Ninguna se utiliza para atribuir fabricante o TCR al componente instalado. La columna original calculada a 100 ppm/$^\circ$C queda como escenario histórico; la primera fila muestra una variación mayor que ese escenario, compatible con la necesidad de no tratarlo como especificación del material. El presupuesto actualizado se apoya en las diferencias R/T registradas.
+
+\paragraph{Organización y asignación de la referencia.}
+El procedimiento comunicado organiza la campaña en cinco bloques de repetición para cada perfil, con siete controladores por bloque y orden aleatorizado declarado. Los barridos se realizan antes del bloque y se comprueban al finalizarlo. Cada ventana utiliza cien puntos y un ciclo nominal de 200 ms a 2 ms por adquisición. Cien muestras separadas por 2 ms abarcan 198 ms entre la primera y la última; los 200 ms corresponden al ciclo declarado, sin inventar marcas temporales individuales del barrido.
+
+El registro especifica la misma cadena INA226--R010 y la base de tiempo del ESP32-S3 para captura y referencia. Para cada ventana se toma el máximo discreto de los cien puntos, sin interpolación de las mediciones. Las quince curvas completas archivadas corresponden a la repetición 3: tres ventanas E1, cuatro U2, tres X1, dos X3 y tres X5. Los otros veinte bloques conservan energías agregadas y factores de asignación; no se reconstruyen curvas completas ausentes.
+\input{validacion_experimental/observacion_5/tabla_bloques_cierre}
+
+Los valores asignados coinciden exactamente con las referencias de las siete corridas de cada bloque. En r=3 son 37,30000 J, 99,50000 J, 98,72345 J, 85,60010 J y 76,21100 J. Las trazas comprueban directamente la integración trapezoidal en X1/X3. Para E1/U2/X5 se verifica la suma por ventanas estacionarias y la asignación del registro; no se afirma disponer de sus historiales temporales completos. El valor nominal de X5 de 76,250 J que permanece en el archivo estadístico 2 no sustituye a los 76,211 J de la referencia efectiva del bloque 3: las eficiencias se calculan siempre con el denominador de cada corrida del archivo 1.
+
+La variación entre bloques respecto a r=3 es de $-0{,}130$ a $+0{,}110\%$. El registro informa derivas pre/post de 0,04--0,13\%. Son comprobaciones distintas: la dispersión entre bloques no es por sí sola una cota de variación dentro de un bloque. Para el modelo se adopta $b_G=0{,}0013$ y $u_{G,cond,rel}=b_G/\sqrt3$, usando el mayor valor pre/post reportado. Su aplicación como envolvente durante el bloque supone ausencia de excursiones no representadas por las comprobaciones; por ello se comparan una perturbación común de referencia y una perturbación no común por corrida. Los rangos térmicos del panel de 0,68--2,04\,$^\circ$C se verifican contra los 175 registros y no se convierten en temperaturas del CI.
+
+\paragraph{Referencia discreta y sensibilidad a la malla.}
+Se conserva como mensurando de referencia el máximo de la malla registrada. Para estudiar su relación con un máximo continuo se ajusta, únicamente como sensibilidad, una parábola a los tres puntos vecinos del máximo, con las abscisas realmente exportadas. Los incrementos locales resultan de 0,00138 a 0,30183\%, dependiendo de la ventana. Las cifras de curvatura de las capturas adjuntas no se reutilizan como una cota demostrada del máximo físico. El ajuste no produce nuevas mediciones y no se añade como una fuente independiente al presupuesto de una referencia ya definida en la malla.
+\input{validacion_experimental/observacion_5/tabla_malla_cierre}
+
+\paragraph{Propagación actualizada a energía y eficiencia.}
+Se construyen vectores de contribuciones estándar $\boldsymbol a$ y $\boldsymbol b$ a las energías A y B; las entradas compartidas conservan el mismo identificador y las específicas de una corrida usan identificadores distintos. Con bloques de fuentes independientes como escenario nominal,
+\[
+u_A^2=\boldsymbol a^\top\boldsymbol a,\quad
+u_B^2=\boldsymbol b^\top\boldsymbol b,\quad
+\operatorname{Cov}(A,B)=\boldsymbol a^\top\boldsymbol b,
+\qquad
+\boldsymbol j_\eta=\frac{100}{B}\boldsymbol a-\frac{100A}{B^2}\boldsymbol b.
+\]
+Las ganancias estáticas de ambos canales y la tolerancia del shunt se propagan a A y B. Sus términos se cancelan en $\boldsymbol j_\eta$ cuando son factores idénticos y estables, conforme al procedimiento de cadena común. Permanecen offsets, cuantización, variación térmica del shunt y desajuste de referencia. No se sostiene una cancelación universal de todos los sesgos.
+
+Se utilizan los máximos INA226 publicados, incluido el offset de bus de $\pm7{,}5$ mV, no $\pm2{,}5$ mV \cite{viINA226}. El modo común se representa conservadoramente mediante $24\,10^{-126/20}$ V referido al shunt para el dominio de bus nominal; la alimentación de 3,3 V es una condición del modelo de especificación. El escenario de cuantización conserva un único error por punto de referencia, común durante su ventana, sin reducirlo artificialmente por el número de muestras temporales.
+
+No se dispone de temperatura del CI en los CSV, por lo que no se infiere a partir del panel o del shunt. Se publican dos escenarios: CI estable, y sensibilidad a la diferencia máxima de temperatura entre dos adquisiciones dentro del rango nominal de TI, $125-(-40)=165\,{}^\circ$C. En el segundo se añaden las derivas máximas de ganancia y offset como cambios residuales respecto a la referencia; no se añaden por duplicado otra deriva de referencia. La variación del shunt se mantiene como contribución independiente del modelo térmico del CI.
+\input{validacion_experimental/observacion_5/tabla_presupuesto_actual}
+
+El escenario diagonal produce $U_0=2\|\boldsymbol j_\eta\|_2$. Como sensibilidad sin fijar correlaciones residuales se da $U_c=2\|\boldsymbol j_\eta\|_1$, que acota la escala estándar propagada de las entradas modeladas. El factor 2 es explícito; estas escalas no son IC estadísticos ni certifican por sí solas una probabilidad exacta de cobertura del 95\%. La referencia adoptada del 0,3\% permanece separada y no se suma a estas entradas, evitando duplicaciones.
+
+Para dos controladores se propaga $\boldsymbol j_\Delta=\boldsymbol j_f-\boldsymbol j_p$ y se comprueba la igualdad con $u_f^2+u_p^2-2\operatorname{Cov}(\eta_f,\eta_p)$. Se comparan dos alternativas para la deriva de condiciones: una referencia común a las dos eficiencias, y desajustes específicos de cada corrida. No se suman ambas alternativas como si fueran fuentes distintas.
+\input{validacion_experimental/observacion_5/tabla_delta_actual}
+
+Las diferencias de las trazas son 6,623 y 7,777 pp en X1/X3; las medias experimentales conservan 6,884 y 8,151 pp. En el escenario de CI estable, las escalas diagonales de la diferencia con desajuste no común son aproximadamente 0,225 y 0,231 pp; las cotas sin fijar correlación residual son 0,570 y 0,606 pp. La sensibilidad a todo el rango del CI es mayor y se publica completa. Los resultados respaldan la magnitud de las ventajas observadas dentro de estos escenarios, sin demostrar dominancia universal ni certificar el 0,3\% como exactitud total.
+
+\paragraph{Estadística complementaria por bloques.}
+El nuevo registro documenta un emparejamiento por perfil y repetición que no estaba acreditado por la mera numeración anterior. Se conserva la tabla histórica de Welch y se añade el contraste de cinco diferencias de bloque, $d_r=\eta_{f,r}-\eta_{p,r}$, con $IC_{95}=\bar d\pm t_{0,975;4}s_d/\sqrt5$. No se elige entre métodos por el resultado favorable. En X1/X3, Adaptive Meng with probing menos P\&O mantiene IC por bloques positivos. Las diferencias pequeñas y los casos adversos siguen visibles, especialmente X5 y E1 sin atribución causal al sondeo inactivo.
+\input{validacion_experimental/observacion_5/tabla_pareados_cierre}
+
+\textbf{Dictamen de la Observación mayor 5.} La recomendación de cinco repeticiones, media y SD/IC y propagación de incertidumbre de sensor y referencia se atiende mediante la estadística verificada, el procedimiento de 25 bloques, la caracterización térmica y el presupuesto con covarianzas y sensibilidad. Se registra como \textbf{corregida mediante repetibilidad y evaluación explícita de incertidumbre}. El cierre corresponde al alcance experimental y al modelo de medición declarados; conserva sus condiciones de aplicación y no equivale a una certificación de calibración. La evaluación adicional del GMPP continuo y los requisitos de la Observación 6 conservan su alcance separado.

@@ -1,0 +1,16 @@
+{
+  "paso_PO": 0.004,
+  "paso_INC": 0.004,
+  "corridas_nuevas": 33,
+  "celdas_ajuste": 24,
+  "celdas_evaluacion": 14,
+  "E1_PO_original": 87.55931034030147,
+  "E1_PO_seleccionado": 92.84674613858918,
+  "E1_MengVI": 93.73927996747643,
+  "delta_E1_original_pp": 6.17996962717497,
+  "delta_E1_ajustada_pp": 0.8925338288872524,
+  "combinacion_supera_PO_en_siete": 2,
+  "combinacion_supera_INC_en_siete": 2,
+  "sondeo_supera_PO_en_siete": 2,
+  "sondeo_supera_INC_en_siete": 2
+}

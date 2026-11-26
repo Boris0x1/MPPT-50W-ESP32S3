@@ -1,0 +1,55 @@
+INCORPORACIÓN DE LA BITÁCORA EXPERIMENTAL — 20/11/2026
+
+Archivo: datos/8_Bitacora_Ejecucion_Firmware_175_Corridas-v2.csv
+SHA-256: 3b5f65241f57d9f859fd43df8509667c9332dbe62043d0583f8408ecf7017579
+Procedencia: suministrada por los autores como exportación de registros
+conservados durante las mediciones. El CSV se copió sin modificar sus bytes.
+
+COMPROBACIONES
+175 identificadores únicos coinciden con la campaña, sin añadir ni omitir
+ensayos. Coinciden perfil, repetición, algoritmo, temperatura, energías,
+eficiencia, exploraciones, estado final y tau95 originalmente registrado.
+25 bloques de siete algoritmos y 35 grupos de cinco repeticiones quedan
+documentados. Los órdenes por bloque, duraciones y horas son coherentes;
+temperaturas, deriva y energía GMPP coinciden con el registro 7.
+Los nombres de algoritmos y sus fuentes C/MATLAB corresponden al código.
+Los 85 archivos de firmware coinciden con el commit Git identificado.
+La configuración de la ablación conserva los parámetros y mecanismos:
+la única diferencia del vector correspondiente es cfg(10)=1 frente a 0.
+Las ocho trazas y las dos rectificaciones de tau95 coinciden con los archivos
+ya publicados. La bitácora no añade señales temporales para otros ensayos.
+Resultado: 824 comprobaciones, cero discrepancias en los campos contrastados.
+
+ACLARACIONES DE INTERPRETACIÓN
+Los autores aclararon que modo_firmware_id enumera el catálogo 1–7. No es
+el valor enviado por serie al ESP32-S3. correspondencia_ids_firmware.csv y
+la Tabla D.2 publican los ID serie reales y los índices internos del código.
+El commit del 17/11 es el depósito posterior de fuentes de ensayos fechados
+el 12–13/11. La referencia Git vincula las fuentes conservadas; no se atribuye
+una lectura automática de la huella del binario grabado durante cada ensayo.
+El campo de supervisión se conserva literalmente. main.c sí detiene PWM ante
+un fallo temporal; no se usa la descripción abreviada del CSV como prueba
+de ausencia de protección o de WCET medido. El contador de actualizaciones
+es el esperado para una rejilla de 2 ms, no un contador de ejecución medido.
+
+DICTAMEN SOBRE EL PENDIENTE DOCUMENTAL
+M3: verificada la vinculación de los 175 registros, los bloques y las dos
+variantes de ablación con sus fuentes y configuraciones. Se cierra el
+pendiente de documentación por ensayo, manteniendo X5, E1 y la censura.
+M4: incorporado el original con su procedencia, SHA-256, rutas y verificación.
+Su cierre previo de publicación no se ha reabierto ni vuelto a auditar.
+M8: verificados algoritmos, fuentes, configuración, Git y correspondencia
+de catálogo/modos serie/índices internos; se cierra ese enlace documental.
+M7 conserva íntegramente su respuesta y la autorización MATLAB/Simulink.
+
+ALCANCE CONSERVADO
+Hay ocho corridas con traza completa y 167 con resumen. Se conservan las
+limitaciones de WCET, calibración y adquisición ya declaradas. No se crean
+mediciones, binarios ni simulaciones, ni se alteran algoritmos o resultados.
+
+RUTA DE DRIVE DEL CSV
+Archivos_de_Reproducibilidad_y_Verificacion → 02_Proyecto_reproducible → datos
+En esa carpeta subir 8_Bitacora_Ejecucion_Firmware_175_Corridas-v2.csv.
+Las comprobaciones se publican en 02_Proyecto_reproducible →
+validacion_experimental → bitacora_ejecucion. Las respuestas M3/M4/M8
+incluyen instrucciones individuales para llegar a ambos lugares.

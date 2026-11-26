@@ -1,0 +1,1014 @@
+{
+  "Respuestas_observaciones.pdf": {
+    "bytes": 163563,
+    "sha256": "8bdf4adc049305ad30d063b866eae0859b6a81ef2420de8a1db1a117f1ed43c4"
+  },
+  "Respuestas_observaciones.tex": {
+    "bytes": 6688,
+    "sha256": "ba3b10052749cf005458f5e41e7ef4333fa4a34bbab9aa70b5ca4943290d93af"
+  },
+  "simulacion_unificada/asignar_perfil.m": {
+    "bytes": 301,
+    "sha256": "0e89778a172795c687efff642a40b55fa9ea5679d290a50e44a6ba0c8080bb79"
+  },
+  "simulacion_unificada/cargar_perfil.m": {
+    "bytes": 1700,
+    "sha256": "0c29c572e0beef27495328c714924cd8756ab481e1d7645c9fcf9ac24014ddc6"
+  },
+  "simulacion_unificada/datos/final__E1_escalones_articulo__INC.mat": {
+    "bytes": 2434572,
+    "sha256": "a45c6a2a43db25ad68d770fc0dbc1df777270d4917ad797aa3130eddc09283e5"
+  },
+  "simulacion_unificada/datos/final__E1_escalones_articulo__Integrado.mat": {
+    "bytes": 2257696,
+    "sha256": "4f8f617455d7e158de6cf261fe9d985658c99c3c532cc97abdbad0d5e3100221"
+  },
+  "simulacion_unificada/datos/final__E1_escalones_articulo__Meng_fijo.mat": {
+    "bytes": 2381286,
+    "sha256": "e96a1ad211639b7e519382b60d5a181e080111daea8ef87503106de92681b997"
+  },
+  "simulacion_unificada/datos/final__E1_escalones_articulo__Meng_VI.mat": {
+    "bytes": 2482213,
+    "sha256": "69bfeed30eaca3532ab57b51e4c6413be84b803678c86d6abee9ca81cc80f655"
+  },
+  "simulacion_unificada/datos/final__E1_escalones_articulo__PO.mat": {
+    "bytes": 2428400,
+    "sha256": "4b73da6fea8d060496a776b4806e223a9c956af7c93a8bae5cbfc9e86cfd57f0"
+  },
+  "simulacion_unificada/datos/final__E1_escalones_articulo__Sondeo_base.mat": {
+    "bytes": 2256186,
+    "sha256": "c49ed4542c01317258bffa147319d0910d01fd404765873f1a48f6436fa326f1"
+  },
+  "simulacion_unificada/datos/final__E2_rampa20_articulo__INC.mat": {
+    "bytes": 2434755,
+    "sha256": "5bbd9803d0e4a3f51398749d8947e8cb0d5c4114d057d1c2003b0fe394022b89"
+  },
+  "simulacion_unificada/datos/final__E2_rampa20_articulo__Integrado.mat": {
+    "bytes": 2304877,
+    "sha256": "fcd1601122104aff2f19960d2a3495503b62ac09133221a643815ad5e7eee887"
+  },
+  "simulacion_unificada/datos/final__E2_rampa20_articulo__Meng_fijo.mat": {
+    "bytes": 2404386,
+    "sha256": "8860b2554aca43cec710f6f8c75c55ec019d4b6dfe326dfa4401c54403e2c170"
+  },
+  "simulacion_unificada/datos/final__E2_rampa20_articulo__Meng_VI.mat": {
+    "bytes": 2505237,
+    "sha256": "bb046cbc5af75b521882be25944cf9d674555abdfc50eae272b3476069ca6026"
+  },
+  "simulacion_unificada/datos/final__E2_rampa20_articulo__PO.mat": {
+    "bytes": 2431336,
+    "sha256": "18984b49fd9c3987d23d8d8386a61fe271bf1b5bfd2773d2fa1f48e78a3ed514"
+  },
+  "simulacion_unificada/datos/final__E2_rampa20_articulo__Sondeo_base.mat": {
+    "bytes": 2306071,
+    "sha256": "181d5cd54b93aebb62fe13bfaa83a7f818bd695ca1fe094a93c8805392e658f5"
+  },
+  "simulacion_unificada/datos/final__E3_rampa50_articulo__INC.mat": {
+    "bytes": 2424813,
+    "sha256": "76b2ce093bc064ef5928d14e7627e91655de4e6399e1ad02ff5f9afc7af3ba80"
+  },
+  "simulacion_unificada/datos/final__E3_rampa50_articulo__Integrado.mat": {
+    "bytes": 2329477,
+    "sha256": "aa9a6bcf9c885fb1035bb7d8c1fe37da5b78e09599dda359c4eba55ea295913d"
+  },
+  "simulacion_unificada/datos/final__E3_rampa50_articulo__Meng_fijo.mat": {
+    "bytes": 2407088,
+    "sha256": "7516b300d28e1504de93bdb4fc56b094ae5cc1f92de28f8eab04edea6718bdf4"
+  },
+  "simulacion_unificada/datos/final__E3_rampa50_articulo__Meng_VI.mat": {
+    "bytes": 2512909,
+    "sha256": "ae4e5ed263afb865cbb424d280730efe19ce1ac69af7f4b8729d8d3bf2d98afb"
+  },
+  "simulacion_unificada/datos/final__E3_rampa50_articulo__PO.mat": {
+    "bytes": 2423591,
+    "sha256": "c29dc073019fda9e1e694f6b2afb4def192dc245940ad1addb9bbd78ad217496"
+  },
+  "simulacion_unificada/datos/final__E3_rampa50_articulo__Sondeo_base.mat": {
+    "bytes": 2330645,
+    "sha256": "93e15c59b15b27dd4997ee3b57ad8b832a45128f988d01ff2d0537d80ee29885"
+  },
+  "simulacion_unificada/datos/final__PSC_dinamico__INC.mat": {
+    "bytes": 2557847,
+    "sha256": "31faea374591d677fc1fbb8beef29f69d287b0c71821fb6e25fee512dba12f93"
+  },
+  "simulacion_unificada/datos/final__PSC_dinamico__Integrado.mat": {
+    "bytes": 2490716,
+    "sha256": "b94a47664d3c4bc54594cb94f1df4c491e4ccab0df0db7c5427baf092c6d8312"
+  },
+  "simulacion_unificada/datos/final__PSC_dinamico__Meng_fijo.mat": {
+    "bytes": 2523849,
+    "sha256": "dc58e77009551ea7ea8b7e692f41c9a1452cbf52bcaa7358e0c9f14c70e10766"
+  },
+  "simulacion_unificada/datos/final__PSC_dinamico__Meng_VI.mat": {
+    "bytes": 2677529,
+    "sha256": "46adc47c2eaa06c9ee791aacb64f28d34d49ca2e5e452eb3b324264716cfad39"
+  },
+  "simulacion_unificada/datos/final__PSC_dinamico__PO.mat": {
+    "bytes": 2557028,
+    "sha256": "06bb403b2fd202f100b41d49b18e42c3da00a3a423f5bdd32e2a7c6123dc7e06"
+  },
+  "simulacion_unificada/datos/final__PSC_dinamico__Sondeo_base.mat": {
+    "bytes": 2463679,
+    "sha256": "b381a4f63b1f88dd10a96b2039e56c0a1bcfad1614a9e45b66da018559722ecf"
+  },
+  "simulacion_unificada/datos/final__PSC_fuerte__INC.mat": {
+    "bytes": 2491978,
+    "sha256": "a0db143d277d0d150a73e4f241f99d09eb53079494f0f00be58dc32af5de919c"
+  },
+  "simulacion_unificada/datos/final__PSC_fuerte__Integrado.mat": {
+    "bytes": 2394592,
+    "sha256": "d80061d74fd3585fd2d37f6d30d1f66a91c0e256e85f5b49543cddf0f8460531"
+  },
+  "simulacion_unificada/datos/final__PSC_fuerte__Meng_fijo.mat": {
+    "bytes": 2469222,
+    "sha256": "95fe911862307784aa11439cedeffff27400cbd214db8ab903b7b8b3490fa6fe"
+  },
+  "simulacion_unificada/datos/final__PSC_fuerte__Meng_VI.mat": {
+    "bytes": 2502536,
+    "sha256": "3311b280a69d72d12d90daae6cb8e9c0dd16d7d6eb483f5ea618511e0cc3a198"
+  },
+  "simulacion_unificada/datos/final__PSC_fuerte__PO.mat": {
+    "bytes": 2497906,
+    "sha256": "c15039126834b48a883ecc4414014a2baea6c97ab7fe6a3a114b601a0cfea8ba"
+  },
+  "simulacion_unificada/datos/final__PSC_fuerte__Sondeo_base.mat": {
+    "bytes": 2393824,
+    "sha256": "56309ff88dd569d1cc478e1b2de74b6f57f1fb230ca9447efd28c19dbed290c6"
+  },
+  "simulacion_unificada/datos/final__PSC_moderado__INC.mat": {
+    "bytes": 2489832,
+    "sha256": "c5d480076895e5110f2c13ea985281ab884a706eec781dca67876f9c3c9996a9"
+  },
+  "simulacion_unificada/datos/final__PSC_moderado__Integrado.mat": {
+    "bytes": 2409891,
+    "sha256": "96d9e43666bac776ec669ceb8ee093362ac1ff84cb36012a566566188c092545"
+  },
+  "simulacion_unificada/datos/final__PSC_moderado__Meng_fijo.mat": {
+    "bytes": 2480326,
+    "sha256": "34e96be7b4888ad6ff7309595a16ce09ab9b5848cbdc8817f647de469e3a4715"
+  },
+  "simulacion_unificada/datos/final__PSC_moderado__Meng_VI.mat": {
+    "bytes": 2507579,
+    "sha256": "968ca931f2c35e47485be36e20461c7d8444a951b04107efe03857cedb5f0b13"
+  },
+  "simulacion_unificada/datos/final__PSC_moderado__PO.mat": {
+    "bytes": 2487721,
+    "sha256": "7d3ccbb79a413ce35f8bb0ff27fc9afd9ce9463294b7eef181f4d8112d75f55f"
+  },
+  "simulacion_unificada/datos/final__PSC_moderado__Sondeo_base.mat": {
+    "bytes": 2410788,
+    "sha256": "7c1d0ca3273cfca2ae9c50083111038f89c19d1fb49648e4c2417cda259821ab"
+  },
+  "simulacion_unificada/datos/final__U2_rampa__INC.mat": {
+    "bytes": 2584368,
+    "sha256": "2f068a0e4dd9ec5c2529ad36c78255f497f5c6979c702128bbe8be04c56d02e4"
+  },
+  "simulacion_unificada/datos/final__U2_rampa__Integrado.mat": {
+    "bytes": 2608293,
+    "sha256": "97db6e1ae632401710f1be68d6a18fb810fea3cdc027539b1b57285c744e73f7"
+  },
+  "simulacion_unificada/datos/final__U2_rampa__Integrado_05us.mat": {
+    "bytes": 2413354,
+    "sha256": "a0f9d3cbd18648ea1e77b8185d06cd17cc55aaf949d2fedbe8ed02d49cb2f5c5"
+  },
+  "simulacion_unificada/datos/final__U2_rampa__Meng_fijo.mat": {
+    "bytes": 2520816,
+    "sha256": "1a3252611ba32fe2927e6df5a8dd4a49303f62aa076048d29de0a1688a60c8c2"
+  },
+  "simulacion_unificada/datos/final__U2_rampa__Meng_VI.mat": {
+    "bytes": 2662999,
+    "sha256": "e23801964a6c43d4d50320372b7f6d283615b1c06fe4d1fe9087dd603940c284"
+  },
+  "simulacion_unificada/datos/final__U2_rampa__PO.mat": {
+    "bytes": 2576208,
+    "sha256": "1ec1c024b798989bebdb8bd3592514fdae0aa113510db112db2d5830c0d40c63"
+  },
+  "simulacion_unificada/datos/final__U2_rampa__Sin_adaptativo.mat": {
+    "bytes": 2423835,
+    "sha256": "e15d91981a2ac692420c3b8654a4d13f1db41a97fbcfc34d82b6048e28926ddd"
+  },
+  "simulacion_unificada/datos/final__U2_rampa__Sin_dos_pasos.mat": {
+    "bytes": 2429518,
+    "sha256": "ef5ed1293ef5e60bf1fd8b2e790c7fb09e01bfa5679807a985294a27addf893f"
+  },
+  "simulacion_unificada/datos/final__U2_rampa__Sin_sondeo.mat": {
+    "bytes": 2608294,
+    "sha256": "e0210d01e4b19a470a24fe3ad12587ae5c419da50723cef0649e2e062b212ad8"
+  },
+  "simulacion_unificada/datos/final__U2_rampa__Sondeo_base.mat": {
+    "bytes": 2427443,
+    "sha256": "639cdc443320713de9737afc49c18387676dc5c18923bdf4418445b1a0960e75"
+  },
+  "simulacion_unificada/datos/final__X1_escalones_y_carga__INC.mat": {
+    "bytes": 2621222,
+    "sha256": "a6237330b3d7f4bc521121727fc0c6a0a5ac73713fc7c11bb8d3de61945eeb22"
+  },
+  "simulacion_unificada/datos/final__X1_escalones_y_carga__Integrado.mat": {
+    "bytes": 2502497,
+    "sha256": "9108c7a74721a2aa228e7b0bc08aa4469dee2e1346c8daa76ebecaca2512dc9f"
+  },
+  "simulacion_unificada/datos/final__X1_escalones_y_carga__Integrado_05us.mat": {
+    "bytes": 2397249,
+    "sha256": "2c87ef11bf0e786ddfdf1ec4b56464882667bf49a5a8f3749877da3d7dce7bcc"
+  },
+  "simulacion_unificada/datos/final__X1_escalones_y_carga__Meng_fijo.mat": {
+    "bytes": 2611399,
+    "sha256": "d929645ba89fc234be0a1091f44f4ced7c4e83260ebb4363d6f54380ac6c32bf"
+  },
+  "simulacion_unificada/datos/final__X1_escalones_y_carga__Meng_VI.mat": {
+    "bytes": 2716615,
+    "sha256": "8aa140f47480a8892c2cfc039aec4ed554b39f4deb7dbee0ce3fae146efb3e4e"
+  },
+  "simulacion_unificada/datos/final__X1_escalones_y_carga__PO.mat": {
+    "bytes": 2619977,
+    "sha256": "85a19a3ed9ee90329de81fa4176540bf84b7f6310cbf40af5d6bb1fa0fbb94ba"
+  },
+  "simulacion_unificada/datos/final__X1_escalones_y_carga__Sin_adaptativo.mat": {
+    "bytes": 2492950,
+    "sha256": "cf9db5f55a5b697855ca7ce407da5339e58d55a1f9e35c3a8ebc6b5dc077a30c"
+  },
+  "simulacion_unificada/datos/final__X1_escalones_y_carga__Sin_dos_pasos.mat": {
+    "bytes": 2621917,
+    "sha256": "ed9efd222a72796d45f6823fa85b6f1e80a251c08941c24786641427000bc13c"
+  },
+  "simulacion_unificada/datos/final__X1_escalones_y_carga__Sin_sondeo.mat": {
+    "bytes": 2405090,
+    "sha256": "5f0aa0fde3d475d1856e04188636019d8cc4d9f11b144a48c4c9391c58430109"
+  },
+  "simulacion_unificada/datos/final__X1_escalones_y_carga__Sondeo_base.mat": {
+    "bytes": 2480771,
+    "sha256": "e0844f11acb73285fdac908ffc0923b87b80b4dc82720e5aa25ad30d5d297492"
+  },
+  "simulacion_unificada/datos/final__X3_lobulo_remoto__INC.mat": {
+    "bytes": 2706180,
+    "sha256": "fa9f1fad05eb5df10b1d461802ad06f2bb256a020e53918dc5b6bd4d28a40ff9"
+  },
+  "simulacion_unificada/datos/final__X3_lobulo_remoto__Integrado.mat": {
+    "bytes": 2607754,
+    "sha256": "fcb762f7c7d0be77e1c0b27eec26eeaf3bf98e84adcece1ccd1eea003ecaef8b"
+  },
+  "simulacion_unificada/datos/final__X3_lobulo_remoto__Meng_fijo.mat": {
+    "bytes": 2726009,
+    "sha256": "fc078ec15e0470169b963f495f33bc7b00c5d3558371e788f5ea0e60317ffa6d"
+  },
+  "simulacion_unificada/datos/final__X3_lobulo_remoto__Meng_VI.mat": {
+    "bytes": 2839465,
+    "sha256": "2f27100baa02acb062ac5169da5ca4f74a172d4be1c3924f7fa1cadb0f97d525"
+  },
+  "simulacion_unificada/datos/final__X3_lobulo_remoto__PO.mat": {
+    "bytes": 2708338,
+    "sha256": "27b1c61ce5f1e4816bc9c887dfb9f3b347c0c943e2784335fb76119dd0cdd04c"
+  },
+  "simulacion_unificada/datos/final__X3_lobulo_remoto__Sin_adaptativo.mat": {
+    "bytes": 2597973,
+    "sha256": "d945d0ce27d1e95d8c1e92ca09c477586e6971bd96e837df3e6209bdb6988dbc"
+  },
+  "simulacion_unificada/datos/final__X3_lobulo_remoto__Sin_dos_pasos.mat": {
+    "bytes": 2621600,
+    "sha256": "d40ab17152d8b540d5567f762542b39e3770a3936461a96e57e17911c0af9ffa"
+  },
+  "simulacion_unificada/datos/final__X3_lobulo_remoto__Sin_sondeo.mat": {
+    "bytes": 2551673,
+    "sha256": "00b5933ceab3655c7bd6a9fb7410d4918e3ca2e6d2ebd4b57be8290c56b5375d"
+  },
+  "simulacion_unificada/datos/final__X3_lobulo_remoto__Sondeo_base.mat": {
+    "bytes": 2599803,
+    "sha256": "dd45acc0aa5da6c8012e75c84d965d5c49edff37fd1f3a77f5c63d95e95fda3f"
+  },
+  "simulacion_unificada/datos/final__X5_lobulos_secundarios__INC.mat": {
+    "bytes": 2695408,
+    "sha256": "c78f85ab2c58e81e2c966759e231228c0deb06db8c67a5897a31942982d77841"
+  },
+  "simulacion_unificada/datos/final__X5_lobulos_secundarios__Integrado.mat": {
+    "bytes": 2664062,
+    "sha256": "6f90c7d4a91e1c9d46f18341a0586df049836e5bc377a810396bb8fba6f31b4e"
+  },
+  "simulacion_unificada/datos/final__X5_lobulos_secundarios__Meng_fijo.mat": {
+    "bytes": 2676838,
+    "sha256": "2f34a665e44841b85deaaf21dbbe5e0b585458ef5b8aa24a6f51e55a480f0864"
+  },
+  "simulacion_unificada/datos/final__X5_lobulos_secundarios__Meng_VI.mat": {
+    "bytes": 2719739,
+    "sha256": "105dac6523233d6c03461c5f6459ce7d85deb928d651d0c3fb9482d5453cf6c8"
+  },
+  "simulacion_unificada/datos/final__X5_lobulos_secundarios__PO.mat": {
+    "bytes": 2694173,
+    "sha256": "4bc126445f1a0976ee71c5c8b3661f6250dc5d4bac11634c1e277abc80252c56"
+  },
+  "simulacion_unificada/datos/final__X5_lobulos_secundarios__Sin_adaptativo.mat": {
+    "bytes": 2613463,
+    "sha256": "77b10b03cd641155365c1b872699a66ac8fb766cd26abc555d7d00444d7ad46e"
+  },
+  "simulacion_unificada/datos/final__X5_lobulos_secundarios__Sin_dos_pasos.mat": {
+    "bytes": 2609079,
+    "sha256": "b18fa9c896aef47bcdeb7d14bf46c1c52a95e3f483033c4d1d144f9fd692b6d9"
+  },
+  "simulacion_unificada/datos/final__X5_lobulos_secundarios__Sin_sondeo.mat": {
+    "bytes": 2603967,
+    "sha256": "c912277c3734e9f52c93bfc4dc0917eb0b6d4d62b544accde72470b9ddc883a3"
+  },
+  "simulacion_unificada/datos/final__X5_lobulos_secundarios__Sondeo_base.mat": {
+    "bytes": 2612514,
+    "sha256": "cfccb15342d7c4370394813d41c809989c43aa8169913ba0f4ea0d7210ca9e97"
+  },
+  "simulacion_unificada/ejecutar_lote.m": {
+    "bytes": 5732,
+    "sha256": "eed579d3e2c3726e640d554b4cb55e7e463270b8fc262dcf0a5a6205c589af2b"
+  },
+  "simulacion_unificada/fijar_configuracion.m": {
+    "bytes": 180,
+    "sha256": "a583b616442279e15a90c90e6958a124704f6eb59ec80bb77d201937aca6eefd"
+  },
+  "simulacion_unificada/fuentes/gmppt_supervisor_sondeo_vi_50w.m": {
+    "bytes": 9935,
+    "sha256": "39fb775f99d67000c40343314cbca487666e6ad262a87dc144bdaab8377c6fdd"
+  },
+  "simulacion_unificada/fuentes/muestras_equivalencia.mat": {
+    "bytes": 13420,
+    "sha256": "735cc541d099808955695cc837b06e60205a46d9361b0f47118edd3028852d6a"
+  },
+  "simulacion_unificada/fuentes/perfiles_50w.mat": {
+    "bytes": 58980,
+    "sha256": "b55a82e0368c7e41fd5dba233c05b0a58581987d782540f3014173204ffe78c2"
+  },
+  "simulacion_unificada/fuentes/referencia_psc.m": {
+    "bytes": 683,
+    "sha256": "0de99a9930e311c78e110333016893cdd0fa1992f9722cf30ee21a1b2447240e"
+  },
+  "simulacion_unificada/fuentes/sondeo_original.m": {
+    "bytes": 9935,
+    "sha256": "39fb775f99d67000c40343314cbca487666e6ad262a87dc144bdaab8377c6fdd"
+  },
+  "simulacion_unificada/mejora_control/ajuste.json": {
+    "bytes": 12448,
+    "sha256": "058758454f6e00c93ba36bddcf52fd2c402e9e70abc8ce03b83f4b74429483c9"
+  },
+  "simulacion_unificada/mejora_control/candidato_recuperado.m": {
+    "bytes": 16194,
+    "sha256": "81621a95e8f11a83b49cf30f90470f383d31425240576acae1825b98c34173a9"
+  },
+  "simulacion_unificada/mejora_control/cierre_definitivo.json": {
+    "bytes": 792,
+    "sha256": "b0c99b969102b82644c6f8a61297dcc058b1eefc484a355bf7df3bb7711448ba"
+  },
+  "simulacion_unificada/mejora_control/datos/E1_escalones_articulo__Combinacion_ext__g24000__Completo__6fb54ca0.mat": {
+    "bytes": 1183105,
+    "sha256": "a4c440e99f4c0e14bc7ded219e14083738e261414cb421b37a7743cbe8b73281"
+  },
+  "simulacion_unificada/mejora_control/datos/E1_escalones_articulo__Meng_ext__g32000__Completo__6fb54ca0.mat": {
+    "bytes": 1195627,
+    "sha256": "a6357d15566456cf3f624737a06a36d66599d28d6f5d025c8920914c4975e110"
+  },
+  "simulacion_unificada/mejora_control/datos/E2_rampa20_articulo__Combinacion_ext__g24000__Completo__6fb54ca0.mat": {
+    "bytes": 1205530,
+    "sha256": "60b3d8105fa0757ff5768ad0ea4c3075b4333ed315ec94f78bc702e2562173b2"
+  },
+  "simulacion_unificada/mejora_control/datos/E2_rampa20_articulo__Meng_ext__g32000__Completo__6fb54ca0.mat": {
+    "bytes": 1207933,
+    "sha256": "62b7633a7f3df7263f8493cb323de49ead70bec80d3528807af6563d06134157"
+  },
+  "simulacion_unificada/mejora_control/datos/E3_rampa50_articulo__Combinacion_ext__g24000__Completo__6fb54ca0.mat": {
+    "bytes": 1208427,
+    "sha256": "101f14b75590fba4270281cd21cf5a7505ca8c518e4fedc72f6981e2a54eb176"
+  },
+  "simulacion_unificada/mejora_control/datos/E3_rampa50_articulo__Meng_ext__g32000__Completo__6fb54ca0.mat": {
+    "bytes": 1213838,
+    "sha256": "06c1490a91cab5838663d106d774df9d87413a62c37c51ffefd591e217096da7"
+  },
+  "simulacion_unificada/mejora_control/datos/PSC_dinamico__Combinacion_ext__g24000__Completo__6fb54ca0.mat": {
+    "bytes": 1321051,
+    "sha256": "b3c09fbdf76eb8c7bf7052dc760473e789379adb5939394856d278dd2e1439e0"
+  },
+  "simulacion_unificada/mejora_control/datos/PSC_dinamico__Meng_ext__g32000__Completo__6fb54ca0.mat": {
+    "bytes": 1339937,
+    "sha256": "5e1e446c6b7ca2840023048af0827e725f2407c5b5608c7de57497c3146ee440"
+  },
+  "simulacion_unificada/mejora_control/datos/PSC_fuerte__Combinacion_ext__g24000__Completo__6fb54ca0.mat": {
+    "bytes": 1265092,
+    "sha256": "67b20e0bc4c26f4fe1a5e103037d8500034570e30ab14779043442e3e22f718a"
+  },
+  "simulacion_unificada/mejora_control/datos/PSC_fuerte__Meng_ext__g32000__Completo__6fb54ca0.mat": {
+    "bytes": 1262821,
+    "sha256": "027323bb5c5d66b9c6691b015b6412a2f6dad5df59eb83276a5f14aa16ac968e"
+  },
+  "simulacion_unificada/mejora_control/datos/PSC_moderado__Combinacion_ext__g08000__Completo__6fb54ca0.mat": {
+    "bytes": 1252131,
+    "sha256": "e536fed119d2609c4db99fb981972075bf1865cf0d9768c9b780a790a6560449"
+  },
+  "simulacion_unificada/mejora_control/datos/PSC_moderado__Combinacion_ext__g16000__Completo__6fb54ca0.mat": {
+    "bytes": 1245712,
+    "sha256": "0b483541c09b02c43cd0454517848c6daa923faca52a2c7c004721fefb1010fd"
+  },
+  "simulacion_unificada/mejora_control/datos/PSC_moderado__Combinacion_ext__g24000__Completo__6fb54ca0.mat": {
+    "bytes": 1259693,
+    "sha256": "345690c9d4c39b10a59ab593b78c514621fc11b3f3ab75c835e0aa0c77db4ed8"
+  },
+  "simulacion_unificada/mejora_control/datos/PSC_moderado__Combinacion_ext__g32000__Completo__6fb54ca0.mat": {
+    "bytes": 1255951,
+    "sha256": "bebe18b7e4f716b67b19273af2226caa20855a038869436ea505b5e42d857b6b"
+  },
+  "simulacion_unificada/mejora_control/datos/PSC_moderado__Meng_ext__g08000__Completo__6fb54ca0.mat": {
+    "bytes": 1264563,
+    "sha256": "c8cc0309e85d55ef0d4b7c7c9e53e8125f840e8b27c55b7d971360fe568041dd"
+  },
+  "simulacion_unificada/mejora_control/datos/PSC_moderado__Meng_ext__g16000__Completo__6fb54ca0.mat": {
+    "bytes": 1264687,
+    "sha256": "53303aae3eb820542b2e8b040cbed36914dc247913e3a39e4fddde0182b8c483"
+  },
+  "simulacion_unificada/mejora_control/datos/PSC_moderado__Meng_ext__g24000__Completo__6fb54ca0.mat": {
+    "bytes": 1268382,
+    "sha256": "b5e10c555fac3c5793a5091dfb8cd0aa278c8a9db428d5f442e4461f16a260aa"
+  },
+  "simulacion_unificada/mejora_control/datos/PSC_moderado__Meng_ext__g32000__Completo__6fb54ca0.mat": {
+    "bytes": 1264859,
+    "sha256": "ee236321a19dd082c08804eba1357ceaa76fdf404b4dda987d07cfda25205b9d"
+  },
+  "simulacion_unificada/mejora_control/datos/U2_rampa__Combinacion_ext__g08000__Completo__6fb54ca0.mat": {
+    "bytes": 1351517,
+    "sha256": "727c624daa9d577f7441c36b6f11edb6f99a38156627c6f37ae2cc32210d54c8"
+  },
+  "simulacion_unificada/mejora_control/datos/U2_rampa__Combinacion_ext__g16000__Completo__6fb54ca0.mat": {
+    "bytes": 1351402,
+    "sha256": "159547887bd2ae7deb970a092c7b00f77de61b7b05446e2e715222e4b26c7bc1"
+  },
+  "simulacion_unificada/mejora_control/datos/U2_rampa__Combinacion_ext__g24000__Completo__6fb54ca0.mat": {
+    "bytes": 1350577,
+    "sha256": "39f57c5b69720cad8a327b9b9bc5cb686e3aca630017960b4570181c8ccb160e"
+  },
+  "simulacion_unificada/mejora_control/datos/U2_rampa__Combinacion_ext__g24000__Paso_fijo__6fb54ca0.mat": {
+    "bytes": 1351963,
+    "sha256": "528f763578906bb42fc83272bc785f5c01c67801ff2bdef4880b86bfefc8b295"
+  },
+  "simulacion_unificada/mejora_control/datos/U2_rampa__Combinacion_ext__g24000__Sin_memoria__6fb54ca0.mat": {
+    "bytes": 1350753,
+    "sha256": "92b58a9a956a970d717a4173ef9e79aaa0d64db2fe6fcdc32046aa5f83648395"
+  },
+  "simulacion_unificada/mejora_control/datos/U2_rampa__Combinacion_ext__g24000__Sin_memoria_adaptacion__6fb54ca0.mat": {
+    "bytes": 1346657,
+    "sha256": "05bc43266942fa0804e3b1e4d18d4952d1b3bbd411574b98b1d0685951d6146a"
+  },
+  "simulacion_unificada/mejora_control/datos/U2_rampa__Combinacion_ext__g24000__Sin_sondeo__6fb54ca0.mat": {
+    "bytes": 1350484,
+    "sha256": "5a977f84460ff46bc98a1e4870eef77e467fd82885721d787af07053e026c9ad"
+  },
+  "simulacion_unificada/mejora_control/datos/U2_rampa__Combinacion_ext__g32000__Completo__6fb54ca0.mat": {
+    "bytes": 1350969,
+    "sha256": "7e28486584ee8428a49a6531b6db2f303a6c1d86858638006a7b001993d92304"
+  },
+  "simulacion_unificada/mejora_control/datos/U2_rampa__Meng_ext__g08000__Completo__6fb54ca0.mat": {
+    "bytes": 1362031,
+    "sha256": "a0120db62d6e280d308d0a25f17ecda65c3f2c05bda0a97e49f2ae46dbe59d4f"
+  },
+  "simulacion_unificada/mejora_control/datos/U2_rampa__Meng_ext__g16000__Completo__6fb54ca0.mat": {
+    "bytes": 1369744,
+    "sha256": "e8bbd87ad59e88ae84d3aa1203a8898e4b0628feed2556eece746caeb3b28983"
+  },
+  "simulacion_unificada/mejora_control/datos/U2_rampa__Meng_ext__g24000__Completo__6fb54ca0.mat": {
+    "bytes": 1357274,
+    "sha256": "5eb02f767500706f5357e8abd54bf412e427365daf60fb3fd559467e2deaea9a"
+  },
+  "simulacion_unificada/mejora_control/datos/U2_rampa__Meng_ext__g32000__Completo__6fb54ca0.mat": {
+    "bytes": 1378184,
+    "sha256": "f15ae3810494d9eb9397a8ce17d571623ed17b630eb6752a44c7c1b1729246ff"
+  },
+  "simulacion_unificada/mejora_control/datos/U2_rampa__Meng_ext__g32000__Paso_fijo__6fb54ca0.mat": {
+    "bytes": 1386837,
+    "sha256": "f255b005c21dc77b8ab64d76b981ae87796286507af9e0c05b37e524d37facc7"
+  },
+  "simulacion_unificada/mejora_control/datos/U2_rampa__Meng_ext__g32000__Sin_memoria__6fb54ca0.mat": {
+    "bytes": 1362534,
+    "sha256": "8e2a63a691873b20b3e65f9779f780139a306f87385b562970cf4ed485285198"
+  },
+  "simulacion_unificada/mejora_control/datos/X1_escalones_y_carga__Combinacion_ext__g08000__Completo__6fb54ca0.mat": {
+    "bytes": 1420410,
+    "sha256": "dedf1484057cb5fcb0496451171e27400693b4f8d43fc1fbe4d3600621dc6f2a"
+  },
+  "simulacion_unificada/mejora_control/datos/X1_escalones_y_carga__Combinacion_ext__g16000__Completo__6fb54ca0.mat": {
+    "bytes": 1381395,
+    "sha256": "139111d39bc770d247eb68fc20b28773c076d0a591c30ccac38d0a96427ff0f1"
+  },
+  "simulacion_unificada/mejora_control/datos/X1_escalones_y_carga__Combinacion_ext__g24000__Completo__6fb54ca0.mat": {
+    "bytes": 1374715,
+    "sha256": "efc99381fece77325db58d326455ef4b561d6b3b1d2452afb1e46c80a3b5b8a2"
+  },
+  "simulacion_unificada/mejora_control/datos/X1_escalones_y_carga__Combinacion_ext__g24000__Sin_memoria__6fb54ca0.mat": {
+    "bytes": 1389409,
+    "sha256": "87c339bf69dcd6e9df786f82416e0815c5acb706695d07ce3ae52ada715bdd43"
+  },
+  "simulacion_unificada/mejora_control/datos/X1_escalones_y_carga__Combinacion_ext__g32000__Completo__6fb54ca0.mat": {
+    "bytes": 1419569,
+    "sha256": "877fe9b225069eb9bf72c72d372a7c8d85ff747dbeb492e2b2a5aedb7793bdf1"
+  },
+  "simulacion_unificada/mejora_control/datos/X1_escalones_y_carga__Meng_ext__g08000__Completo__6fb54ca0.mat": {
+    "bytes": 1385881,
+    "sha256": "c64c6500a7059d6c6da9afa7b4755c125e5824de27570d45b5e88f6f35b74513"
+  },
+  "simulacion_unificada/mejora_control/datos/X1_escalones_y_carga__Meng_ext__g16000__Completo__6fb54ca0.mat": {
+    "bytes": 1390792,
+    "sha256": "1d884fd5d2661f335269ed485b386e906637ee50e832c5d510b8d858d3021a21"
+  },
+  "simulacion_unificada/mejora_control/datos/X1_escalones_y_carga__Meng_ext__g24000__Completo__6fb54ca0.mat": {
+    "bytes": 1386164,
+    "sha256": "250ea576ae73984e7c2725a2ada82e6653fd679f039b1291e02fdbbbf16fafc3"
+  },
+  "simulacion_unificada/mejora_control/datos/X1_escalones_y_carga__Meng_ext__g32000__Completo__6fb54ca0.mat": {
+    "bytes": 1395362,
+    "sha256": "a76be0277ea3c061621cf405fc6e17308e29dae9e5dc884e121658b275226b02"
+  },
+  "simulacion_unificada/mejora_control/datos/X1_escalones_y_carga__Meng_ext__g32000__Paso_fijo__6fb54ca0.mat": {
+    "bytes": 1420684,
+    "sha256": "e7ea1d32edd58605d4951fa0f7163d07ffb48cb2f91b769b841c7e855b04b9a5"
+  },
+  "simulacion_unificada/mejora_control/datos/X1_escalones_y_carga__Meng_ext__g32000__Sin_memoria__6fb54ca0.mat": {
+    "bytes": 1391171,
+    "sha256": "2ab183082c9ba9438feca636703ba978edbcc44954553b19532730ad56f06e67"
+  },
+  "simulacion_unificada/mejora_control/datos/X3_lobulo_remoto__Combinacion_ext__g24000__Completo__6fb54ca0.mat": {
+    "bytes": 1454203,
+    "sha256": "30d3d123478fed3b2b9f5151e6b8d20efb51c994547c4d5c4aaf635ca3fe4ade"
+  },
+  "simulacion_unificada/mejora_control/datos/X3_lobulo_remoto__Meng_ext__g32000__Completo__6fb54ca0.mat": {
+    "bytes": 1473355,
+    "sha256": "9c2ee47f5c417a053e23b3bad4b6eeeb8cef6dc630e05719c98fa4bd3f1cebbc"
+  },
+  "simulacion_unificada/mejora_control/datos/X5_lobulos_secundarios__Combinacion_ext__g24000__Completo__6fb54ca0.mat": {
+    "bytes": 1434829,
+    "sha256": "76b52bb70688ae1c189be67e8547e3a8a3b73429ff2d33616e58abf61bd70f68"
+  },
+  "simulacion_unificada/mejora_control/datos/X5_lobulos_secundarios__Meng_ext__g32000__Completo__6fb54ca0.mat": {
+    "bytes": 1479636,
+    "sha256": "3afc4e58e36db3110044f3092308ad84d7e17bd223f1d6c31abd03ccd6f57a93"
+  },
+  "simulacion_unificada/mejora_control/datos_poda/X5_lobulos_secundarios__Completo__1e44b26d.mat": {
+    "bytes": 1435150,
+    "sha256": "538e6090dc7afe361fe47b4b60ebd252c1179134992ac87a928675be98d4c81e"
+  },
+  "simulacion_unificada/mejora_control/datos_poda/X5_lobulos_secundarios__Completo__98fc658f.mat": {
+    "bytes": 1435247,
+    "sha256": "0c69b79831550248cb8b5a2872747d8113891de21509d81b3315b7126061491a"
+  },
+  "simulacion_unificada/mejora_control/datos_reservado/R9__Combinacion_ext__e8c045d3.mat": {
+    "bytes": 1552805,
+    "sha256": "650a0e8ab85582ca738c493c8a6e5f018126bc61602239bbe100996fea8c9689"
+  },
+  "simulacion_unificada/mejora_control/datos_reservado/R9__INC__6fb54ca0.mat": {
+    "bytes": 1526441,
+    "sha256": "f0aaab819bc85f803c0f4e5b897ebc467f5d0487f7f9a1a1d72899ddfe2a31b2"
+  },
+  "simulacion_unificada/mejora_control/datos_reservado/R9__Meng_ext__6fb54ca0.mat": {
+    "bytes": 1538707,
+    "sha256": "393172e9b7414d67994004d8b02cbb243c1c4ea019a081cbac818c956a8f2511"
+  },
+  "simulacion_unificada/mejora_control/datos_reservado/R9__PO__6fb54ca0.mat": {
+    "bytes": 1530649,
+    "sha256": "af58e71bcc34864dce69cef4dd9d3dbb93c4bc1f00a8d24c6cd3a0172b35ff8b"
+  },
+  "simulacion_unificada/mejora_control/datos_retorno/E1_escalones_articulo__Completo__4e7fdaa3.mat": {
+    "bytes": 1183276,
+    "sha256": "90674af31862b8ba918a72a339d7a55226ae3d5fa89dea291d6dd71cf28d2003"
+  },
+  "simulacion_unificada/mejora_control/datos_retorno/E1_escalones_articulo__Completo__e8c045d3.mat": {
+    "bytes": 1183275,
+    "sha256": "0d6e4e78bcde5dd032cb6044fcea4233e2bd9dc22bfe3de42dcdb9ffae8905d6"
+  },
+  "simulacion_unificada/mejora_control/datos_retorno/E2_rampa20_articulo__Completo__4e7fdaa3.mat": {
+    "bytes": 1205659,
+    "sha256": "b59586a9dcdfa32e44fc7b5393fff9385df2311815d94cab8b8a0dc4c44554b7"
+  },
+  "simulacion_unificada/mejora_control/datos_retorno/E2_rampa20_articulo__Completo__e8c045d3.mat": {
+    "bytes": 1205675,
+    "sha256": "86197613663072ef74b4bdcfcb9e0eaff129e3a4aa702f981dcf1895b893956b"
+  },
+  "simulacion_unificada/mejora_control/datos_retorno/E3_rampa50_articulo__Completo__4e7fdaa3.mat": {
+    "bytes": 1208513,
+    "sha256": "d81e93ff9137bc0a7c0025fcbbeee0a3a1bc398e2e2c6fc257dcb259e528bc64"
+  },
+  "simulacion_unificada/mejora_control/datos_retorno/E3_rampa50_articulo__Completo__e8c045d3.mat": {
+    "bytes": 1208522,
+    "sha256": "5a0e41ce8133a365a390c6b1297c87f50be75e824c6494fa94522695437752bd"
+  },
+  "simulacion_unificada/mejora_control/datos_retorno/PSC_dinamico__Completo__4e7fdaa3.mat": {
+    "bytes": 1321267,
+    "sha256": "fb3458936023c1b587ebda75c011e1bf564eb177b25acc6c7032fce3eade7274"
+  },
+  "simulacion_unificada/mejora_control/datos_retorno/PSC_dinamico__Completo__e8c045d3.mat": {
+    "bytes": 1321060,
+    "sha256": "ff6cd76ff20e95d931fbbdffdd92b6ac94f4e8d8baae668f447278af528089fb"
+  },
+  "simulacion_unificada/mejora_control/datos_retorno/PSC_fuerte__Completo__4e7fdaa3.mat": {
+    "bytes": 1265160,
+    "sha256": "7e495d095468dcea7f1f960df97796330fbd329db37fbd28088262eaee6871c2"
+  },
+  "simulacion_unificada/mejora_control/datos_retorno/PSC_fuerte__Completo__e8c045d3.mat": {
+    "bytes": 1265161,
+    "sha256": "0feb0e179397a1e25ba78e5c1eb2220e9825f0ef9c8323526d8dfa4911a04afb"
+  },
+  "simulacion_unificada/mejora_control/datos_retorno/PSC_moderado__Completo__4e7fdaa3.mat": {
+    "bytes": 1259860,
+    "sha256": "35ed9050fd942041c0b894f88a181a560a14dc941ca6f84ad58a9f501c4a90f8"
+  },
+  "simulacion_unificada/mejora_control/datos_retorno/PSC_moderado__Completo__e8c045d3.mat": {
+    "bytes": 1259857,
+    "sha256": "ba6a2037210b9ad6d4bbb6f459bbb8c72a6073fc6be6bcda55b2bcd9fedf80b4"
+  },
+  "simulacion_unificada/mejora_control/datos_retorno/U2_rampa__Completo__4e7fdaa3.mat": {
+    "bytes": 1350573,
+    "sha256": "b9f6e6b4c208d45e91cc2afd2f15ba22b76723a8b6fcf9cdfe41e1046988a326"
+  },
+  "simulacion_unificada/mejora_control/datos_retorno/U2_rampa__Completo__e8c045d3.mat": {
+    "bytes": 1350572,
+    "sha256": "a025f5c105d639f7ec27b8906fb859bd6d751ff29c166bd4060962967d634237"
+  },
+  "simulacion_unificada/mejora_control/datos_retorno/U2_rampa__Paso_fijo__4e7fdaa3.mat": {
+    "bytes": 1351968,
+    "sha256": "327eac4c56785f8b6bbabbbf2a1e1e0663755e4587580f06769183e308131a17"
+  },
+  "simulacion_unificada/mejora_control/datos_retorno/U2_rampa__Paso_fijo__e8c045d3.mat": {
+    "bytes": 1351970,
+    "sha256": "8cd2987165b76b5615f988c59d39dcc113332765f3f5cd2548c0c4c2c0f272b2"
+  },
+  "simulacion_unificada/mejora_control/datos_retorno/U2_rampa__Sin_memoria__4e7fdaa3.mat": {
+    "bytes": 1350742,
+    "sha256": "697e4d710ee84e2ffc8a8e67a59c1ef36bd4222729dd3377780b30fe0eade864"
+  },
+  "simulacion_unificada/mejora_control/datos_retorno/U2_rampa__Sin_memoria__e8c045d3.mat": {
+    "bytes": 1350741,
+    "sha256": "f07de9482e6f67495894668622896782cfe9d5664cbc4e408ecf83580f671982"
+  },
+  "simulacion_unificada/mejora_control/datos_retorno/U2_rampa__Sin_memoria_adaptacion__e8c045d3.mat": {
+    "bytes": 1346650,
+    "sha256": "8a30e81b7effdb378998184828361f4505bba660c071eb8026e51b26a277502f"
+  },
+  "simulacion_unificada/mejora_control/datos_retorno/U2_rampa__Sin_sondeo__4e7fdaa3.mat": {
+    "bytes": 1350478,
+    "sha256": "e05cb5635d38600f6e189b18db12931cf956ad23fef135fc62ecb225879d059e"
+  },
+  "simulacion_unificada/mejora_control/datos_retorno/U2_rampa__Sin_sondeo__e8c045d3.mat": {
+    "bytes": 1350475,
+    "sha256": "f8c47add19ed5c8466a26fb777b238b4435bc5f4fe08775272249ab1fd80cba7"
+  },
+  "simulacion_unificada/mejora_control/datos_retorno/X1_escalones_y_carga__Completo__4e7fdaa3.mat": {
+    "bytes": 1376408,
+    "sha256": "e34937715b70148e3884a9d9818c50b193a033b0aa58dd1719066f2607665d6a"
+  },
+  "simulacion_unificada/mejora_control/datos_retorno/X1_escalones_y_carga__Completo__e8c045d3.mat": {
+    "bytes": 1374819,
+    "sha256": "97cf188d81956cb606d1c6a5bfa657ca7d4bfa12b91e5ed085cd59381936b36c"
+  },
+  "simulacion_unificada/mejora_control/datos_retorno/X1_escalones_y_carga__Paso_fijo__e8c045d3.mat": {
+    "bytes": 1419798,
+    "sha256": "9f975eb112a1962370b1023662a8892ffce0f6c4e70505bc46a1cba9b2484da1"
+  },
+  "simulacion_unificada/mejora_control/datos_retorno/X1_escalones_y_carga__Sin_memoria__e8c045d3.mat": {
+    "bytes": 1389505,
+    "sha256": "e7536ed71611d4d0ee0a1fce2f1e2d4ed3d4b5da9870a4c54cfa7c18b052cc63"
+  },
+  "simulacion_unificada/mejora_control/datos_retorno/X1_escalones_y_carga__Sin_memoria_adaptacion__e8c045d3.mat": {
+    "bytes": 1423467,
+    "sha256": "eecaba98133dfc651e1c6746299766feb83185ba550b054bb8de8bd6dc8271b4"
+  },
+  "simulacion_unificada/mejora_control/datos_retorno/X1_escalones_y_carga__Sin_sondeo__e8c045d3.mat": {
+    "bytes": 1376224,
+    "sha256": "fcbc54789de292b25ec77d2d9aaffe20df3a83cdfeea846d280d881ea9ea6a62"
+  },
+  "simulacion_unificada/mejora_control/datos_retorno/X3_lobulo_remoto__Completo__4e7fdaa3.mat": {
+    "bytes": 1431069,
+    "sha256": "7f78025f8e05bed179af1da9ca5fc15e7b2fa35375dd323edb6da061a2f61923"
+  },
+  "simulacion_unificada/mejora_control/datos_retorno/X3_lobulo_remoto__Completo__e8c045d3.mat": {
+    "bytes": 1446308,
+    "sha256": "7b019de60a923836546c4f7b11f2fecd431e29b0a458c1fa22ada075315b3291"
+  },
+  "simulacion_unificada/mejora_control/datos_retorno/X3_lobulo_remoto__Sin_sondeo__e8c045d3.mat": {
+    "bytes": 1340152,
+    "sha256": "862f30d8b6be5f9c2efc66f4b88fcb1b8bd0bb29861dba24fb6cbfe7b8189de6"
+  },
+  "simulacion_unificada/mejora_control/datos_retorno/X5_lobulos_secundarios__Completo__231e7288.mat": {
+    "bytes": 1434535,
+    "sha256": "ca949bc22d8668f3ea31c5e882add56ae7412c315dcb89c24b1563cab6da1e16"
+  },
+  "simulacion_unificada/mejora_control/datos_retorno/X5_lobulos_secundarios__Completo__4e7fdaa3.mat": {
+    "bytes": 1434152,
+    "sha256": "6f221914ce6f85b66d4d934d66c7a02a9f736390e98d5062f6851b34ce8d7487"
+  },
+  "simulacion_unificada/mejora_control/datos_retorno/X5_lobulos_secundarios__Completo__b232d9ad.mat": {
+    "bytes": 1434771,
+    "sha256": "0e50de412c9c822757b90ae1bf709e68b0be4ecbe4a3dcba3dc08d6b4b7d8c5c"
+  },
+  "simulacion_unificada/mejora_control/datos_retorno/X5_lobulos_secundarios__Completo__e8c045d3.mat": {
+    "bytes": 1434162,
+    "sha256": "114448b2f220974a871f5c29991bc36506aee65ff36a475d9758a479c909224f"
+  },
+  "simulacion_unificada/mejora_control/datos_retorno/X5_lobulos_secundarios__Retorno_original_regresion__e8c045d3.mat": {
+    "bytes": 1434928,
+    "sha256": "de8088984d16ee63194386b62dfcdcd71f21c3a4e8e2bf6f25b9c0aa0eebe432"
+  },
+  "simulacion_unificada/mejora_control/datos_retorno/X5_lobulos_secundarios__Sin_sondeo__e8c045d3.mat": {
+    "bytes": 1426265,
+    "sha256": "2a9031c1742154a3c3e12e9eaf5cf2cb9ed12be65ec12df0b3e53ea7c7f74ba0"
+  },
+  "simulacion_unificada/mejora_control/datos_sensibilidad/X5__Combinacion_ext__1us__e8c045d3.mat": {
+    "bytes": 1323270,
+    "sha256": "473d9c40d5caabfa109f3aeb3ab30f753c67fc2a6b1d274ff3ae13fe26c3e64d"
+  },
+  "simulacion_unificada/mejora_control/datos_sensibilidad/X5__PO__1us__e8c045d3.mat": {
+    "bytes": 1489550,
+    "sha256": "404d989668930dc093003fd02709a41fa77cc9c0f76f03f654c7e4930686f98b"
+  },
+  "simulacion_unificada/mejora_control/diagnosticar_perdidas.m": {
+    "bytes": 1642,
+    "sha256": "7cc28d529b69ac2ccfa551a2d0eca362afb278860cc3080ed6d262e2e1da7566"
+  },
+  "simulacion_unificada/mejora_control/ejecutar_mejora.m": {
+    "bytes": 9462,
+    "sha256": "5196df0398f6d75381f713b4813159d6709b2be07dc2af0748e959c0e1ba24e1"
+  },
+  "simulacion_unificada/mejora_control/ejecutar_poda.m": {
+    "bytes": 6350,
+    "sha256": "a1b2d72618a22e6ddeb6a9f4e689a19114d6430c727fbd1a8609c165c0c88b3d"
+  },
+  "simulacion_unificada/mejora_control/ejecutar_reservado.m": {
+    "bytes": 5184,
+    "sha256": "f2af0aeb659b71b00ad72355a15268fea3d9b8e7e7c7454951a70cc813618ac4"
+  },
+  "simulacion_unificada/mejora_control/ejecutar_reservado_final.m": {
+    "bytes": 5470,
+    "sha256": "eb7f6ba6d650e0375dc3fe901731cf1dc65a86de9eec6f1b2ba3047e2919a297"
+  },
+  "simulacion_unificada/mejora_control/ejecutar_retorno.m": {
+    "bytes": 6642,
+    "sha256": "d232f88f7da8cacedcf1e7805758a19bbf594a953b11a6abd2b3aad0c6a3567b"
+  },
+  "simulacion_unificada/mejora_control/ejecutar_sensibilidad_final.m": {
+    "bytes": 5435,
+    "sha256": "4e21ee7b8645d7f0ec8370da6ce627cc40568e4b48e2b41b8aded6b4c4fe161c"
+  },
+  "simulacion_unificada/mejora_control/ejecutar_v7.m": {
+    "bytes": 7353,
+    "sha256": "6abf0bd5cf8435f987d306a341257ca345302aced939d72afbb01e6962cba77b"
+  },
+  "simulacion_unificada/mejora_control/evaluacion.json": {
+    "bytes": 7409,
+    "sha256": "aec1a14e291e29d9187366cc400bd63827f068047e10074a9756d09dd55809f6"
+  },
+  "simulacion_unificada/mejora_control/graficar_mejora.m": {
+    "bytes": 4281,
+    "sha256": "23fc2a72dcf5900270c0656feb0b199d044b5ef495e69d30c12a16fa8b561e03"
+  },
+  "simulacion_unificada/mejora_control/MPPT_50W_Combinacion_Mejorada.slx": {
+    "bytes": 486976,
+    "sha256": "4f2b6e2c2dc8aaa54f0a500548163c81cd66b86a693a62a99d75d7efb17e1b3f"
+  },
+  "simulacion_unificada/mejora_control/MPPT_50W_Combinado_V7.slx": {
+    "bytes": 483755,
+    "sha256": "6896a867f7f5d21dd32057c8b6facd566c9a05261815bfaa18c0e15a1aea38c7"
+  },
+  "simulacion_unificada/mejora_control/MPPT_50W_Extendido.slx": {
+    "bytes": 486687,
+    "sha256": "8dc61972fef3cea2d8b720487f8b36bbab32adc9cec633425e2cc94ade704ee9"
+  },
+  "simulacion_unificada/mejora_control/mppt_combinacion_mejorada_50w.m": {
+    "bytes": 16541,
+    "sha256": "e8c045d339c498cdd2823339cbce255f5a7789cc9968a516ce493a9a0668215c"
+  },
+  "simulacion_unificada/mejora_control/mppt_combinacion_poda_50w.m": {
+    "bytes": 17455,
+    "sha256": "98fc658f9f358fc04becf008a9a5b6d1aca51ef543bee02ba4cd46dfef621098"
+  },
+  "simulacion_unificada/mejora_control/mppt_combinado_v7.m": {
+    "bytes": 16899,
+    "sha256": "37588b149b009362e52fede1445fd0aeb9ba8d69e0bd716847c1ad39e301d35b"
+  },
+  "simulacion_unificada/mejora_control/mppt_extendido_50w.m": {
+    "bytes": 16276,
+    "sha256": "6fb54ca0c6caa40a921162131cbf3ee5a48a5c19ce650d8a9c11e804e07dc257"
+  },
+  "simulacion_unificada/mejora_control/perfil_reservado_R9.json": {
+    "bytes": 989,
+    "sha256": "a177f569df86f654bf4c2c554243a2804e8dd071f938035d23020a21e74446a9"
+  },
+  "simulacion_unificada/mejora_control/reservado_final.json": {
+    "bytes": 2079,
+    "sha256": "7c8f250d105efafb26e6eea3e85071452e30e4664d172b6636d3f3137945678f"
+  },
+  "simulacion_unificada/mejora_control/resultados_completos.csv": {
+    "bytes": 19631,
+    "sha256": "9e6498c865401b329c960eccdd1758093fc15a3f7200a100d16ceeddffd521cd"
+  },
+  "simulacion_unificada/mejora_control/retorno_completo.json": {
+    "bytes": 5241,
+    "sha256": "d3050ac030bf3940a351998aebaff5fcf73780480c48450b0e43989c1cf59701"
+  },
+  "simulacion_unificada/mejora_control/seleccion_congelada.json": {
+    "bytes": 1194,
+    "sha256": "172db0f4fc1b423bb0836535b0cc2a76515908429dafd746f4ac2665bac21785"
+  },
+  "simulacion_unificada/mejora_control/seleccionar_extension.m": {
+    "bytes": 1595,
+    "sha256": "0deb4e317e9a385d865303be7a5c9b885c601ac0a959ed6081d28c7064d4cc07"
+  },
+  "simulacion_unificada/mejora_control/test_extension.m": {
+    "bytes": 1511,
+    "sha256": "ed2c1d11f8305605c363fcc10567a6cdc6b58a5a7000e2dd66826176c8847764"
+  },
+  "simulacion_unificada/mejora_control/test_poda.m": {
+    "bytes": 2003,
+    "sha256": "0b3ce7ae4cf8c5c864e3a0b00d5d57b3ac4ad5912a2e09afa67e1ad3020413e8"
+  },
+  "simulacion_unificada/mejora_control/test_retorno.m": {
+    "bytes": 1045,
+    "sha256": "2a0125461655b1fa888f22feb4db84aa5ea5dc84d726eaa242a20c3b41893e56"
+  },
+  "simulacion_unificada/mejora_control/v7_salida_archivada.m": {
+    "bytes": 16899,
+    "sha256": "37588b149b009362e52fede1445fd0aeb9ba8d69e0bd716847c1ad39e301d35b"
+  },
+  "simulacion_unificada/mejora_control/verificar_mejora.m": {
+    "bytes": 8129,
+    "sha256": "4f4774f61e040eb6876939f844dd56d3a5162c5d88e7a62a7cef8e7628c72ae0"
+  },
+  "simulacion_unificada/metricas.csv": {
+    "bytes": 26441,
+    "sha256": "a789b3ca8017008c023ee483b4ed1ca1b60d87172e29e4e7852d91ba68b3776f"
+  },
+  "simulacion_unificada/MPPT_50W_Unificado.slx": {
+    "bytes": 483755,
+    "sha256": "6896a867f7f5d21dd32057c8b6facd566c9a05261815bfaa18c0e15a1aea38c7"
+  },
+  "simulacion_unificada/mppt_unificado_50w.m": {
+    "bytes": 12798,
+    "sha256": "03432af1d82c238e8e3f7e34e02c019ddaa3f725e8dc74ac545fb0db82335c5c"
+  },
+  "simulacion_unificada/preparar_configuracion_variable.m": {
+    "bytes": 1394,
+    "sha256": "cbab03479b1087c27061294aa05da225e07393bb4c3994ac5aa13f32d36605df"
+  },
+  "simulacion_unificada/revision_docente/datos/E1_escalones_articulo__INC__h4000.mat": {
+    "bytes": 1228149,
+    "sha256": "b734f79118b86c27d20260678c54b53d2e0597a25c58e86754c9123356a3ba50"
+  },
+  "simulacion_unificada/revision_docente/datos/E1_escalones_articulo__PO__h2000.mat": {
+    "bytes": 1225509,
+    "sha256": "19d1452d2e90c228409eb9b049550485ff441bef6a3bad69ba7ec787b9509219"
+  },
+  "simulacion_unificada/revision_docente/datos/E1_escalones_articulo__PO__h4000.mat": {
+    "bytes": 1227725,
+    "sha256": "ae516d1ddc1b3480a6be8322e2585f2c4746577e2da3ebdb6dcbc3e883a28ec3"
+  },
+  "simulacion_unificada/revision_docente/datos/E2_rampa20_articulo__INC__h4000.mat": {
+    "bytes": 1235466,
+    "sha256": "0f0888ff1e36e1a5cd02ecec9638461f70cd2bcc9a024bd250b78a6c72437803"
+  },
+  "simulacion_unificada/revision_docente/datos/E2_rampa20_articulo__PO__h4000.mat": {
+    "bytes": 1236683,
+    "sha256": "dd0248c71770f1085f9c51c80d96c074a4057ee2ae0a523004cdfad0087838ba"
+  },
+  "simulacion_unificada/revision_docente/datos/E3_rampa50_articulo__INC__h4000.mat": {
+    "bytes": 1237595,
+    "sha256": "a1f43d08f37963828808a1d83b3320eb0850a1cae3caa3989630bc93ad7786e2"
+  },
+  "simulacion_unificada/revision_docente/datos/E3_rampa50_articulo__PO__h4000.mat": {
+    "bytes": 1237979,
+    "sha256": "04ba8b3ee6e3559d1b71df2ef6c7fa1697a20492d811398d0ab7146c24e08a57"
+  },
+  "simulacion_unificada/revision_docente/datos/PSC_dinamico__INC__h4000.mat": {
+    "bytes": 1353662,
+    "sha256": "88b942f7bb6160b178784b3c78c2308d6618079a9477b32b06ca9e7c48e984df"
+  },
+  "simulacion_unificada/revision_docente/datos/PSC_dinamico__PO__h4000.mat": {
+    "bytes": 1356843,
+    "sha256": "e3b60560591507f539aa43d3d58b94a98f919813727a32804ec10d9e62e01374"
+  },
+  "simulacion_unificada/revision_docente/datos/PSC_fuerte__INC__h4000.mat": {
+    "bytes": 1296162,
+    "sha256": "3b009b4f838a9a75e7b41cf5135b824b0570966ef24c3b456787ed9014724c44"
+  },
+  "simulacion_unificada/revision_docente/datos/PSC_fuerte__PO__h4000.mat": {
+    "bytes": 1295963,
+    "sha256": "f9ceee04653e947c0e71318778fc2dfbac156ac59acf1bb2ae6713ee0c4faa5e"
+  },
+  "simulacion_unificada/revision_docente/datos/PSC_moderado__INC__h1000.mat": {
+    "bytes": 1275652,
+    "sha256": "434adef2ed5030215875f2b48e3c02ac8acfb21c47acbe8a35509aca24a6f4ed"
+  },
+  "simulacion_unificada/revision_docente/datos/PSC_moderado__INC__h4000.mat": {
+    "bytes": 1298968,
+    "sha256": "caddee60fde28e9ae883cba6c2ffad0f0fb1f1bfcf00c912b6e71f8bd948b0d1"
+  },
+  "simulacion_unificada/revision_docente/datos/PSC_moderado__INC__h8000.mat": {
+    "bytes": 1310753,
+    "sha256": "df0c0e9223f9f8372a598409c911e2f46e67a1d80f3d0ba2ce29cd3ca45c68e0"
+  },
+  "simulacion_unificada/revision_docente/datos/PSC_moderado__PO__h1000.mat": {
+    "bytes": 1273961,
+    "sha256": "df1a8110579f79a3d17e2d44c4565c61b2603de592747b1c8bc9774eab261f9b"
+  },
+  "simulacion_unificada/revision_docente/datos/PSC_moderado__PO__h4000.mat": {
+    "bytes": 1298998,
+    "sha256": "221d3519a92b3edc1ef712c13fd72dc8169df2d52859302f070a1c1814904ec9"
+  },
+  "simulacion_unificada/revision_docente/datos/PSC_moderado__PO__h8000.mat": {
+    "bytes": 1310849,
+    "sha256": "8ef07fe721205bda3bb30f53d00cafc7c2439d20e0fac35b128502ff75cbd0af"
+  },
+  "simulacion_unificada/revision_docente/datos/U2_rampa__INC__h1000.mat": {
+    "bytes": 1340586,
+    "sha256": "bfedf9adace5e454137097c5bd6db0c10959011eb28b9eeb04cfbc3e77589a57"
+  },
+  "simulacion_unificada/revision_docente/datos/U2_rampa__INC__h4000.mat": {
+    "bytes": 1374692,
+    "sha256": "df4732c9d62ec63dc19c9ae704a0262c9bb6fc9941caf3a916e5ea2c79a1cf7c"
+  },
+  "simulacion_unificada/revision_docente/datos/U2_rampa__INC__h8000.mat": {
+    "bytes": 1381921,
+    "sha256": "48f36b7d924196bdd9ef92f9b62b03243d662590c79bc3b2944de20bdfc59a98"
+  },
+  "simulacion_unificada/revision_docente/datos/U2_rampa__PO__h1000.mat": {
+    "bytes": 1340895,
+    "sha256": "0113ed386fdc5527db2f53fef612550685a27dce9bfa6965fdefd1f0009a134a"
+  },
+  "simulacion_unificada/revision_docente/datos/U2_rampa__PO__h4000.mat": {
+    "bytes": 1368686,
+    "sha256": "ffef9c038abff8e5b9f95369e388e303a977b2f4430bf5795ccbec7a36e86cc6"
+  },
+  "simulacion_unificada/revision_docente/datos/U2_rampa__PO__h8000.mat": {
+    "bytes": 1379798,
+    "sha256": "1264414a4e07de943d99b85f251a211a523a5acddc18f9aed1ed313cfdad19fc"
+  },
+  "simulacion_unificada/revision_docente/datos/X1_escalones_y_carga__INC__h1000.mat": {
+    "bytes": 1402978,
+    "sha256": "015574cf35f45f5e62b3d0862f1a70236662ff6ece43f3b26f900dd36a134651"
+  },
+  "simulacion_unificada/revision_docente/datos/X1_escalones_y_carga__INC__h4000.mat": {
+    "bytes": 1419361,
+    "sha256": "30e8f217020a722e6ce0272b6acb09072bd2ba88ab01c6c0d58c045c9d19f9ce"
+  },
+  "simulacion_unificada/revision_docente/datos/X1_escalones_y_carga__INC__h8000.mat": {
+    "bytes": 1424410,
+    "sha256": "9bec8d915bb1a4e16d572cd0e36958f0a7feb792f6cfca1b737196fd96db7093"
+  },
+  "simulacion_unificada/revision_docente/datos/X1_escalones_y_carga__PO__h1000.mat": {
+    "bytes": 1400790,
+    "sha256": "3c36830873e3b69bcd166fcf275205d18628a56e97e0e13a6bc485278b846978"
+  },
+  "simulacion_unificada/revision_docente/datos/X1_escalones_y_carga__PO__h4000.mat": {
+    "bytes": 1418794,
+    "sha256": "02a8baa0a30c8dcc910463404be9d9bc077b5f79e2099ab83578f67642a94c5d"
+  },
+  "simulacion_unificada/revision_docente/datos/X1_escalones_y_carga__PO__h8000.mat": {
+    "bytes": 1426290,
+    "sha256": "2a5aa96ff46e4f5172ab7b80aa386e0e480b4ba2814f2e1faf1a2084a9587935"
+  },
+  "simulacion_unificada/revision_docente/datos/X3_lobulo_remoto__INC__h4000.mat": {
+    "bytes": 1502485,
+    "sha256": "ce49d26fcc5fc3bca3c4d79c7ee97f972d170c7d12a1f9a50658e37d1c748106"
+  },
+  "simulacion_unificada/revision_docente/datos/X3_lobulo_remoto__PO__h4000.mat": {
+    "bytes": 1501941,
+    "sha256": "e7e8c84eb142db805b24aff7f3e02317a0e4660ce0a201b5b9e3d7cd5e42d346"
+  },
+  "simulacion_unificada/revision_docente/datos/X5_lobulos_secundarios__INC__h4000.mat": {
+    "bytes": 1486018,
+    "sha256": "5e38b65e92be20d745f0ae1ab55ae9ad9ba103cd4bf0f41ff743c049c55fa089"
+  },
+  "simulacion_unificada/revision_docente/datos/X5_lobulos_secundarios__PO__h4000.mat": {
+    "bytes": 1486132,
+    "sha256": "89d97b29c74c7c5154af95d0171c6fe2d5af6333e880fc19699f4a4fd2c5423d"
+  },
+  "simulacion_unificada/revision_docente/ejecutar_revision.m": {
+    "bytes": 9964,
+    "sha256": "90511d29b40de2bd181d9c582fbd1f349dfdacdff44a1bcb19b678a585904299"
+  },
+  "simulacion_unificada/revision_docente/resultados.csv": {
+    "bytes": 9032,
+    "sha256": "872d3dbc21f73209eb43e5ae28783af2701d36d7cb66db02b835595027dcdcfa"
+  },
+  "simulacion_unificada/revision_docente/verificar_revision.m": {
+    "bytes": 3156,
+    "sha256": "6b6565e6a06a2cab32039a474366373d69b52b54e4fb46433c0c48d282bf344c"
+  },
+  "simulacion_unificada/seleccionar_ensayo.m": {
+    "bytes": 1500,
+    "sha256": "5b64b9ecb8ca7b861e2cc8f5c3e0998f500ab71ed2ddbb4fcb500eb3ce71f727"
+  },
+  "simulacion_unificada/test_algoritmo_meng.m": {
+    "bytes": 1360,
+    "sha256": "23e3cc6e8db74f94055e7d8ea7519d02a42859bb9c00ce5fda5df333487747f9"
+  },
+  "simulacion_unificada/test_sondeo_conservado.m": {
+    "bytes": 761,
+    "sha256": "552aa761161fef9908e60723239677dae3b52bc9f40b38818aaa85fe9771adad"
+  },
+  "Suplemento_R9.pdf": {
+    "bytes": 312981,
+    "sha256": "e9ef33e73672c125e2b5584ff68562187c32e39ee7dd91e13067fc8e59aaa89d"
+  },
+  "Suplemento_R9.tex": {
+    "bytes": 6506,
+    "sha256": "9a0e4bc5a2cddad3d7fa24b5bbac2824953aeee46a707008f28f784d462612c3"
+  },
+  "validacion_experimental/Validacion_Experimental_Final_X1_X3_Corregida-v2.csv": {
+    "bytes": 225862,
+    "sha256": "d694ff317928792f0cdff375f37cae2c439f291ed1862d1c4f2172df217f98a5"
+  }
+}

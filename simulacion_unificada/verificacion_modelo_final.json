@@ -1,0 +1,28 @@
+{
+  "controlador_guardado_igual_al_manifiesto": true,
+  "configuracion_portable": true,
+  "entradas_del_controlador": {
+    "in:5": [
+      "Algoritmo",
+      "out:1"
+    ],
+    "in:3": [
+      "Tiempo",
+      "out:1"
+    ],
+    "in:2": [
+      "PV_y_Boost",
+      "out:3"
+    ],
+    "in:1": [
+      "PV_y_Boost",
+      "out:2"
+    ],
+    "in:4": [
+      "Configuracion",
+      "out:1"
+    ]
+  },
+  "rotulo_PWM_75kHz": true,
+  "modelo_sha256": "6896a867f7f5d21dd32057c8b6facd566c9a05261815bfaa18c0e15a1aea38c7"
+}

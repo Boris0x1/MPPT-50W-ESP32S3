@@ -1,0 +1,41 @@
+\section{Referencia GMPP. Corrección de la Observación mayor 6}\label{sec:s3_obs6}
+Esta sección atiende la recomendación de barridos independientes por ventana, incertidumbre de referencia y análisis de sesgo/sensibilidad de las eficiencias. Reutiliza la evaluación metrológica anterior. El script \path{validacion_experimental/observacion_6/analizar_referencia_gmpp.py} opera sobre los CSV originales, las medias ya verificadas y las salidas de sensibilidad de malla existentes. Conserva sus SHA-256, sin ejecutar simulaciones ni recalcular la estadística de la campaña.
+
+\subsection{Independencia del procedimiento y correspondencia de las referencias}
+El procedimiento comunicado y el registro de 25 bloques documentan barridos previos a la ejecución de los siete algoritmos, con cien puntos por ventana, y comprobación posterior al bloque. Se toma el máximo del barrido completo antes de asignarlo como denominador común a los siete controles. La independencia requerida se refiere a esa adquisición y selección externas a la trayectoria de seguimiento. Compartir INA226, shunt y reloj conserva las contribuciones metrológicas comunes descritas en la sección 6.4; no se afirma independencia estadística de todos los errores.
+
+Se verifican los quince máximos de la tabla~\ref{tab:s3_gmpp}, cien puntos por ventana, y la correspondencia exacta con los cinco niveles temporales de X1/X3. Las quince curvas completas son de la repetición 3. Sus referencias energéticas son 37,30000, 99,50000, 98,72345, 85,60010 y 76,21100 J para E1, U2, X1, X3 y X5. En X1/X3 se comprueba la cuadratura sobre las muestras temporales; en E1/U2/X5 se verifica la asignación por ventanas estacionarias. Los otros veinte bloques tienen registros agregados. Se comprueba el enlace de las 25 asignaciones con los 175 denominadores, sin afirmar disponer de cien puntos archivados para cada bloque y ventana.
+
+La tabla resumida reutilizada es la tabla~\ref{tab:s3_gmpp}. El archivo derivado \path{referencias_GMPP_15_ventanas.csv} añade en sus quince filas $U_{G,ref}=0{,}003G$, $k=2$, y $u_{G,ref}=U_{G,ref}/2$, junto con $Q_{IV}$ original. La componente adoptada expandida va de 0,01650 a 0,14850 W. En las cinco ventanas con trazas, coincide con \path{u_GMPP_W}. La cobertura total de $Q_{IV}$ sigue sin asignarse; no se suma como fuente independiente a $U_{G,ref}$. El presupuesto físico de sensor y shunt conserva su definición en las secciones anteriores.
+
+\subsection{Sesgo de referencia y sensibilidad de los cocientes}
+Se define $b_w$ como el cambio relativo hipotético del máximo de la ventana $w$, con captura fija. Para pesos efectivos $d_w$ de cada nivel de referencia,
+\[
+B'=\sum_w d_wG_w(1+b_w),\qquad
+b_E=\frac{\sum_w d_wG_w b_w}{B},\qquad
+\eta_E'=\frac{\eta_E}{1+b_E}.
+\]
+Los pesos son los de la cuadratura documentada donde existen trazas. Si $|b_w|\le0{,}003$, resulta $|b_E|\le0{,}003$ incluso sin fijar correlaciones entre ventanas. Por ello se publican extremos coherentes de $\pm0{,}3\%$ como sensibilidad determinista. Estos extremos utilizan la escala expandida adoptada y no constituyen un IC conjunto ni se añaden al presupuesto físico.
+
+Para $\eta_{inst}(t)=100P_{PV}(t)/G(t)$, $\eta_{inst}'=\eta_{inst}/(1+b_w)$ y $\partial\eta_{inst}/\partial G=-\eta_{inst}/G$. Se conserva la definición existente de $\eta_f$, cociente de potencias medias en $[t_f-0{,}18;t_f-0{,}01]$ s. Su denominador recibe el mismo cambio ponderado dentro de esa ventana. En las trazas X1/X3, la referencia de la ventana final es constante y $\eta_f'=\eta_f/(1+b)$.
+
+Con una perturbación común, $\Delta\eta'=\Delta\eta/(1+b)$ y el sesgo exacto del contraste es $-b\Delta\eta/(1+b)$. La comparación usa la referencia compartida documentada por bloque. Como alternativa de sensibilidad, desajustes distintos acotan el contraste mediante
+\[
+\frac{\eta_a}{1+0{,}003}-\frac{\eta_b}{1-0{,}003}
+\ \le\ \Delta\eta'\ \le\
+\frac{\eta_a}{1-0{,}003}-\frac{\eta_b}{1+0{,}003}.
+\]
+Se publican ambos escenarios en \path{sensibilidad_diferencias_20_contrastes.csv}. Los contrastes temporales de cuatro controles utilizan corridas representativas alineadas por tiempo relativo; no se interpretan como mediciones simultáneas de dos controladores.
+
+En X1, la diferencia media Adaptive Meng with probing menos P\&O de 6,884 pp varía entre 6,863 y 6,904 pp bajo referencia común. En X3, 8,151 pp varía entre 8,127 y 8,176 pp. El coste del sondeo en X5, $-0{,}903$ pp, conserva el signo. El archivo de 35 grupos contiene todos los extremos de $\eta_E$. Las cotas de referencia específica también se conservan, incluso para los contrastes pequeños que cambian de signo.
+
+Se reutiliza además la sensibilidad cuadrática local de la sección 6.4: si su cambio relativo de referencia $b_q$ afectara al perfil completo, la nueva eficiencia sería $\eta_E/(1+b_q)$. El mayor cambio absoluto entre los 35 grupos es inferior a 0,185 pp. Es una hipótesis de sensibilidad respecto del máximo continuo; no corrige retrospectivamente los máximos discretos ni representa una cota probada del sesgo físico. Se mantiene separada de la componente adoptada y de los errores instrumentales.
+
+\subsection{Valores próximos o superiores al 100\%}
+\input{validacion_experimental/observacion_6/tabla_trazas_instantaneas}
+Las 5002 filas contienen ocho series de potencia de cuatro controles. Ninguna muestra supera el 100\%. El máximo global experimental de 94,942909\% aumenta a 95,228595\% al reducir únicamente el denominador un 0,3\%. Se limita este resultado a las trazas disponibles. La condición general $\eta_{inst}/(1+0{,}003)\le100\%$ equivale a $\eta_{inst}\le100{,}3\%$: hasta ese nivel, un exceso puede ser compatible con la componente adoptada de referencia por sí sola. Fuera de ella se deben considerar el presupuesto físico y posibles desajustes temporales o de condiciones; un exceso no identifica automáticamente una causa de medida.
+
+\input{validacion_experimental/observacion_6/tabla_excesos_simulados}
+Los dos excesos impresos en la tabla de recuperación del manuscrito proceden del banco determinista. El script usa los valores completos de \path{simulacion_unificada/metricas.csv}, no reconstruye señales de los porcentajes redondeados. El aumento relativo de referencia que llevaría $\eta_f$ a 100\% es exactamente $\eta_f/100-1$. El test de referencia de 0,027\% deja residuos de aproximadamente 0,019551 y 0,001961 pp. La comprobación numérica previa aporta una escala de comparación, sin garantizar una cota para estos dos casos. No basta para absorber completamente los excesos y la incertidumbre experimental adoptada no se aplica a estos ensayos numéricos. Se conserva el residuo y no se atribuye a ruido instrumental ni a una causa dinámica concreta sin evidencia que la identifique.
+
+\textbf{Dictamen. Observación mayor 6 corregida para el procedimiento y las referencias documentadas.} Se acreditan barridos por ventana previos al seguimiento, se reportan sus máximos e incertidumbres y se cuantifica la sensibilidad de $\eta_E$, del cociente instantáneo y de $\eta_f$, incluidas las diferencias en puntos porcentuales y los excesos numéricos conservados. Los límites de las curvas archivadas, las hipótesis metrológicas y los residuos numéricos quedan expresos. La corrección responde a los tres requisitos del evaluador y conserva los resultados de las observaciones 1, 2, 3 y 5.

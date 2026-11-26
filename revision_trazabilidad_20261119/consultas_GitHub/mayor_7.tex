@@ -1,0 +1,60 @@
+\Needspace{6\baselineskip}\label{consulta:M7}\par\textbf{Cómo llegar a los archivos en GitHub y qué comprobar.}\par\nopagebreak
+\begin{enumerate}\setlength{\itemsep}{4pt}\setlength{\parsep}{3pt}
+\item Abra el repositorio \url{https://github.com/Boris0x1/MPPT-50W-ESP32S3}. Para descargar todos los archivos, pulse \textit{Code} y luego \textit{Download ZIP}; descomprima el archivo conservando sus carpetas. Para descargar un archivo individual, ábralo y pulse \textit{Download raw file}. Los pasos siguientes parten de la raíz del repositorio.
+\item Regrese a la raíz del repositorio.
+\item Abra la carpeta \path{simulacion}.
+\item Abra la carpeta \path{modelos}.
+\item Descargue de esa carpeta los siguientes archivos y revíselos según se indica:
+\begin{itemize}\setlength{\itemsep}{2pt}\setlength{\parsep}{2pt}
+\item \path{MPPT_50W_Unificado.slx}: Modelo ejecutable de la planta y los controladores del banco de referencia.
+\item \path{MPPT_50W_Extendido.slx}: Modelo ejecutable de la extensión Adaptive Meng.
+\item \path{MPPT_50W_Combinacion_Mejorada.slx}: Modelo ejecutable de la versión final con retorno acelerado.
+\end{itemize}
+\item Regrese a la raíz del repositorio.
+\item Abra la carpeta \path{reproducibilidad}.
+\item Abra la carpeta \path{scripts}.
+\item Descargue de esa carpeta los siguientes archivos y revíselos según se indica:
+\begin{itemize}\setlength{\itemsep}{2pt}\setlength{\parsep}{2pt}
+\item \path{preparar_simulacion.m}: Prepara las copias con el código y la configuración del controlador elegido.
+\item \path{ejecutar_caso.m}: Ejecuta y guarda una corrida numérica con el modelo preparado.
+\end{itemize}
+\item Regrese a la raíz del repositorio.
+\item Abra la carpeta \path{revision_trazabilidad_20261119}.
+\item Descargue de esa carpeta los siguientes archivos y revíselos según se indica:
+\begin{itemize}\setlength{\itemsep}{2pt}\setlength{\parsep}{2pt}
+\item \path{verificar_modelos_simulink.m}: Prepara los siete modos y realiza la comprobación funcional documentada.
+\item \path{verificacion_modelos_Simulink.json}: Identifica los modelos, parámetros, preparaciones y resultados de la ejecución de 40 ms.
+\item \path{prueba_ejecucion_simulink_40ms.mat}: Conserva los 401 puntos de la comprobación separada.
+\item \path{comprobacion_Simulink.log}: Conserva el registro de la ejecución real en MATLAB/Simulink.
+\end{itemize}
+\item Regrese a la raíz del repositorio y entre en \href{https://github.com/Boris0x1/MPPT-50W-ESP32S3/tree/main/hardware_recibido}{\nolinkurl{hardware_recibido}}.
+\item Abra la carpeta \path{PCB_MMPT_DC-DC_BOOST}.
+\item Descargue de esa carpeta los siguientes archivos y revíselos según se indica:
+\begin{itemize}\setlength{\itemsep}{2pt}\setlength{\parsep}{2pt}
+\item \path{BOM_MPPT_ESP32-S3_2026-11-19.csv}: BOM exportada con la identificación de componentes.
+\item \path{Gerber_MPPT_ESP32-S3_PCB_MPPT_ESP32-S3_2026-11-19.zip}: Gerber y taladros para consultar la fabricación.
+\item \path{PCB_PCB_MPPT_ESP32-S3_2026-11-19.json}: Diseño editable de la PCB en formato JSON.
+\item \path{SCH_MPPT_ESP32-S3_2026-11-19.json}: Esquemático editable en formato JSON.
+\item \path{Sheet_1_2026-11-19_1.net}: Netlist exportada para consultar las conexiones.
+\item \path{Sheet_1_2026-11-19_2.net}: Netlist exportada para consultar las conexiones.
+\item \path{Sheet_1_2026-11-19.net}: Netlist exportada para consultar las conexiones.
+\end{itemize}
+\item Regrese a la raíz del repositorio y entre en \href{https://github.com/Boris0x1/MPPT-50W-ESP32S3/tree/main/hardware_recibido}{\nolinkurl{hardware_recibido}}.
+\item Abra la carpeta \path{PCB_SENSORES}.
+\item Descargue de esa carpeta los siguientes archivos y revíselos según se indica:
+\begin{itemize}\setlength{\itemsep}{2pt}\setlength{\parsep}{2pt}
+\item \path{BOM_ADQUISICIoN-DE-DATOS-PANEL_2026-11-19.csv}: BOM exportada con la identificación de componentes.
+\item \path{Gerber_ADQUISICIoN-DE-DATOS-PANEL_PCB_ADQUISICIoN-DE-DATOS-PANEL_2026-11-19.zip}: Gerber y taladros para consultar la fabricación.
+\item \path{PCB_PCB_ADQUISICIoN-DE-DATOS-PANEL_2026-11-19.json}: Diseño editable de la PCB en formato JSON.
+\item \path{SCH_ADQUISICIoN-DE-DATOS-PANEL_2026-11-19.json}: Esquemático editable en formato JSON.
+\item \path{Sheet_1_2026-11-19_1.net}: Netlist exportada para consultar las conexiones.
+\item \path{Sheet_1_2026-11-19_2.net}: Netlist exportada para consultar las conexiones.
+\item \path{Sheet_1_2026-11-19.net}: Netlist exportada para consultar las conexiones.
+\end{itemize}
+\item Para ejecutar los scripts o modelos, utilice la descarga completa obtenida mediante \textit{Code} $\rightarrow$ \textit{Download ZIP}. Conserve todas las subcarpetas. Las instrucciones de ejecución están en \path{LEEME.txt}, en la raíz del repositorio.
+\item Regrese a la raíz del repositorio.
+\item Descargue de esa carpeta los siguientes archivos y revíselos según se indica:
+\begin{itemize}\setlength{\itemsep}{2pt}\setlength{\parsep}{2pt}
+\item \path{main.pdf}: Abra el manuscrito y contraste las secciones, ecuaciones, tablas o figuras indicadas en la ubicación de esta respuesta.
+\end{itemize}
+\end{enumerate}\label{finconsulta:M7}

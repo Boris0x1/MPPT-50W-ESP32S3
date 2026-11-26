@@ -1,0 +1,3187 @@
+[
+  {
+    "energia_J": 96.8685043096223,
+    "referencia_J": 99.92242237350028,
+    "eta_E": 96.94371093960999,
+    "deficit_J": 3.0689378934267983,
+    "eta_final": 100.02884915614435,
+    "rizado_W": 0.0001434621318594509,
+    "tiempo_ejecucion_s": 400.2788295,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.336,
+        "censura_s": 0.5
+      },
+      {
+        "evento_s": 0.5,
+        "recuperacion_s": 0.0010000000000000009,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 1.5,
+        "recuperacion_s": 0.001000000000000112,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 2.5,
+        "recuperacion_s": 0.001000000000000334,
+        "censura_s": 0.5
+      }
+    ],
+    "arranque95_s": 0.336,
+    "archivo": "cache__U2_rampa__Sondeo_cache.mat",
+    "perfil": "U2_rampa",
+    "variante": "Sondeo_cache",
+    "etapa": "cache",
+    "sha256": "7ba9e360281b7b237b57d83eeee11a0f7d2a1f697c602747a4528467c1d2d380"
+  },
+  {
+    "energia_J": 20.353384243837752,
+    "referencia_J": 21.078942320159264,
+    "eta_E": 96.55790093591361,
+    "deficit_J": 0.726551177649917,
+    "eta_final": 99.97456321979881,
+    "rizado_W": 0.0003753433202273726,
+    "tiempo_ejecucion_s": 24.8930558,
+    "excursiones_s": 0.06400000000000006,
+    "deficit_excursiones_J": 0.058846080104903234,
+    "exploraciones": 1,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.224,
+        "censura_s": 2.0
+      }
+    ],
+    "arranque95_s": 0.224,
+    "archivo": "calibracion__PSC_moderado__Integrado_piso002.mat",
+    "perfil": "PSC_moderado",
+    "variante": "Integrado_piso002",
+    "etapa": "calibracion",
+    "sha256": "90c26a98ef9ca6f2563273e8b3e257b832f985ec4cc3b2bda3a63505df22f7d2"
+  },
+  {
+    "energia_J": 96.76186616080216,
+    "referencia_J": 99.92242237350028,
+    "eta_E": 96.83698999921732,
+    "deficit_J": 3.174698926585461,
+    "eta_final": 100.01440578570067,
+    "rizado_W": 0.02505639996222797,
+    "tiempo_ejecucion_s": 265.2401681,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.318,
+        "censura_s": 0.5
+      },
+      {
+        "evento_s": 0.5,
+        "recuperacion_s": 0.0010000000000000009,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 1.5,
+        "recuperacion_s": 0.001000000000000112,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 2.5,
+        "recuperacion_s": 0.001000000000000334,
+        "censura_s": 0.5
+      }
+    ],
+    "arranque95_s": 0.318,
+    "archivo": "calibracion__U2_rampa__Integrado_piso002.mat",
+    "perfil": "U2_rampa",
+    "variante": "Integrado_piso002",
+    "etapa": "calibracion",
+    "sha256": "35ee8b98a7e0d803fa75ec3fd80f8c7cd91fe816064f165e7cd69737337229ec"
+  },
+  {
+    "energia_J": 96.87031840243566,
+    "referencia_J": 99.92242237350028,
+    "eta_E": 96.94552644084612,
+    "deficit_J": 3.06664159479564,
+    "eta_final": 100.02763376234749,
+    "rizado_W": 0.0002939326474127313,
+    "tiempo_ejecucion_s": 101.9598188,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.336,
+        "censura_s": 0.5
+      },
+      {
+        "evento_s": 0.5,
+        "recuperacion_s": 0.0010000000000000009,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 1.5,
+        "recuperacion_s": 0.001000000000000112,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 2.5,
+        "recuperacion_s": 0.001000000000000334,
+        "censura_s": 0.5
+      }
+    ],
+    "arranque95_s": 0.336,
+    "archivo": "calibracion__U2_rampa__Sondeo_2us.mat",
+    "perfil": "U2_rampa",
+    "variante": "Sondeo_2us",
+    "etapa": "calibracion",
+    "sha256": "38d4acf3f11c68bc0b035a52fcba353416fbcd675212f3554a31874902f36ffe"
+  },
+  {
+    "energia_J": 80.0722744002681,
+    "referencia_J": 99.06563692288995,
+    "eta_E": 80.82749668544929,
+    "deficit_J": 19.060559052847726,
+    "eta_final": 100.02896125281639,
+    "rizado_W": 0.0065634736397797155,
+    "tiempo_ejecucion_s": 36.1211293,
+    "excursiones_s": 1.294,
+    "deficit_excursiones_J": 5.115517659669944,
+    "exploraciones": 3,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.138,
+        "censura_s": 0.83
+      },
+      {
+        "evento_s": 0.83,
+        "recuperacion_s": 0.5580000000000002,
+        "censura_s": 0.84
+      },
+      {
+        "evento_s": 1.67,
+        "recuperacion_s": 0.10000000000000009,
+        "censura_s": 0.7600000000000002
+      },
+      {
+        "evento_s": 2.43,
+        "recuperacion_s": null,
+        "censura_s": 0.7399999999999998
+      },
+      {
+        "evento_s": 3.17,
+        "recuperacion_s": 0.30400000000000027,
+        "censura_s": 0.8300000000000001
+      }
+    ],
+    "arranque95_s": 0.138,
+    "archivo": "calibracion__X1_escalones_y_carga__Integrado_piso002.mat",
+    "perfil": "X1_escalones_y_carga",
+    "variante": "Integrado_piso002",
+    "etapa": "calibracion",
+    "sha256": "5a9429abb3b76e061c41b637c8492b624c01373c3de25841d01ba69e69d3a439"
+  },
+  {
+    "energia_J": 32.861455827985104,
+    "referencia_J": 37.39795357310693,
+    "eta_E": 87.8696631454614,
+    "deficit_J": 4.5491589884305075,
+    "eta_final": 99.90506479071414,
+    "rizado_W": 0.1764685859261803,
+    "tiempo_ejecucion_s": 10.9573268,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.248,
+        "censura_s": 0.3
+      },
+      {
+        "evento_s": 0.3,
+        "recuperacion_s": null,
+        "censura_s": 0.2
+      },
+      {
+        "evento_s": 0.5,
+        "recuperacion_s": 0.0010000000000000009,
+        "censura_s": 0.5
+      }
+    ],
+    "arranque95_s": 0.248,
+    "archivo": "final__E1_escalones_articulo__INC.mat",
+    "perfil": "E1_escalones_articulo",
+    "variante": "INC",
+    "etapa": "final",
+    "sha256": "a45c6a2a43db25ad68d770fc0dbc1df777270d4917ad797aa3130eddc09283e5"
+  },
+  {
+    "energia_J": 33.093522291079054,
+    "referencia_J": 37.39795357310693,
+    "eta_E": 88.49019566374557,
+    "deficit_J": 4.323309180335748,
+    "eta_final": 99.90090150566675,
+    "rizado_W": 0.0009598329562336971,
+    "tiempo_ejecucion_s": 10.4077682,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": null,
+        "censura_s": 0.3
+      },
+      {
+        "evento_s": 0.3,
+        "recuperacion_s": null,
+        "censura_s": 0.2
+      },
+      {
+        "evento_s": 0.5,
+        "recuperacion_s": 0.0010000000000000009,
+        "censura_s": 0.5
+      }
+    ],
+    "arranque95_s": null,
+    "archivo": "final__E1_escalones_articulo__Integrado.mat",
+    "perfil": "E1_escalones_articulo",
+    "variante": "Integrado",
+    "etapa": "final",
+    "sha256": "4f8f617455d7e158de6cf261fe9d985658c99c3c532cc97abdbad0d5e3100221"
+  },
+  {
+    "energia_J": 32.6697367200894,
+    "referencia_J": 37.39795357310693,
+    "eta_E": 87.35701715930891,
+    "deficit_J": 4.739428583106415,
+    "eta_final": 99.99633343199172,
+    "rizado_W": 0.024700669905335815,
+    "tiempo_ejecucion_s": 10.5104998,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": null,
+        "censura_s": 0.3
+      },
+      {
+        "evento_s": 0.3,
+        "recuperacion_s": null,
+        "censura_s": 0.2
+      },
+      {
+        "evento_s": 0.5,
+        "recuperacion_s": 0.01200000000000001,
+        "censura_s": 0.5
+      }
+    ],
+    "arranque95_s": null,
+    "archivo": "final__E1_escalones_articulo__Meng_fijo.mat",
+    "perfil": "E1_escalones_articulo",
+    "variante": "Meng_fijo",
+    "etapa": "final",
+    "sha256": "e96a1ad211639b7e519382b60d5a181e080111daea8ef87503106de92681b997"
+  },
+  {
+    "energia_J": 35.056572402001564,
+    "referencia_J": 37.39795357310693,
+    "eta_E": 93.73927996747643,
+    "deficit_J": 2.3567354489590544,
+    "eta_final": 98.83470326469599,
+    "rizado_W": 2.3244555836905505,
+    "tiempo_ejecucion_s": 16.647196,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.2,
+        "censura_s": 0.3
+      },
+      {
+        "evento_s": 0.3,
+        "recuperacion_s": 0.04200000000000004,
+        "censura_s": 0.2
+      },
+      {
+        "evento_s": 0.5,
+        "recuperacion_s": 0.0010000000000000009,
+        "censura_s": 0.5
+      }
+    ],
+    "arranque95_s": 0.2,
+    "archivo": "final__E1_escalones_articulo__Meng_VI.mat",
+    "perfil": "E1_escalones_articulo",
+    "variante": "Meng_VI",
+    "etapa": "final",
+    "sha256": "69bfeed30eaca3532ab57b51e4c6413be84b803678c86d6abee9ca81cc80f655"
+  },
+  {
+    "energia_J": 32.74539022999856,
+    "referencia_J": 37.39795357310693,
+    "eta_E": 87.55931034030147,
+    "deficit_J": 4.664175468274823,
+    "eta_final": 99.93518421495384,
+    "rizado_W": 0.13279730584752514,
+    "tiempo_ejecucion_s": 11.398469,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.248,
+        "censura_s": 0.3
+      },
+      {
+        "evento_s": 0.3,
+        "recuperacion_s": null,
+        "censura_s": 0.2
+      },
+      {
+        "evento_s": 0.5,
+        "recuperacion_s": 0.010000000000000009,
+        "censura_s": 0.5
+      }
+    ],
+    "arranque95_s": 0.248,
+    "archivo": "final__E1_escalones_articulo__PO.mat",
+    "perfil": "E1_escalones_articulo",
+    "variante": "PO",
+    "etapa": "final",
+    "sha256": "4b73da6fea8d060496a776b4806e223a9c956af7c93a8bae5cbfc9e86cfd57f0"
+  },
+  {
+    "energia_J": 32.75634181122079,
+    "referencia_J": 37.39795357310693,
+    "eta_E": 87.58859424537083,
+    "deficit_J": 4.654436543190825,
+    "eta_final": 100.008938404711,
+    "rizado_W": 0.0004149126020607241,
+    "tiempo_ejecucion_s": 10.2750728,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.248,
+        "censura_s": 0.3
+      },
+      {
+        "evento_s": 0.3,
+        "recuperacion_s": null,
+        "censura_s": 0.2
+      },
+      {
+        "evento_s": 0.5,
+        "recuperacion_s": 0.010000000000000009,
+        "censura_s": 0.5
+      }
+    ],
+    "arranque95_s": 0.248,
+    "archivo": "final__E1_escalones_articulo__Sondeo_base.mat",
+    "perfil": "E1_escalones_articulo",
+    "variante": "Sondeo_base",
+    "etapa": "final",
+    "sha256": "c49ed4542c01317258bffa147319d0910d01fd404765873f1a48f6436fa326f1"
+  },
+  {
+    "energia_J": 48.02630688511242,
+    "referencia_J": 49.830183829059195,
+    "eta_E": 96.37995125577919,
+    "deficit_J": 1.8038769439467766,
+    "eta_final": 99.94329699706338,
+    "rizado_W": 0.10449225369657,
+    "tiempo_ejecucion_s": 10.88801,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.11800000000000001,
+        "censura_s": 0.3
+      },
+      {
+        "evento_s": 0.3,
+        "recuperacion_s": 0.0010000000000000009,
+        "censura_s": 0.7
+      }
+    ],
+    "arranque95_s": 0.11800000000000001,
+    "archivo": "final__E2_rampa20_articulo__INC.mat",
+    "perfil": "E2_rampa20_articulo",
+    "variante": "INC",
+    "etapa": "final",
+    "sha256": "5bbd9803d0e4a3f51398749d8947e8cb0d5c4114d057d1c2003b0fe394022b89"
+  },
+  {
+    "energia_J": 48.000367420402114,
+    "referencia_J": 49.830183829059195,
+    "eta_E": 96.32789552827218,
+    "deficit_J": 1.8298164086570787,
+    "eta_final": 99.97963704431214,
+    "rizado_W": 0.003933901081154545,
+    "tiempo_ejecucion_s": 10.6843067,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.128,
+        "censura_s": 0.3
+      },
+      {
+        "evento_s": 0.3,
+        "recuperacion_s": 0.0010000000000000009,
+        "censura_s": 0.7
+      }
+    ],
+    "arranque95_s": 0.128,
+    "archivo": "final__E2_rampa20_articulo__Integrado.mat",
+    "perfil": "E2_rampa20_articulo",
+    "variante": "Integrado",
+    "etapa": "final",
+    "sha256": "fcd1601122104aff2f19960d2a3495503b62ac09133221a643815ad5e7eee887"
+  },
+  {
+    "energia_J": 47.96800184364618,
+    "referencia_J": 49.830183829059195,
+    "eta_E": 96.26294377760843,
+    "deficit_J": 1.8621819854130215,
+    "eta_final": 99.97274065894193,
+    "rizado_W": 0.046328527602298664,
+    "tiempo_ejecucion_s": 13.8113159,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.128,
+        "censura_s": 0.3
+      },
+      {
+        "evento_s": 0.3,
+        "recuperacion_s": 0.0010000000000000009,
+        "censura_s": 0.7
+      }
+    ],
+    "arranque95_s": 0.128,
+    "archivo": "final__E2_rampa20_articulo__Meng_fijo.mat",
+    "perfil": "E2_rampa20_articulo",
+    "variante": "Meng_fijo",
+    "etapa": "final",
+    "sha256": "8860b2554aca43cec710f6f8c75c55ec019d4b6dfe326dfa4401c54403e2c170"
+  },
+  {
+    "energia_J": 47.589252181681886,
+    "referencia_J": 49.830183829059195,
+    "eta_E": 95.50286297344446,
+    "deficit_J": 2.2409316473773027,
+    "eta_final": 98.69156682529861,
+    "rizado_W": 4.146580272091704,
+    "tiempo_ejecucion_s": 16.4851435,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.094,
+        "censura_s": 0.3
+      },
+      {
+        "evento_s": 0.3,
+        "recuperacion_s": 0.02200000000000002,
+        "censura_s": 0.7
+      }
+    ],
+    "arranque95_s": 0.094,
+    "archivo": "final__E2_rampa20_articulo__Meng_VI.mat",
+    "perfil": "E2_rampa20_articulo",
+    "variante": "Meng_VI",
+    "etapa": "final",
+    "sha256": "bb046cbc5af75b521882be25944cf9d674555abdfc50eae272b3476069ca6026"
+  },
+  {
+    "energia_J": 48.03902481829855,
+    "referencia_J": 49.830183829059195,
+    "eta_E": 96.40547380498302,
+    "deficit_J": 1.7911590107606448,
+    "eta_final": 99.94973959030827,
+    "rizado_W": 0.15808479963055078,
+    "tiempo_ejecucion_s": 10.5616568,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.11800000000000001,
+        "censura_s": 0.3
+      },
+      {
+        "evento_s": 0.3,
+        "recuperacion_s": 0.0010000000000000009,
+        "censura_s": 0.7
+      }
+    ],
+    "arranque95_s": 0.11800000000000001,
+    "archivo": "final__E2_rampa20_articulo__PO.mat",
+    "perfil": "E2_rampa20_articulo",
+    "variante": "PO",
+    "etapa": "final",
+    "sha256": "18984b49fd9c3987d23d8d8386a61fe271bf1b5bfd2773d2fa1f48e78a3ed514"
+  },
+  {
+    "energia_J": 48.044894504117316,
+    "referencia_J": 49.830183829059195,
+    "eta_E": 96.41725318319865,
+    "deficit_J": 1.7852893249418769,
+    "eta_final": 99.9567003752137,
+    "rizado_W": 0.014612092427995549,
+    "tiempo_ejecucion_s": 10.6581615,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.11800000000000001,
+        "censura_s": 0.3
+      },
+      {
+        "evento_s": 0.3,
+        "recuperacion_s": 0.0010000000000000009,
+        "censura_s": 0.7
+      }
+    ],
+    "arranque95_s": 0.11800000000000001,
+    "archivo": "final__E2_rampa20_articulo__Sondeo_base.mat",
+    "perfil": "E2_rampa20_articulo",
+    "variante": "Sondeo_base",
+    "etapa": "final",
+    "sha256": "181d5cd54b93aebb62fe13bfaa83a7f818bd695ca1fe094a93c8805392e658f5"
+  },
+  {
+    "energia_J": 48.51864961760957,
+    "referencia_J": 50.32302299935383,
+    "eta_E": 96.41441774718615,
+    "deficit_J": 1.8043733817442702,
+    "eta_final": 99.93672238436994,
+    "rizado_W": 0.11024201627827068,
+    "tiempo_ejecucion_s": 11.6458414,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.11800000000000001,
+        "censura_s": 0.3
+      },
+      {
+        "evento_s": 0.3,
+        "recuperacion_s": 0.0010000000000000009,
+        "censura_s": 0.7
+      }
+    ],
+    "arranque95_s": 0.11800000000000001,
+    "archivo": "final__E3_rampa50_articulo__INC.mat",
+    "perfil": "E3_rampa50_articulo",
+    "variante": "INC",
+    "etapa": "final",
+    "sha256": "76b2ce093bc064ef5928d14e7627e91655de4e6399e1ad02ff5f9afc7af3ba80"
+  },
+  {
+    "energia_J": 48.49103903294828,
+    "referencia_J": 50.32302299935383,
+    "eta_E": 96.35955104201695,
+    "deficit_J": 1.8319839664055593,
+    "eta_final": 99.97329669742776,
+    "rizado_W": 0.005454668233227267,
+    "tiempo_ejecucion_s": 10.8667707,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.128,
+        "censura_s": 0.3
+      },
+      {
+        "evento_s": 0.3,
+        "recuperacion_s": 0.0010000000000000009,
+        "censura_s": 0.7
+      }
+    ],
+    "arranque95_s": 0.128,
+    "archivo": "final__E3_rampa50_articulo__Integrado.mat",
+    "perfil": "E3_rampa50_articulo",
+    "variante": "Integrado",
+    "etapa": "final",
+    "sha256": "aa9a6bcf9c885fb1035bb7d8c1fe37da5b78e09599dda359c4eba55ea295913d"
+  },
+  {
+    "energia_J": 48.454772931357596,
+    "referencia_J": 50.32302299935383,
+    "eta_E": 96.28748442234834,
+    "deficit_J": 1.8682500679962408,
+    "eta_final": 99.95770978076355,
+    "rizado_W": 0.04915890523562183,
+    "tiempo_ejecucion_s": 12.035631,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.128,
+        "censura_s": 0.3
+      },
+      {
+        "evento_s": 0.3,
+        "recuperacion_s": 0.0010000000000000009,
+        "censura_s": 0.7
+      }
+    ],
+    "arranque95_s": 0.128,
+    "archivo": "final__E3_rampa50_articulo__Meng_fijo.mat",
+    "perfil": "E3_rampa50_articulo",
+    "variante": "Meng_fijo",
+    "etapa": "final",
+    "sha256": "7516b300d28e1504de93bdb4fc56b094ae5cc1f92de28f8eab04edea6718bdf4"
+  },
+  {
+    "energia_J": 48.11513669761494,
+    "referencia_J": 50.32302299935383,
+    "eta_E": 95.61257219828141,
+    "deficit_J": 2.207886301738892,
+    "eta_final": 98.33420360200935,
+    "rizado_W": 4.448573039669121,
+    "tiempo_ejecucion_s": 16.296381,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.094,
+        "censura_s": 0.3
+      },
+      {
+        "evento_s": 0.3,
+        "recuperacion_s": 0.02200000000000002,
+        "censura_s": 0.7
+      }
+    ],
+    "arranque95_s": 0.094,
+    "archivo": "final__E3_rampa50_articulo__Meng_VI.mat",
+    "perfil": "E3_rampa50_articulo",
+    "variante": "Meng_VI",
+    "etapa": "final",
+    "sha256": "ae4e5ed263afb865cbb424d280730efe19ce1ac69af7f4b8729d8d3bf2d98afb"
+  },
+  {
+    "energia_J": 48.529572518086226,
+    "referencia_J": 50.32302299935383,
+    "eta_E": 96.43612332015381,
+    "deficit_J": 1.7934504812676124,
+    "eta_final": 99.9399095933164,
+    "rizado_W": 0.10063048034491828,
+    "tiempo_ejecucion_s": 10.6830638,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.11800000000000001,
+        "censura_s": 0.3
+      },
+      {
+        "evento_s": 0.3,
+        "recuperacion_s": 0.0010000000000000009,
+        "censura_s": 0.7
+      }
+    ],
+    "arranque95_s": 0.11800000000000001,
+    "archivo": "final__E3_rampa50_articulo__PO.mat",
+    "perfil": "E3_rampa50_articulo",
+    "variante": "PO",
+    "etapa": "final",
+    "sha256": "c29dc073019fda9e1e694f6b2afb4def192dc245940ad1addb9bbd78ad217496"
+  },
+  {
+    "energia_J": 48.52934283136466,
+    "referencia_J": 50.32302299935383,
+    "eta_E": 96.43566689542438,
+    "deficit_J": 1.7936801679891823,
+    "eta_final": 99.92668562451695,
+    "rizado_W": 0.020702834611263654,
+    "tiempo_ejecucion_s": 10.7151859,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.11800000000000001,
+        "censura_s": 0.3
+      },
+      {
+        "evento_s": 0.3,
+        "recuperacion_s": 0.0010000000000000009,
+        "censura_s": 0.7
+      }
+    ],
+    "arranque95_s": 0.11800000000000001,
+    "archivo": "final__E3_rampa50_articulo__Sondeo_base.mat",
+    "perfil": "E3_rampa50_articulo",
+    "variante": "Sondeo_base",
+    "etapa": "final",
+    "sha256": "93e15c59b15b27dd4997ee3b57ad8b832a45128f988d01ff2d0537d80ee29885"
+  },
+  {
+    "energia_J": 86.31318606286541,
+    "referencia_J": 90.80422092375466,
+    "eta_E": 95.05415627687591,
+    "deficit_J": 4.567471307405801,
+    "eta_final": 99.90976438244743,
+    "rizado_W": 0.0576304727066983,
+    "tiempo_ejecucion_s": 65.4826387,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.11800000000000001,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 1.0,
+        "recuperacion_s": 0.32800000000000007,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 2.0,
+        "recuperacion_s": 0.1419999999999999,
+        "censura_s": 1.0
+      }
+    ],
+    "arranque95_s": 0.11800000000000001,
+    "archivo": "final__PSC_dinamico__INC.mat",
+    "perfil": "PSC_dinamico",
+    "variante": "INC",
+    "etapa": "final",
+    "sha256": "31faea374591d677fc1fbb8beef29f69d287b0c71821fb6e25fee512dba12f93"
+  },
+  {
+    "energia_J": 83.21216805573997,
+    "referencia_J": 90.80422092375466,
+    "eta_E": 91.63909695961216,
+    "deficit_J": 7.668493074006211,
+    "eta_final": 99.92621884165918,
+    "rizado_W": 0.12092514336726978,
+    "tiempo_ejecucion_s": 65.3709847,
+    "excursiones_s": 1.2599999999999998,
+    "deficit_excursiones_J": 5.573154131958827,
+    "exploraciones": 2,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.128,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 1.0,
+        "recuperacion_s": 0.514,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 2.0,
+        "recuperacion_s": 0.16599999999999993,
+        "censura_s": 1.0
+      }
+    ],
+    "arranque95_s": 0.128,
+    "archivo": "final__PSC_dinamico__Integrado.mat",
+    "perfil": "PSC_dinamico",
+    "variante": "Integrado",
+    "etapa": "final",
+    "sha256": "b94a47664d3c4bc54594cb94f1df4c491e4ccab0df0db7c5427baf092c6d8312"
+  },
+  {
+    "energia_J": 86.14215223907289,
+    "referencia_J": 90.80422092375466,
+    "eta_E": 94.86580179064985,
+    "deficit_J": 4.738774598658736,
+    "eta_final": 99.981342776922,
+    "rizado_W": 0.042833550023761546,
+    "tiempo_ejecucion_s": 67.0464199,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.128,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 1.0,
+        "recuperacion_s": 0.28,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 2.0,
+        "recuperacion_s": 0.17799999999999994,
+        "censura_s": 1.0
+      }
+    ],
+    "arranque95_s": 0.128,
+    "archivo": "final__PSC_dinamico__Meng_fijo.mat",
+    "perfil": "PSC_dinamico",
+    "variante": "Meng_fijo",
+    "etapa": "final",
+    "sha256": "dc58e77009551ea7ea8b7e692f41c9a1452cbf52bcaa7358e0c9f14c70e10766"
+  },
+  {
+    "energia_J": 77.99704263742225,
+    "referencia_J": 90.80422092375466,
+    "eta_E": 85.89583374424173,
+    "deficit_J": 12.882747508692994,
+    "eta_final": 88.83056152802763,
+    "rizado_W": 4.4564239316345144,
+    "tiempo_ejecucion_s": 73.8199059,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.094,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 1.0,
+        "recuperacion_s": null,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 2.0,
+        "recuperacion_s": null,
+        "censura_s": 1.0
+      }
+    ],
+    "arranque95_s": 0.094,
+    "archivo": "final__PSC_dinamico__Meng_VI.mat",
+    "perfil": "PSC_dinamico",
+    "variante": "Meng_VI",
+    "etapa": "final",
+    "sha256": "46adc47c2eaa06c9ee791aacb64f28d34d49ca2e5e452eb3b324264716cfad39"
+  },
+  {
+    "energia_J": 86.26521327438559,
+    "referencia_J": 90.80422092375466,
+    "eta_E": 95.0013252652866,
+    "deficit_J": 4.615433642869292,
+    "eta_final": 99.90841019835199,
+    "rizado_W": 0.05777130520037588,
+    "tiempo_ejecucion_s": 64.8948613,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.11800000000000001,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 1.0,
+        "recuperacion_s": 0.3420000000000001,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 2.0,
+        "recuperacion_s": 0.1419999999999999,
+        "censura_s": 1.0
+      }
+    ],
+    "arranque95_s": 0.11800000000000001,
+    "archivo": "final__PSC_dinamico__PO.mat",
+    "perfil": "PSC_dinamico",
+    "variante": "PO",
+    "etapa": "final",
+    "sha256": "06bb403b2fd202f100b41d49b18e42c3da00a3a423f5bdd32e2a7c6123dc7e06"
+  },
+  {
+    "energia_J": 84.7311472778458,
+    "referencia_J": 90.80422092375466,
+    "eta_E": 93.31190380344961,
+    "deficit_J": 6.149552272972098,
+    "eta_final": 99.96537533529245,
+    "rizado_W": 0.000675164589051036,
+    "tiempo_ejecucion_s": 65.7878167,
+    "excursiones_s": 1.0579999999999998,
+    "deficit_excursiones_J": 4.103004800740518,
+    "exploraciones": 2,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.11800000000000001,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 1.0,
+        "recuperacion_s": 0.3380000000000001,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 2.0,
+        "recuperacion_s": 0.14400000000000013,
+        "censura_s": 1.0
+      }
+    ],
+    "arranque95_s": 0.11800000000000001,
+    "archivo": "final__PSC_dinamico__Sondeo_base.mat",
+    "perfil": "PSC_dinamico",
+    "variante": "Sondeo_base",
+    "etapa": "final",
+    "sha256": "b381a4f63b1f88dd10a96b2039e56c0a1bcfad1614a9e45b66da018559722ecf"
+  },
+  {
+    "energia_J": 21.78265825087168,
+    "referencia_J": 22.547398057086532,
+    "eta_E": 96.60830130253323,
+    "deficit_J": 0.7649071490020879,
+    "eta_final": 99.91793312226264,
+    "rizado_W": 0.035298127588953676,
+    "tiempo_ejecucion_s": 44.53154,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.228,
+        "censura_s": 2.0
+      }
+    ],
+    "arranque95_s": 0.228,
+    "archivo": "final__PSC_fuerte__INC.mat",
+    "perfil": "PSC_fuerte",
+    "variante": "INC",
+    "etapa": "final",
+    "sha256": "a0db143d277d0d150a73e4f241f99d09eb53079494f0f00be58dc32af5de919c"
+  },
+  {
+    "energia_J": 21.663848161865694,
+    "referencia_J": 22.547398057086532,
+    "eta_E": 96.08136649300364,
+    "deficit_J": 0.8840625438230231,
+    "eta_final": 99.93827011325519,
+    "rizado_W": 0.0004990085879246209,
+    "tiempo_ejecucion_s": 43.7390397,
+    "excursiones_s": 0.06400000000000006,
+    "deficit_excursiones_J": 0.06689265078840731,
+    "exploraciones": 1,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.24000000000000002,
+        "censura_s": 2.0
+      }
+    ],
+    "arranque95_s": 0.24000000000000002,
+    "archivo": "final__PSC_fuerte__Integrado.mat",
+    "perfil": "PSC_fuerte",
+    "variante": "Integrado",
+    "etapa": "final",
+    "sha256": "d80061d74fd3585fd2d37f6d30d1f66a91c0e256e85f5b49543cddf0f8460531"
+  },
+  {
+    "energia_J": 21.782974201144544,
+    "referencia_J": 22.547398057086532,
+    "eta_E": 96.60970257407712,
+    "deficit_J": 0.7650740539746022,
+    "eta_final": 99.96176699150628,
+    "rizado_W": 0.0275801728125753,
+    "tiempo_ejecucion_s": 45.3512782,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.23,
+        "censura_s": 2.0
+      }
+    ],
+    "arranque95_s": 0.23,
+    "archivo": "final__PSC_fuerte__Meng_fijo.mat",
+    "perfil": "PSC_fuerte",
+    "variante": "Meng_fijo",
+    "etapa": "final",
+    "sha256": "95fe911862307784aa11439cedeffff27400cbd214db8ab903b7b8b3490fa6fe"
+  },
+  {
+    "energia_J": 22.210566627430502,
+    "referencia_J": 22.547398057086532,
+    "eta_E": 98.50611840531123,
+    "deficit_J": 0.33712355355127543,
+    "eta_final": 99.84099979891185,
+    "rizado_W": 0.10644780318824054,
+    "tiempo_ejecucion_s": 43.6816554,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.084,
+        "censura_s": 2.0
+      }
+    ],
+    "arranque95_s": 0.084,
+    "archivo": "final__PSC_fuerte__Meng_VI.mat",
+    "perfil": "PSC_fuerte",
+    "variante": "Meng_VI",
+    "etapa": "final",
+    "sha256": "3311b280a69d72d12d90daae6cb8e9c0dd16d7d6eb483f5ea618511e0cc3a198"
+  },
+  {
+    "energia_J": 21.778036118979923,
+    "referencia_J": 22.547398057086532,
+    "eta_E": 96.58780167823043,
+    "deficit_J": 0.7693930749744452,
+    "eta_final": 99.88340676407677,
+    "rizado_W": 0.034793094848682316,
+    "tiempo_ejecucion_s": 44.5699359,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.228,
+        "censura_s": 2.0
+      }
+    ],
+    "arranque95_s": 0.228,
+    "archivo": "final__PSC_fuerte__PO.mat",
+    "perfil": "PSC_fuerte",
+    "variante": "PO",
+    "etapa": "final",
+    "sha256": "c15039126834b48a883ecc4414014a2baea6c97ab7fe6a3a114b601a0cfea8ba"
+  },
+  {
+    "energia_J": 21.724696117827868,
+    "referencia_J": 22.547398057086532,
+    "eta_E": 96.35123335661298,
+    "deficit_J": 0.8232214909990481,
+    "eta_final": 99.9382689122681,
+    "rizado_W": 0.0004989895862621552,
+    "tiempo_ejecucion_s": 46.0754819,
+    "excursiones_s": 0.06400000000000006,
+    "deficit_excursiones_J": 0.06685262209973211,
+    "exploraciones": 1,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.228,
+        "censura_s": 2.0
+      }
+    ],
+    "arranque95_s": 0.228,
+    "archivo": "final__PSC_fuerte__Sondeo_base.mat",
+    "perfil": "PSC_fuerte",
+    "variante": "Sondeo_base",
+    "etapa": "final",
+    "sha256": "56309ff88dd569d1cc478e1b2de74b6f57f1fb230ca9447efd28c19dbed290c6"
+  },
+  {
+    "energia_J": 20.448560924156954,
+    "referencia_J": 21.078942320159264,
+    "eta_E": 97.00942586953506,
+    "deficit_J": 0.6309690842177476,
+    "eta_final": 99.9445833619162,
+    "rizado_W": 0.0489269248165094,
+    "tiempo_ejecucion_s": 50.4061096,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.21200000000000002,
+        "censura_s": 2.0
+      }
+    ],
+    "arranque95_s": 0.21200000000000002,
+    "archivo": "final__PSC_moderado__INC.mat",
+    "perfil": "PSC_moderado",
+    "variante": "INC",
+    "etapa": "final",
+    "sha256": "c5d480076895e5110f2c13ea985281ab884a706eec781dca67876f9c3c9996a9"
+  },
+  {
+    "energia_J": 20.353384243837752,
+    "referencia_J": 21.078942320159264,
+    "eta_E": 96.55790093591361,
+    "deficit_J": 0.726551177649917,
+    "eta_final": 99.97456321979881,
+    "rizado_W": 0.0003753433202273726,
+    "tiempo_ejecucion_s": 43.8699364,
+    "excursiones_s": 0.06400000000000006,
+    "deficit_excursiones_J": 0.058846080104903234,
+    "exploraciones": 1,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.224,
+        "censura_s": 2.0
+      }
+    ],
+    "arranque95_s": 0.224,
+    "archivo": "final__PSC_moderado__Integrado.mat",
+    "perfil": "PSC_moderado",
+    "variante": "Integrado",
+    "etapa": "final",
+    "sha256": "96d9e43666bac776ec669ceb8ee093362ac1ff84cb36012a566566188c092545"
+  },
+  {
+    "energia_J": 20.36359266789619,
+    "referencia_J": 21.078942320159264,
+    "eta_E": 96.60633042494293,
+    "deficit_J": 0.7167300985316626,
+    "eta_final": 99.985644402003,
+    "rizado_W": 0.02936108985886854,
+    "tiempo_ejecucion_s": 51.5459179,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.232,
+        "censura_s": 2.0
+      }
+    ],
+    "arranque95_s": 0.232,
+    "archivo": "final__PSC_moderado__Meng_fijo.mat",
+    "perfil": "PSC_moderado",
+    "variante": "Meng_fijo",
+    "etapa": "final",
+    "sha256": "34e96be7b4888ad6ff7309595a16ce09ab9b5848cbdc8817f647de469e3a4715"
+  },
+  {
+    "energia_J": 20.77651570555374,
+    "referencia_J": 21.078942320159264,
+    "eta_E": 98.56526665326899,
+    "deficit_J": 0.3029245438410847,
+    "eta_final": 99.7847270147445,
+    "rizado_W": 0.17161875280328154,
+    "tiempo_ejecucion_s": 43.364786,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.076,
+        "censura_s": 2.0
+      }
+    ],
+    "arranque95_s": 0.076,
+    "archivo": "final__PSC_moderado__Meng_VI.mat",
+    "perfil": "PSC_moderado",
+    "variante": "Meng_VI",
+    "etapa": "final",
+    "sha256": "968ca931f2c35e47485be36e20461c7d8444a951b04107efe03857cedb5f0b13"
+  },
+  {
+    "energia_J": 20.450420980364513,
+    "referencia_J": 21.078942320159264,
+    "eta_E": 97.01825010833845,
+    "deficit_J": 0.6292953247711096,
+    "eta_final": 99.96930000060718,
+    "rizado_W": 0.048971246517430345,
+    "tiempo_ejecucion_s": 47.6454781,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.21200000000000002,
+        "censura_s": 2.0
+      }
+    ],
+    "arranque95_s": 0.21200000000000002,
+    "archivo": "final__PSC_moderado__PO.mat",
+    "perfil": "PSC_moderado",
+    "variante": "PO",
+    "etapa": "final",
+    "sha256": "7d3ccbb79a413ce35f8bb0ff27fc9afd9ce9463294b7eef181f4d8112d75f55f"
+  },
+  {
+    "energia_J": 20.395002465701822,
+    "referencia_J": 21.078942320159264,
+    "eta_E": 96.75534073736071,
+    "deficit_J": 0.6839921771721948,
+    "eta_final": 99.97456292160001,
+    "rizado_W": 0.00037603927628282463,
+    "tiempo_ejecucion_s": 43.1494477,
+    "excursiones_s": 0.06400000000000006,
+    "deficit_excursiones_J": 0.059921835849100144,
+    "exploraciones": 1,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.21200000000000002,
+        "censura_s": 2.0
+      }
+    ],
+    "arranque95_s": 0.21200000000000002,
+    "archivo": "final__PSC_moderado__Sondeo_base.mat",
+    "perfil": "PSC_moderado",
+    "variante": "Sondeo_base",
+    "etapa": "final",
+    "sha256": "7c1d0ca3273cfca2ae9c50083111038f89c19d1fb49648e4c2417cda259821ab"
+  },
+  {
+    "energia_J": 96.44087496919272,
+    "referencia_J": 99.92242237350028,
+    "eta_E": 96.51574959692843,
+    "deficit_J": 3.4938034525035127,
+    "eta_final": 100.01710734774905,
+    "rizado_W": 0.048728059762179754,
+    "tiempo_ejecucion_s": 36.9087504,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.336,
+        "censura_s": 0.5
+      },
+      {
+        "evento_s": 0.5,
+        "recuperacion_s": 0.0010000000000000009,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 1.5,
+        "recuperacion_s": 0.001000000000000112,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 2.5,
+        "recuperacion_s": 0.001000000000000334,
+        "censura_s": 0.5
+      }
+    ],
+    "arranque95_s": 0.336,
+    "archivo": "final__U2_rampa__INC.mat",
+    "perfil": "U2_rampa",
+    "variante": "INC",
+    "etapa": "final",
+    "sha256": "2f068a0e4dd9ec5c2529ad36c78255f497f5c6979c702128bbe8be04c56d02e4"
+  },
+  {
+    "energia_J": 96.76186616080216,
+    "referencia_J": 99.92242237350028,
+    "eta_E": 96.83698999921732,
+    "deficit_J": 3.174698926585461,
+    "eta_final": 100.01440578570067,
+    "rizado_W": 0.02505639996222797,
+    "tiempo_ejecucion_s": 63.8192454,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.318,
+        "censura_s": 0.5
+      },
+      {
+        "evento_s": 0.5,
+        "recuperacion_s": 0.0010000000000000009,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 1.5,
+        "recuperacion_s": 0.001000000000000112,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 2.5,
+        "recuperacion_s": 0.001000000000000334,
+        "censura_s": 0.5
+      }
+    ],
+    "arranque95_s": 0.318,
+    "archivo": "final__U2_rampa__Integrado.mat",
+    "perfil": "U2_rampa",
+    "variante": "Integrado",
+    "etapa": "final",
+    "sha256": "97db6e1ae632401710f1be68d6a18fb810fea3cdc027539b1b57285c744e73f7"
+  },
+  {
+    "energia_J": 96.76003975373763,
+    "referencia_J": 99.92242237350028,
+    "eta_E": 96.83516217416951,
+    "deficit_J": 3.180167203642972,
+    "eta_final": 100.03639450724803,
+    "rizado_W": 8.76346455811472e-05,
+    "tiempo_ejecucion_s": 204.4377647,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.324,
+        "censura_s": 0.5
+      },
+      {
+        "evento_s": 0.5,
+        "recuperacion_s": 0.0010000000000000009,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 1.5,
+        "recuperacion_s": 0.001000000000000112,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 2.5,
+        "recuperacion_s": 0.001000000000000334,
+        "censura_s": 0.5
+      }
+    ],
+    "arranque95_s": 0.324,
+    "archivo": "final__U2_rampa__Integrado_05us.mat",
+    "perfil": "U2_rampa",
+    "variante": "Integrado_05us",
+    "etapa": "final",
+    "sha256": "a0f9d3cbd18648ea1e77b8185d06cd17cc55aaf949d2fedbe8ed02d49cb2f5c5"
+  },
+  {
+    "energia_J": 86.97060053478285,
+    "referencia_J": 99.92242237350028,
+    "eta_E": 87.03812264448034,
+    "deficit_J": 12.953094666596972,
+    "eta_final": 83.96325679682911,
+    "rizado_W": 9.161871881874081,
+    "tiempo_ejecucion_s": 2910.050355,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": null,
+        "censura_s": 0.5
+      },
+      {
+        "evento_s": 0.5,
+        "recuperacion_s": 0.05400000000000005,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 1.5,
+        "recuperacion_s": 0.001000000000000112,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 2.5,
+        "recuperacion_s": null,
+        "censura_s": 0.5
+      }
+    ],
+    "arranque95_s": null,
+    "archivo": "final__U2_rampa__Meng_fijo.mat",
+    "perfil": "U2_rampa",
+    "variante": "Meng_fijo",
+    "etapa": "final",
+    "sha256": "1a3252611ba32fe2927e6df5a8dd4a49303f62aa076048d29de0a1688a60c8c2"
+  },
+  {
+    "energia_J": 97.03205343990513,
+    "referencia_J": 99.92242237350028,
+    "eta_E": 97.10738704593125,
+    "deficit_J": 2.892163067684907,
+    "eta_final": 99.13530642765332,
+    "rizado_W": 1.7692735376039757,
+    "tiempo_ejecucion_s": 98.302318,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.152,
+        "censura_s": 0.5
+      },
+      {
+        "evento_s": 0.5,
+        "recuperacion_s": 0.07400000000000007,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 1.5,
+        "recuperacion_s": 0.001000000000000112,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 2.5,
+        "recuperacion_s": 0.0940000000000003,
+        "censura_s": 0.5
+      }
+    ],
+    "arranque95_s": 0.152,
+    "archivo": "final__U2_rampa__Meng_VI.mat",
+    "perfil": "U2_rampa",
+    "variante": "Meng_VI",
+    "etapa": "final",
+    "sha256": "e23801964a6c43d4d50320372b7f6d283615b1c06fe4d1fe9087dd603940c284"
+  },
+  {
+    "energia_J": 96.5261304268843,
+    "referencia_J": 99.92242237350028,
+    "eta_E": 96.60107124512957,
+    "deficit_J": 3.4090933354865833,
+    "eta_final": 100.02546562284678,
+    "rizado_W": 0.029769924442334172,
+    "tiempo_ejecucion_s": 28.7945832,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.336,
+        "censura_s": 0.5
+      },
+      {
+        "evento_s": 0.5,
+        "recuperacion_s": 0.0010000000000000009,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 1.5,
+        "recuperacion_s": 0.001000000000000112,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 2.5,
+        "recuperacion_s": 0.001000000000000334,
+        "censura_s": 0.5
+      }
+    ],
+    "arranque95_s": 0.336,
+    "archivo": "final__U2_rampa__PO.mat",
+    "perfil": "U2_rampa",
+    "variante": "PO",
+    "etapa": "final",
+    "sha256": "1ec1c024b798989bebdb8bd3592514fdae0aa113510db112db2d5830c0d40c63"
+  },
+  {
+    "energia_J": 95.53876233957276,
+    "referencia_J": 99.92242237350028,
+    "eta_E": 95.61293658640317,
+    "deficit_J": 4.384364395337726,
+    "eta_final": 99.76291026119294,
+    "rizado_W": 0.0007625022164354789,
+    "tiempo_ejecucion_s": 63.50302,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.43,
+        "censura_s": 0.5
+      },
+      {
+        "evento_s": 0.5,
+        "recuperacion_s": 0.0010000000000000009,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 1.5,
+        "recuperacion_s": 0.001000000000000112,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 2.5,
+        "recuperacion_s": 0.001000000000000334,
+        "censura_s": 0.5
+      }
+    ],
+    "arranque95_s": 0.43,
+    "archivo": "final__U2_rampa__Sin_adaptativo.mat",
+    "perfil": "U2_rampa",
+    "variante": "Sin_adaptativo",
+    "etapa": "final",
+    "sha256": "e15d91981a2ac692420c3b8654a4d13f1db41a97fbcfc34d82b6048e28926ddd"
+  },
+  {
+    "energia_J": 97.15656373337796,
+    "referencia_J": 99.92242237350028,
+    "eta_E": 97.23199400652658,
+    "deficit_J": 2.779363047309195,
+    "eta_final": 100.02763576479829,
+    "rizado_W": 0.0002661414076925439,
+    "tiempo_ejecucion_s": 62.7082698,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.274,
+        "censura_s": 0.5
+      },
+      {
+        "evento_s": 0.5,
+        "recuperacion_s": 0.0010000000000000009,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 1.5,
+        "recuperacion_s": 0.001000000000000112,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 2.5,
+        "recuperacion_s": 0.001000000000000334,
+        "censura_s": 0.5
+      }
+    ],
+    "arranque95_s": 0.274,
+    "archivo": "final__U2_rampa__Sin_dos_pasos.mat",
+    "perfil": "U2_rampa",
+    "variante": "Sin_dos_pasos",
+    "etapa": "final",
+    "sha256": "ef5ed1293ef5e60bf1fd8b2e790c7fb09e01bfa5679807a985294a27addf893f"
+  },
+  {
+    "energia_J": 96.76186616080216,
+    "referencia_J": 99.92242237350028,
+    "eta_E": 96.83698999921732,
+    "deficit_J": 3.174698926585461,
+    "eta_final": 100.01440578570067,
+    "rizado_W": 0.02505639996222797,
+    "tiempo_ejecucion_s": 62.8712979,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.318,
+        "censura_s": 0.5
+      },
+      {
+        "evento_s": 0.5,
+        "recuperacion_s": 0.0010000000000000009,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 1.5,
+        "recuperacion_s": 0.001000000000000112,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 2.5,
+        "recuperacion_s": 0.001000000000000334,
+        "censura_s": 0.5
+      }
+    ],
+    "arranque95_s": 0.318,
+    "archivo": "final__U2_rampa__Sin_sondeo.mat",
+    "perfil": "U2_rampa",
+    "variante": "Sin_sondeo",
+    "etapa": "final",
+    "sha256": "e0210d01e4b19a470a24fe3ad12587ae5c419da50723cef0649e2e062b212ad8"
+  },
+  {
+    "energia_J": 96.87031840243566,
+    "referencia_J": 99.92242237350028,
+    "eta_E": 96.94552644084612,
+    "deficit_J": 3.06664159479564,
+    "eta_final": 100.02763376234749,
+    "rizado_W": 0.0002939326474127313,
+    "tiempo_ejecucion_s": 47.9079677,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.336,
+        "censura_s": 0.5
+      },
+      {
+        "evento_s": 0.5,
+        "recuperacion_s": 0.0010000000000000009,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 1.5,
+        "recuperacion_s": 0.001000000000000112,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 2.5,
+        "recuperacion_s": 0.001000000000000334,
+        "censura_s": 0.5
+      }
+    ],
+    "arranque95_s": 0.336,
+    "archivo": "final__U2_rampa__Sondeo_base.mat",
+    "perfil": "U2_rampa",
+    "variante": "Sondeo_base",
+    "etapa": "final",
+    "sha256": "639cdc443320713de9737afc49c18387676dc5c18923bdf4418445b1a0960e75"
+  },
+  {
+    "energia_J": 72.94757945526379,
+    "referencia_J": 99.06563692288995,
+    "eta_E": 73.63560334452222,
+    "deficit_J": 26.182098744127,
+    "eta_final": 50.75042586276276,
+    "rizado_W": 0.07483087827068147,
+    "tiempo_ejecucion_s": 86.8085999,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.128,
+        "censura_s": 0.83
+      },
+      {
+        "evento_s": 0.83,
+        "recuperacion_s": 0.5200000000000001,
+        "censura_s": 0.84
+      },
+      {
+        "evento_s": 1.67,
+        "recuperacion_s": 0.001000000000000112,
+        "censura_s": 0.7600000000000002
+      },
+      {
+        "evento_s": 2.43,
+        "recuperacion_s": null,
+        "censura_s": 0.7399999999999998
+      },
+      {
+        "evento_s": 3.17,
+        "recuperacion_s": null,
+        "censura_s": 0.8300000000000001
+      }
+    ],
+    "arranque95_s": 0.128,
+    "archivo": "final__X1_escalones_y_carga__INC.mat",
+    "perfil": "X1_escalones_y_carga",
+    "variante": "INC",
+    "etapa": "final",
+    "sha256": "a6237330b3d7f4bc521121727fc0c6a0a5ac73713fc7c11bb8d3de61945eeb22"
+  },
+  {
+    "energia_J": 80.0722744002681,
+    "referencia_J": 99.06563692288995,
+    "eta_E": 80.82749668544929,
+    "deficit_J": 19.060559052847726,
+    "eta_final": 100.02896125281639,
+    "rizado_W": 0.0065634736397797155,
+    "tiempo_ejecucion_s": 84.4178523,
+    "excursiones_s": 1.294,
+    "deficit_excursiones_J": 5.115517659669944,
+    "exploraciones": 3,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.138,
+        "censura_s": 0.83
+      },
+      {
+        "evento_s": 0.83,
+        "recuperacion_s": 0.5580000000000002,
+        "censura_s": 0.84
+      },
+      {
+        "evento_s": 1.67,
+        "recuperacion_s": 0.10000000000000009,
+        "censura_s": 0.7600000000000002
+      },
+      {
+        "evento_s": 2.43,
+        "recuperacion_s": null,
+        "censura_s": 0.7399999999999998
+      },
+      {
+        "evento_s": 3.17,
+        "recuperacion_s": 0.30400000000000027,
+        "censura_s": 0.8300000000000001
+      }
+    ],
+    "arranque95_s": 0.138,
+    "archivo": "final__X1_escalones_y_carga__Integrado.mat",
+    "perfil": "X1_escalones_y_carga",
+    "variante": "Integrado",
+    "etapa": "final",
+    "sha256": "9108c7a74721a2aa228e7b0bc08aa4469dee2e1346c8daa76ebecaca2512dc9f"
+  },
+  {
+    "energia_J": 80.23544085691877,
+    "referencia_J": 99.06563692288995,
+    "eta_E": 80.99220208857274,
+    "deficit_J": 18.899193246983153,
+    "eta_final": 100.05313054268304,
+    "rizado_W": 0.0021311664008720754,
+    "tiempo_ejecucion_s": 252.4610624,
+    "excursiones_s": 1.246,
+    "deficit_excursiones_J": 4.441736505641485,
+    "exploraciones": 3,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.138,
+        "censura_s": 0.83
+      },
+      {
+        "evento_s": 0.83,
+        "recuperacion_s": 0.5500000000000002,
+        "censura_s": 0.84
+      },
+      {
+        "evento_s": 1.67,
+        "recuperacion_s": 0.1120000000000001,
+        "censura_s": 0.7600000000000002
+      },
+      {
+        "evento_s": 2.43,
+        "recuperacion_s": null,
+        "censura_s": 0.7399999999999998
+      },
+      {
+        "evento_s": 3.17,
+        "recuperacion_s": 0.29400000000000004,
+        "censura_s": 0.8300000000000001
+      }
+    ],
+    "arranque95_s": 0.138,
+    "archivo": "final__X1_escalones_y_carga__Integrado_05us.mat",
+    "perfil": "X1_escalones_y_carga",
+    "variante": "Integrado_05us",
+    "etapa": "final",
+    "sha256": "2c87ef11bf0e786ddfdf1ec4b56464882667bf49a5a8f3749877da3d7dce7bcc"
+  },
+  {
+    "energia_J": 73.85690630272273,
+    "referencia_J": 99.06563692288995,
+    "eta_E": 74.55350674241461,
+    "deficit_J": 25.27277805413422,
+    "eta_final": 50.77925766073027,
+    "rizado_W": 0.03418746245961124,
+    "tiempo_ejecucion_s": 91.7771134,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.112,
+        "censura_s": 0.83
+      },
+      {
+        "evento_s": 0.83,
+        "recuperacion_s": 0.366,
+        "censura_s": 0.84
+      },
+      {
+        "evento_s": 1.67,
+        "recuperacion_s": 0.10400000000000009,
+        "censura_s": 0.7600000000000002
+      },
+      {
+        "evento_s": 2.43,
+        "recuperacion_s": null,
+        "censura_s": 0.7399999999999998
+      },
+      {
+        "evento_s": 3.17,
+        "recuperacion_s": null,
+        "censura_s": 0.8300000000000001
+      }
+    ],
+    "arranque95_s": 0.112,
+    "archivo": "final__X1_escalones_y_carga__Meng_fijo.mat",
+    "perfil": "X1_escalones_y_carga",
+    "variante": "Meng_fijo",
+    "etapa": "final",
+    "sha256": "d929645ba89fc234be0a1091f44f4ced7c4e83260ebb4363d6f54380ac6c32bf"
+  },
+  {
+    "energia_J": 84.32620167220098,
+    "referencia_J": 99.06563692288995,
+    "eta_E": 85.12154596839493,
+    "deficit_J": 14.799604896597215,
+    "eta_final": 97.14414219189895,
+    "rizado_W": 3.930734956290422,
+    "tiempo_ejecucion_s": 95.6642934,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.092,
+        "censura_s": 0.83
+      },
+      {
+        "evento_s": 0.83,
+        "recuperacion_s": null,
+        "censura_s": 0.84
+      },
+      {
+        "evento_s": 1.67,
+        "recuperacion_s": null,
+        "censura_s": 0.7600000000000002
+      },
+      {
+        "evento_s": 2.43,
+        "recuperacion_s": null,
+        "censura_s": 0.7399999999999998
+      },
+      {
+        "evento_s": 3.17,
+        "recuperacion_s": 0.22200000000000042,
+        "censura_s": 0.8300000000000001
+      }
+    ],
+    "arranque95_s": 0.092,
+    "archivo": "final__X1_escalones_y_carga__Meng_VI.mat",
+    "perfil": "X1_escalones_y_carga",
+    "variante": "Meng_VI",
+    "etapa": "final",
+    "sha256": "8aa140f47480a8892c2cfc039aec4ed554b39f4deb7dbee0ce3fae146efb3e4e"
+  },
+  {
+    "energia_J": 73.12221191820719,
+    "referencia_J": 99.06563692288995,
+    "eta_E": 73.81188289853077,
+    "deficit_J": 26.00738111542646,
+    "eta_final": 50.750918650103124,
+    "rizado_W": 0.07476265963805417,
+    "tiempo_ejecucion_s": 87.0687878,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.128,
+        "censura_s": 0.83
+      },
+      {
+        "evento_s": 0.83,
+        "recuperacion_s": 0.4980000000000001,
+        "censura_s": 0.84
+      },
+      {
+        "evento_s": 1.67,
+        "recuperacion_s": 0.036000000000000254,
+        "censura_s": 0.7600000000000002
+      },
+      {
+        "evento_s": 2.43,
+        "recuperacion_s": null,
+        "censura_s": 0.7399999999999998
+      },
+      {
+        "evento_s": 3.17,
+        "recuperacion_s": null,
+        "censura_s": 0.8300000000000001
+      }
+    ],
+    "arranque95_s": 0.128,
+    "archivo": "final__X1_escalones_y_carga__PO.mat",
+    "perfil": "X1_escalones_y_carga",
+    "variante": "PO",
+    "etapa": "final",
+    "sha256": "85a19a3ed9ee90329de81fa4176540bf84b7f6310cbf40af5d6bb1fa0fbb94ba"
+  },
+  {
+    "energia_J": 79.78361111103675,
+    "referencia_J": 99.06563692288995,
+    "eta_E": 80.53611079403667,
+    "deficit_J": 19.350561230466162,
+    "eta_final": 100.05462644997476,
+    "rizado_W": 0.0022788755495106727,
+    "tiempo_ejecucion_s": 85.5143212,
+    "excursiones_s": 1.25,
+    "deficit_excursiones_J": 5.893495205909938,
+    "exploraciones": 3,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.138,
+        "censura_s": 0.83
+      },
+      {
+        "evento_s": 0.83,
+        "recuperacion_s": 0.41800000000000004,
+        "censura_s": 0.84
+      },
+      {
+        "evento_s": 1.67,
+        "recuperacion_s": 0.1180000000000001,
+        "censura_s": 0.7600000000000002
+      },
+      {
+        "evento_s": 2.43,
+        "recuperacion_s": null,
+        "censura_s": 0.7399999999999998
+      },
+      {
+        "evento_s": 3.17,
+        "recuperacion_s": 0.3560000000000003,
+        "censura_s": 0.8300000000000001
+      }
+    ],
+    "arranque95_s": 0.138,
+    "archivo": "final__X1_escalones_y_carga__Sin_adaptativo.mat",
+    "perfil": "X1_escalones_y_carga",
+    "variante": "Sin_adaptativo",
+    "etapa": "final",
+    "sha256": "cf9db5f55a5b697855ca7ce407da5339e58d55a1f9e35c3a8ebc6b5dc077a30c"
+  },
+  {
+    "energia_J": 80.97037358598772,
+    "referencia_J": 99.06563692288995,
+    "eta_E": 81.73406652501805,
+    "deficit_J": 18.161065755609656,
+    "eta_final": 99.90595106422384,
+    "rizado_W": 0.21617553752393803,
+    "tiempo_ejecucion_s": 84.1182352,
+    "excursiones_s": 1.3900000000000001,
+    "deficit_excursiones_J": 3.1995299770595307,
+    "exploraciones": 3,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.116,
+        "censura_s": 0.83
+      },
+      {
+        "evento_s": 0.83,
+        "recuperacion_s": 0.4820000000000001,
+        "censura_s": 0.84
+      },
+      {
+        "evento_s": 1.67,
+        "recuperacion_s": 0.10000000000000009,
+        "censura_s": 0.7600000000000002
+      },
+      {
+        "evento_s": 2.43,
+        "recuperacion_s": null,
+        "censura_s": 0.7399999999999998
+      },
+      {
+        "evento_s": 3.17,
+        "recuperacion_s": 0.29400000000000004,
+        "censura_s": 0.8300000000000001
+      }
+    ],
+    "arranque95_s": 0.116,
+    "archivo": "final__X1_escalones_y_carga__Sin_dos_pasos.mat",
+    "perfil": "X1_escalones_y_carga",
+    "variante": "Sin_dos_pasos",
+    "etapa": "final",
+    "sha256": "ed9efd222a72796d45f6823fa85b6f1e80a251c08941c24786641427000bc13c"
+  },
+  {
+    "energia_J": 72.01751818774298,
+    "referencia_J": 99.06563692288995,
+    "eta_E": 72.69676996454331,
+    "deficit_J": 27.112161815649003,
+    "eta_final": 50.78326754095836,
+    "rizado_W": 0.0005250103211249524,
+    "tiempo_ejecucion_s": 85.2334978,
+    "excursiones_s": 0.7180000000000001,
+    "deficit_excursiones_J": 3.6194523999977584,
+    "exploraciones": 1,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.138,
+        "censura_s": 0.83
+      },
+      {
+        "evento_s": 0.83,
+        "recuperacion_s": 0.5580000000000002,
+        "censura_s": 0.84
+      },
+      {
+        "evento_s": 1.67,
+        "recuperacion_s": 0.10000000000000009,
+        "censura_s": 0.7600000000000002
+      },
+      {
+        "evento_s": 2.43,
+        "recuperacion_s": null,
+        "censura_s": 0.7399999999999998
+      },
+      {
+        "evento_s": 3.17,
+        "recuperacion_s": null,
+        "censura_s": 0.8300000000000001
+      }
+    ],
+    "arranque95_s": 0.138,
+    "archivo": "final__X1_escalones_y_carga__Sin_sondeo.mat",
+    "perfil": "X1_escalones_y_carga",
+    "variante": "Sin_sondeo",
+    "etapa": "final",
+    "sha256": "5f0aa0fde3d475d1856e04188636019d8cc4d9f11b144a48c4c9391c58430109"
+  },
+  {
+    "energia_J": 90.82340331276795,
+    "referencia_J": 99.06563692288995,
+    "eta_E": 91.68002764012154,
+    "deficit_J": 8.316467234127572,
+    "eta_final": 100.04655594224009,
+    "rizado_W": 0.0005765085471658438,
+    "tiempo_ejecucion_s": 85.9742647,
+    "excursiones_s": 1.754,
+    "deficit_excursiones_J": 5.860388853093478,
+    "exploraciones": 2,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.128,
+        "censura_s": 0.83
+      },
+      {
+        "evento_s": 0.83,
+        "recuperacion_s": 0.4940000000000001,
+        "censura_s": 0.84
+      },
+      {
+        "evento_s": 1.67,
+        "recuperacion_s": 0.08200000000000007,
+        "censura_s": 0.7600000000000002
+      },
+      {
+        "evento_s": 2.43,
+        "recuperacion_s": 0.2599999999999998,
+        "censura_s": 0.7399999999999998
+      },
+      {
+        "evento_s": 3.17,
+        "recuperacion_s": 0.16600000000000037,
+        "censura_s": 0.8300000000000001
+      }
+    ],
+    "arranque95_s": 0.128,
+    "archivo": "final__X1_escalones_y_carga__Sondeo_base.mat",
+    "perfil": "X1_escalones_y_carga",
+    "variante": "Sondeo_base",
+    "etapa": "final",
+    "sha256": "e0844f11acb73285fdac908ffc0923b87b80b4dc82720e5aa25ad30d5d297492"
+  },
+  {
+    "energia_J": 73.1296487056219,
+    "referencia_J": 85.6407793604782,
+    "eta_E": 85.39115273321534,
+    "deficit_J": 12.521031547050004,
+    "eta_final": 84.10736371303256,
+    "rizado_W": 0.03134526122693693,
+    "tiempo_ejecucion_s": 126.2969007,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.226,
+        "censura_s": 1.13
+      },
+      {
+        "evento_s": 1.13,
+        "recuperacion_s": null,
+        "censura_s": 4.87
+      }
+    ],
+    "arranque95_s": 0.226,
+    "archivo": "final__X3_lobulo_remoto__INC.mat",
+    "perfil": "X3_lobulo_remoto",
+    "variante": "INC",
+    "etapa": "final",
+    "sha256": "fa9f1fad05eb5df10b1d461802ad06f2bb256a020e53918dc5b6bd4d28a40ff9"
+  },
+  {
+    "energia_J": 78.12922773432264,
+    "referencia_J": 85.6407793604782,
+    "eta_E": 91.22900132127707,
+    "deficit_J": 7.5204684061106075,
+    "eta_final": 99.94175127346648,
+    "rizado_W": 0.0007411194484383543,
+    "tiempo_ejecucion_s": 125.7698556,
+    "excursiones_s": 1.050000000000001,
+    "deficit_excursiones_J": 2.961873946911307,
+    "exploraciones": 5,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.228,
+        "censura_s": 1.13
+      },
+      {
+        "evento_s": 1.13,
+        "recuperacion_s": 1.9720000000000004,
+        "censura_s": 4.87
+      }
+    ],
+    "arranque95_s": 0.228,
+    "archivo": "final__X3_lobulo_remoto__Integrado.mat",
+    "perfil": "X3_lobulo_remoto",
+    "variante": "Integrado",
+    "etapa": "final",
+    "sha256": "fcb762f7c7d0be77e1c0b27eec26eeaf3bf98e84adcece1ccd1eea003ecaef8b"
+  },
+  {
+    "energia_J": 72.78942206239608,
+    "referencia_J": 85.6407793604782,
+    "eta_E": 84.99388095945703,
+    "deficit_J": 12.86061476183214,
+    "eta_final": 84.04942589740133,
+    "rizado_W": 0.07575600059345433,
+    "tiempo_ejecucion_s": 125.8390023,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.342,
+        "censura_s": 1.13
+      },
+      {
+        "evento_s": 1.13,
+        "recuperacion_s": null,
+        "censura_s": 4.87
+      }
+    ],
+    "arranque95_s": 0.342,
+    "archivo": "final__X3_lobulo_remoto__Meng_fijo.mat",
+    "perfil": "X3_lobulo_remoto",
+    "variante": "Meng_fijo",
+    "etapa": "final",
+    "sha256": "fc078ec15e0470169b963f495f33bc7b00c5d3558371e788f5ea0e60317ffa6d"
+  },
+  {
+    "energia_J": 71.6081126238794,
+    "referencia_J": 85.6407793604782,
+    "eta_E": 83.61450369626758,
+    "deficit_J": 14.033228490831586,
+    "eta_final": 81.86305408934162,
+    "rizado_W": 1.6488782555205663,
+    "tiempo_ejecucion_s": 133.5858769,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.14600000000000002,
+        "censura_s": 1.13
+      },
+      {
+        "evento_s": 1.13,
+        "recuperacion_s": null,
+        "censura_s": 4.87
+      }
+    ],
+    "arranque95_s": 0.14600000000000002,
+    "archivo": "final__X3_lobulo_remoto__Meng_VI.mat",
+    "perfil": "X3_lobulo_remoto",
+    "variante": "Meng_VI",
+    "etapa": "final",
+    "sha256": "2f27100baa02acb062ac5169da5ca4f74a172d4be1c3924f7fa1cadb0f97d525"
+  },
+  {
+    "energia_J": 73.13333287684786,
+    "referencia_J": 85.6407793604782,
+    "eta_E": 85.39545462216762,
+    "deficit_J": 12.517454128436025,
+    "eta_final": 84.09330806218883,
+    "rizado_W": 0.035335868634030376,
+    "tiempo_ejecucion_s": 124.2338644,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.226,
+        "censura_s": 1.13
+      },
+      {
+        "evento_s": 1.13,
+        "recuperacion_s": null,
+        "censura_s": 4.87
+      }
+    ],
+    "arranque95_s": 0.226,
+    "archivo": "final__X3_lobulo_remoto__PO.mat",
+    "perfil": "X3_lobulo_remoto",
+    "variante": "PO",
+    "etapa": "final",
+    "sha256": "27b1c61ce5f1e4816bc9c887dfb9f3b347c0c943e2784335fb76119dd0cdd04c"
+  },
+  {
+    "energia_J": 78.02985421226339,
+    "referencia_J": 85.6407793604782,
+    "eta_E": 91.1129660366833,
+    "deficit_J": 7.619430322266625,
+    "eta_final": 99.96421821247468,
+    "rizado_W": 0.0007543719182443454,
+    "tiempo_ejecucion_s": 124.1269707,
+    "excursiones_s": 1.0540000000000005,
+    "deficit_excursiones_J": 2.972930732590657,
+    "exploraciones": 5,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.27,
+        "censura_s": 1.13
+      },
+      {
+        "evento_s": 1.13,
+        "recuperacion_s": 1.9720000000000004,
+        "censura_s": 4.87
+      }
+    ],
+    "arranque95_s": 0.27,
+    "archivo": "final__X3_lobulo_remoto__Sin_adaptativo.mat",
+    "perfil": "X3_lobulo_remoto",
+    "variante": "Sin_adaptativo",
+    "etapa": "final",
+    "sha256": "d945d0ce27d1e95d8c1e92ca09c477586e6971bd96e837df3e6209bdb6988dbc"
+  },
+  {
+    "energia_J": 78.23849410845094,
+    "referencia_J": 85.6407793604782,
+    "eta_E": 91.35658817294312,
+    "deficit_J": 7.412171534538908,
+    "eta_final": 99.88760799194928,
+    "rizado_W": 0.0009452612479385891,
+    "tiempo_ejecucion_s": 122.9863038,
+    "excursiones_s": 1.2880000000000003,
+    "deficit_excursiones_J": 3.52476547529987,
+    "exploraciones": 5,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.196,
+        "censura_s": 1.13
+      },
+      {
+        "evento_s": 1.13,
+        "recuperacion_s": 1.9840000000000004,
+        "censura_s": 4.87
+      }
+    ],
+    "arranque95_s": 0.196,
+    "archivo": "final__X3_lobulo_remoto__Sin_dos_pasos.mat",
+    "perfil": "X3_lobulo_remoto",
+    "variante": "Sin_dos_pasos",
+    "etapa": "final",
+    "sha256": "d40ab17152d8b540d5567f762542b39e3770a3936461a96e57e17911c0af9ffa"
+  },
+  {
+    "energia_J": 75.9462511871786,
+    "referencia_J": 85.6407793604782,
+    "eta_E": 88.68000940008555,
+    "deficit_J": 9.705155646943908,
+    "eta_final": 99.98493414971526,
+    "rizado_W": 0.0007418470071201,
+    "tiempo_ejecucion_s": 125.2021833,
+    "excursiones_s": 0.2999999999999998,
+    "deficit_excursiones_J": 0.5551248142179891,
+    "exploraciones": 1,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.228,
+        "censura_s": 1.13
+      },
+      {
+        "evento_s": 1.13,
+        "recuperacion_s": 3.0420000000000007,
+        "censura_s": 4.87
+      }
+    ],
+    "arranque95_s": 0.228,
+    "archivo": "final__X3_lobulo_remoto__Sin_sondeo.mat",
+    "perfil": "X3_lobulo_remoto",
+    "variante": "Sin_sondeo",
+    "etapa": "final",
+    "sha256": "00b5933ceab3655c7bd6a9fb7410d4918e3ca2e6d2ebd4b57be8290c56b5375d"
+  },
+  {
+    "energia_J": 78.21321516517969,
+    "referencia_J": 85.6407793604782,
+    "eta_E": 91.32707075908955,
+    "deficit_J": 7.437129323807856,
+    "eta_final": 99.96421806989915,
+    "rizado_W": 0.0007543643449974269,
+    "tiempo_ejecucion_s": 124.0648864,
+    "excursiones_s": 1.0540000000000005,
+    "deficit_excursiones_J": 2.951638528751073,
+    "exploraciones": 5,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.226,
+        "censura_s": 1.13
+      },
+      {
+        "evento_s": 1.13,
+        "recuperacion_s": 1.9720000000000004,
+        "censura_s": 4.87
+      }
+    ],
+    "arranque95_s": 0.226,
+    "archivo": "final__X3_lobulo_remoto__Sondeo_base.mat",
+    "perfil": "X3_lobulo_remoto",
+    "variante": "Sondeo_base",
+    "etapa": "final",
+    "sha256": "dd45acc0aa5da6c8012e75c84d965d5c49edff37fd1f3a77f5c63d95e95fda3f"
+  },
+  {
+    "energia_J": 75.32687462433438,
+    "referencia_J": 76.36670317293277,
+    "eta_E": 98.6383744414844,
+    "deficit_J": 1.0398285485983907,
+    "eta_final": 99.92580713643846,
+    "rizado_W": 0.06872282827542264,
+    "tiempo_ejecucion_s": 133.4607853,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.24400000000000002,
+        "censura_s": 1.19
+      },
+      {
+        "evento_s": 1.19,
+        "recuperacion_s": 0.001000000000000112,
+        "censura_s": 1.52
+      },
+      {
+        "evento_s": 2.71,
+        "recuperacion_s": 0.001000000000000334,
+        "censura_s": 3.29
+      }
+    ],
+    "arranque95_s": 0.24400000000000002,
+    "archivo": "final__X5_lobulos_secundarios__INC.mat",
+    "perfil": "X5_lobulos_secundarios",
+    "variante": "INC",
+    "etapa": "final",
+    "sha256": "c78f85ab2c58e81e2c966759e231228c0deb06db8c67a5897a31942982d77841"
+  },
+  {
+    "energia_J": 72.38732117715439,
+    "referencia_J": 76.36670317293277,
+    "eta_E": 94.7891138016433,
+    "deficit_J": 3.979381995778383,
+    "eta_final": 99.95984844290918,
+    "rizado_W": 0.007240080786347747,
+    "tiempo_ejecucion_s": 123.8172853,
+    "excursiones_s": 0.7440000000000002,
+    "deficit_excursiones_J": 2.885838280370266,
+    "exploraciones": 5,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.254,
+        "censura_s": 1.19
+      },
+      {
+        "evento_s": 1.19,
+        "recuperacion_s": 0.001000000000000112,
+        "censura_s": 1.52
+      },
+      {
+        "evento_s": 2.71,
+        "recuperacion_s": 0.001000000000000334,
+        "censura_s": 3.29
+      }
+    ],
+    "arranque95_s": 0.254,
+    "archivo": "final__X5_lobulos_secundarios__Integrado.mat",
+    "perfil": "X5_lobulos_secundarios",
+    "variante": "Integrado",
+    "etapa": "final",
+    "sha256": "6f90c7d4a91e1c9d46f18341a0586df049836e5bc377a810396bb8fba6f31b4e"
+  },
+  {
+    "energia_J": 75.20126398606286,
+    "referencia_J": 76.36670317293277,
+    "eta_E": 98.4738909256947,
+    "deficit_J": 1.1654391868699112,
+    "eta_final": 99.9661721476067,
+    "rizado_W": 0.03842784360288398,
+    "tiempo_ejecucion_s": 132.1966878,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.268,
+        "censura_s": 1.19
+      },
+      {
+        "evento_s": 1.19,
+        "recuperacion_s": 0.001000000000000112,
+        "censura_s": 1.52
+      },
+      {
+        "evento_s": 2.71,
+        "recuperacion_s": 0.001000000000000334,
+        "censura_s": 3.29
+      }
+    ],
+    "arranque95_s": 0.268,
+    "archivo": "final__X5_lobulos_secundarios__Meng_fijo.mat",
+    "perfil": "X5_lobulos_secundarios",
+    "variante": "Meng_fijo",
+    "etapa": "final",
+    "sha256": "2f34a665e44841b85deaaf21dbbe5e0b585458ef5b8aa24a6f51e55a480f0864"
+  },
+  {
+    "energia_J": 75.73349374937105,
+    "referencia_J": 76.36670317293277,
+    "eta_E": 99.17083048337464,
+    "deficit_J": 0.6332094235617154,
+    "eta_final": 99.74031400615851,
+    "rizado_W": 0.23669073383361727,
+    "tiempo_ejecucion_s": 126.5392434,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.112,
+        "censura_s": 1.19
+      },
+      {
+        "evento_s": 1.19,
+        "recuperacion_s": 0.001000000000000112,
+        "censura_s": 1.52
+      },
+      {
+        "evento_s": 2.71,
+        "recuperacion_s": 0.001000000000000334,
+        "censura_s": 3.29
+      }
+    ],
+    "arranque95_s": 0.112,
+    "archivo": "final__X5_lobulos_secundarios__Meng_VI.mat",
+    "perfil": "X5_lobulos_secundarios",
+    "variante": "Meng_VI",
+    "etapa": "final",
+    "sha256": "105dac6523233d6c03461c5f6459ce7d85deb928d651d0c3fb9482d5453cf6c8"
+  },
+  {
+    "energia_J": 75.30532712524038,
+    "referencia_J": 76.36670317293277,
+    "eta_E": 98.61015861154972,
+    "deficit_J": 1.061376047692393,
+    "eta_final": 99.93769082807052,
+    "rizado_W": 0.06865362104004902,
+    "tiempo_ejecucion_s": 124.6842514,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.248,
+        "censura_s": 1.19
+      },
+      {
+        "evento_s": 1.19,
+        "recuperacion_s": 0.001000000000000112,
+        "censura_s": 1.52
+      },
+      {
+        "evento_s": 2.71,
+        "recuperacion_s": 0.001000000000000334,
+        "censura_s": 3.29
+      }
+    ],
+    "arranque95_s": 0.248,
+    "archivo": "final__X5_lobulos_secundarios__PO.mat",
+    "perfil": "X5_lobulos_secundarios",
+    "variante": "PO",
+    "etapa": "final",
+    "sha256": "4bc126445f1a0976ee71c5c8b3661f6250dc5d4bac11634c1e277abc80252c56"
+  },
+  {
+    "energia_J": 72.37039076512333,
+    "referencia_J": 76.36670317293277,
+    "eta_E": 94.7669439143395,
+    "deficit_J": 3.996312407809443,
+    "eta_final": 99.93920735589337,
+    "rizado_W": 0.0008943814849793341,
+    "tiempo_ejecucion_s": 124.4679092,
+    "excursiones_s": 0.7400000000000002,
+    "deficit_excursiones_J": 2.8854370850723927,
+    "exploraciones": 5,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.256,
+        "censura_s": 1.19
+      },
+      {
+        "evento_s": 1.19,
+        "recuperacion_s": 0.001000000000000112,
+        "censura_s": 1.52
+      },
+      {
+        "evento_s": 2.71,
+        "recuperacion_s": 0.001000000000000334,
+        "censura_s": 3.29
+      }
+    ],
+    "arranque95_s": 0.256,
+    "archivo": "final__X5_lobulos_secundarios__Sin_adaptativo.mat",
+    "perfil": "X5_lobulos_secundarios",
+    "variante": "Sin_adaptativo",
+    "etapa": "final",
+    "sha256": "77b10b03cd641155365c1b872699a66ac8fb766cd26abc555d7d00444d7ad46e"
+  },
+  {
+    "energia_J": 72.45924029145574,
+    "referencia_J": 76.36670317293277,
+    "eta_E": 94.8832898120159,
+    "deficit_J": 3.9074628814770365,
+    "eta_final": 99.93920858328684,
+    "rizado_W": 0.0008943804786660792,
+    "tiempo_ejecucion_s": 125.0551554,
+    "excursiones_s": 0.7399999999999998,
+    "deficit_excursiones_J": 2.8840855173704325,
+    "exploraciones": 5,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.24400000000000002,
+        "censura_s": 1.19
+      },
+      {
+        "evento_s": 1.19,
+        "recuperacion_s": 0.001000000000000112,
+        "censura_s": 1.52
+      },
+      {
+        "evento_s": 2.71,
+        "recuperacion_s": 0.001000000000000334,
+        "censura_s": 3.29
+      }
+    ],
+    "arranque95_s": 0.24400000000000002,
+    "archivo": "final__X5_lobulos_secundarios__Sin_dos_pasos.mat",
+    "perfil": "X5_lobulos_secundarios",
+    "variante": "Sin_dos_pasos",
+    "etapa": "final",
+    "sha256": "b18fa9c896aef47bcdeb7d14bf46c1c52a95e3f483033c4d1d144f9fd692b6d9"
+  },
+  {
+    "energia_J": 74.27252109144489,
+    "referencia_J": 76.36670317293277,
+    "eta_E": 97.25772883406319,
+    "deficit_J": 2.0941820814878813,
+    "eta_final": 99.97370691704941,
+    "rizado_W": 0.001024635637314475,
+    "tiempo_ejecucion_s": 125.228479,
+    "excursiones_s": 0.21999999999999975,
+    "deficit_excursiones_J": 1.016012188982202,
+    "exploraciones": 1,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.254,
+        "censura_s": 1.19
+      },
+      {
+        "evento_s": 1.19,
+        "recuperacion_s": 0.001000000000000112,
+        "censura_s": 1.52
+      },
+      {
+        "evento_s": 2.71,
+        "recuperacion_s": 0.001000000000000334,
+        "censura_s": 3.29
+      }
+    ],
+    "arranque95_s": 0.254,
+    "archivo": "final__X5_lobulos_secundarios__Sin_sondeo.mat",
+    "perfil": "X5_lobulos_secundarios",
+    "variante": "Sin_sondeo",
+    "etapa": "final",
+    "sha256": "c912277c3734e9f52c93bfc4dc0917eb0b6d4d62b544accde72470b9ddc883a3"
+  },
+  {
+    "energia_J": 72.42166987345144,
+    "referencia_J": 76.36670317293277,
+    "eta_E": 94.83409243090173,
+    "deficit_J": 3.945033299481343,
+    "eta_final": 99.93921956385952,
+    "rizado_W": 0.0008943821290898768,
+    "tiempo_ejecucion_s": 124.6211406,
+    "excursiones_s": 0.7399999999999998,
+    "deficit_excursiones_J": 2.885327782859287,
+    "exploraciones": 5,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.248,
+        "censura_s": 1.19
+      },
+      {
+        "evento_s": 1.19,
+        "recuperacion_s": 0.001000000000000112,
+        "censura_s": 1.52
+      },
+      {
+        "evento_s": 2.71,
+        "recuperacion_s": 0.001000000000000334,
+        "censura_s": 3.29
+      }
+    ],
+    "arranque95_s": 0.248,
+    "archivo": "final__X5_lobulos_secundarios__Sondeo_base.mat",
+    "perfil": "X5_lobulos_secundarios",
+    "variante": "Sondeo_base",
+    "etapa": "final",
+    "sha256": "cfccb15342d7c4370394813d41c809989c43aa8169913ba0f4ea0d7210ca9e97"
+  },
+  {
+    "energia_J": 20.175447414010037,
+    "referencia_J": 21.078942320159264,
+    "eta_E": 95.713755973016,
+    "deficit_J": 0.9043525274018943,
+    "eta_final": 99.97372620013319,
+    "rizado_W": 3.685734911229588e-05,
+    "tiempo_ejecucion_s": 203.0460311,
+    "excursiones_s": 0.06400000000000006,
+    "deficit_excursiones_J": 0.059115043203285346,
+    "exploraciones": 1,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.3,
+        "censura_s": 2.0
+      }
+    ],
+    "arranque95_s": 0.3,
+    "archivo": "integracion__PSC_moderado__Integrado_normalizado.mat",
+    "perfil": "PSC_moderado",
+    "variante": "Integrado_normalizado",
+    "etapa": "integracion",
+    "sha256": "8b8980f80f147d6132340beeb6bad0bbe7ba9903d1103db0142cabb05692c7f0"
+  },
+  {
+    "energia_J": 96.58992784874278,
+    "referencia_J": 99.92242237350028,
+    "eta_E": 96.66491819793863,
+    "deficit_J": 3.347698415846619,
+    "eta_final": 100.02884949282048,
+    "rizado_W": 0.0001297185324027339,
+    "tiempo_ejecucion_s": 595.9284356,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.338,
+        "censura_s": 0.5
+      },
+      {
+        "evento_s": 0.5,
+        "recuperacion_s": 0.0010000000000000009,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 1.5,
+        "recuperacion_s": 0.001000000000000112,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 2.5,
+        "recuperacion_s": 0.001000000000000334,
+        "censura_s": 0.5
+      }
+    ],
+    "arranque95_s": 0.338,
+    "archivo": "integracion__U2_rampa__Integrado_normalizado.mat",
+    "perfil": "U2_rampa",
+    "variante": "Integrado_normalizado",
+    "etapa": "integracion",
+    "sha256": "440b1073b59292161cf6898a63f0eaee133aa728d265df6b96c7c28e8f5fa61d"
+  },
+  {
+    "energia_J": 96.8685043096223,
+    "referencia_J": 99.92242237350028,
+    "eta_E": 96.94371093960999,
+    "deficit_J": 3.0689378934267983,
+    "eta_final": 100.02884915614435,
+    "rizado_W": 0.0001434621318594509,
+    "tiempo_ejecucion_s": 296.7092902,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.336,
+        "censura_s": 0.5
+      },
+      {
+        "evento_s": 0.5,
+        "recuperacion_s": 0.0010000000000000009,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 1.5,
+        "recuperacion_s": 0.001000000000000112,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 2.5,
+        "recuperacion_s": 0.001000000000000334,
+        "censura_s": 0.5
+      }
+    ],
+    "arranque95_s": 0.336,
+    "archivo": "integracion__U2_rampa__Sondeo_TLC.mat",
+    "perfil": "U2_rampa",
+    "variante": "Sondeo_TLC",
+    "etapa": "integracion",
+    "sha256": "7f31288e1d9d5008880098e101a569fcdc42aa5708777c8d7d8407475218ec97"
+  },
+  {
+    "energia_J": 80.01517095878894,
+    "referencia_J": 99.06563692288995,
+    "eta_E": 80.76985465815015,
+    "deficit_J": 19.118024243609582,
+    "eta_final": 100.03340705932231,
+    "rizado_W": 0.07361564833668766,
+    "tiempo_ejecucion_s": 410.3548509,
+    "excursiones_s": 1.4479999999999995,
+    "deficit_excursiones_J": 5.12131876178226,
+    "exploraciones": 3,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.112,
+        "censura_s": 0.83
+      },
+      {
+        "evento_s": 0.83,
+        "recuperacion_s": 0.5580000000000002,
+        "censura_s": 0.84
+      },
+      {
+        "evento_s": 1.67,
+        "recuperacion_s": 0.1060000000000001,
+        "censura_s": 0.7600000000000002
+      },
+      {
+        "evento_s": 2.43,
+        "recuperacion_s": null,
+        "censura_s": 0.7399999999999998
+      },
+      {
+        "evento_s": 3.17,
+        "recuperacion_s": 0.30000000000000027,
+        "censura_s": 0.8300000000000001
+      }
+    ],
+    "arranque95_s": 0.112,
+    "archivo": "integracion__X1_escalones_y_carga__Integrado_normalizado.mat",
+    "perfil": "X1_escalones_y_carga",
+    "variante": "Integrado_normalizado",
+    "etapa": "integracion",
+    "sha256": "09247cafbeacd651063b4e50149cf4de1dbc5dd504c55f765e228cefc05e23ce"
+  },
+  {
+    "energia_J": 20.706613134994264,
+    "referencia_J": 21.078942320159264,
+    "eta_E": 98.23364389204237,
+    "deficit_J": 0.3741086309465532,
+    "eta_final": 99.99383150629623,
+    "rizado_W": 4.309190164342169e-05,
+    "tiempo_ejecucion_s": 134.8957502,
+    "excursiones_s": 0.06400000000000006,
+    "deficit_excursiones_J": 0.0584961937183874,
+    "exploraciones": 1,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.098,
+        "censura_s": 2.0
+      }
+    ],
+    "arranque95_s": 0.098,
+    "archivo": "piloto__PSC_moderado__Integrado_c006.mat",
+    "perfil": "PSC_moderado",
+    "variante": "Integrado_c006",
+    "etapa": "piloto",
+    "sha256": "a6721a6cf902c792a536e4042b525ea9845d23f7675b405b6167ccddec57995b"
+  },
+  {
+    "energia_J": 20.767027786858378,
+    "referencia_J": 21.078942320159264,
+    "eta_E": 98.52025529287312,
+    "deficit_J": 0.31376800435409324,
+    "eta_final": 100.01271905168855,
+    "rizado_W": 3.467180138194692e-05,
+    "tiempo_ejecucion_s": 190.8488476,
+    "excursiones_s": 0.06400000000000006,
+    "deficit_excursiones_J": 0.05817152050191624,
+    "exploraciones": 1,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.076,
+        "censura_s": 2.0
+      }
+    ],
+    "arranque95_s": 0.076,
+    "archivo": "piloto__PSC_moderado__Integrado_c050.mat",
+    "perfil": "PSC_moderado",
+    "variante": "Integrado_c050",
+    "etapa": "piloto",
+    "sha256": "7a7a95b1762451a3665aed442c718b04b3dcab877b1f15663feed2ff783d5dd2"
+  },
+  {
+    "energia_J": 20.7916137265036,
+    "referencia_J": 21.078942320159264,
+    "eta_E": 98.63689273735108,
+    "deficit_J": 0.28792822723040995,
+    "eta_final": 99.85309201942341,
+    "rizado_W": 0.17512338864482224,
+    "tiempo_ejecucion_s": 127.1685384,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.076,
+        "censura_s": 2.0
+      }
+    ],
+    "arranque95_s": 0.076,
+    "archivo": "piloto__PSC_moderado__Meng.mat",
+    "perfil": "PSC_moderado",
+    "variante": "Meng",
+    "etapa": "piloto",
+    "sha256": "75301a9dfd0b7209a74bf70429f213abf6589ecf21001307f066f40fdae6bd77"
+  },
+  {
+    "energia_J": 92.46643790402527,
+    "referencia_J": 99.92242237350028,
+    "eta_E": 92.5382268640313,
+    "deficit_J": 7.459443378628963,
+    "eta_final": 82.09698765780688,
+    "rizado_W": 8.310720343699622,
+    "tiempo_ejecucion_s": 194.0862458,
+    "excursiones_s": 0.3799999999999999,
+    "deficit_excursiones_J": 3.023392888225909,
+    "exploraciones": 1,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.226,
+        "censura_s": 0.5
+      },
+      {
+        "evento_s": 0.5,
+        "recuperacion_s": 0.0010000000000000009,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 1.5,
+        "recuperacion_s": 0.001000000000000112,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 2.5,
+        "recuperacion_s": null,
+        "censura_s": 0.5
+      }
+    ],
+    "arranque95_s": 0.226,
+    "archivo": "piloto__U2_rampa__Integrado_c006.mat",
+    "perfil": "U2_rampa",
+    "variante": "Integrado_c006",
+    "etapa": "piloto",
+    "sha256": "49da58b67ba7705f0ebb20a500b5f2b173734c9e6f9e3682cac5713392128fe4"
+  },
+  {
+    "energia_J": 96.96809198104386,
+    "referencia_J": 99.92242237350028,
+    "eta_E": 97.04337592876459,
+    "deficit_J": 2.9557430699339173,
+    "eta_final": 98.57714591184629,
+    "rizado_W": 2.204491748480045,
+    "tiempo_ejecucion_s": 287.0137057,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.152,
+        "censura_s": 0.5
+      },
+      {
+        "evento_s": 0.5,
+        "recuperacion_s": 0.0010000000000000009,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 1.5,
+        "recuperacion_s": 0.3640000000000001,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 2.5,
+        "recuperacion_s": 0.06600000000000028,
+        "censura_s": 0.5
+      }
+    ],
+    "arranque95_s": 0.152,
+    "archivo": "piloto__U2_rampa__Meng.mat",
+    "perfil": "U2_rampa",
+    "variante": "Meng",
+    "etapa": "piloto",
+    "sha256": "54addfec1f98d5fdd864039c35ac5795c4dbd7e6f8a236154b3aefd6a2f88511"
+  },
+  {
+    "energia_J": 96.8685043096223,
+    "referencia_J": 99.92242237350028,
+    "eta_E": 96.94371093960999,
+    "deficit_J": 3.0689378934267983,
+    "eta_final": 100.02884915614435,
+    "rizado_W": 0.0001434621318594509,
+    "tiempo_ejecucion_s": 206.0817169,
+    "excursiones_s": 0,
+    "deficit_excursiones_J": 0,
+    "exploraciones": 0,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.336,
+        "censura_s": 0.5
+      },
+      {
+        "evento_s": 0.5,
+        "recuperacion_s": 0.0010000000000000009,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 1.5,
+        "recuperacion_s": 0.001000000000000112,
+        "censura_s": 1.0
+      },
+      {
+        "evento_s": 2.5,
+        "recuperacion_s": 0.001000000000000334,
+        "censura_s": 0.5
+      }
+    ],
+    "arranque95_s": 0.336,
+    "archivo": "piloto__U2_rampa__Sondeo.mat",
+    "perfil": "U2_rampa",
+    "variante": "Sondeo",
+    "etapa": "piloto",
+    "sha256": "e3ba7d3804633d2d33e885a6c619d31f70f8d52e010a0e068daa2fa71c0a15bb"
+  },
+  {
+    "energia_J": 78.13133801413402,
+    "referencia_J": 99.06563692288995,
+    "eta_E": 78.86825385774218,
+    "deficit_J": 20.999914451173932,
+    "eta_final": 99.8518398796704,
+    "rizado_W": 0.4359010723033805,
+    "tiempo_ejecucion_s": 275.5713807,
+    "excursiones_s": 1.112,
+    "deficit_excursiones_J": 2.8790983432367265,
+    "exploraciones": 3,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.116,
+        "censura_s": 0.83
+      },
+      {
+        "evento_s": 0.83,
+        "recuperacion_s": 0.634,
+        "censura_s": 0.84
+      },
+      {
+        "evento_s": 1.67,
+        "recuperacion_s": null,
+        "censura_s": 0.7600000000000002
+      },
+      {
+        "evento_s": 2.43,
+        "recuperacion_s": null,
+        "censura_s": 0.7399999999999998
+      },
+      {
+        "evento_s": 3.17,
+        "recuperacion_s": 0.3120000000000003,
+        "censura_s": 0.8300000000000001
+      }
+    ],
+    "arranque95_s": 0.116,
+    "archivo": "piloto__X1_escalones_y_carga__Integrado_c006.mat",
+    "perfil": "X1_escalones_y_carga",
+    "variante": "Integrado_c006",
+    "etapa": "piloto",
+    "sha256": "c6f0738339d266520448252c3bfa3480c603d6ad0cba52b02be739a78cc6d38d"
+  },
+  {
+    "energia_J": 83.42592470075579,
+    "referencia_J": 99.06563692288995,
+    "eta_E": 84.21277780275344,
+    "deficit_J": 15.702463626882968,
+    "eta_final": 96.89076171032255,
+    "rizado_W": 3.882314763731639,
+    "tiempo_ejecucion_s": 465.1867555,
+    "excursiones_s": 1.3659999999999997,
+    "deficit_excursiones_J": 1.8673468699029476,
+    "exploraciones": 3,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.092,
+        "censura_s": 0.83
+      },
+      {
+        "evento_s": 0.83,
+        "recuperacion_s": 0.392,
+        "censura_s": 0.84
+      },
+      {
+        "evento_s": 1.67,
+        "recuperacion_s": 0.1100000000000001,
+        "censura_s": 0.7600000000000002
+      },
+      {
+        "evento_s": 2.43,
+        "recuperacion_s": null,
+        "censura_s": 0.7399999999999998
+      },
+      {
+        "evento_s": 3.17,
+        "recuperacion_s": 0.12200000000000033,
+        "censura_s": 0.8300000000000001
+      }
+    ],
+    "arranque95_s": 0.092,
+    "archivo": "piloto__X1_escalones_y_carga__Integrado_c050.mat",
+    "perfil": "X1_escalones_y_carga",
+    "variante": "Integrado_c050",
+    "etapa": "piloto",
+    "sha256": "c455613cc1a270daf85bb6a25bbbd9e39ce2249eb4593248ef3e916a879c735b"
+  },
+  {
+    "energia_J": 91.0384259520979,
+    "referencia_J": 99.06563692288995,
+    "eta_E": 91.89707832087102,
+    "deficit_J": 8.09813739149311,
+    "eta_final": 100.02158246746781,
+    "rizado_W": 0.02087701085162763,
+    "tiempo_ejecucion_s": 259.8074168,
+    "excursiones_s": 1.4660000000000002,
+    "deficit_excursiones_J": 5.596757059594717,
+    "exploraciones": 2,
+    "recuperaciones": [
+      {
+        "evento_s": 0.0,
+        "recuperacion_s": 0.128,
+        "censura_s": 0.83
+      },
+      {
+        "evento_s": 0.83,
+        "recuperacion_s": 0.4800000000000001,
+        "censura_s": 0.84
+      },
+      {
+        "evento_s": 1.67,
+        "recuperacion_s": 0.1280000000000001,
+        "censura_s": 0.7600000000000002
+      },
+      {
+        "evento_s": 2.43,
+        "recuperacion_s": 0.24799999999999978,
+        "censura_s": 0.7399999999999998
+      },
+      {
+        "evento_s": 3.17,
+        "recuperacion_s": 0.16600000000000037,
+        "censura_s": 0.8300000000000001
+      }
+    ],
+    "arranque95_s": 0.128,
+    "archivo": "piloto__X1_escalones_y_carga__Sondeo.mat",
+    "perfil": "X1_escalones_y_carga",
+    "variante": "Sondeo",
+    "etapa": "piloto",
+    "sha256": "7ed2e051fd3cf558e5d5dfb93326bec87b5e2139ae1faafa6761cf8303ba3807"
+  }
+]

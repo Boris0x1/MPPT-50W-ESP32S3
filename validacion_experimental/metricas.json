@@ -1,0 +1,75 @@
+{
+  "archivo": "Validacion_Experimental_Final_X1_X3_Corregida-v2.csv",
+  "sha256": "d694ff317928792f0cdff375f37cae2c439f291ed1862d1c4f2172df217f98a5",
+  "muestras_totales": 5002,
+  "integracion": "Regla trapezoidal sobre t_rel_s; horizonte completo por perfil",
+  "muestras_omitidas": 0,
+  "suavizado": false,
+  "procedencia": "Resultados experimentales aportados por los autores",
+  "comparacion": "Ejecuciones independientes y sucesivas, alineadas por tiempo relativo",
+  "referencia": "GMPP externo reconstruido de barridos I-V físicos previos por escalón estacionario",
+  "perfiles": {
+    "X1": {
+      "muestras": 2001,
+      "inicio_s": 0.0,
+      "fin_s": 4.0,
+      "intervalo_s": 0.002,
+      "energia_referencia_J": 98.72345,
+      "escalones_referencia": [
+        {
+          "tiempo_s": 0.0,
+          "potencia_W": 44.55
+        },
+        {
+          "tiempo_s": 0.83,
+          "potencia_W": 12.6
+        },
+        {
+          "tiempo_s": 2.43,
+          "potencia_W": 26.5
+        }
+      ],
+      "controles": {
+        "PO": {
+          "energia_J": 72.8717056,
+          "eta_E_porcentaje": 73.8139779353335
+        },
+        "Combinacion": {
+          "energia_J": 79.7961589,
+          "eta_E_porcentaje": 80.82796832971295
+        }
+      },
+      "ganancia_energia_J": 6.924453299999996,
+      "ganancia_eta_E_pp": 7.013990394379448
+    },
+    "X3": {
+      "muestras": 3001,
+      "inicio_s": 0.0,
+      "fin_s": 6.0,
+      "intervalo_s": 0.002,
+      "energia_referencia_J": 85.6001,
+      "escalones_referencia": [
+        {
+          "tiempo_s": 0.0,
+          "potencia_W": 11.75
+        },
+        {
+          "tiempo_s": 1.13,
+          "potencia_W": 14.85
+        }
+      ],
+      "controles": {
+        "PO": {
+          "energia_J": 73.09701720000001,
+          "eta_E_porcentaje": 85.39361192335058
+        },
+        "Combinacion": {
+          "energia_J": 78.0938653,
+          "eta_E_porcentaje": 91.2310444730789
+        }
+      },
+      "ganancia_energia_J": 4.996848099999994,
+      "ganancia_eta_E_pp": 5.8374325497283195
+    }
+  }
+}

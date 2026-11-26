@@ -1,0 +1,53 @@
+{
+  "revision": "Novedad y simulacion, 12 de noviembre de 2026",
+  "C2": "Contribucion reformulada como integracion y ablacion incremental, sin teoria nueva ni superioridad universal.",
+  "C3": "Barrido y seleccion completados; presupuesto identico entre P&O e INC; diseno historico adaptativo conservado.",
+  "material_reproducible": "Preparado localmente; deposito publico pendiente.",
+  "experimentos": "Seccion y CSV sin cambios, revision fisica pendiente a cargo de los autores.",
+  "panel_W": 50.005,
+  "controlador_original_sin_cambios": true,
+  "SLX_original_sin_cambios": true,
+  "ablacion_original_conservada": true,
+  "originales": 74,
+  "corridas_nuevas": 33,
+  "resumen": {
+    "paso_PO": 0.004,
+    "paso_INC": 0.004,
+    "corridas_nuevas": 33,
+    "celdas_ajuste": 24,
+    "celdas_evaluacion": 14,
+    "E1_PO_original": 87.55931034030147,
+    "E1_PO_seleccionado": 92.84674613858918,
+    "E1_MengVI": 93.73927996747643,
+    "delta_E1_original_pp": 6.17996962717497,
+    "delta_E1_ajustada_pp": 0.8925338288872524,
+    "combinacion_supera_PO_en_siete": 2,
+    "combinacion_supera_INC_en_siete": 2,
+    "sondeo_supera_PO_en_siete": 2,
+    "sondeo_supera_INC_en_siete": 2
+  },
+  "verificacion": {
+    "correcta": true,
+    "trazas_originales": 74,
+    "celdas_adicionales": 38,
+    "max_delta_eta_pp": 1.1155520951433573e-11,
+    "pasos_evaluacion_congelados": true,
+    "mismo_panel_y_paso_electrico": true,
+    "ecuacion_energia_verificada": true
+  },
+  "revision_visual_paginas": 17,
+  "errores_maquetacion": 0,
+  "PDF": [
+    {
+      "archivo": "main.pdf",
+      "paginas": 13,
+      "sha256": "c0fea40aa79c131301299caa1db53fc05af6a88677f04309a6cf8df323c2f764"
+    },
+    {
+      "archivo": "Respuesta_observaciones.pdf",
+      "paginas": 4,
+      "sha256": "164bb23d159b285686856121a6afadf67502ac258d78bafa6822c507a09eb98c"
+    }
+  ],
+  "archivos_simulacion_indice": 182
+}

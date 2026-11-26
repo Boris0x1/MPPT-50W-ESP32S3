@@ -1,0 +1,13 @@
+{
+  "codigo_sha256": {
+    "Meng_ext": "6fb54ca0c6caa40a921162131cbf3ee5a48a5c19ce650d8a9c11e804e07dc257",
+    "Combinacion_ext": "4e7fdaa3c7aab8a4ec76c0360e490c5f69e1767b9dbefd0fd3e3bd8571a17d9d"
+  },
+  "ganancias": {
+    "Meng_ext": 0.032,
+    "Combinacion_ext": 0.024
+  },
+  "seleccion_sha256": "172db0f4fc1b423bb0836535b0cc2a76515908429dafd746f4ac2665bac21785",
+  "nota": "C final se desarrollo tras observar X5; los diez perfiles son desarrollo. R8 no se usara para reajustar.",
+  "fecha_utc": "2026-11-13T06:40:18.595247+00:00"
+}

@@ -1,0 +1,95 @@
+\section{Planta y estrategias de control}\label{sec:metodo}
+\subsection{Sistema fotovoltaico común de 50 W}
+El banco numérico conserva los parámetros nominales del panel del proyecto y su convertidor boost conmutado (Tabla~\ref{tab:planta}). La Fig.~\ref{fig:simulink_pv_boost} muestra la planta implementada en Simulink. El sombreado se representa mediante tres grupos en serie de once celdas, cada uno con irradiancia y diodo de bypass propios. La representación por grupos permite analizar los máximos asociados a irradiancias no uniformes \cite{patelModelo2008}. Los tres grupos representan un único panel de \SI{50}{W}. Esta segmentación define la configuración de sombreado del modelo; su detalle se presenta en la Fig.~\ref{fig:anexo_pv_array} del~\ref{anexo:pv_array_simulink}.
+
+\begin{figure*}[!t]\centering
+\includegraphics[width=\linewidth]{modelo_simulink/Simulink_PV_Boost_plant.pdf}
+\caption{Planta PV--Boost conmutada de \SI{50}{W} en Simulink. Se muestran el arreglo fotovoltaico, la etapa de potencia, el acondicionamiento de duty, el PWM fraccionario de \SI{75}{kHz} y la adquisición para el control cada \SI{2}{ms}. Los registros de salida y de la ventana final se conservan para la evaluación numérica. Los parámetros de esta planta de simulación se indican en la Tabla~\ref{tab:planta}.}\label{fig:simulink_pv_boost}
+\end{figure*}
+
+\begin{table}[!t]\centering\small
+\caption{Parámetros del banco numérico comunes a los controles de referencia y las extensiones.}\label{tab:planta}
+\begin{tabular}{lr}\toprule
+Parámetro & Valor\\\midrule
+Potencia nominal $V_mI_m$ & \SI{50.005}{W}\\
+$V_{oc}$; $I_{sc}$ & \SI{22.56}{V}; \SI{2.79}{A}\\
+$V_m$; $I_m$ & \SI{18.25}{V}; \SI{2.74}{A}\\
+Celdas; grupos con bypass & 33; $3\times11$\\
+Inductancia $L$ & \SI{2.2}{mH}\\
+Capacitores $C_1=C_2$ & \SI{2}{mF}\\
+MOSFET $R_{on}$; diodo $V_f$ & \SI{0.01}{\ohm}; \SI{0.1}{V}\\
+Bypass $V_f$; $R_{on}$ & \SI{0.3}{V}; \SI{0.001}{\ohm}\\
+Carga nominal; temperatura & \SI{20}{\ohm}; \SI{25}{\celsius}\\
+Frecuencia media de PWM & \SI{75}{kHz}\\
+Resolución de la consigna & 10 bits\\
+Duty inicial; intervalo permitido & $0{,}4$; $[0;716/1024]$\\
+Periodo MPPT; comienzo de búsqueda & \SI{2}{ms}; \SI{20}{ms}\\\bottomrule
+\end{tabular}\end{table}
+
+El modelo de un diodo \cite{villalva2009} utiliza
+\begin{equation}
+I=I_{ph}-I_0\left[\exp\left(\frac{V+IR_s}{a}\right)-1\right]-\frac{V+IR_s}{R_{sh}},
+\label{eq:pv}
+\end{equation}
+con $a=nN_ck_BT/q$, donde $n$ es el factor de idealidad, $N_c$ el número de celdas en serie, $T$ la temperatura absoluta, $k_B$ la constante de Boltzmann y $q$ la carga elemental. En el archivo del modelo, cada bloque de once celdas declara $I_{ph,ref}=\SI{2.8521}{A}$, $I_{0,ref}=\SI{9.4809e-12}{A}$, $n=1{,}0068$, $R_s=\SI{0.21261}{\ohm}$ y $R_{sh}=\SI{6554.1264}{\ohm}$. Estos coeficientes corresponden a cada grupo, mientras que la Tabla~\ref{tab:planta} recoge los parámetros nominales del panel completo. Se conserva la configuración discreta robusta del bloque PV Array \cite{mathworksRobust}. La comparación de los archivos de modelo verifica que los once componentes eléctricos conservan su configuración respecto del sistema de partida.
+
+La referencia externa suma las tensiones de los tres grupos, limitadas por sus diodos de bypass, y maximiza $IV(I)$ sobre 30001 puntos mediante un cálculo independiente del lazo dinámico. La comparación con un barrido eléctrico independiente del banco numérico presentó discrepancias de potencia inferiores al 0,027\% en los patrones sombreados verificados. Esta comprobación respalda el uso de la referencia estática para las métricas numéricas. El máximo uniforme calculado a \SI{1000}{W/m^2} es aproximadamente \SI{49.50}{W}, frente a los \SI{50.005}{W} nominales. El GMPP sólo se emplea en la evaluación.
+
+\subsection{Adquisición y señales disponibles}
+La Fig.~\ref{fig:arquitectura_unificada} muestra el lazo común. En el modelo, el bloque de adquisición INA226 integra corriente y tensión en ventanas sucesivas de \SI{140}{\micro\second}, inicia un par cada \SI{2}{ms} y lo entrega al búfer tras \SI{1}{ms} para su uso en el siguiente instante de control. Los pasos de cuantización son \SI{0.25}{mA} y \SI{1.25}{mV}, con shunt de \SI{0.01}{\ohm} \cite{viINA226}. El banco numérico se configura con latencia fija y sin ruido ni dispersiones aleatorias. La comunicación I2C del ESP32-S3 y los tiempos configurables de conversión del INA226 se documentan en sus especificaciones técnicas \cite{viEspressifI2C,viINA226}.
+
+\begin{figure*}[!t]\centering
+\includegraphics[width=.94\linewidth]{arquitectura_unificada.pdf}
+\caption{Arquitectura del banco numérico y componentes del montaje experimental. El montaje utiliza ESP32-S3, generación PWM mediante MCPWM y driver de compuerta IR2110 \cite{viEspressifMCPWM}. El PWM del modelo conserva \SI{75}{kHz} y una consigna de 10 bits (Tabla~\ref{tab:planta}). Irradiancia, carga y GMPP no son entradas de decisión del control.}\label{fig:arquitectura_unificada}
+\end{figure*}
+
+Todas las estrategias numéricas comparten límites, condiciones iniciales y PWM. La acumulación fraccionaria de periodos y ciclo de trabajo conserva la frecuencia media de \SI{75}{kHz} con el paso eléctrico discreto. La potencia eléctrica del modelo se obtiene de $V_{pv}I_{pv}$ antes de la adquisición, mientras que el controlador utiliza las lecturas cuantizadas. Una lectura no finita, $V<\SI{0.1}{V}$ o $I<\SI{0.001}{A}$ impide una perturbación.
+
+\subsection{Reproducción del P\&O de dos pasos}
+Se definen $P_k=V_kI_k$, $\Delta P_k=P_k-P_{k-1}$ y $\Delta V_k=V_k-V_{k-1}$. P\&O reduce duty cuando $\Delta P_k>0,\Delta V_k>0$ o $\Delta P_k<0,\Delta V_k\leq0$. Lo aumenta en las otras ramas con $\Delta P_k\ne0$ y lo mantiene si $\Delta P_k=0$. Se conserva así la rama publicada para $\Delta V_k=0$.
+
+La reproducción aplica el Algoritmo 2 de Meng et al. \cite{meng2025}, cuyas cuatro ramas autorizan una perturbación cuando el incremento anterior es positivo. Con $s_k\in\{-1,0,1\}$ como dirección de P\&O,
+\begin{align}
+D_{k+1}&=\operatorname{sat}_{[0,D_{max}]}(D_k+m_k s_k h_k),\\
+m_k&=\begin{cases}1,&\Delta P_{k-1}>0,\\0,&\Delta P_{k-1}\leq0.\end{cases}\label{eq:memoria}
+\end{align}
+Ante la diferencia entre la explicación narrativa y el pseudocódigo del artículo, se adopta la condición de este último. La variante Fixed-step Meng usa $h_k=h_0=0{,}002$. Meng V/I añade el paso de su sección 3.3:
+\begin{equation}
+h_k=\operatorname{sat}_{[0{,}002;\,0{,}05]}\left(k_{VI}\frac{V_k}{I_k}\right).
+\label{eq:meng_paso}
+\end{equation}
+
+Se utiliza $h_0=0{,}002$ como incremento adimensional de ciclo de trabajo y $k_{VI}=\SI{0.002}{\per\ohm}$ para la réplica V/I, con tensión en voltios y corriente en amperios. Esta notación distingue las unidades de los coeficientes y conserva el cálculo numérico implementado. El periodo de \SI{2}{ms}, los coeficientes, la historia inicial y una primera perturbación de dirección negativa son convenciones declaradas donde la fuente no proporciona una configuración digital completa. La perturbación inicial también se aplica a los comparadores. En el banco de referencia, P\&O e INC utilizan un paso fijo de 0,002. El estudio adicional de la sección~\ref{sec:ajuste_paso} evalúa otros pasos y fija uno por comparador antes de los siete perfiles restantes. INC evalúa $I+V\Delta I/\Delta V$ con tolerancia de \SI{0.002}{A}. Las reglas discretas y los umbrales se conservan en el código para permitir una comparación reproducible \cite{sera2013}.
+
+La reproducción se realiza a escala algorítmica. El artículo utiliza módulos de \SI{175}{W}, otra escala de arreglo, $L=\SI{50}{\micro\henry}$, carga de \SI{10}{\ohm} y PWM de \SI{12}{kHz}. En este estudio se emplea la planta de \SI{50}{W}. Por tanto, los porcentajes publicados por Meng et al. no se presentan como resultados reproducidos de esta planta.
+
+\subsection{P\&O with probing e integración de referencia}
+El supervisor previo encadena búsqueda local, retención de tensión, recuperación y exploración. Para retener un punto compara las dos mitades de una ventana de 32 pares (\SI{64}{ms}) y verifica estabilidad de potencia, tensión y duty tras al menos \SI{120}{ms} de refinamiento. En retención, un servo con banda muerta conserva $V_{ref}$. Un detector rápido/lento confirma cambios antes de recuperar localmente. La recuperación acotada vuelve al refinamiento en un máximo de \SI{82}{ms}.
+
+Cuando la región y la estabilidad lo permiten, el sondeo visita un lado de la curva cada \SI{1}{s}. En baja tensión alterna una visita corta y otra profunda. En las otras regiones alterna dirección. La auditoría completa revisa ambos extremos cada \SI{4}{s}, o antes ante determinados eventos confirmados. Una potencia candidata debe superar la retenida en $\max(\SI{0.08}{W},0{,}012P)$ y confirmarse durante ocho muestras asentadas. Si no se confirma, se recupera la región anterior. El periodo nominal de sondeo no impone una cota universal de recuperación, pues las visitas se habilitan de forma condicional.
+
+En P\&O with probing, el núcleo de búsqueda y refinamiento local es P\&O de paso fijo. La combinación sustituye sólo ese núcleo por memoria con pausa acotada y paso normalizado:
+\begin{align}
+R_n&=V_m/I_m=\SI{6.6606}{\ohm},\\
+h_k^{int}&=\operatorname{sat}_{[0{,}002;\,0{,}006]}\left(h_0\frac{V_k/I_k}{R_n}\right).
+\label{eq:paso_integrado}
+\end{align}
+$R_n$ se obtiene de los valores nominales de placa y permanece fijo durante el ensayo. La pausa solicitada por memoria dura como máximo un periodo de control. Después se permite una nueva perturbación con la dirección local, o la última dirección no nula cuando la muestra permanece plana. Se evita así interpretar una lectura cuantizada idéntica como prueba suficiente de máximo. La retención, recuperación, exploración y confirmación se mantienen comunes.
+
+La normalización y la pausa acotada son decisiones propias de integración, distintas de la réplica directa. Al desactivar memoria y adaptación simultáneamente se recupera el supervisor previo. La comprobación sobre U2, con paso de \SI{2}{\micro\second}, mostró igualdad exacta en 2001 muestras de tensión y corriente y en las señales eléctricas del modelo. Las reglas y umbrales completos se conservan en la especificación y en el controlador entregado.
+
+\subsection{Extensiones propias Adaptive Meng y Adaptive Meng with probing}\label{sec:extension}
+Las variantes nuevas conservan la planta y las entradas medidas. Sus nombres distinguen el núcleo adaptativo local y su integración con el sondeo periódico. El duty inicial es 0,4 y la primera dirección de perturbación es negativa. La regla local utiliza la pendiente incremental $S_k=\Delta P_k/\Delta V_k$ cuando $|\Delta V_k|>\SI{0.0025}{V}$ y define
+\begin{align}
+\rho_k&=\min\left(1{,}5,\frac{|S_k|}{\max(I_k,\SI{0.05}{A})}\right),\\
+r_k&=\sqrt{\operatorname{sat}_{[0{,}25;4]}\left(\frac{V_k/I_k}{R_n}\right)},\\
+h_k^+&=\operatorname{sat}_{[0{,}00015;0{,}040]}\left(\kappa r_k\max(0{,}015,\rho_k)z_k\right).
+\label{eq:paso_extension}
+\end{align}
+Si el incremento de tensión es menor se conserva la última dirección y se usa $\rho_k=0{,}025$. El factor $z_k\in[0{,}03;1]$ empieza en uno, se contrae por 0,55 al cambiar la dirección y aumenta por 1,12 cuando ésta persiste. Un cambio de potencia superior a $\max(\SI{0.5}{W},0{,}12P_k)$ permite recuperar ese factor antes de la contracción. Las saturaciones y el orden completo se conservan en el código. La dirección sigue el signo de la pendiente con la convención del boost.
+
+La memoria puede pausar cuando $\rho_k<0{,}5$ y $\Delta P_k\Delta P_{k-1}\leq0$, durante una sola llamada válida. Así se limita la pausa a una región de pendiente reducida y se exige una nueva perturbación. La pendiente, la contracción y esta condición de pausa constituyen las modificaciones de la extensión respecto de la réplica de Meng.
+
+Adaptive Meng with probing utiliza ese núcleo en el supervisor y mantiene la ventana de 32 pares, el margen de mejora y ocho muestras de confirmación. La retención se habilita tras al menos \SI{80}{ms} de refinamiento. Su servo usa ganancia 0,003 y límite de duty 0,006 por llamada. El recorrido y la aproximación a candidatos nuevos usan límite 0,030. Al regresar a una referencia ya medida y sin candidato por validar, la aproximación admite 0,100 por llamada sólo si aumenta el duty. Al disminuirlo conserva 0,030. El servo posterior usa ganancia 0,004 y límite 0,010. La confirmación sigue siendo necesaria y puede rechazar la referencia o reiniciar el refinamiento. Tras visitas sin mejora, el periodo efectivo de sondeo es $T_s\min(3,1+\lfloor f/2\rfloor)$, con $T_s=\SI{1}{s}$ y $f$ el contador de fallos. Un cambio o mejora confirmados reinician el contador. La auditoría completa tiene un periodo nominal de \SI{6}{s}, sujeto a habilitación, que determina el compromiso entre coste de exploración y demora de detección. El perfil adicional de ocho segundos incluye ese vencimiento.
+
+La retirada de adaptación fija $h=0{,}004$. La retirada de sondeo conserva recuperación y auditoría. Las decisiones sólo emplean tensión, corriente, sus historias, el reloj y constantes nominales. No se utilizan irradiancia, carga ni GMPP para decidir. La implementación y sus diagramas están en el material complementario.

@@ -1,0 +1,191 @@
+{
+  "date": "2026-11-15",
+  "result": "Verified calculations and figure source values; physical uncertainty remains conditional",
+  "count_runs": 175,
+  "count_groups": 35,
+  "repetitions_per_group": 5,
+  "trace_rows": 5002,
+  "measured_IV_points": 1500,
+  "IV_curves": 15,
+  "independent_t_df4": 2.7764451051977943,
+  "max_source_statistics_rounding_difference": 1.4815206478280274e-06,
+  "max_individual_efficiency_rounding_residual_pp": 1.7397063771795729e-06,
+  "max_plot_statistics_difference": 1.4210854715202004e-14,
+  "max_Welch_CI_difference": 4.6190273828017325e-12,
+  "max_reported_reference_expansion_formula_residual_pp": 4.5509480861571916e-07,
+  "max_trace_power_identity_residual_W": 1.0777241499226875e-07,
+  "max_trace_energy_rounding_residual_J": 5.000089231543825e-10,
+  "max_IV_power_identity_residual_W": 1.3654033566012913e-06,
+  "max_IV_uncertainty_formula_residual_W": 4.997795801514604e-07,
+  "maximum_legacy_p_absolute_difference": 7.507918651698597e-14,
+  "legacy_p_values_within_0_1": true,
+  "p_value_crosscheck": [
+    {
+      "profile": "E1",
+      "contrast": "Meng+ / original",
+      "beta_tail_p": 4.76559002556823e-08,
+      "legacy_p": 4.765589611821497e-08,
+      "absolute_difference": 4.13746733409537e-15
+    },
+    {
+      "profile": "E1",
+      "contrast": "Final / P\\&O",
+      "beta_tail_p": 6.795239216551788e-07,
+      "legacy_p": 6.795239222423533e-07,
+      "absolute_difference": 5.871744622232321e-16
+    },
+    {
+      "profile": "E1",
+      "contrast": "Final / sondeo previo",
+      "beta_tail_p": 1.1126283539418263e-07,
+      "legacy_p": 1.112628327248899e-07,
+      "absolute_difference": 2.669292725527748e-15
+    },
+    {
+      "profile": "E1",
+      "contrast": "Final / sin sondeo",
+      "beta_tail_p": 0.009146068625454692,
+      "legacy_p": 0.009146068625454085,
+      "absolute_difference": 6.071532165918825e-16
+    },
+    {
+      "profile": "U2",
+      "contrast": "Meng+ / original",
+      "beta_tail_p": 5.2605087443708045e-05,
+      "legacy_p": 5.260508744298065e-05,
+      "absolute_difference": 7.27398013784103e-16
+    },
+    {
+      "profile": "U2",
+      "contrast": "Final / P\\&O",
+      "beta_tail_p": 6.237203494562137e-06,
+      "legacy_p": 6.237203495018662e-06,
+      "absolute_difference": 4.56524500548703e-16
+    },
+    {
+      "profile": "U2",
+      "contrast": "Final / sondeo previo",
+      "beta_tail_p": 1.0721369207032015e-05,
+      "legacy_p": 1.072136920754474e-05,
+      "absolute_difference": 5.127242895660786e-16
+    },
+    {
+      "profile": "U2",
+      "contrast": "Final / sin sondeo",
+      "beta_tail_p": 0.7628871010867234,
+      "legacy_p": 0.7628871010867238,
+      "absolute_difference": 3.3306690738754696e-16
+    },
+    {
+      "profile": "X1",
+      "contrast": "Meng+ / original",
+      "beta_tail_p": 9.969798689438426e-07,
+      "legacy_p": 9.96979868439496e-07,
+      "absolute_difference": 5.043467102012599e-16
+    },
+    {
+      "profile": "X1",
+      "contrast": "Final / P\\&O",
+      "beta_tail_p": 1.0950256303965296e-09,
+      "legacy_p": 1.0950160778122608e-09,
+      "absolute_difference": 9.552584268719885e-15
+    },
+    {
+      "profile": "X1",
+      "contrast": "Final / sondeo previo",
+      "beta_tail_p": 0.0003536670302291636,
+      "legacy_p": 0.00035366703022954304,
+      "absolute_difference": 3.7947076036992655e-16
+    },
+    {
+      "profile": "X1",
+      "contrast": "Final / sin sondeo",
+      "beta_tail_p": 6.325360341438819e-10,
+      "legacy_p": 6.325246992844313e-10,
+      "absolute_difference": 1.1334859450572512e-14
+    },
+    {
+      "profile": "X3",
+      "contrast": "Meng+ / original",
+      "beta_tail_p": 7.066986535863421e-08,
+      "legacy_p": 7.066986307258105e-08,
+      "absolute_difference": 2.2860531582334623e-15
+    },
+    {
+      "profile": "X3",
+      "contrast": "Final / P\\&O",
+      "beta_tail_p": 1.4010980709656602e-08,
+      "legacy_p": 1.4010977489320453e-08,
+      "absolute_difference": 3.2203361486985393e-15
+    },
+    {
+      "profile": "X3",
+      "contrast": "Final / sondeo previo",
+      "beta_tail_p": 2.26724598405399e-07,
+      "legacy_p": 2.2672459798478428e-07,
+      "absolute_difference": 4.2061472403831415e-16
+    },
+    {
+      "profile": "X3",
+      "contrast": "Final / sin sondeo",
+      "beta_tail_p": 5.90296981509522e-11,
+      "legacy_p": 5.895461896443521e-11,
+      "absolute_difference": 7.507918651698597e-14
+    },
+    {
+      "profile": "X5",
+      "contrast": "Meng+ / original",
+      "beta_tail_p": 0.49206393956277406,
+      "legacy_p": 0.49206393956277417,
+      "absolute_difference": 1.1102230246251565e-16
+    },
+    {
+      "profile": "X5",
+      "contrast": "Final / P\\&O",
+      "beta_tail_p": 0.033123341588978485,
+      "legacy_p": 0.033123341588977784,
+      "absolute_difference": 7.008282842946301e-16
+    },
+    {
+      "profile": "X5",
+      "contrast": "Final / sondeo previo",
+      "beta_tail_p": 1.590700140081316e-07,
+      "legacy_p": 1.590700129394662e-07,
+      "absolute_difference": 1.0686653912411536e-15
+    },
+    {
+      "profile": "X5",
+      "contrast": "Final / sin sondeo",
+      "beta_tail_p": 0.0012971587538712524,
+      "legacy_p": 0.0012971587538717078,
+      "absolute_difference": 4.553649124439119e-16
+    }
+  ],
+  "source_hashes": {
+    "validacion_experimental/campana_175_revision/datos/1_Campana_175_Corridas.csv": "80ca5a9b0bfd8dd635b8fd0a4c9a9fa462b532b65d26c8d8124005078a75de8e",
+    "validacion_experimental/campana_175_revision/datos/2_Tabla_Estadistica.csv": "8ddfafa4cb69d0e789069b6b0d12efa06ec0d4e3e4873c766c161ab26c19984b",
+    "validacion_experimental/campana_175_revision/datos/3_Trazas_X1_X3_5002_Muestras.csv": "3a3024792a51ce39e0f3c8c9724cfdb1568e9635f13f1669605f95ff3c9bded8",
+    "validacion_experimental/campana_175_revision/datos/4_Curvas_IV_1500_Puntos.csv": "f8fc4ae98b707f35d542ad5c1fdb8a0aaa754878e5b3fbb08bccbebfd5b6218c",
+    "validacion_experimental/observacion_5/5_Registros_Contrastacion_Fluke87V_vs_INA226.csv": "755b6b39accb3480e060933d2a302422904db769797946c916ab4294319bc1de",
+    "validacion_experimental/observacion_5/6_Calculo_Propagacion_Incertidumbre_GUM_X1_X3.csv": "f158bc44abc29449c71d6cfec1c60cd28fa26d387891051217462f82e6c83751"
+  },
+  "checks": [
+    "All 175 efficiency ratios and 35 Student intervals",
+    "Independent incomplete-beta Student/Welch calculation",
+    "All plotted means and CI bars versus five original runs",
+    "All plotted temporal/IV points versus original rows",
+    "Trace/run IDs and integrated energies",
+    "Three preserved uncertainty formulas",
+    "Nominal-specification offsets and covariance identities",
+    "No change to six original CSV files"
+  ],
+  "scope": "SD, CI95, adopted expanded reference component and physical Type B subsets remain distinct",
+  "no_new_simulations": true,
+  "no_new_experiments": true,
+  "limitations": [
+    "Physical independence is declared, not established by identifiers",
+    "Welch contrasts exploratory without multiplicity correction",
+    "Type B scenarios do not certify total hardware uncertainty",
+    "Two profiles have traces; uncertainty from one trace is not assigned to five repetitions"
+  ]
+}

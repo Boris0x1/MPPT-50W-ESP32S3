@@ -1,0 +1,14 @@
+{
+  "correcta": true,
+  "regresion_sin_poda_delta": 0,
+  "muestras": 2001,
+  "Meng_sin_cambios": true,
+  "cotas_curva_estacionaria_verificadas": true,
+  "Vmax_conservador": 24,
+  "Imax_conservador": 3.2,
+  "max_V_curvas": 22.6021627497959,
+  "max_I_curvas": 2.9955571185539998,
+  "max_error_cota_alta": 0,
+  "max_error_cota_baja": 0,
+  "alcance": "Cotas de curvas estacionarias del modelo; la implementacion con medidas retardadas se valida empiricamente en dinamica."
+}

@@ -1,0 +1,43 @@
+graph 1 9.8516 17.097
+node start 2.073 16.727 4.1459 0.74011 "Start / reset with first V, I" filled oval #334A56 #DDEEF0
+node init 2.073 15.41 3.3327 1.09 "Initialize once\nD=0.4; started=false\nVprev=V; Pprev=Pprev2=V I" rounded,filled box #334A56 #F2F7F8
+node read 2.073 14.058 4.0017 0.80667 "Read V, I, t\nP=V I; ΔP=P−Pprev; ΔV=V−Vprev" rounded,filled box #334A56 #F2F7F8
+node valid 2.073 12.619 4.0625 1.2667 "t ≥ 0.020 s\nand valid sample?" filled diamond #334A56 #FFF5DE
+node keep 0.58686 10.997 1.1475 0.52333 "Keep D" rounded,filled box #334A56 #F2F7F8
+node first 3.573 10.997 4.0866 0.73333 "First perturbation?" filled diamond #334A56 #FFF5DE
+node seed 2.948 8.6034 1.6266 0.80667 "s=−1\nstarted=true" rounded,filled box #334A56 #F2F7F8
+node apply 4.9896 2.614 3.6475 0.52333 "D ← clamp(D+s h, 0, 716/1024)" rounded,filled box #334A56 #F2F7F8
+node history 4.9896 1.5462 4.5198 0.80667 "Update histories\nPprev2 ← Pprev; Pprev ← P; Vprev ← V" rounded,filled box #334A56 #F2F7F8
+node out 4.9896 0.37005 4.833 0.74011 "Return D; next call after 2 ms" filled oval #334A56 #DDEEF0
+node oldi 5.323 9.6045 3.5159 0.80667 "Iprev=Pprev / max(Vprev, 0.1)\nΔI=I−Iprev" rounded,filled box #334A56 #F2F7F8
+node dv 5.3924 7.639 3.7873 0.73333 "|ΔV| > 0.0001 V?" filled diamond #334A56 #FFF5DE
+node conductance 4.9202 6.2468 1.6068 0.80667 "g=I+V ΔI/ΔV\nε=0.002 A" rounded,filled box #334A56 #F2F7F8
+node current 6.948 6.2468 1.7056 0.80667 "g=ΔI\nε=0.00001 A" rounded,filled box #334A56 #F2F7F8
+node compare 6.6563 5.074 4.2098 0.73333 "Compare g with ±ε" filled diamond #334A56 #FFF5DE
+node down 4.448 3.6818 1.8824 0.80667 "s=−1\nDecrease duty" rounded,filled box #334A56 #F2F7F8
+node up 6.6563 3.6818 1.7775 0.80667 "s=+1\nIncrease duty" rounded,filled box #334A56 #F2F7F8
+node zero 8.6008 3.6818 1.3575 0.80667 "s=0\nHold duty" rounded,filled box #334A56 #F2F7F8
+edge start init 4 2.073 16.354 2.073 16.27 2.073 16.178 2.073 16.085 solid #526B77
+edge init read 4 2.073 14.857 2.073 14.77 2.073 14.679 2.073 14.592 solid #526B77
+edge read valid 4 2.073 13.648 2.073 13.565 2.073 13.475 2.073 13.383 solid #526B77
+edge valid keep 4 1.6231 12.122 1.3928 11.875 1.1179 11.58 0.90907 11.356 No 1.4096 11.675 solid #526B77
+edge valid first 4 2.5271 12.122 2.7429 11.893 2.9976 11.622 3.2016 11.405 Yes 3.2125 11.675 solid #526B77
+edge keep history 10 0.65572 10.727 1.0148 9.3897 2.6563 3.2784 2.6563 3.2784 2.6563 3.2784 2.9758 2.3523 2.9758 2.3523 2.9758 2.3523 3.4036 2.184 3.8649 2.0025 solid #526B77
+edge first seed 4 3.4821 10.639 3.3778 10.244 3.2057 9.5927 3.0851 9.1362 Yes 3.5941 10.319 solid #526B77
+edge first oldi 4 3.9484 10.69 4.1718 10.516 4.4606 10.291 4.7158 10.092 No 4.677 10.319 solid #526B77
+edge seed apply 13 2.9446 8.1946 2.9405 7.7167 2.9341 6.9751 2.9341 6.9751 2.9341 6.9751 2.9341 6.9751 2.9341 3.6679 2.9341 3.6679 3.323 3.2784 3.323 3.2784 3.323 3.2784 3.7829 3.0989 4.2196 2.9285 solid #526B77
+edge apply history 4 4.9896 2.3484 4.9896 2.2673 4.9896 2.1744 4.9896 2.0814 solid #526B77
+edge history out 4 4.9896 1.1371 4.9896 1.0517 4.9896 0.96037 4.9896 0.87185 solid #526B77
+edge out read 19 6.0405 0.71021 6.703 0.9159 7.4341 1.1429 7.4341 1.1429 7.4341 1.1429 9.4619 3.2784 9.4619 3.2784 9.4619 3.2784 9.4619 4.0851 9.4619 4.0851 9.4619 4.0851 7.2674 10.008 7.2674 10.008 7.2674 10.008 4.2952 13.252 4.2952 13.252 4.2952 13.252 3.815 13.424 3.3011 13.607 "Next update" 9.3273 6.2468 solid #526B77
+edge oldi dv 4 5.3372 9.1938 5.3481 8.8883 5.3633 8.4644 5.375 8.1385 solid #526B77
+edge dv conductance 4 5.2757 7.2878 5.2225 7.1341 5.1583 6.9488 5.0993 6.7781 Yes 5.3661 6.9612 solid #526B77
+edge dv current 4 5.73 7.329 5.927 7.1562 6.1802 6.9341 6.4047 6.7372 No 6.3876 6.9612 solid #526B77
+edge conductance compare 4 5.5225 5.8356 5.7157 5.7082 5.9284 5.568 6.1168 5.4437 solid #526B77
+edge current compare 4 6.8476 5.8388 6.8245 5.7481 6.7997 5.6507 6.7759 5.5572 solid #526B77
+edge compare down 4 6.2041 4.7807 5.9149 4.602 5.5327 4.3659 5.1987 4.1595 "g > ε" 5.9688 4.3962 solid #526B77
+edge compare up 4 6.6563 4.7016 6.6563 4.5533 6.6563 4.3785 6.6563 4.2165 "g < −ε" 6.9562 4.3962 solid #526B77
+edge compare zero 4 7.0687 4.7707 7.3189 4.5952 7.6441 4.3669 7.9305 4.166 Otherwise 8.1826 4.3962 solid #526B77
+edge down apply 4 4.6528 3.2747 4.7008 3.1825 4.7518 3.0846 4.7991 2.9937 solid #526B77
+edge up apply 4 6.0215 3.2717 5.851 3.1654 5.6689 3.0517 5.5058 2.9499 solid #526B77
+edge zero apply 10 7.9156 3.3629 7.8049 3.3137 7.7258 3.2784 7.7258 3.2784 7.7258 3.2784 6.7674 3.084 6.7674 3.084 6.7674 3.084 6.4651 3.0064 6.1098 2.9153 solid #526B77
+stop

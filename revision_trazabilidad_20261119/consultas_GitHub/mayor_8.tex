@@ -1,0 +1,82 @@
+\Needspace{6\baselineskip}\label{consulta:M8}\par\textbf{Cómo llegar a los archivos en GitHub y qué comprobar.}\par\nopagebreak
+\begin{enumerate}\setlength{\itemsep}{4pt}\setlength{\parsep}{3pt}
+\item Abra el repositorio \url{https://github.com/Boris0x1/MPPT-50W-ESP32S3}. Para descargar todos los archivos, pulse \textit{Code} y luego \textit{Download ZIP}; descomprima el archivo conservando sus carpetas. Para descargar un archivo individual, ábralo y pulse \textit{Download raw file}. Los pasos siguientes parten de la raíz del repositorio.
+\item Regrese a la raíz del repositorio.
+\item Abra la carpeta \path{docs}.
+\item Abra la carpeta \path{diagramas}.
+\item Descargue de esa carpeta los siguientes archivos y revíselos según se indica:
+\begin{itemize}\setlength{\itemsep}{2pt}\setlength{\parsep}{2pt}
+\item \path{Diagramas_MPPT.pdf}: Reúne los ocho diagramas de los controladores y de las ablaciones.
+\item \path{Correspondencia_diagramas_codigo.csv}: Relaciona nodos de los diagramas con funciones y líneas del código MATLAB.
+\item \path{Correspondencia_estados_firmware.csv}: Relaciona estados y modos de control con los archivos MATLAB y C.
+\item \path{Configuraciones_ablacion.csv}: Identifica los mecanismos habilitados o desactivados en cada variante.
+\end{itemize}
+\item Regrese a la raíz del repositorio.
+\item Abra la carpeta \path{firmware}.
+\item Abra la carpeta \path{MPPT_ESP32-S3_7_algoritmos}.
+\item Descargue de esa carpeta los siguientes archivos y revíselos según se indica:
+\begin{itemize}\setlength{\itemsep}{2pt}\setlength{\parsep}{2pt}
+\item \path{CMakeLists.txt}: Archivo de construcción del proyecto ESP-IDF.
+\item \path{sdkconfig}: Configuración suministrada del firmware.
+\item \path{sdkconfig.defaults}: Valores de configuración iniciales.
+\item \path{dependencies.lock}: Registro de las dependencias del proyecto.
+\end{itemize}
+\item En la descarga completa del repositorio, conserve íntegra la carpeta \path{MPPT_ESP32-S3_7_algoritmos}, con sus componentes y cabeceras junto a los siete controladores.
+\item Abra la carpeta \path{components}.
+\item Abra la carpeta \path{mppt}.
+\item Abra la carpeta \path{src}.
+\item Descargue de esa carpeta los siguientes archivos y revíselos según se indica:
+\begin{itemize}\setlength{\itemsep}{2pt}\setlength{\parsep}{2pt}
+\item \path{po_mppt.c}: Entrada de P\&O.
+\item \path{inc_mppt.c}: Entrada de INC.
+\item \path{meng_vi_mppt.c}: Entrada de Meng V/I.
+\item \path{adaptive_meng_mppt.c}: Entrada de Adaptive Meng.
+\item \path{po_with_probing_mppt.c}: Entrada de P\&O with probing.
+\item \path{adaptive_meng_with_probing_mppt.c}: Entrada de Adaptive Meng with probing final.
+\item \path{adaptive_meng_without_probing_mppt.c}: Entrada de la ablación sin sondeo periódico.
+\end{itemize}
+\item Regrese a la raíz del repositorio.
+\item Abra la carpeta \path{reproducibilidad}.
+\item Abra la carpeta \path{pruebas}.
+\item Descargue de esa carpeta los siguientes archivos y revíselos según se indica:
+\begin{itemize}\setlength{\itemsep}{2pt}\setlength{\parsep}{2pt}
+\item \path{verificar_algoritmos.m}: Compara las referencias MATLAB con los módulos de entrega usando las mismas entradas.
+\item \path{verificar_firmware.py}: Compila los núcleos C en el ordenador y compara sus salidas con las referencias.
+\item \path{host_wrapper.c}: Integra las entradas y salidas de los controladores en la prueba de ordenador.
+\end{itemize}
+\item Regrese a la raíz del repositorio.
+\item Abra la carpeta \path{reproducibilidad}.
+\item Abra la carpeta \path{evidencias}.
+\item Descargue de esa carpeta los siguientes archivos y revíselos según se indica:
+\begin{itemize}\setlength{\itemsep}{2pt}\setlength{\parsep}{2pt}
+\item \path{prueba_paquete_matlab.json}: Resultado archivado de las pruebas MATLAB.
+\item \path{prueba_paquete_firmware.json}: Resultado archivado de las 434098 actualizaciones y los contrastes de salidas.
+\item \path{compilacion_paquete_host.log}: Registro de la compilación en ordenador, distinta de una compilación para la placa.
+\end{itemize}
+\item Regrese a la raíz del repositorio.
+\item Abra la carpeta \path{revision_trazabilidad_20261119}.
+\item Descargue de esa carpeta los siguientes archivos y revíselos según se indica:
+\begin{itemize}\setlength{\itemsep}{2pt}\setlength{\parsep}{2pt}
+\item \path{correspondencias_comprobadas.csv}: Identifica las 169 comprobaciones de archivos, funciones y rangos de líneas.
+\item \path{verificacion_correspondencias_firmware.json}: Registra las 85 fuentes cotejadas y el alcance de la comprobación.
+\end{itemize}
+\item Para ejecutar los scripts o modelos, utilice la descarga completa obtenida mediante \textit{Code} $\rightarrow$ \textit{Download ZIP}. Conserve todas las subcarpetas. Las instrucciones de ejecución están en \path{LEEME.txt}, en la raíz del repositorio.
+\item Regrese a la raíz del repositorio.
+\item Descargue de esa carpeta los siguientes archivos y revíselos según se indica:
+\begin{itemize}\setlength{\itemsep}{2pt}\setlength{\parsep}{2pt}
+\item \path{main.pdf}: Abra el manuscrito y contraste las secciones, ecuaciones, tablas o figuras indicadas en la ubicación de esta respuesta.
+\end{itemize}
+% INICIO BITACORA F26
+\item Regrese a la raíz del repositorio.
+\item Abra la carpeta \path{datos}.
+\item Descargue \path{8_Bitacora_Ejecucion_Firmware_175_Corridas-v2.csv}. Vincula cada ensayo con bloque, algoritmo, fuentes, configuración y referencia Git.
+\item Regrese a la raíz del repositorio. Abra \path{validacion_experimental} y, dentro, \path{bitacora_ejecucion}.
+\item Descargue los siguientes archivos para reproducir y comprobar el vínculo documental:
+\begin{itemize}\setlength{\itemsep}{2pt}
+\item \path{correspondencia_ids_firmware.csv}: Distingue el catálogo 1–7, el ID serie y el índice interno.
+\item \path{referencia_git_verificada.json}: Contrasta los 85 archivos del firmware con el commit conservado.
+\item \path{verificar_bitacora.py}: Reproduce el cruce sin modificar los CSV originales.
+\item \path{verificacion_bitacora.json}: Resume las 824 comprobaciones y conserva las huellas de entrada.
+\end{itemize}
+% FIN BITACORA F26
+\end{enumerate}\label{finconsulta:M8}

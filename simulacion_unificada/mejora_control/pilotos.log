@@ -1,0 +1,5 @@
+LISTO 1/4 U2_rampa Meng_ext Completo g=0.0240 eta=98.37873802 rango=0.00453316 W N=0 elapsed=127.8s
+LISTO 2/4 U2_rampa Combinacion_ext Completo g=0.0240 eta=98.66247135 rango=0.000338252 W N=0 elapsed=70.5s
+LISTO 3/4 X1_escalones_y_carga Meng_ext Completo g=0.0240 eta=87.72738360 rango=0.00402534 W N=0 elapsed=83.6s
+LISTO 4/4 X1_escalones_y_carga Combinacion_ext Completo g=0.0240 eta=87.82600231 rango=0.000185022 W N=2 elapsed=87.9s
+ETAPA_COMPLETA pilotos 4 casos

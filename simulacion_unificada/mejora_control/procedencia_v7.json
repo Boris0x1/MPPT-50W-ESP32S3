@@ -1,0 +1,12 @@
+{
+  "codigo_sha256": "37588b149b009362e52fede1445fd0aeb9ba8d69e0bd716847c1ad39e301d35b",
+  "codigo_normalizado_sha256": "b8fc3054614495e93dea7d78e5bd84c610c2fba3a4a084e875787fd4d1b7e1c0",
+  "coincide_con_hash_archivado": true,
+  "fuente": "Codigo integro archivado antes de la restauracion",
+  "registro_codigo": 4718,
+  "registro_hash": 4227,
+  "modo": 11,
+  "intervalo_sondeo_s": 1.5,
+  "paso_max": 0.02,
+  "alcance": "Recuperacion exacta de V7 por SHA-256. Se conservaran todas las nuevas comparaciones frente a P&O e INC seleccionados."
+}

@@ -1,0 +1,67 @@
+{
+  "article_pages": 33,
+  "answer_pages": 12,
+  "annex_B_pages": [
+    23,
+    30
+  ],
+  "annex_C_pages": [
+    31,
+    33
+  ],
+  "diagram_checks": [
+    {
+      "page": 23,
+      "diagram": "01_PO.pdf",
+      "all_original_text_tokens_present": true,
+      "visible_complete": true
+    },
+    {
+      "page": 24,
+      "diagram": "02_INC.pdf",
+      "all_original_text_tokens_present": true,
+      "visible_complete": true
+    },
+    {
+      "page": 25,
+      "diagram": "03_Meng_original.pdf",
+      "all_original_text_tokens_present": true,
+      "visible_complete": true
+    },
+    {
+      "page": 26,
+      "diagram": "04_Meng_VI_plus.pdf",
+      "all_original_text_tokens_present": true,
+      "visible_complete": true
+    },
+    {
+      "page": 27,
+      "diagram": "05_Sondeo_previo.pdf",
+      "all_original_text_tokens_present": true,
+      "visible_complete": true
+    },
+    {
+      "page": 28,
+      "diagram": "06_Combinacion_base.pdf",
+      "all_original_text_tokens_present": true,
+      "visible_complete": true
+    },
+    {
+      "page": 29,
+      "diagram": "07_Combinacion_plus.pdf",
+      "all_original_text_tokens_present": true,
+      "visible_complete": true
+    },
+    {
+      "page": 30,
+      "diagram": "08_Ablaciones.pdf",
+      "all_original_text_tokens_present": true,
+      "visible_complete": true
+    }
+  ],
+  "empty_annex_pages": 0,
+  "response_4_page": 5,
+  "response_8_page": 12,
+  "visual_findings": [],
+  "conclusion": "PASS: complete legible diagrams, coherent pseudocode, no empty appendix pages, and response sections 4/8 show no visual clipping or overlap."
+}

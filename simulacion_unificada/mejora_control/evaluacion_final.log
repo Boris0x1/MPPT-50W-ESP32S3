@@ -1,0 +1,15 @@
+PRUEBA_RETORNO: M+ identico; con ambas retiradas, C+ reproduce V1 exactamente.
+RETORNO 1/10 E1_escalones_articulo Completo eta=95.93276631 rango=0.00115548 W N=0
+RETORNO 2/10 E2_rampa20_articulo Completo eta=96.68244474 rango=0.055645566 W N=0
+RETORNO 3/10 E3_rampa50_articulo Completo eta=96.67507207 rango=0.062599735 W N=0
+RETORNO 4/10 U2_rampa Completo eta=98.66247135 rango=0.00033825181 W N=0
+RETORNO 5/10 PSC_fuerte Completo eta=98.29342873 rango=0.00077610197 W N=1
+RETORNO 6/10 PSC_moderado Completo eta=98.62016654 rango=0.00048796494 W N=1
+RETORNO 7/10 PSC_dinamico Completo eta=93.84368033 rango=0.00034236825 W N=2
+RETORNO 8/10 X1_escalones_y_carga Completo eta=87.96202347 rango=0.00058733498 W N=2
+RETORNO 9/10 X3_lobulo_remoto Completo eta=85.15992437 rango=0.0003502078 W N=3
+RETORNO 10/10 X5_lobulos_secundarios Completo eta=98.80237388 rango=0.0008453244 W N=3
+ETAPA_RETORNO_COMPLETA completo
+RETORNO 1/11 U2_rampa Sin_memoria eta=98.54340263 rango=0.00020860555 W N=0
+RETORNO 2/11 U2_rampa Paso_fijo eta=97.91976738 rango=0.00026945861 W N=0
+RETORNO 3/11 U2_rampa Sin_sondeo eta=98.66247135 rango=0.00033825181 W N=0

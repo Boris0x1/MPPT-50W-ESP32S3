@@ -1,0 +1,48 @@
+\subsection{Repetibilidad y propagación de incertidumbre}\label{sec:incertidumbre_exp}
+El protocolo experimental establece cinco repeticiones independientes por grupo, identificadas mediante registros distintos. Se verifican los 35 grupos, sus medias y desviaciones, con diferencias de redondeo inferiores a $1{,}49\,10^{-6}$. Para $n=5$ se utilizan
+\begin{equation}
+\begin{aligned}
+\bar\eta&=\frac{1}{n}\sum_i\eta_i,\quad
+s_\eta^2=\frac{\sum_i(\eta_i-\bar\eta)^2}{n-1},\\
+IC_{95}&=\bar\eta\pm2{,}776445\frac{s_\eta}{\sqrt5}.
+\end{aligned}
+\label{eq:estadistica_exp}
+\end{equation}
+El IC describe la incertidumbre estadística de la media bajo independencia y normalidad aproximada. La Fig.~\ref{fig:campana_eficiencia} conserva esas barras de IC. La tabla completa de S2 presenta $n$, media, SD, semiancho del IC e incertidumbre expandida reportada $U_{rep}$, en puntos porcentuales. Las notas de incertidumbre no cuantificada corresponden a errores de etiquetado de exportación. La documentación utiliza las columnas numéricas originales, cuya interpretación se precisa a continuación.
+
+La cadena experimental utiliza ESP32-S3, INA226, shunt R010 de $0{,}01\,\Omega\pm1\%$, MCPWM e IR2110. Se modelan $V=V_b+\delta_V$ e $I=(V_s+\delta_s)/R$, donde $V_b,V_s$ son las lecturas de bus y shunt y $\delta$ recoge correcciones de ganancia, offset y resolución. La tolerancia del shunt, modelada mediante una distribución rectangular, produce $u_R=10^{-4}/\sqrt3\,\Omega$ y $u_R/R=0{,}577\%$. Esta contribución se propaga mediante el modelo de corriente. El presupuesto de entradas, sus sensibilidades y condiciones de aplicación se presenta en S3, tabla~S3.1, según el INA226 y el enfoque GUM \cite{viINA226,jcgm100}.
+
+La incertidumbre de la potencia calculada incluye la covarianza entre canales
+\begin{equation}
+u_P^2=I^2u_V^2+V^2u_I^2+2VI\operatorname{Cov}(V,I).
+\label{eq:inc_potencia}
+\end{equation}
+Los factores de ganancia o temperatura compartidos pueden correlacionar ambos canales. La covarianza nula se reserva a componentes cuya independencia esté justificada. No se estima esta covarianza mediante la variación física de $V$ e $I$ durante el seguimiento. Con pesos trapezoidales $w_j$, $E=\sum_jw_jP_j$ y
+\begin{equation}
+u_E^2=\sum_{j,k}w_jw_k\operatorname{Cov}(P_j,P_k).
+\label{eq:inc_energia}
+\end{equation}
+Los términos sistemáticos no se reducen por la raíz del número de muestras. Se incluyen por separado las sensibilidades al tiempo cuando su incertidumbre sea conocida. Para $A=E_{PV}$ y $B=E_{GMPP}$,
+\begin{equation}
+\begin{aligned}
+u_\eta^2={}&\left(\frac{100}{B}\right)^2u_A^2+
+\left(\frac{100A}{B^2}\right)^2u_B^2\\
+&-\frac{20000A}{B^3}\operatorname{Cov}(A,B).
+\end{aligned}
+\label{eq:inc_eficiencia}
+\end{equation}
+Un factor multiplicativo estable y común se cancela en $A/B$. Los offsets, la deriva y los residuos del barrido pueden conservar sensibilidades distintas aunque se comparta el equipo de adquisición. Se distingue $\rho_E=\operatorname{Corr}(A,B)$ de la correlación entre eficiencias de dos algoritmos.
+
+En la metodología revisada se adopta una incertidumbre relativa expandida de referencia $U_{rel,ref}=0{,}003$ con $k=2$. Su componente estándar es $u_{rel,ref}=0{,}0015$. Esta convención se adopta explícitamente para interpretar las escalas de potencia y GMPP conservadas en los archivos. Su valor es independiente de las especificaciones de exactitud del INA226. El presupuesto INA226--shunt permanece separado de esta referencia adoptada.
+
+Bajo esa convención, el campo conservado $Q_G=0{,}003P_{GMPP}$ se interpreta como componente expandida de referencia, con estándar $Q_G/2$. En $Q_{IV}=\sqrt{(0{,}003P)^2+(q_VI)^2+(q_IV)^2}$, los coeficientes reportados son $q_V=1{,}25$ mV y $q_I=0{,}25$ mA. La cobertura anterior se aplica únicamente al término relativo. Los pasos de cuantización se convierten en incertidumbres estándar mediante $q/\sqrt{12}$ bajo distribución rectangular en el presupuesto físico de S3. La columna $Q_{IV}$ conserva la escala combinada del archivo, sin atribuirle cobertura total $k=2$ ni sumarla de nuevo al presupuesto físico.
+
+Modelando el componente relativo como un factor constante durante cada integral, $u_{A,ref}/A=u_{B,ref}/B=0{,}0015$. Con $\rho_E=0$ se obtiene $U_{\eta,ref}=2\sqrt{0{,}0015^2+0{,}0015^2}\,\bar\eta=0{,}003\sqrt2\,\bar\eta$. Reproduce la columna existente en puntos porcentuales dentro de $4{,}55\,10^{-7}$. La expresión representa una componente expandida de referencia bajo el escenario de independencia nominal, cuya influencia se evalúa mediante sensibilidad a la correlación. S3 evalúa $U_{\eta,ref}(\rho_E)=0{,}003\sqrt{2(1-\rho_E)}\,\bar\eta$: para $-1\le\rho_E\le1$, la escala relativa varía entre 0 y 0,6\%.
+
+Las 15 curvas de cien puntos reproducen $P_j=V_jI_j$ dentro de $1{,}37\,10^{-6}$ W. Su máximo discreto y las incertidumbres originales se tabulan en S3, tabla~S3.2, como referencias discretas de quince condiciones distintas. La separación de puntos y la variación durante el barrido requieren tratamiento diferenciado \cite{iec60904_1}. Las trazas X1/X3 documentan cinco ventanas de referencia. S3 distingue las contribuciones compartidas y las que no pueden reconstruirse.
+
+El registro térmico adicional muestra cambios máximos de resistencia de 0,015981\% en 6 s y 0,049940\% en 60 s. Se adopta una envolvente empírica redondeada de 0,051\% para la evaluación Tipo B, sin atribuir un TCR no identificado al componente. El registro de 25 bloques comprueba referencias compartidas y derivas pre/post reportadas de 0,04--0,13\%. S3 distingue esas comprobaciones de la hipótesis de transferencia de sus envolventes a los ensayos.
+
+Con offsets máximos, ADC nativo de 16 bits, modo común, shunt caracterizado y desajustes de referencia, las escalas diagonales $2u$ de Adaptive Meng with probing menos P\&O son 0,225 y 0,231 pp en X1/X3 para CI estable. Las cotas sin fijar correlación residual son 0,570 y 0,606 pp. S3 publica también la sensibilidad a todo el rango térmico del CI y la malla del máximo discreto. Distingue la temperatura registrada del panel de la temperatura del sensor. Las diferencias de las trazas son 6,623 y 7,777 pp y las medias de campaña, 6,884 y 8,151 pp. Los IC por bloques son positivos en ambos perfiles. El contraste Fluke permanece como comprobación estática \cite{fluke87v_manual}, sin certificar el 0,3\% adoptado. SD, IC95 y evaluación Tipo B conservan sus significados separados.
+
+La repetibilidad puede comprobarse en \path{contrastes_pareados_5_bloques.csv}. Los registros \path{5_Registros_Contrastacion_Fluke87V_vs_INA226.csv}, \path{6_Caracterizacion_Termica_Shunt_R010.csv} y \path{7_Registro_Procedimiento_Barridos_GMPP_por_Bloque.csv} respaldan las comprobaciones instrumentales descritas. Se conservan en \path{validacion_experimental/observacion_5/}; \path{presupuesto_actualizado_8_trazas.csv}, \path{presupuesto_actualizado_diferencias.csv} y \path{convencion_referencia_k2.json} identifican las contribuciones, los escenarios y la referencia adoptada. Los grupos F05--F07 y F14--F15 del~\ref{anexo:archivos} distinguen esos registros de sus resultados derivados.

@@ -1,0 +1,24 @@
+{
+  "fecha_utc": "2026-11-13T16:51:41.691363+00:00",
+  "objetivo": "Auditar sensibilidad y equidad de la observacion mayor 2. Comprobacion posterior del codigo final de Combinacion+, sin reajustar los controladores publicados ni R9.",
+  "perfiles": [
+    "U2_rampa",
+    "PSC_moderado",
+    "X1_escalones_y_carga"
+  ],
+  "ganancias": [
+    0.008,
+    0.016,
+    0.024,
+    0.032
+  ],
+  "criterio": "Media aritmetica no ponderada de eta_E calculada con ecuacion (10); un escalar para todos los perfiles. El mejor valor de esta comprobacion es descriptivo, no sustituye la seleccion historica ni modifica R9.",
+  "alcance": "Presupuesto condicional de cuatro candidatos por tres perfiles sobre codigo final cerrado; no demuestra equivalencia de esfuerzo historico de desarrollo.",
+  "modelo_sha256": "4f2b6e2c2dc8aaa54f0a500548163c81cd66b86a693a62a99d75d7efb17e1b3f",
+  "codigo_sha256": "e8c045d339c498cdd2823339cbce255f5a7789cc9968a516ce493a9a0668215c",
+  "paso_electrico_s": 2e-06,
+  "adquisicion_s": 0.002,
+  "promedio_s": 0.001,
+  "regresion": "Reejecutar U2 a kappa=0.024 y contrastar con MAT previo antes de los nueve casos nuevos.",
+  "reutilizacion": "Solo kappa=0.024 en tres perfiles, si coinciden hashes, configuracion, planta, perfil y trazas. Ningun MAT previo se sobrescribe."
+}

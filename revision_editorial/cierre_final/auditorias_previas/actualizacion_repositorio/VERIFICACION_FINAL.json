@@ -1,0 +1,18 @@
+{
+  "protected_scientific_files": 522,
+  "scientific_files_unchanged": true,
+  "simulations_run": 0,
+  "experiments_run": 0,
+  "main_pages": 33,
+  "responses_pages": 12,
+  "diagram_nodes_verified": 135,
+  "state_mapping_rows_verified": 19,
+  "main_overfull": 0,
+  "main_undefined": 0,
+  "supplementary_zip": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\ACTUALIZACION_REPOSITORIO.zip",
+  "supplementary_zip_bytes": 163659,
+  "main_sha256": "4e5610e89e2ce27fc00b900ae6a34912ef83f0e34b866b2cfd2ead0affc34f19",
+  "responses_sha256": "6bc4d44416a1b7094e30b93287cf1213d2bc46e911eac8d6a4b1f1c7558b1a8e",
+  "public_repository_commit": "79ff909b13bace7604f7733f8a02c012274df6e1",
+  "github_modified": false
+}

@@ -1,0 +1,12 @@
+Reintegrated 25/210 MAT files.
+Reintegrated 50/210 MAT files.
+[Warning: Variable 'data' not found.] 
+[> In verificar_integrales_mat (line 9)] 
+[Warning: Variable 'data' not found.] 
+[> In verificar_integrales_mat (line 9)] 
+Reintegrated 100/210 MAT files.
+Reintegrated 125/210 MAT files.
+Reintegrated 150/210 MAT files.
+Reintegrated 175/210 MAT files.
+Reintegrated 200/210 MAT files.
+{"fecha_revision":"2026-11-19","matlab":"24.2.0.3361896 (R2024b) Update 10","MAT_enumerados":210,"trazas_reintegradas":208,"archivos_auxiliares":["simulacion_unificada/fuentes/muestras_equivalencia.mat","simulacion_unificada/fuentes/perfiles_50w.mat"],"fallos":[],"ecuacion":"eta_E = 100*trapz(t,P_PV)/trapz(t,P_GMPP)","convencion":"Numerator and denominator use the same archived time vector; final efficiency uses [tf-0.18,tf-0.01].","simulaciones_nuevas":0,"archivos_originales_modificados":false}

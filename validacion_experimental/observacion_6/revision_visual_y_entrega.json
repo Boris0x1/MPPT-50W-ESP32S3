@@ -1,0 +1,63 @@
+{
+  "pdfs": [
+    {
+      "document": "main",
+      "sha256": "121d446209f14813354b5e501b99d52a19f6b37d872ad87ab0542665ddd803bf",
+      "visually_reviewed_pages": [
+        14,
+        15,
+        16
+      ],
+      "layout_defects": 0
+    },
+    {
+      "document": "Respuestas_observaciones",
+      "sha256": "e6e277597557f1ea1a6c7fc2e9c5727864c9e47b72923fe53631b3f6a6ff4298",
+      "visually_reviewed_pages": [
+        8,
+        9
+      ],
+      "layout_defects": 0
+    },
+    {
+      "document": "Suplemento_Incertidumbre",
+      "sha256": "512f9d49554529ba80aa5d97d96d922057d880bee4da7dc4c5cb8d21c9e890bc",
+      "visually_reviewed_pages": [
+        15,
+        16,
+        17
+      ],
+      "layout_defects": 0
+    }
+  ],
+  "original_csv_integrity": true,
+  "protected_observations_1_2_3_5": true,
+  "new_simulations": 0,
+  "new_measurements": 0,
+  "previous_uncertainty_budget_recomputed": false,
+  "methodological_decisions": [
+    "eta_inst is the pointwise ratio; eta_f retains the original 170 ms final window",
+    "reference-only deterministic sensitivity; no CI or total uncertainty substitution",
+    "independence means pre-block full-curve reference external to MPPT trajectories, under the supplied procedure",
+    "simulated excesses retain quantified residuals; no cause uniquely identified"
+  ],
+  "output_hashes": {
+    "analizar_referencia_gmpp.py": "bd59e7ff526ad3df586e6391b7c597a047990afed2b2febef8253ec31c8a4c0c",
+    "DICTAMEN_OBSERVACION_6.txt": "c632eaced9f5a1c76770229d98b625a20181c4b4bac557c30314dcbbb18a0a9e",
+    "excesos_simulados_publicados.csv": "32cb1efd8a86b83479ae3971ce791f894999819aeee4ec2c1c4de8efa2e8ec88",
+    "finalizar_revision.py": "ff8edcbf36a52d7607dd66420e60e444e1e43c09f6208743a295bc911d297d31",
+    "LEEME.txt": "e0bcb05b3b1cd3a44c1f586b3df6ebd561b692cfde42070aaf3ea9514f833cc3",
+    "localizadores_respuesta_6.tex": "befbd434929499224b85166fb622622d24a41328435ec008822ab73f71aa1583",
+    "referencias_GMPP_15_ventanas.csv": "0e86a985c3901c6d0e11d64c6f4b42d7ee56fc590bc21acecbce59faf3d7d300",
+    "referencia_GMPP_suplemento.tex": "3e069a031f55015fb61e972f78f91c8c19d7233071fd453ffcaf3b777d251b8a",
+    "respuesta_6.tex": "abd84b1fab1c2bd30fbf0cf038fb64cf53f17bb3badb16d24a0278b69d0204ab",
+    "sensibilidad_diferencias_20_contrastes.csv": "79c3e5c150468cf6a1719e22ea09509469af98ad1eddcf10577801bf1403e03d",
+    "sensibilidad_diferencias_temporales.csv": "ed02a861c99dc5e4d84b68d96cc74dddc35309d91333421b03a62199eec91e18",
+    "sensibilidad_eta_E_35_grupos.csv": "fbd0208ea9fbcc02620580fe7a6729a235951a164887208eb6605c0bebb8b0d0",
+    "sensibilidad_instantanea_8_trazas.csv": "fa441c63de8080a31cc500fd61021a0c599ad58ddf95abccf50ccd8151d40f93",
+    "tabla_excesos_simulados.tex": "a0a4c82e38d8ce23061428a3787c2ce93eaf087b8ed61b411b58e64813a96b24",
+    "tabla_referencias_GMPP.tex": "103b102ad3f079f3fb915e9018505c94b1d51795e33e35e561bd89204ae32e45",
+    "tabla_sensibilidad_manuscrito.tex": "27344d9b1633c744193e7afa5fb34d04aa4a51fae84c9164b42ef9a465f90ae9",
+    "tabla_trazas_instantaneas.tex": "f0d0a953f9987ef6f695b66506e1054c9ac1055500164c24b3195b06382f9cf1"
+  }
+}

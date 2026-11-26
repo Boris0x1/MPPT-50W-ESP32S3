@@ -1,0 +1,28 @@
+\clearpage
+\pdfbookmark[0]{Observación mayor 6}{respuesta-M6}
+\section*{Observación mayor 6. Referencia GMPP}
+\textbf{Observación.} El evaluador cuestionó la referencia reconstruida de barridos previos y los valores de eficiencia final superiores al 100\%, cuyo efecto sobre las comparaciones no estaba cuantificado. La recomendación original fue
+\begin{quote}
+``Perform independent per-window I--V sweeps, report reference uncertainty, and add a bias/sensitivity analysis for $\eta_E$ and $\eta_f$.''
+\end{quote}
+
+\textbf{Respuesta. Barridos por ventana e independencia del seguimiento.} Antes de cada bloque de siete controladores se realiza un barrido I--V de cien puntos por ventana y se selecciona el máximo de potencia registrado. Esa referencia común se asigna antes de las corridas y se comprueba al cerrar el bloque. El procedimiento determina la referencia externamente a las trayectorias MPPT. La evidencia comprende las quince curvas completas de la repetición 3 y el registro de 25 bloques. Las referencias de los siete controles de cada bloque coinciden exactamente con los 175 denominadores. El registro conserva las asignaciones agregadas de los otros veinte bloques. La propagación con covarianzas incorpora la cadena INA226--R010 y la base de tiempo compartidas.
+
+\textbf{Incertidumbre de las referencias.} El suplemento S3 presenta los quince máximos y sus incertidumbres por ventana. La convención adoptada $U_{G,ref}=0{,}003G$, $k=2$, produce componentes de 0,01650--0,14850 W. Su valor estándar es la mitad. En las cinco ventanas con trazas coincide con el campo \path{u_GMPP_W}. También se conserva \path{Incertidumbre_Combinada_W}, cuyo factor de cobertura total permanece sin asignar. La referencia adoptada y el presupuesto físico INA226--shunt se documentan por separado para evitar contribuciones duplicadas.
+
+\textbf{Sesgo y sensibilidad.} Manteniendo fija la captura, un cambio relativo común $b$ de referencia modifica cada cociente según $\eta(b)=\eta(0)/(1+b)$. La misma relación se aplica al contraste entre dos controladores con denominador común. El análisis evalúa $b=\pm0{,}003$, los cambios por ventana, los desajustes específicos de cada corrida y la sensibilidad de malla. Los extremos calculados describen escenarios de referencia. Los IC95 y la incertidumbre instrumental total conservan su interpretación propia.
+
+La diferencia media Adaptive Meng with probing menos P\&O pasa de 6,884 pp a $[6{,}863;6{,}904]$ pp en X1 y de 8,151 pp a $[8{,}127;8{,}176]$ pp en X3 bajo perturbación común. El coste del sondeo en X5 conserva su signo. Los 35 grupos y los veinte contrastes se entregan completos. El mayor cambio absoluto de media por la componente adoptada es inferior a 0,300 pp. El cambio hipotético por el ajuste local de malla es inferior a 0,185 pp, conservando los máximos discretos y las eficiencias originales.
+
+\textbf{Eficiencia instantánea y valores superiores al 100\%.} Se distingue $\eta_{inst}(t)=100P_{PV}(t)/P_{GMPP}(t)$ de $\eta_f$, definida en el manuscrito sobre la ventana final de 170 ms. La sensibilidad se calcula para ambas. Ninguna de las ocho series experimentales disponibles de X1/X3 supera el 100\%; su máximo es 94,942909\%, o 95,228595\% al reducir solo la referencia un 0,3\%.
+
+Los excesos publicados de 100,046556\% y 100,028961\% corresponden a P\&O with probing y Meng with probing en la simulación X1. Requerirían aumentos de referencia de 0,046556\% y 0,028961\% para obtener 100\%. La perturbación positiva de referencia de 0,027\%, analizada por separado de la incertidumbre experimental, deja 100,019551\% y 100,001961\%. Los residuos se conservan y se cuantifican. Estos resúmenes permiten medir su magnitud, aunque su causa dinámica o instrumental permanece sin determinar.
+
+\textbf{Evidencias y ubicación.}
+\input{validacion_experimental/observacion_6/localizadores_respuesta_6}
+Los originales se conservan en \path{validacion_experimental/campana_175_revision/datos/}. El registro de bloques permanece en la carpeta de la Observación 5. En \path{validacion_experimental/observacion_6/}, el script \path{analizar_referencia_gmpp.py} genera la tabla de quince referencias, los 35 escenarios energéticos, veinte contrastes, ocho resúmenes temporales y los dos casos numéricos, con verificación SHA-256 y de los identificadores.
+
+\textbf{Estado. Observación mayor 6 --- Corregida.} Se documentan los barridos por ventana independientes del seguimiento, se reporta la incertidumbre de referencia y se añade el análisis cuantitativo de sesgo y sensibilidad solicitado, con el alcance de las curvas archivadas y las hipótesis metodológicas explícitas.
+
+\input{revision_trazabilidad_20261119/evidencias_M6}
+

@@ -1,0 +1,8 @@
+AUDITADO originales: 74 celdas; acumulado 74 MAT unicos
+AUDITADO pasos: 38 celdas; acumulado 106 MAT unicos
+AUDITADO ganancias: 24 celdas; acumulado 130 MAT unicos
+AUDITADO evaluacion_previa: 14 celdas; acumulado 144 MAT unicos
+AUDITADO combinacion_final: 10 celdas; acumulado 154 MAT unicos
+AUDITADO R9: 4 celdas; acumulado 158 MAT unicos
+AUDITORIA_ORIGINAL_COMPLETA 158 MAT; delta maxima 1.18e-11 pp
+VERIFICACION_INDEPENDIENTE_COMPLETA: 10 MAT nuevos; delta maxima 7.15e-12 pp

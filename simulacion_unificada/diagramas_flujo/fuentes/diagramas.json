@@ -1,0 +1,2375 @@
+{
+  "diagrams": [
+    {
+      "stem": "01_PO",
+      "title": "Perturb and Observe",
+      "subtitle": "Selected reference controller · fixed step h = 0.004",
+      "source": "simulacion_unificada/mppt_unificado_50w.m",
+      "functions": [
+        "localArticle"
+      ],
+      "nodes": [
+        {
+          "id": "start",
+          "text": "Start / reset with first V, I",
+          "kind": "terminal",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "init",
+          "text": "Initialize once\nD=0.4; started=false\nVprev=V; Pprev=Pprev2=V I",
+          "kind": "process",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "read",
+          "text": "Read V, I, t\nP=V I; ΔP=P−Pprev; ΔV=V−Vprev",
+          "kind": "process",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "valid",
+          "text": "t ≥ 0.020 s\nand valid sample?",
+          "kind": "decision",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "keep",
+          "text": "Keep D",
+          "kind": "process",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "first",
+          "text": "First perturbation?",
+          "kind": "decision",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "seed",
+          "text": "s=−1\nstarted=true",
+          "kind": "process",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "apply",
+          "text": "D ← clamp(D+s h, 0, 716/1024)",
+          "kind": "process",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "history",
+          "text": "Update histories\nPprev2 ← Pprev; Pprev ← P; Vprev ← V",
+          "kind": "process",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "out",
+          "text": "Return D; next call after 2 ms",
+          "kind": "terminal",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "dp",
+          "text": "ΔP ≠ 0?",
+          "kind": "decision",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "sign",
+          "text": "(ΔP > 0) = (ΔV > 0)?",
+          "kind": "decision",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "down",
+          "text": "s=−1\nDecrease duty",
+          "kind": "process",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "up",
+          "text": "s=+1\nIncrease duty",
+          "kind": "process",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "zero",
+          "text": "s=0\nHold duty",
+          "kind": "process",
+          "function": "localArticle",
+          "source": null
+        }
+      ],
+      "edges": [
+        {
+          "source": "start",
+          "target": "init",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "init",
+          "target": "read",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "read",
+          "target": "valid",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "valid",
+          "target": "keep",
+          "text": "No",
+          "back": false
+        },
+        {
+          "source": "valid",
+          "target": "first",
+          "text": "Yes",
+          "back": false
+        },
+        {
+          "source": "first",
+          "target": "seed",
+          "text": "Yes",
+          "back": false
+        },
+        {
+          "source": "keep",
+          "target": "history",
+          "text": "",
+          "back": true
+        },
+        {
+          "source": "apply",
+          "target": "history",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "history",
+          "target": "out",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "out",
+          "target": "read",
+          "text": "Next update",
+          "back": true
+        },
+        {
+          "source": "first",
+          "target": "dp",
+          "text": "No",
+          "back": false
+        },
+        {
+          "source": "dp",
+          "target": "zero",
+          "text": "No",
+          "back": false
+        },
+        {
+          "source": "dp",
+          "target": "sign",
+          "text": "Yes",
+          "back": false
+        },
+        {
+          "source": "sign",
+          "target": "down",
+          "text": "Yes",
+          "back": false
+        },
+        {
+          "source": "sign",
+          "target": "up",
+          "text": "No",
+          "back": false
+        },
+        {
+          "source": "seed",
+          "target": "apply",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "down",
+          "target": "apply",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "up",
+          "target": "apply",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "zero",
+          "target": "apply",
+          "text": "",
+          "back": false
+        }
+      ],
+      "notes": [
+        {
+          "title": "INPUTS AND LIMITS",
+          "lines": [
+            "V [V], I [A], local t [s]; P=V I [W].",
+            "Valid means finite P, V ≥ 0.10 V and I ≥ 0.001 A.",
+            "D is dimensionless; 0 ≤ D ≤ 716/1024. Histories also update when a perturbation is inhibited."
+          ]
+        },
+        {
+          "title": "DISCRETE RULE",
+          "lines": [
+            "The Boolean sign test preserves the implemented ΔV=0 branch.",
+            "Diagram 5 uses the same P&O direction rule with its own fixed local step, h=0.002."
+          ]
+        }
+      ]
+    },
+    {
+      "stem": "02_INC",
+      "title": "Incremental Conductance",
+      "subtitle": "Selected reference controller · fixed step h = 0.004",
+      "source": "simulacion_unificada/mppt_unificado_50w.m",
+      "functions": [
+        "localArticle"
+      ],
+      "nodes": [
+        {
+          "id": "start",
+          "text": "Start / reset with first V, I",
+          "kind": "terminal",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "init",
+          "text": "Initialize once\nD=0.4; started=false\nVprev=V; Pprev=Pprev2=V I",
+          "kind": "process",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "read",
+          "text": "Read V, I, t\nP=V I; ΔP=P−Pprev; ΔV=V−Vprev",
+          "kind": "process",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "valid",
+          "text": "t ≥ 0.020 s\nand valid sample?",
+          "kind": "decision",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "keep",
+          "text": "Keep D",
+          "kind": "process",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "first",
+          "text": "First perturbation?",
+          "kind": "decision",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "seed",
+          "text": "s=−1\nstarted=true",
+          "kind": "process",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "apply",
+          "text": "D ← clamp(D+s h, 0, 716/1024)",
+          "kind": "process",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "history",
+          "text": "Update histories\nPprev2 ← Pprev; Pprev ← P; Vprev ← V",
+          "kind": "process",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "out",
+          "text": "Return D; next call after 2 ms",
+          "kind": "terminal",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "oldi",
+          "text": "Iprev=Pprev / max(Vprev, 0.1)\nΔI=I−Iprev",
+          "kind": "process",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "dv",
+          "text": "|ΔV| > 0.0001 V?",
+          "kind": "decision",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "conductance",
+          "text": "g=I+V ΔI/ΔV\nε=0.002 A",
+          "kind": "process",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "current",
+          "text": "g=ΔI\nε=0.00001 A",
+          "kind": "process",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "compare",
+          "text": "Compare g with ±ε",
+          "kind": "decision",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "down",
+          "text": "s=−1\nDecrease duty",
+          "kind": "process",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "up",
+          "text": "s=+1\nIncrease duty",
+          "kind": "process",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "zero",
+          "text": "s=0\nHold duty",
+          "kind": "process",
+          "function": "localArticle",
+          "source": null
+        }
+      ],
+      "edges": [
+        {
+          "source": "start",
+          "target": "init",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "init",
+          "target": "read",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "read",
+          "target": "valid",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "valid",
+          "target": "keep",
+          "text": "No",
+          "back": false
+        },
+        {
+          "source": "valid",
+          "target": "first",
+          "text": "Yes",
+          "back": false
+        },
+        {
+          "source": "first",
+          "target": "seed",
+          "text": "Yes",
+          "back": false
+        },
+        {
+          "source": "keep",
+          "target": "history",
+          "text": "",
+          "back": true
+        },
+        {
+          "source": "apply",
+          "target": "history",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "history",
+          "target": "out",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "out",
+          "target": "read",
+          "text": "Next update",
+          "back": true
+        },
+        {
+          "source": "first",
+          "target": "oldi",
+          "text": "No",
+          "back": false
+        },
+        {
+          "source": "oldi",
+          "target": "dv",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "dv",
+          "target": "conductance",
+          "text": "Yes",
+          "back": false
+        },
+        {
+          "source": "dv",
+          "target": "current",
+          "text": "No",
+          "back": false
+        },
+        {
+          "source": "conductance",
+          "target": "compare",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "current",
+          "target": "compare",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "compare",
+          "target": "down",
+          "text": "g > ε",
+          "back": false
+        },
+        {
+          "source": "compare",
+          "target": "zero",
+          "text": "Otherwise",
+          "back": false
+        },
+        {
+          "source": "compare",
+          "target": "up",
+          "text": "g < −ε",
+          "back": false
+        },
+        {
+          "source": "seed",
+          "target": "apply",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "down",
+          "target": "apply",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "up",
+          "target": "apply",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "zero",
+          "target": "apply",
+          "text": "",
+          "back": false
+        }
+      ],
+      "notes": [
+        {
+          "title": "INPUTS AND LIMITS",
+          "lines": [
+            "V [V], I [A], local t [s]; P=V I [W].",
+            "Valid means finite P, V ≥ 0.10 V and I ≥ 0.001 A.",
+            "D is dimensionless; 0 ≤ D ≤ 716/1024. Histories also update when a perturbation is inhibited."
+          ]
+        },
+        {
+          "title": "BOOST CONVENTION",
+          "lines": [
+            "Positive incremental-conductance residual decreases D.",
+            "The ΔV test is evaluated before division. Startup uses the common negative seed."
+          ]
+        }
+      ]
+    },
+    {
+      "stem": "03_Meng_original",
+      "title": "Fixed-step Meng / Meng V/I",
+      "subtitle": "Literal two-increment gate · original V/I step rule",
+      "source": "simulacion_unificada/mppt_unificado_50w.m",
+      "functions": [
+        "localArticle"
+      ],
+      "nodes": [
+        {
+          "id": "start",
+          "text": "Start / reset with first V, I",
+          "kind": "terminal",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "init",
+          "text": "Initialize once\nD=0.4; started=false\nVprev=V; Pprev=Pprev2=V I",
+          "kind": "process",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "read",
+          "text": "Read V, I, t\nP=V I; ΔP=P−Pprev; ΔV=V−Vprev",
+          "kind": "process",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "valid",
+          "text": "t ≥ 0.020 s\nand valid sample?",
+          "kind": "decision",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "keep",
+          "text": "Keep D",
+          "kind": "process",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "first",
+          "text": "First perturbation?",
+          "kind": "decision",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "seed",
+          "text": "s=−1\nstarted=true",
+          "kind": "process",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "apply",
+          "text": "D ← clamp(D+s h, 0, 716/1024)",
+          "kind": "process",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "history",
+          "text": "Update histories\nPprev2 ← Pprev; Pprev ← P; Vprev ← V",
+          "kind": "process",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "out",
+          "text": "Return D; next call after 2 ms",
+          "kind": "terminal",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "dp",
+          "text": "ΔP ≠ 0?",
+          "kind": "decision",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "prior",
+          "text": "ΔPprev=Pprev−Pprev2 ≤ 0?",
+          "kind": "decision",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "sign",
+          "text": "(ΔP > 0) = (ΔV > 0)?",
+          "kind": "decision",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "down",
+          "text": "s=−1",
+          "kind": "process",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "up",
+          "text": "s=+1",
+          "kind": "process",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "zero",
+          "text": "s=0",
+          "kind": "process",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "adaptive",
+          "text": "V/I step selected?",
+          "kind": "decision",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "fixed",
+          "text": "h=0.002",
+          "kind": "process",
+          "function": "localArticle",
+          "source": null
+        },
+        {
+          "id": "vi",
+          "text": "h=clamp(0.002 V/max(I,0.001),\n0.002, 0.05)",
+          "kind": "process",
+          "function": "localArticle",
+          "source": null
+        }
+      ],
+      "edges": [
+        {
+          "source": "start",
+          "target": "init",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "init",
+          "target": "read",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "read",
+          "target": "valid",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "valid",
+          "target": "keep",
+          "text": "No",
+          "back": false
+        },
+        {
+          "source": "valid",
+          "target": "first",
+          "text": "Yes",
+          "back": false
+        },
+        {
+          "source": "first",
+          "target": "seed",
+          "text": "Yes",
+          "back": false
+        },
+        {
+          "source": "keep",
+          "target": "history",
+          "text": "",
+          "back": true
+        },
+        {
+          "source": "apply",
+          "target": "history",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "history",
+          "target": "out",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "out",
+          "target": "read",
+          "text": "Next update",
+          "back": true
+        },
+        {
+          "source": "first",
+          "target": "dp",
+          "text": "No",
+          "back": false
+        },
+        {
+          "source": "dp",
+          "target": "zero",
+          "text": "No",
+          "back": false
+        },
+        {
+          "source": "dp",
+          "target": "prior",
+          "text": "Yes",
+          "back": false
+        },
+        {
+          "source": "prior",
+          "target": "zero",
+          "text": "Yes",
+          "back": false
+        },
+        {
+          "source": "prior",
+          "target": "sign",
+          "text": "No",
+          "back": false
+        },
+        {
+          "source": "sign",
+          "target": "down",
+          "text": "Yes",
+          "back": false
+        },
+        {
+          "source": "sign",
+          "target": "up",
+          "text": "No",
+          "back": false
+        },
+        {
+          "source": "seed",
+          "target": "adaptive",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "down",
+          "target": "adaptive",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "up",
+          "target": "adaptive",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "zero",
+          "target": "adaptive",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "adaptive",
+          "target": "vi",
+          "text": "Yes",
+          "back": false
+        },
+        {
+          "source": "adaptive",
+          "target": "fixed",
+          "text": "No",
+          "back": false
+        },
+        {
+          "source": "vi",
+          "target": "apply",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "fixed",
+          "target": "apply",
+          "text": "",
+          "back": false
+        }
+      ],
+      "notes": [
+        {
+          "title": "INPUTS AND LIMITS",
+          "lines": [
+            "V [V], I [A], local t [s]; P=V I [W].",
+            "Valid means finite P, V ≥ 0.10 V and I ≥ 0.001 A.",
+            "D is dimensionless; 0 ≤ D ≤ 716/1024. Histories also update when a perturbation is inhibited."
+          ]
+        },
+        {
+          "title": "ORIGINAL GATE",
+          "lines": [
+            "For finite histories, the ordinary branches require a strictly positive previous ΔP.",
+            "The first perturbation uses the common seed. The V/I rule has no normalized-slope or contraction factor."
+          ]
+        }
+      ]
+    },
+    {
+      "stem": "04_Meng_VI_plus",
+      "title": "Adaptive Meng",
+      "subtitle": "Improved local kernel · κ = 0.032 · same rule called by Adaptive Meng with probing with κ = 0.024",
+      "source": "simulacion_unificada/mejora_control/mppt_extendido_50w.m",
+      "functions": [
+        "fastLocal",
+        "fastRule"
+      ],
+      "nodes": [
+        {
+          "id": "start",
+          "text": "Start / reset",
+          "kind": "terminal",
+          "function": "fastLocal",
+          "source": null
+        },
+        {
+          "id": "init",
+          "text": "Initialize D=0.4 and measurement histories\nstarted=false; paused=false; resume=−1",
+          "kind": "process",
+          "function": "fastLocal",
+          "source": null
+        },
+        {
+          "id": "read",
+          "text": "Read V, I, t; P=V I\nΔP=P−Pprev; ΔV=V−Vprev",
+          "kind": "process",
+          "function": "fastLocal",
+          "source": null
+        },
+        {
+          "id": "valid",
+          "text": "t ≥ 0.020 s\nand valid sample?",
+          "kind": "decision",
+          "function": "fastLocal",
+          "source": null
+        },
+        {
+          "id": "keep",
+          "text": "Keep D",
+          "kind": "process",
+          "function": "fastLocal",
+          "source": null
+        },
+        {
+          "id": "new",
+          "text": "New local step?",
+          "kind": "decision",
+          "function": "fastRule",
+          "source": null
+        },
+        {
+          "id": "seed",
+          "text": "s=−1; ρ=1\nz=1; lastDir=−1\npaused=false; resume=−1",
+          "kind": "process",
+          "function": "fastRule",
+          "source": null
+        },
+        {
+          "id": "dv",
+          "text": "|ΔV| > 0.0025 V?",
+          "kind": "decision",
+          "function": "fastRule",
+          "source": null
+        },
+        {
+          "id": "slope",
+          "text": "s=−sign(ΔP/ΔV)\nρ=min(1.5, |ΔP/ΔV|/max(I,0.05))",
+          "kind": "process",
+          "function": "fastRule",
+          "source": null
+        },
+        {
+          "id": "flat",
+          "text": "s=resume; ρ=0.025",
+          "kind": "process",
+          "function": "fastRule",
+          "source": null
+        },
+        {
+          "id": "fallback",
+          "text": "If s=0, use resume\nIf |ΔP|>max(0.5,0.12 P), z←max(z,0.5)",
+          "kind": "process",
+          "function": "fastRule",
+          "source": null
+        },
+        {
+          "id": "changed",
+          "text": "s ≠ lastDir?",
+          "kind": "decision",
+          "function": "fastRule",
+          "source": null
+        },
+        {
+          "id": "contract",
+          "text": "z←max(0.03,0.55 z)",
+          "kind": "process",
+          "function": "fastRule",
+          "source": null
+        },
+        {
+          "id": "expand",
+          "text": "z←min(1,1.12 z)",
+          "kind": "process",
+          "function": "fastRule",
+          "source": null
+        },
+        {
+          "id": "step",
+          "text": "r=√clamp((V/max(I,0.001))/Rn, 0.25, 4)\nh=clamp(κ r max(0.015,ρ) z, 0.00015, 0.040)\nIf adaptation disabled, h=0.004",
+          "kind": "process",
+          "function": "fastRule",
+          "source": null
+        },
+        {
+          "id": "memory",
+          "text": "Not new, memory enabled\nand ρ < 0.50?",
+          "kind": "decision",
+          "function": "fastRule",
+          "source": null
+        },
+        {
+          "id": "paused",
+          "text": "Previous call paused?",
+          "kind": "decision",
+          "function": "fastRule",
+          "source": null
+        },
+        {
+          "id": "product",
+          "text": "ΔP ΔPprev ≤ 0?",
+          "kind": "decision",
+          "function": "fastRule",
+          "source": null
+        },
+        {
+          "id": "pause",
+          "text": "resume←s; s←0\npaused←true",
+          "kind": "process",
+          "function": "fastRule",
+          "source": null
+        },
+        {
+          "id": "resume",
+          "text": "paused←false",
+          "kind": "process",
+          "function": "fastRule",
+          "source": null
+        },
+        {
+          "id": "remember",
+          "text": "If s≠0, resume←s and lastDir←s",
+          "kind": "process",
+          "function": "fastRule",
+          "source": null
+        },
+        {
+          "id": "apply",
+          "text": "D←clamp(D+s h,0,716/1024)\nstarted←true",
+          "kind": "process",
+          "function": "fastLocal",
+          "source": null
+        },
+        {
+          "id": "hist",
+          "text": "Update ΔPprev, Pprev and Vprev",
+          "kind": "process",
+          "function": "fastLocal",
+          "source": null
+        },
+        {
+          "id": "out",
+          "text": "Return D; next call after 2 ms",
+          "kind": "terminal",
+          "function": "fastLocal",
+          "source": null
+        }
+      ],
+      "edges": [
+        {
+          "source": "start",
+          "target": "init",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "init",
+          "target": "read",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "read",
+          "target": "valid",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "valid",
+          "target": "keep",
+          "text": "No",
+          "back": false
+        },
+        {
+          "source": "keep",
+          "target": "hist",
+          "text": "",
+          "back": true
+        },
+        {
+          "source": "valid",
+          "target": "new",
+          "text": "Yes",
+          "back": false
+        },
+        {
+          "source": "new",
+          "target": "seed",
+          "text": "Yes",
+          "back": false
+        },
+        {
+          "source": "new",
+          "target": "dv",
+          "text": "No",
+          "back": false
+        },
+        {
+          "source": "dv",
+          "target": "slope",
+          "text": "Yes",
+          "back": false
+        },
+        {
+          "source": "dv",
+          "target": "flat",
+          "text": "No",
+          "back": false
+        },
+        {
+          "source": "slope",
+          "target": "fallback",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "flat",
+          "target": "fallback",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "fallback",
+          "target": "changed",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "changed",
+          "target": "contract",
+          "text": "Yes",
+          "back": false
+        },
+        {
+          "source": "changed",
+          "target": "expand",
+          "text": "No",
+          "back": false
+        },
+        {
+          "source": "seed",
+          "target": "step",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "contract",
+          "target": "step",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "expand",
+          "target": "step",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "step",
+          "target": "memory",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "memory",
+          "target": "paused",
+          "text": "Yes",
+          "back": false
+        },
+        {
+          "source": "memory",
+          "target": "resume",
+          "text": "No",
+          "back": false
+        },
+        {
+          "source": "paused",
+          "target": "resume",
+          "text": "Yes",
+          "back": false
+        },
+        {
+          "source": "paused",
+          "target": "product",
+          "text": "No",
+          "back": false
+        },
+        {
+          "source": "product",
+          "target": "pause",
+          "text": "Yes",
+          "back": false
+        },
+        {
+          "source": "product",
+          "target": "resume",
+          "text": "No",
+          "back": false
+        },
+        {
+          "source": "pause",
+          "target": "remember",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "resume",
+          "target": "remember",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "remember",
+          "target": "apply",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "apply",
+          "target": "hist",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "hist",
+          "target": "out",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "out",
+          "target": "read",
+          "text": "Next update",
+          "back": true
+        }
+      ],
+      "notes": [
+        {
+          "title": "MEASUREMENTS AND MEMORY",
+          "lines": [
+            "V [V], I [A], local clock t [s]; finite P, V ≥ 0.10 and I ≥ 0.001.",
+            "Rn=18.25/2.74 Ω. A new local segment resets z and lastDir.",
+            "A pause lasts at most one valid local update; the next eligible call clears paused."
+          ]
+        }
+      ]
+    },
+    {
+      "stem": "05_Sondeo_previo",
+      "title": "P&O with probing supervisor",
+      "subtitle": "State transitions · P&O local step h = 0.002 · programmed probing and full audits",
+      "source": "simulacion_unificada/mppt_unificado_50w.m",
+      "functions": [
+        "mppt_unificado_50w",
+        "quietWindow",
+        "voltageStep",
+        "margin"
+      ],
+      "nodes": [
+        {
+          "id": "reset",
+          "text": "Start / reset\nD=0.4; state=S0; initialize histories and timers",
+          "kind": "terminal",
+          "function": "mppt_unificado_50w",
+          "source": null
+        },
+        {
+          "id": "s0",
+          "text": "S0 · WAIT\nKeep initial duty until t ≥ 0.020 s",
+          "kind": "state",
+          "function": "mppt_unificado_50w",
+          "source": null
+        },
+        {
+          "id": "s4",
+          "text": "S4 · LOCAL REFINEMENT\nP&O local update; fill 32-sample window\nTest quietWindow after 120 ms",
+          "kind": "state",
+          "function": "quietWindow",
+          "source": null
+        },
+        {
+          "id": "s3",
+          "text": "S3 · VOLTAGE HOLD\nVoltage servo; fast/slow change detector\nEvaluate audit and probing eligibility",
+          "kind": "state",
+          "function": "voltageStep",
+          "source": null
+        },
+        {
+          "id": "s5",
+          "text": "S5 · LOCAL RECOVERY\nVoltage-lead servo around retained Vref",
+          "kind": "state",
+          "function": "voltageStep",
+          "source": null
+        },
+        {
+          "id": "s1",
+          "text": "S1 · EXPLORATION\nScore separated, settled candidates\nFull audit: two ends; probe: one side",
+          "kind": "state",
+          "function": "mppt_unificado_50w",
+          "source": null
+        },
+        {
+          "id": "s2",
+          "text": "S2 · RETURN AND CONFIRM\nApproach selected target; then voltage servo\nConfirm 8 settled samples or wait up to 260 ms",
+          "kind": "state",
+          "function": "mppt_unificado_50w",
+          "source": null
+        }
+      ],
+      "edges": [
+        {
+          "source": "reset",
+          "target": "s0",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "s0",
+          "target": "s4",
+          "text": "t ≥ 20 ms",
+          "back": false
+        },
+        {
+          "source": "s4",
+          "target": "s3",
+          "text": "32 samples and quiet\nSet Vref, Dcenter and slow anchors",
+          "back": false
+        },
+        {
+          "source": "s3",
+          "target": "s5",
+          "text": "4 confirmed change samples\nOpposing V/I movement",
+          "back": false
+        },
+        {
+          "source": "s3",
+          "target": "s4",
+          "text": "4 confirmed change samples\nOther movement",
+          "back": true
+        },
+        {
+          "source": "s5",
+          "target": "s4",
+          "text": "After 18 ms and |e|<0.30 V\nor after 82 ms",
+          "back": true
+        },
+        {
+          "source": "s3",
+          "target": "s1",
+          "text": "Enabled, stable and\nfullDue or scoutDue",
+          "back": false
+        },
+        {
+          "source": "s1",
+          "target": "s1",
+          "text": "First audit end reached\nSwitch to second end",
+          "back": true
+        },
+        {
+          "source": "s1",
+          "target": "s2",
+          "text": "Final end / shallow probe complete\nSelect candidate or previous reference",
+          "back": false
+        },
+        {
+          "source": "s2",
+          "target": "s2",
+          "text": "Candidate fails confirmation / margin\nRestore previous reference and restart",
+          "back": true
+        },
+        {
+          "source": "s2",
+          "target": "s3",
+          "text": "Previous reference confirmed\nand power within margin",
+          "back": true
+        },
+        {
+          "source": "s2",
+          "target": "s4",
+          "text": "Other completed return cases",
+          "back": true
+        }
+      ],
+      "notes": [
+        {
+          "title": "CALL SEMANTICS",
+          "lines": [
+            "Every 2 ms, a valid V/I sample updates filters, the stored state and D.",
+            "Invalid sample or disabled algorithm returns current outputs without advancing histories or state.",
+            "Otherwise remain in the current state. S0 can enter and execute S4 in the same call.",
+            "Internal S5 is logged as diagnostic phase 2; S2 is the return / confirmation state."
+          ]
+        },
+        {
+          "title": "GUARDS AND PERIODS",
+          "lines": [
+            "Hold servo: gain 0.0016; |ΔD|≤0.0035. Scan / approach: |ΔD|≤0.018.",
+            "Nominal probe period 1 s; full audit 4 s. Eligibility and stability gates remain active.",
+            "Recovery requires |e|>0.65 V, |Ifast−Islow|>0.020 A and e(Ifast−Islow)<0.",
+            "Candidate margin max(0.08 W,0.012 Pinc). The function-level mapping identifies the complete predicates."
+          ]
+        }
+      ]
+    },
+    {
+      "stem": "06_Combinacion_base",
+      "title": "Meng with probing",
+      "subtitle": "Shared supervisor (Diagram 5) · bounded memory and normalized V/I local step",
+      "source": "simulacion_unificada/mppt_unificado_50w.m",
+      "functions": [
+        "mppt_unificado_50w",
+        "quietWindow"
+      ],
+      "nodes": [
+        {
+          "id": "start",
+          "text": "MPPT call / initialize once",
+          "kind": "terminal",
+          "function": "mppt_unificado_50w",
+          "source": null
+        },
+        {
+          "id": "valid",
+          "text": "Valid sample and\nalgorithm enabled?",
+          "kind": "decision",
+          "function": "mppt_unificado_50w",
+          "source": null
+        },
+        {
+          "id": "keep",
+          "text": "Return current outputs\nPreserve histories and state",
+          "kind": "terminal",
+          "function": "mppt_unificado_50w",
+          "source": null
+        },
+        {
+          "id": "filter",
+          "text": "Update filters\nAdvance S0 to S4 when t ≥ 20 ms",
+          "kind": "process",
+          "function": "mppt_unificado_50w",
+          "source": null
+        },
+        {
+          "id": "local",
+          "text": "State S4?",
+          "kind": "decision",
+          "function": "mppt_unificado_50w",
+          "source": null
+        },
+        {
+          "id": "shared",
+          "text": "Execute the current shared state\nS0, S1, S2, S3 or S5\nSupervisor transitions in Diagram 5",
+          "kind": "call",
+          "function": "mppt_unificado_50w",
+          "source": null
+        },
+        {
+          "id": "window",
+          "text": "Append V, P, D to 32-sample window",
+          "kind": "process",
+          "function": "mppt_unificado_50w",
+          "source": null
+        },
+        {
+          "id": "first",
+          "text": "First local decision?",
+          "kind": "decision",
+          "function": "mppt_unificado_50w",
+          "source": null
+        },
+        {
+          "id": "seed",
+          "text": "s=−1; localStarted=true\nprior ΔP=0; paused=false\nresume=−1",
+          "kind": "process",
+          "function": "mppt_unificado_50w",
+          "source": null
+        },
+        {
+          "id": "direction",
+          "text": "P&O Boolean sign rule\nIf ΔP=0, set s=0",
+          "kind": "process",
+          "function": "mppt_unificado_50w",
+          "source": null
+        },
+        {
+          "id": "memory",
+          "text": "Memory enabled?",
+          "kind": "decision",
+          "function": "mppt_unificado_50w",
+          "source": null
+        },
+        {
+          "id": "paused",
+          "text": "Previous decision paused?",
+          "kind": "decision",
+          "function": "mppt_unificado_50w",
+          "source": null
+        },
+        {
+          "id": "resume",
+          "text": "Clear pause\nIf s=0, use saved nonzero direction",
+          "kind": "process",
+          "function": "mppt_unificado_50w",
+          "source": null
+        },
+        {
+          "id": "prior",
+          "text": "Previous local ΔP ≤ 0?",
+          "kind": "decision",
+          "function": "mppt_unificado_50w",
+          "source": null
+        },
+        {
+          "id": "pause",
+          "text": "Save nonzero direction\ns=0; paused=true",
+          "kind": "process",
+          "function": "mppt_unificado_50w",
+          "source": null
+        },
+        {
+          "id": "step",
+          "text": "If adaptation enabled:\nh=clamp(0.002 (V/max(I,0.001))/Rn,0.002,0.006)\nOtherwise h=0.002",
+          "kind": "process",
+          "function": "mppt_unificado_50w",
+          "source": null
+        },
+        {
+          "id": "apply",
+          "text": "Update prior ΔP and saved direction\nD←clamp(D+s h,0,716/1024)",
+          "kind": "process",
+          "function": "mppt_unificado_50w",
+          "source": null
+        },
+        {
+          "id": "quiet",
+          "text": "32 samples, ≥120 ms\nand quietWindow?",
+          "kind": "decision",
+          "function": "quietWindow",
+          "source": null
+        },
+        {
+          "id": "hold",
+          "text": "Set Vref; D←Dcenter\nUpdate anchors; enter S3",
+          "kind": "process",
+          "function": "mppt_unificado_50w",
+          "source": null
+        },
+        {
+          "id": "history",
+          "text": "Update histories and diagnostic outputs",
+          "kind": "process",
+          "function": "mppt_unificado_50w",
+          "source": null
+        },
+        {
+          "id": "out",
+          "text": "Return D; next call after 2 ms",
+          "kind": "terminal",
+          "function": "mppt_unificado_50w",
+          "source": null
+        }
+      ],
+      "edges": [
+        {
+          "source": "start",
+          "target": "valid",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "filter",
+          "target": "local",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "window",
+          "target": "first",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "direction",
+          "target": "memory",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "resume",
+          "target": "step",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "pause",
+          "target": "step",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "step",
+          "target": "apply",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "apply",
+          "target": "quiet",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "hold",
+          "target": "history",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "history",
+          "target": "out",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "valid",
+          "target": "keep",
+          "text": "No",
+          "back": false
+        },
+        {
+          "source": "valid",
+          "target": "filter",
+          "text": "Yes",
+          "back": false
+        },
+        {
+          "source": "local",
+          "target": "shared",
+          "text": "No",
+          "back": false
+        },
+        {
+          "source": "local",
+          "target": "window",
+          "text": "Yes",
+          "back": false
+        },
+        {
+          "source": "shared",
+          "target": "history",
+          "text": "",
+          "back": true
+        },
+        {
+          "source": "first",
+          "target": "seed",
+          "text": "Yes",
+          "back": false
+        },
+        {
+          "source": "seed",
+          "target": "step",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "first",
+          "target": "direction",
+          "text": "No",
+          "back": false
+        },
+        {
+          "source": "memory",
+          "target": "step",
+          "text": "No",
+          "back": false
+        },
+        {
+          "source": "memory",
+          "target": "paused",
+          "text": "Yes",
+          "back": false
+        },
+        {
+          "source": "paused",
+          "target": "resume",
+          "text": "Yes",
+          "back": false
+        },
+        {
+          "source": "paused",
+          "target": "prior",
+          "text": "No",
+          "back": false
+        },
+        {
+          "source": "prior",
+          "target": "pause",
+          "text": "Yes",
+          "back": false
+        },
+        {
+          "source": "prior",
+          "target": "step",
+          "text": "No",
+          "back": false
+        },
+        {
+          "source": "quiet",
+          "target": "hold",
+          "text": "Yes",
+          "back": false
+        },
+        {
+          "source": "quiet",
+          "target": "history",
+          "text": "No",
+          "back": false
+        },
+        {
+          "source": "out",
+          "target": "valid",
+          "text": "Next update",
+          "back": true
+        }
+      ],
+      "notes": [
+        {
+          "title": "BASE FAMILY",
+          "lines": [
+            "Rn=18.25/2.74 Ω. The integrated memory pause is bounded to one valid local call.",
+            "P&O with probing is mode 6 with memory and adaptation both disabled.",
+            "The state transitions, 1 s probes and 4 s audits are shared with Diagram 5."
+          ]
+        }
+      ]
+    },
+    {
+      "stem": "07_Combinacion_plus",
+      "title": "Adaptive Meng with probing · previous and final return",
+      "subtitle": "Kernel in Diagram 4 with κ = 0.024 · adaptive probing wait · directional return",
+      "source": "simulacion_unificada/mejora_control/mppt_combinacion_mejorada_50w.m",
+      "functions": [
+        "mppt_combinacion_mejorada_50w",
+        "fastRule",
+        "voltageStep"
+      ],
+      "nodes": [
+        {
+          "id": "start",
+          "text": "MPPT call / initialize once",
+          "kind": "terminal",
+          "function": "mppt_combinacion_mejorada_50w",
+          "source": null
+        },
+        {
+          "id": "valid",
+          "text": "Valid sample and\nalgorithm enabled?",
+          "kind": "decision",
+          "function": "mppt_combinacion_mejorada_50w",
+          "source": null
+        },
+        {
+          "id": "keep",
+          "text": "Return current outputs\nPreserve histories and state",
+          "kind": "terminal",
+          "function": "mppt_combinacion_mejorada_50w",
+          "source": null
+        },
+        {
+          "id": "filter",
+          "text": "Update filters; S0→S4 at t ≥20 ms",
+          "kind": "process",
+          "function": "mppt_combinacion_mejorada_50w",
+          "source": null
+        },
+        {
+          "id": "local",
+          "text": "State S4?",
+          "kind": "decision",
+          "function": "mppt_combinacion_mejorada_50w",
+          "source": null
+        },
+        {
+          "id": "kernel",
+          "text": "Call improved kernel (Diagram 4)\nκ=0.024; update ring and D\nIf quiet after ≥80 ms: D←Dcenter; enter S3",
+          "kind": "call",
+          "function": "fastRule",
+          "source": null
+        },
+        {
+          "id": "return",
+          "text": "State S2?",
+          "kind": "decision",
+          "function": "mppt_combinacion_mejorada_50w",
+          "source": null
+        },
+        {
+          "id": "shared",
+          "text": "Execute S0 / S1 / S3 / S5\nDiagram 5 supervisor; apply parameters below\nHold, event recovery, probes and audits",
+          "kind": "call",
+          "function": "mppt_combinacion_mejorada_50w",
+          "source": null
+        },
+        {
+          "id": "approach",
+          "text": "Approaching target duty?",
+          "kind": "decision",
+          "function": "mppt_combinacion_mejorada_50w",
+          "source": null
+        },
+        {
+          "id": "fast",
+          "text": "Final policy enabled,\nreturning to old measured reference,\nand targetD > D?",
+          "kind": "decision",
+          "function": "mppt_combinacion_mejorada_50w",
+          "source": null
+        },
+        {
+          "id": "accelerated",
+          "text": "Return limit = 0.100 per call",
+          "kind": "process",
+          "function": "mppt_combinacion_mejorada_50w",
+          "source": null
+        },
+        {
+          "id": "ordinary",
+          "text": "Return limit = 0.030 per call",
+          "kind": "process",
+          "function": "mppt_combinacion_mejorada_50w",
+          "source": null
+        },
+        {
+          "id": "move",
+          "text": "D←D+clamp(targetD−D,−limit,+limit)\nKeep approach until |D−targetD|≤0.001",
+          "kind": "process",
+          "function": "mppt_combinacion_mejorada_50w",
+          "source": null
+        },
+        {
+          "id": "servo",
+          "text": "Voltage-lead servo\ngain 0.004; |ΔD|≤0.010\nUpdate settled-sample confirmation",
+          "kind": "process",
+          "function": "voltageStep",
+          "source": null
+        },
+        {
+          "id": "done",
+          "text": "8 settled samples\nor elapsed time ≥260 ms?",
+          "kind": "decision",
+          "function": "mppt_combinacion_mejorada_50w",
+          "source": null
+        },
+        {
+          "id": "failed",
+          "text": "New candidate AND\n(unconfirmed OR\nimprovement ≤ margin)?",
+          "kind": "decision",
+          "function": "mppt_combinacion_mejorada_50w",
+          "source": null
+        },
+        {
+          "id": "restore",
+          "text": "Restore incumbent reference / target\nReset approach, timer and confirmation",
+          "kind": "process",
+          "function": "mppt_combinacion_mejorada_50w",
+          "source": null
+        },
+        {
+          "id": "old",
+          "text": "Previous reference confirmed\nand power within margin?",
+          "kind": "decision",
+          "function": "mppt_combinacion_mejorada_50w",
+          "source": null
+        },
+        {
+          "id": "hold",
+          "text": "Enter S3; update anchors",
+          "kind": "process",
+          "function": "mppt_combinacion_mejorada_50w",
+          "source": null
+        },
+        {
+          "id": "refine",
+          "text": "Enter S4; restart local window",
+          "kind": "process",
+          "function": "mppt_combinacion_mejorada_50w",
+          "source": null
+        },
+        {
+          "id": "hist",
+          "text": "Clamp D; update histories / diagnostics",
+          "kind": "process",
+          "function": "mppt_combinacion_mejorada_50w",
+          "source": null
+        },
+        {
+          "id": "out",
+          "text": "Return D; next call after 2 ms",
+          "kind": "terminal",
+          "function": "mppt_combinacion_mejorada_50w",
+          "source": null
+        }
+      ],
+      "edges": [
+        {
+          "source": "start",
+          "target": "valid",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "filter",
+          "target": "local",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "kernel",
+          "target": "hist",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "shared",
+          "target": "hist",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "accelerated",
+          "target": "move",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "ordinary",
+          "target": "move",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "move",
+          "target": "done",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "servo",
+          "target": "done",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "restore",
+          "target": "hist",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "hold",
+          "target": "hist",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "refine",
+          "target": "hist",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "hist",
+          "target": "out",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "valid",
+          "target": "keep",
+          "text": "No",
+          "back": false
+        },
+        {
+          "source": "valid",
+          "target": "filter",
+          "text": "Yes",
+          "back": false
+        },
+        {
+          "source": "local",
+          "target": "kernel",
+          "text": "Yes",
+          "back": false
+        },
+        {
+          "source": "local",
+          "target": "return",
+          "text": "No",
+          "back": false
+        },
+        {
+          "source": "return",
+          "target": "shared",
+          "text": "No",
+          "back": false
+        },
+        {
+          "source": "return",
+          "target": "approach",
+          "text": "Yes",
+          "back": false
+        },
+        {
+          "source": "approach",
+          "target": "fast",
+          "text": "Yes",
+          "back": false
+        },
+        {
+          "source": "approach",
+          "target": "servo",
+          "text": "No",
+          "back": false
+        },
+        {
+          "source": "fast",
+          "target": "accelerated",
+          "text": "Yes",
+          "back": false
+        },
+        {
+          "source": "fast",
+          "target": "ordinary",
+          "text": "No",
+          "back": false
+        },
+        {
+          "source": "done",
+          "target": "hist",
+          "text": "No",
+          "back": true
+        },
+        {
+          "source": "done",
+          "target": "failed",
+          "text": "Yes",
+          "back": false
+        },
+        {
+          "source": "failed",
+          "target": "restore",
+          "text": "Yes",
+          "back": false
+        },
+        {
+          "source": "failed",
+          "target": "old",
+          "text": "No",
+          "back": false
+        },
+        {
+          "source": "old",
+          "target": "hold",
+          "text": "Yes",
+          "back": false
+        },
+        {
+          "source": "old",
+          "target": "refine",
+          "text": "No",
+          "back": false
+        },
+        {
+          "source": "out",
+          "target": "valid",
+          "text": "Next update",
+          "back": true
+        }
+      ],
+      "notes": [
+        {
+          "title": "SUPERVISOR PARAMETERS",
+          "lines": [
+            "Hold servo: gain 0.003, |ΔD|≤0.006. Scan and new-candidate approach: |ΔD|≤0.030.",
+            "Full audit nominal period 6 s. Probe wait = Ts min(3,1+floor(f/2)), Ts=1 s.",
+            "A confirmed change resets f. For probes, confirmed improvement resets f; confirmed return without improvement increments f (cap 6)."
+          ]
+        },
+        {
+          "title": "RETURN POLICY",
+          "lines": [
+            "Final: cfg(1)=0. Previous / ablated accelerated return: cfg(1)=1.",
+            "The 0.100 limit applies only to increasing duty towards a previously measured reference.",
+            "The previous policy uses 0.030. Both policies retain the same candidate margin and confirmation tests."
+          ]
+        }
+      ]
+    },
+    {
+      "stem": "08_Ablaciones",
+      "title": "Ablation configuration",
+      "subtitle": "Fixed configuration before execution · one declared mechanism removed per individual ablation",
+      "source": "simulacion_unificada/mejora_control/ejecutar_mejora.m",
+      "functions": [
+        "ejecutar_mejora",
+        "ejecutar_retorno"
+      ],
+      "nodes": [
+        {
+          "id": "start",
+          "text": "Choose controller family and evaluated variant",
+          "kind": "terminal",
+          "function": "ejecutar_mejora",
+          "source": null
+        },
+        {
+          "id": "family",
+          "text": "Controller family",
+          "kind": "decision",
+          "function": "ejecutar_mejora",
+          "source": null
+        },
+        {
+          "id": "base",
+          "text": "Meng with probing / previous supervisor\nMode 6; h0=0.002; step cap=0.006",
+          "kind": "process",
+          "function": "ejecutar_lote",
+          "source": "simulacion_unificada/ejecutar_lote.m"
+        },
+        {
+          "id": "meng",
+          "text": "Adaptive Meng\nMode 7; κ=0.032",
+          "kind": "process",
+          "function": "ejecutar_mejora",
+          "source": null
+        },
+        {
+          "id": "plus",
+          "text": "Adaptive Meng with probing\nMode 8; κ=0.024",
+          "kind": "process",
+          "function": "ejecutar_retorno",
+          "source": "simulacion_unificada/mejora_control/ejecutar_retorno.m"
+        },
+        {
+          "id": "flags",
+          "text": "Set M, A, S and F as applicable\nUse the configuration table below",
+          "kind": "process",
+          "function": "ejecutar_retorno",
+          "source": "simulacion_unificada/mejora_control/ejecutar_retorno.m"
+        },
+        {
+          "id": "freeze",
+          "text": "Freeze configuration and reset all persistent states",
+          "kind": "process",
+          "function": "ejecutar_retorno",
+          "source": "simulacion_unificada/mejora_control/ejecutar_retorno.m"
+        },
+        {
+          "id": "run",
+          "text": "Run the corresponding controller diagram\nwith common inputs, limits and sampling period",
+          "kind": "call",
+          "function": "ejecutar_retorno",
+          "source": "simulacion_unificada/mejora_control/ejecutar_retorno.m"
+        },
+        {
+          "id": "out",
+          "text": "Log controller outputs and state",
+          "kind": "terminal",
+          "function": "ejecutar_retorno",
+          "source": "simulacion_unificada/mejora_control/ejecutar_retorno.m"
+        }
+      ],
+      "edges": [
+        {
+          "source": "start",
+          "target": "family",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "family",
+          "target": "base",
+          "text": "Base",
+          "back": false
+        },
+        {
+          "source": "family",
+          "target": "meng",
+          "text": "Adaptive Meng",
+          "back": false
+        },
+        {
+          "source": "family",
+          "target": "plus",
+          "text": "Adaptive Meng with probing",
+          "back": false
+        },
+        {
+          "source": "base",
+          "target": "flags",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "meng",
+          "target": "flags",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "plus",
+          "target": "flags",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "flags",
+          "target": "freeze",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "freeze",
+          "target": "run",
+          "text": "",
+          "back": false
+        },
+        {
+          "source": "run",
+          "target": "out",
+          "text": "",
+          "back": false
+        }
+      ],
+      "notes": [
+        {
+          "title": "FLAG DEFINITIONS",
+          "lines": [
+            "M: memory, cfg(12). A: adaptive step, cfg(13). S: programmed probing, cfg(10)>0.",
+            "F: accelerated return enabled, cfg(1)=0. Setting cfg(1)=1 disables only that extension.",
+            "Without programmed probing, cfg(9) stays enabled; event recovery and full audits remain active."
+          ]
+        }
+      ]
+    }
+  ],
+  "ablations": [
+    {
+      "family": "Base",
+      "variant": "Complete",
+      "M": 1,
+      "A": 1,
+      "S": 1,
+      "F": "",
+      "fixed_step_without_adaptation": 0.002
+    },
+    {
+      "family": "Base",
+      "variant": "Without memory",
+      "M": 0,
+      "A": 1,
+      "S": 1,
+      "F": "",
+      "fixed_step_without_adaptation": 0.002
+    },
+    {
+      "family": "Base",
+      "variant": "Without adaptation",
+      "M": 1,
+      "A": 0,
+      "S": 1,
+      "F": "",
+      "fixed_step_without_adaptation": 0.002
+    },
+    {
+      "family": "Base",
+      "variant": "Memory and adaptation disabled / previous supervisor",
+      "M": 0,
+      "A": 0,
+      "S": 1,
+      "F": "",
+      "fixed_step_without_adaptation": 0.002
+    },
+    {
+      "family": "Base",
+      "variant": "Without probing",
+      "M": 1,
+      "A": 1,
+      "S": 0,
+      "F": "",
+      "fixed_step_without_adaptation": 0.002
+    },
+    {
+      "family": "Adaptive Meng",
+      "variant": "Complete",
+      "M": 1,
+      "A": 1,
+      "S": "",
+      "F": "",
+      "fixed_step_without_adaptation": 0.004
+    },
+    {
+      "family": "Adaptive Meng",
+      "variant": "Without memory",
+      "M": 0,
+      "A": 1,
+      "S": "",
+      "F": "",
+      "fixed_step_without_adaptation": 0.004
+    },
+    {
+      "family": "Adaptive Meng",
+      "variant": "Without adaptation",
+      "M": 1,
+      "A": 0,
+      "S": "",
+      "F": "",
+      "fixed_step_without_adaptation": 0.004
+    },
+    {
+      "family": "Adaptive Meng with probing",
+      "variant": "Complete final",
+      "M": 1,
+      "A": 1,
+      "S": 1,
+      "F": 1,
+      "fixed_step_without_adaptation": 0.004
+    },
+    {
+      "family": "Adaptive Meng with probing",
+      "variant": "Without memory",
+      "M": 0,
+      "A": 1,
+      "S": 1,
+      "F": 1,
+      "fixed_step_without_adaptation": 0.004
+    },
+    {
+      "family": "Adaptive Meng with probing",
+      "variant": "Without adaptation",
+      "M": 1,
+      "A": 0,
+      "S": 1,
+      "F": 1,
+      "fixed_step_without_adaptation": 0.004
+    },
+    {
+      "family": "Adaptive Meng with probing",
+      "variant": "Memory and adaptation disabled",
+      "M": 0,
+      "A": 0,
+      "S": 1,
+      "F": 1,
+      "fixed_step_without_adaptation": 0.004
+    },
+    {
+      "family": "Adaptive Meng with probing",
+      "variant": "Without probing",
+      "M": 1,
+      "A": 1,
+      "S": 0,
+      "F": 1,
+      "fixed_step_without_adaptation": 0.004
+    },
+    {
+      "family": "Adaptive Meng with probing",
+      "variant": "Without accelerated return / previous",
+      "M": 1,
+      "A": 1,
+      "S": 1,
+      "F": 0,
+      "fixed_step_without_adaptation": 0.004
+    }
+  ],
+  "protected_sources": {
+    "simulacion_unificada/mppt_unificado_50w.m": "03432af1d82c238e8e3f7e34e02c019ddaa3f725e8dc74ac545fb0db82335c5c",
+    "simulacion_unificada/mejora_control/mppt_combinacion_mejorada_50w.m": "e8c045d339c498cdd2823339cbce255f5a7789cc9968a516ce493a9a0668215c",
+    "simulacion_unificada/mejora_control/mppt_extendido_50w.m": "6fb54ca0c6caa40a921162131cbf3ee5a48a5c19ce650d8a9c11e804e07dc257",
+    "simulacion_unificada/mejora_control/ejecutar_mejora.m": "5196df0398f6d75381f713b4813159d6709b2be07dc2af0748e959c0e1ba24e1",
+    "simulacion_unificada/mejora_control/ejecutar_retorno.m": "d232f88f7da8cacedcf1e7805758a19bbf594a953b11a6abd2b3aad0c6a3567b",
+    "simulacion_unificada/ejecutar_lote.m": "eed579d3e2c3726e640d554b4cb55e7e463270b8fc262dcf0a5a6205c589af2b",
+    "simulacion_unificada/mejora_control/seleccion_congelada.json": "172db0f4fc1b423bb0836535b0cc2a76515908429dafd746f4ac2665bac21785",
+    "main.pdf": "0163b551d2e3210878525a5ce161964b16237200388f8b752e4f6d83f0d671c9",
+    "Respuestas_observaciones.pdf": "678cea321dd4476a4a4b322d3d8a8b49518a39bb8a64feb71d492136bd22d8e5"
+  }
+}

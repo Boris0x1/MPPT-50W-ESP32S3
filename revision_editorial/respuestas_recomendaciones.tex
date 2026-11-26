@@ -1,0 +1,135 @@
+\clearpage
+\pdfbookmark[0]{Recomendaciones adicionales}{grupo-recomendaciones}
+\section*{Recomendaciones adicionales}
+Se responde a los puntos 3c--3f y a los seis hallazgos del apartado 8. Las exigencias técnicas reiteradas en otras partes del dictamen conservan su tratamiento en las respuestas mayores. Las correcciones editoriales no se presentan como ensayos adicionales.
+
+\pdfbookmark[1]{3c}{respuesta-3c}
+\subsection*{3c. Estado del arte}
+
+\textbf{Solicitud.} Añadir una comparación breve de los mecanismos MPPT y su papel en el estudio.
+
+\textbf{Respuesta.} La tabla de posicionamiento ya contrasta P\&O/INC, Meng V/I, P\&O adaptativo con saltos y supervisores con sondeo. Distingue los comparadores implementados del contexto bibliográfico y utiliza las referencias existentes del manuscrito. Se conserva esta tabla y se evita duplicarla.
+
+\textbf{Ubicación.} Sección 1; Tabla 1, página 3.
+
+\textbf{Estado.} Previamente corregida.
+
+\input{revision_trazabilidad_20261119/consultas_GitHub/3c}
+
+\pdfbookmark[1]{3d}{respuesta-3d}
+\subsection*{3d. Separación de resultados y trazabilidad de afirmaciones}
+
+\textbf{Solicitud.} Separar los resultados numéricos y experimentales y relacionar cada afirmación con su evidencia.
+
+\textbf{Respuesta.} Se mantienen las secciones independientes de simulación y experimentación. La tabla de trazabilidad existente se amplió con dos filas experimentales; ahora distingue cuatro afirmaciones numéricas y dos físicas. Identifica las 175 corridas y las cinco repeticiones por grupo, así como el beneficio del sondeo en X1/X3 y su coste en X5. El rango numérico, el contraste factorial y la recuperación de R9 conservan su ámbito de simulación.
+
+\textbf{Ubicación.} Secciones 4 y 5; Tabla 11, página 12; figuras 6 y 7, páginas 14 y 15.
+
+\textbf{Estado.} Corregida.
+
+\input{revision_trazabilidad_20261119/consultas_GitHub/3d}
+
+\pdfbookmark[1]{3e}{respuesta-3e}
+\subsection*{3e. Conclusiones y trabajo futuro}
+
+\textbf{Solicitud.} Incluir siguientes pasos técnicos concretos, sin presentar como futuro lo que ya se completó.
+
+\textbf{Respuesta.} Se añadió un párrafo final sobre evaluación prospectiva con códigos y ganancias congelados, registro de tiempos y desviaciones de actualización bajo carga, un entorno electrónico integral verificado y trazas completas de recuperación. Se conservan las conclusiones y cifras anteriores. El ajuste de los clásicos, las 175 corridas y el análisis de incertidumbre ya realizados no se vuelven a proponer como tareas pendientes.
+
+\textbf{Ubicación.} Sección 7, página 20, párrafo final.
+
+\textbf{Estado.} Corregida.
+
+\input{revision_trazabilidad_20261119/consultas_GitHub/3e}
+
+\pdfbookmark[1]{3f}{respuesta-3f}
+\subsection*{3f. Alcance de la contribución}
+
+\textbf{Solicitud.} Evitar que la redacción sugiera superioridad universal de la integración.
+
+\textbf{Respuesta.} La revisión confirma un alcance incremental de extensión, integración y ablación. El resumen, la introducción, la discusión y las conclusiones delimitan los beneficios por perfil y conservan PSC-D, X5, R9 y la diferencia no explicada de E1. Los diez perfiles conocidos no se presentan como validación externa independiente y no se atribuye al ESP32-S3 equivalencia general con el DSP.
+
+\textbf{Ubicación.} Resumen y sección 1, páginas 1--3; secciones 6 y 7, páginas 19--20.
+
+\textbf{Estado.} Previamente corregida.
+
+\input{revision_trazabilidad_20261119/consultas_GitHub/3f}
+
+\subsection*{Auditoría de figuras, tablas, ecuaciones y notación}
+\pdfbookmark[1]{A8.1}{respuesta-A8.1}
+\subsection*{A8.1. Ecuación de eficiencia energética}
+
+\textbf{Solicitud.} Utilizar la potencia capturada en el numerador y definir las energías y el intervalo.
+
+\textbf{Respuesta.} Se verificó la ecuación vigente: integra la potencia efectivamente capturada y la referencia GMPP sobre el mismo horizonte. La adquisición numérica y la integración trapezoidal experimental están diferenciadas. Se conserva la corrección de la Observación mayor 1.
+
+\textbf{Ubicación.} Sección 3.2; ecuación (10), página 5; sección 5.1, página 12.
+
+\textbf{Estado.} Previamente corregida.
+
+\input{revision_trazabilidad_20261119/consultas_GitHub/A8_1}
+
+\pdfbookmark[1]{A8.2}{respuesta-A8.2}
+\subsection*{A8.2. Símbolos y unidades del paso V/I}
+
+\textbf{Solicitud.} Uniformar el coeficiente y declarar sus dimensiones.
+
+\textbf{Respuesta.} Se confirma la resolución descrita en las menores 1 y 2: $k_{VI}$ en $\Omega^{-1}$, $h_0$ y duty adimensionales, y $R_n$ en $\Omega$. La notación correcta no se reescribe.
+
+\textbf{Ubicación.} Ecuaciones (4) y (6), páginas 2 y 4.
+
+\textbf{Estado.} Previamente corregida.
+
+\input{revision_trazabilidad_20261119/consultas_GitHub/A8_2}
+
+\pdfbookmark[1]{A8.3}{respuesta-A8.3}
+\subsection*{A8.3. Unidades de energía, rango y exploraciones}
+
+\textbf{Solicitud.} Precisar la convención de diferencia energética y las unidades de cada columna.
+
+\textbf{Respuesta.} Se conservaron las columnas de energía en J y rango en mW, y se hizo explícito \(N\) (conteo) en ambos encabezados de ablación. Los pies siguen definiendo el signo de $\Delta E$ y qué exploraciones se cuentan. Las filas y sus valores permanecen iguales.
+
+\textbf{Ubicación.} Tabla 6, página 8; Tabla 10, página 11.
+
+\textbf{Estado.} Corregida.
+
+\input{revision_trazabilidad_20261119/consultas_GitHub/A8_3}
+
+\pdfbookmark[1]{A8.4}{respuesta-A8.4}
+\subsection*{A8.4. Repeticiones e incertidumbre experimental}
+
+\textbf{Solicitud.} Identificar el número de repeticiones y las estadísticas experimentales.
+
+\textbf{Respuesta.} La campaña actual ya declara cinco repeticiones por cada uno de los 35 grupos, medias, desviaciones e IC95 de Student. Las figuras distinguen el IC de la incertidumbre instrumental; S2 y S3 conservan el detalle. No se asigna ese número de repeticiones al antecedente experimental histórico separado.
+
+\textbf{Ubicación.} Secciones 5.1--5.6; Figura 6, página 14; Figura 7, página 15; S2, tabla S2.1, página 2; S3.
+
+\textbf{Estado.} Previamente corregida.
+
+\input{revision_trazabilidad_20261119/consultas_GitHub/A8_4}
+
+\pdfbookmark[1]{A8.5}{respuesta-A8.5}
+\subsection*{A8.5. Pie de las trazas y alineación temporal}
+
+\textbf{Solicitud.} Indicar las repeticiones representadas y el procedimiento de alineación.
+
+\textbf{Respuesta.} El pie ya identifica la repetición 3 de cuatro controladores, las 5002 filas originales y las corridas individuales. Indica alineación por tiempo relativo y aclara que no acredita simultaneidad. Estas señales no se presentan como una media de cinco repeticiones ni como todas las trazas de las 175 corridas.
+
+\textbf{Ubicación.} Figura 8, página 16; sección 5.4, página 14.
+
+\textbf{Estado.} Previamente corregida.
+
+\input{revision_trazabilidad_20261119/consultas_GitHub/A8_5}
+
+\pdfbookmark[1]{A8.6}{respuesta-A8.6}
+\subsection*{A8.6. Pie de tabla señalado en la extracción}
+
+\textbf{Solicitud.} Inspeccionar el PDF renderizado antes de corregir una leyenda que falta en la capa de texto.
+
+\textbf{Respuesta.} La inspección visual confirma que el pie de la tabla de respuesta a máximos remotos está presente y es legible. También se comprobaron las tablas adyacentes de energía y ablación. No se eliminó, duplicó ni reescribió una leyenda correcta por un artefacto de extracción.
+
+\textbf{Ubicación.} Tablas 4, 5 y 6, página 8.
+
+\textbf{Estado.} Previamente corregida.
+
+\input{revision_trazabilidad_20261119/consultas_GitHub/A8_6}

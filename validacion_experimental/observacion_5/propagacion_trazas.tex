@@ -1,0 +1,61 @@
+\clearpage
+\subsection{Propagación reconstruida desde las trazas X1/X3}\label{sec:s3_gum_trazas}
+Se incorpora, sin sobrescribirlo, \path{6_Calculo_Propagacion_Incertidumbre_GUM_X1_X3.csv}, una tabla exploratoria externa de ocho filas. El nuevo script \path{propagar_gum_trazas.py} reconstruye sus energías, integrales y sensibilidades desde las 5002 muestras y los máximos discretos de las curvas I--V. Las once magnitudes comparadas por fila coinciden dentro de $4{,}983\,10^{-7}$ en sus unidades, de acuerdo con el redondeo a seis decimales. Los identificadores vinculan cada fila a una corrida concreta del archivo 1; no se amplía esta verificación temporal a las 175 corridas.
+
+Por aclaración de los autores, se retiran del presupuesto físico el TCR supuesto de $100$ ppm/$^\circ$C y la varianza hipotética de resistencia parásita. El 0,15\% estándar permanece únicamente en la convención de referencia de la sección~\ref{sec:s3_convencion}; no se introduce como incertidumbre de barrido acreditada. No se reutilizan las estimaciones exploratorias de $0{,}114$ y $0{,}117$ pp como incertidumbres verificadas: el archivo 6 no contiene su suma final ni una matriz de covarianzas que permita reconstruirlas. Su columna de sensibilidad a resistencia parásita se comprueba algebraicamente, pero no se asigna una varianza a esa fuente.
+
+\paragraph{Entradas documentadas y temperatura.}
+Se utiliza el \emph{máximo} de offset de bus de SBOS547C, $\pm7{,}5$ mV, en lugar del límite de $\pm2{,}5$ mV del cálculo exploratorio. Con límites rectangulares,
+\[
+u(o_V)=\frac{7{,}5\ {\rm mV}}{\sqrt3}=4{,}3301\ {\rm mV},\qquad
+u(o_I)=\frac{10\ \mu{\rm V}}{0{,}01\ \Omega\sqrt3}=0{,}57735\ {\rm mA}.
+\]
+Los pasos ADC nativos aportan $u(q_V)=1{,}25\ {\rm mV}/\sqrt{12}$ y $u(q_I)=0{,}25\ {\rm mA}/\sqrt{12}$ en el modelo de conversión por el shunt nominal. Se mantienen separados de los offsets. Las ganancias máximas de bus y shunt son $\pm0{,}1\%$; la tolerancia nominal de R010 es $\pm1\%$ \cite{viINA226}.
+
+Los 175 valores de \texttt{Temp\_panel\_C} abarcan 23,79--26,27\,$^\circ$C. Esta es la temperatura del panel: no establece $T_{INA}$ ni $T_R$. La potencia calculada $2{,}79^2\times0{,}01=0{,}077841$ W no determina por sí sola la elevación térmica del shunt. Se elimina por tanto la inferencia de $\Delta T=\pm5\,{}^\circ$C. Para el CI, los máximos publicados de deriva son 50 ppm/$^\circ$C en ganancias, 40 $\mu$V/$^\circ$C en offset de bus y 0,1 $\mu$V/$^\circ$C en offset de shunt; no se sustituyen por sus valores típicos.
+
+\paragraph{Jacobiano compartido y covarianzas.}
+Para una traza $r$, $A_r=\sum_jw_jV_{r,j}I_{r,j}$ y $B=\sum_kd_kG_k$; las energías publicadas se conservan y se comprueba su integración con las potencias registradas. $d_k$ es el peso temporal acumulado de cada máximo discreto y conserva el convenio trapezoidal de las transiciones. Definimos
+\[
+\alpha_{A,V}=\int I_r\,dt,\quad \alpha_{A,I}=\int V_r\,dt,
+\qquad \alpha_{B,V}=\sum_kd_kI_{G,k},\quad
+\alpha_{B,I}=\sum_kd_kV_{G,k}.
+\]
+Para un mismo offset estable $\theta$ presente en captura y referencia,
+\begin{equation}
+c_{r,\theta}=\frac{100}{B}\alpha_{A,\theta}
+-\frac{100A_r}{B^2}\alpha_{B,\theta}.
+\label{eq:s3_gum_jacobiano}
+\end{equation}
+La contribución resulta de $u_{\eta,r}^2=\boldsymbol c_r^\top\Sigma_\theta\boldsymbol c_r$ y es equivalente a propagar $\operatorname{Cov}(A_r,B)$ en la ecuación del cociente. No se presume independencia entre las energías. Un factor multiplicativo fijo común, incluidas las ganancias y el factor de escala estático del shunt, se cancela exactamente \emph{bajo esa hipótesis de identidad y estabilidad}; no se cancelan automáticamente offsets ni cambios de ese factor entre adquisiciones.
+
+Para $\Delta\eta=\eta_f-\eta_p$, cuando los parámetros son comunes,
+\begin{equation}
+u^2_{\Delta,\theta}=(\boldsymbol c_f-\boldsymbol c_p)^\top
+\Sigma_\theta(\boldsymbol c_f-\boldsymbol c_p).
+\label{eq:s3_gum_delta}
+\end{equation}
+Se comprueba también la igualdad con $u_f^2+u_p^2-2\operatorname{Cov}(\eta_f,\eta_p)$. La covarianza no tiene que ser positiva: sensibilidades de signos opuestos a un offset común pueden aumentar la incertidumbre de la diferencia. Si los parámetros cambian entre corridas, se requiere el Jacobiano conjunto de ambos bloques y su matriz de covarianzas, en lugar de aplicar la resta anterior a una fuente supuestamente idéntica.
+
+\paragraph{Escenarios de cuantización y cobertura.}
+En el escenario diagonal, cada entrada ADC de la captura tiene su error uniforme; cada punto I--V seleccionado tiene un único error que permanece común durante toda su ventana de referencia y entre las eficiencias que usan esa referencia. No se trata cada repetición temporal del GMPP como una referencia independiente. Esta construcción es un escenario explícito, no una independencia comprobada. Con un vector de sensibilidades $\boldsymbol j_q$, se compara $u_q^2=\sum_\ell j_{q,\ell}^2u_{q,\ell}^2$ con la cota válida para cualquier correlación admisible $u_q\le\sum_\ell|j_{q,\ell}|u_{q,\ell}$.
+
+La tabla siguiente presenta el subconjunto de offsets comunes y ADC nativo. $U_{off}$ usa offsets de canales independientes; $U_0$ añade el escenario diagonal de cuantización y bloques independientes. $U_c=2\sum|c_\ell|u_\ell$ permite correlaciones arbitrarias entre las fuentes de ese mismo subconjunto. El factor 2 se declara como escala de expansión de primer orden; no garantiza un 95\% de cobertura para distribuciones desconocidas. Las fuentes no cuantificadas no se añaden como cero al presupuesto total.
+\input{validacion_experimental/observacion_5/tabla_gum_trazas}
+
+\paragraph{Evaluación sin acreditar cancelación y alcance.}
+Además de $U_0$ y $U_c$, se calcula una cota de las fuentes documentadas sin acreditar cancelación de ganancias o tolerancia nominal del shunt. Con $u_g$, $u_r$ relativos, $u_V,u_I$ de offset y $u_{qV},u_{qI}$ de cuantización, se usa
+\begin{equation}
+\begin{split}
+u_{\eta,nc}\le\eta\bigg[2(2u_g+u_r)
+&+(u_V+u_{qV})\left(\frac{\alpha_{A,V}}{A}+\frac{\alpha_{B,V}}{B}\right)\\
+&+(u_I+u_{qI})\left(\frac{\alpha_{A,I}}{A}+\frac{\alpha_{B,I}}{B}\right)\bigg].
+\end{split}
+\label{eq:s3_gum_nc}
+\end{equation}
+Es una cota sobre la incertidumbre estándar de primer orden del conjunto especificado, sin fijar covarianzas. Para la diferencia se suman las cotas marginales. El caso nominal usa 25\,$^\circ$C y las condiciones de especificación de TI. El segundo caso añade las derivas máximas del CI con $|T_{INA}-25|\le100\,{}^\circ$C, envolvente de su rango publicado de $-40$ a $125\,{}^\circ$C; no es una temperatura medida. En ambos casos la tolerancia del shunt es la nominal y no cubre un TCR desconocido.
+\input{validacion_experimental/observacion_5/tabla_gum_diferencias}
+
+Las diferencias de 6,6231 pp en X1 y 7,7768 pp en X3 pertenecen a las dos parejas de trazas concretas; las medias de campaña continúan siendo 6,884 y 8,151 pp. No se traslada a las cinco repeticiones la incertidumbre de una única traza. Los resultados conservan una ventaja importante en los escenarios nominales documentados; la envolvente térmica del CI es más amplia. Ninguna de estas comparaciones sustituye los IC estadísticos de cinco corridas.
+
+\textbf{Conclusión de esta etapa:} la reconstrucción inicial verifica el subconjunto anterior de fuentes y no se interpreta como presupuesto total. La sección~\ref{sec:s3_cierre_bloques} incorpora después la caracterización térmica y el registro por bloques, amplía las contribuciones y actualiza el dictamen. La convención del 0,3\% permanece separada. El JSON de esta etapa conserva sus supuestos históricos y no sustituye al presupuesto actualizado.

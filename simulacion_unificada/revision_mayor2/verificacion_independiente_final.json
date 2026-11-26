@@ -1,0 +1,11 @@
+{
+  "correcta": true,
+  "MAT_nuevos_verificados": 10,
+  "celdas_barrido": 12,
+  "celdas_historicas_reutilizadas": 3,
+  "regresion_trazas_electricas_correcta": true,
+  "max_delta_eta_pp": 7.1480599217466079E-12,
+  "codigo_final_y_condiciones_comunes_verificados": true,
+  "ganancia_publicada_sin_cambios": 0.024,
+  "R9_no_utilizado_para_ajuste": true
+}

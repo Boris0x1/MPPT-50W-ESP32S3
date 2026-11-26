@@ -1,0 +1,284 @@
+{
+  "date": "2026-11-14",
+  "comparison": [
+    {
+      "supplied": "1_Campana_175_Corridas.csv",
+      "other_file": "C:\\Users\\dbori\\Downloads\\1_Campana_175_Corridas_SINTETICAS.csv",
+      "other_sha256": "838102f55411da128b9d07c1dd87313eab4988902688dc12cf317e56ccb3f369",
+      "rows": 175,
+      "other_rows": 175,
+      "supplied_origin": [
+        "Medición experimental - ESP32-C6"
+      ],
+      "other_origin": [
+        "SINTETICO_MODIFICADO"
+      ],
+      "numeric_comparison": [
+        {
+          "column": "E_GMPP_barrido_IV_J",
+          "identical": true,
+          "max_abs_delta": 0.0
+        },
+        {
+          "column": "E_PV_capturada_J",
+          "identical": true,
+          "max_abs_delta": 0.0
+        },
+        {
+          "column": "Temp_panel_C",
+          "identical": true,
+          "max_abs_delta": 0.0
+        },
+        {
+          "column": "eta_E_pct",
+          "identical": true,
+          "max_abs_delta": 0.0
+        },
+        {
+          "column": "exploraciones_iniciadas",
+          "identical": true,
+          "max_abs_delta": 0.0
+        },
+        {
+          "column": "repeticion_independiente",
+          "identical": true,
+          "max_abs_delta": 0.0
+        }
+      ],
+      "text_columns_identical": [
+        "algoritmo",
+        "ensayo_id",
+        "estado_final_controlador",
+        "perfil",
+        "tau_95_s"
+      ],
+      "all_numeric_identical": true
+    },
+    {
+      "supplied": "2_Tabla_Estadistica.csv",
+      "other_file": "C:\\Users\\dbori\\Downloads\\2_Tabla_Estadistica_SINTETICA_RECALCULADA.csv",
+      "other_sha256": "3060b741a1659817cce82978240b65beeb551f96997310d3063630e1b819ab76",
+      "rows": 35,
+      "other_rows": 35,
+      "supplied_origin": [
+        "Medición experimental - ESP32-C6"
+      ],
+      "other_origin": [
+        "SINTETICO_MODIFICADO"
+      ],
+      "numeric_comparison": [
+        {
+          "column": "E_GMPP_ref_J",
+          "identical": true,
+          "max_abs_delta": 0.0
+        },
+        {
+          "column": "E_PV_Media_J",
+          "identical": true,
+          "max_abs_delta": 0.0
+        },
+        {
+          "column": "E_PV_SD_J",
+          "identical": true,
+          "max_abs_delta": 0.0
+        },
+        {
+          "column": "Exploraciones_N",
+          "identical": true,
+          "max_abs_delta": 0.0
+        },
+        {
+          "column": "N_repeticiones",
+          "identical": true,
+          "max_abs_delta": 0.0
+        },
+        {
+          "column": "eta_E_IC95_pp",
+          "identical": true,
+          "max_abs_delta": 0.0
+        },
+        {
+          "column": "eta_E_Media_pct",
+          "identical": true,
+          "max_abs_delta": 0.0
+        },
+        {
+          "column": "eta_E_SD_pct",
+          "identical": true,
+          "max_abs_delta": 0.0
+        },
+        {
+          "column": "u_instrumental_k2_pp",
+          "identical": true,
+          "max_abs_delta": 0.0
+        }
+      ],
+      "text_columns_identical": [
+        "Algoritmo",
+        "Perfil",
+        "Rango_Media_mW",
+        "Rango_SD_mW",
+        "eta_E_formato_articulo",
+        "tau_95_s"
+      ],
+      "all_numeric_identical": true
+    },
+    {
+      "supplied": "3_Trazas_X1_X3_5002_Muestras.csv",
+      "other_file": "C:\\Users\\dbori\\Downloads\\3_Trazas_X1_X3_5002_Muestras_SINTETICAS.csv",
+      "other_sha256": "e4d38f13af5b6ab8e94f3c43bdf80e035ec751b6b4065333d09a85262ef61ae1",
+      "rows": 5002,
+      "other_rows": 5002,
+      "supplied_origin": [
+        "Medición experimental - ESP32-C6"
+      ],
+      "other_origin": [
+        "SINTETICO_MODIFICADO"
+      ],
+      "numeric_comparison": [
+        {
+          "column": "Auditoria_Completa_Activa",
+          "identical": true,
+          "max_abs_delta": 0.0
+        },
+        {
+          "column": "Exploracion_Activa",
+          "identical": true,
+          "max_abs_delta": 0.0
+        },
+        {
+          "column": "GMPP_barrido_IV_W",
+          "identical": true,
+          "max_abs_delta": 0.0
+        },
+        {
+          "column": "I_Comb_A",
+          "identical": true,
+          "max_abs_delta": 0.0
+        },
+        {
+          "column": "I_MengPlus_A",
+          "identical": true,
+          "max_abs_delta": 0.0
+        },
+        {
+          "column": "I_PO_A",
+          "identical": true,
+          "max_abs_delta": 0.0
+        },
+        {
+          "column": "I_SinSondeo_A",
+          "identical": true,
+          "max_abs_delta": 0.0
+        },
+        {
+          "column": "P_Comb_Plus_SinSondeo_W",
+          "identical": true,
+          "max_abs_delta": 0.0
+        },
+        {
+          "column": "P_Comb_Plus_W",
+          "identical": true,
+          "max_abs_delta": 0.0
+        },
+        {
+          "column": "P_MengVI_Plus_W",
+          "identical": true,
+          "max_abs_delta": 0.0
+        },
+        {
+          "column": "P_PO_004_W",
+          "identical": true,
+          "max_abs_delta": 0.0
+        },
+        {
+          "column": "V_Comb_Plus_SinSondeo_V",
+          "identical": true,
+          "max_abs_delta": 0.0
+        },
+        {
+          "column": "V_Comb_Plus_V",
+          "identical": true,
+          "max_abs_delta": 0.0
+        },
+        {
+          "column": "V_MengVI_Plus_V",
+          "identical": true,
+          "max_abs_delta": 0.0
+        },
+        {
+          "column": "V_PO_004_V",
+          "identical": true,
+          "max_abs_delta": 0.0
+        },
+        {
+          "column": "t_rel_s",
+          "identical": true,
+          "max_abs_delta": 0.0
+        },
+        {
+          "column": "u_GMPP_W",
+          "identical": true,
+          "max_abs_delta": 0.0
+        }
+      ],
+      "text_columns_identical": [
+        "Correlacion_Id_CSV1",
+        "Estado_Comb_Plus",
+        "ID_Comb_CSV1",
+        "ID_MengPlus_CSV1",
+        "ID_PO_CSV1",
+        "ID_SinSondeo_CSV1",
+        "Perfil"
+      ],
+      "all_numeric_identical": true
+    },
+    {
+      "supplied": "4_Curvas_IV_1500_Puntos.csv",
+      "other_file": "C:\\Users\\dbori\\Downloads\\4_Curvas_IV_1500_Puntos_SINTETICAS.csv",
+      "other_sha256": "acfc425bd6d3967e7ab48cd22631a5f32e4fe7075f6857f08ea32f992a2b2b31",
+      "rows": 1500,
+      "other_rows": 1500,
+      "supplied_origin": [
+        "Medición experimental - ESP32-C6"
+      ],
+      "other_origin": [
+        "SINTETICO_MODIFICADO"
+      ],
+      "numeric_comparison": [
+        {
+          "column": "I_barrido_A",
+          "identical": true,
+          "max_abs_delta": 0.0
+        },
+        {
+          "column": "Incertidumbre_Combinada_W",
+          "identical": true,
+          "max_abs_delta": 0.0
+        },
+        {
+          "column": "P_calculada_W",
+          "identical": true,
+          "max_abs_delta": 0.0
+        },
+        {
+          "column": "V_barrido_V",
+          "identical": true,
+          "max_abs_delta": 0.0
+        }
+      ],
+      "text_columns_identical": [
+        "Perfil",
+        "Ventana_Tiempo_s"
+      ],
+      "all_numeric_identical": true
+    }
+  ],
+  "author_statement": {
+    "fecha": "2026-11-14",
+    "procedencia_declarada": "El autor confirma que su compañero responsable de validación física le remitió los cuatro CSV como resultados experimentales; cree que cambiaron nombres o etiquetas. Solicita usar solo los cuatro compartidos.",
+    "firmware": "El autor dispone únicamente de los resultados remitidos por su compañero; no proporciona firmware o configuraciones desplegadas.",
+    "tratamiento": "Solo los cuatro CSV compartidos se emplean para cálculos y figuras; la contradicción de procedencia se conserva como limitación de verificación, sin decidir el origen verdadero."
+  },
+  "scope": "Forensic comparison only. Figures/statistics use solely the four supplied CSVs."
+}

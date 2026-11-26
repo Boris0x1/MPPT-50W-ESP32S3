@@ -1,0 +1,29 @@
+\subsection{Convención adoptada en la metodología revisada}\label{sec:s3_convencion}
+La versión revisada adopta explícitamente el 0,3\% como \textbf{incertidumbre relativa expandida de referencia}, con factor $k=2$:
+\begin{equation}
+U_{rel,ref}=0{,}003,\qquad u_{rel,ref}=0{,}0015.
+\label{eq:s3_referencia_adoptada}
+\end{equation}
+Es una hipótesis metodológica declarada para interpretar el componente relativo de potencia y GMPP; no es una exactitud certificada del INA226, una calibración ni la recuperación del criterio original de procesamiento. Su valor se adopta como referencia del análisis y se mantiene separado del presupuesto físico INA226--shunt.
+
+Bajo esta convención, el campo \path{u_GMPP_W} se interpreta en la revisión como $U_{G,ref}=0{,}003P_{GMPP}$, y su componente estándar es $u_{G,ref}=U_{G,ref}/2$. Para trasladar el mismo componente relativo a cada energía se modela como un factor constante durante su integral: $u_{A,ref}/A=u_{B,ref}/B=0{,}0015$. Esa correlación temporal dentro de una integral no establece independencia entre captura y referencia.
+
+Para $\rho_E=0$, se obtiene
+\begin{equation}
+U_{\eta,ref}=2\sqrt{0{,}0015^2+0{,}0015^2}\,\bar\eta
+=0{,}003\sqrt2\,\bar\eta.
+\label{eq:s3_eta_adoptada}
+\end{equation}
+La expresión reproduce la escala numérica conservada de \path{u_instrumental_k2_pp}. En la metodología revisada se interpreta como \emph{componente expandida de referencia de la eficiencia bajo la hipótesis de independencia}, en puntos porcentuales. El nombre original de la columna se conserva por trazabilidad; no la convierte en incertidumbre instrumental total demostrada.
+
+La independencia se usa como escenario nominal, no como hecho experimental probado. Con correlación de errores entre energías,
+\begin{equation}
+U_{\eta,ref}(\rho_E)=0{,}003\sqrt{2(1-\rho_E)}\,\bar\eta,
+\quad -1\le\rho_E\le1.
+\label{eq:s3_rho_adoptada}
+\end{equation}
+Su rango de sensibilidad es $0\le U_{\eta,ref}/\bar\eta\le0{,}006$, es decir, entre 0 y 0,6\% relativo, no entre 0 y 0,6 puntos porcentuales. La segunda columna de escenarios de la tabla~\ref{tab:s3_rho_energia} corresponde a esta convención. Un término multiplicativo común estable se cancela; eso no elimina offsets o deriva ni acredita independencia de los residuos. Por ello el escenario nominal se acompaña de toda la sensibilidad a $\rho_E$ y no se presenta como cota superior.
+
+En \path{Incertidumbre_Combinada_W}, únicamente el término $0{,}003P$ recibe ahora la definición expandida de referencia. Los coeficientes 1,25 mV y 0,25 mA de los otros términos conservan su escala numérica, pero no tienen por ello una cobertura definida. No se divide automáticamente toda esa columna por dos ni se declara su total una expansión $k=2$. Para hacerlo habría que definir las escalas y covarianzas de todos los términos en un presupuesto común. Tampoco se suman este componente adoptado y el presupuesto INA226--shunt como si fueran contribuciones independientes ya demostradas.
+
+La convención permite una presentación coherente y reproducible de las referencias adoptadas y del escenario nominal de eficiencia. No establece por sí sola que el 0,3\% cubra los errores reales de adquisición o del barrido. La acreditación del presupuesto físico conserva su alcance separado.

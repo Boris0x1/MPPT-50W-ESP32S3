@@ -1,0 +1,39 @@
+{
+  "datos_figuras_sha256": "5c1c005d8a35585a9491bec7c242fecf79c553a5b5fe08fa11bab60a83b3b33a",
+  "numeric_files": {
+    "estadisticas_recalculadas.csv": "74d336286cffd83c5cc914694c60c862d3c0b14e49221c29177c165ec30c2603",
+    "contrastes_descriptivos.csv": "5ad98addd95dd30ee98263ab50eba41653ad1394a4ef395a165ed2a4d05e789d",
+    "comparacion_simulacion_experimentacion.csv": "02892468dc39e2d39a0b4051f71a380608c1086fb44c305bf047d4215cc5d859",
+    "metricas_recuperacion_rectificadas.csv": "f6306d50192256e0570f5c00867974a7705094bb2060704d537d306bbae39c6a"
+  },
+  "originals": [
+    {
+      "fuente": "C:\\Users\\dbori\\Downloads\\1_Campana_175_Corridas.csv",
+      "copia": "datos/1_Campana_175_Corridas.csv",
+      "sha256": "80ca5a9b0bfd8dd635b8fd0a4c9a9fa462b532b65d26c8d8124005078a75de8e"
+    },
+    {
+      "fuente": "C:\\Users\\dbori\\Downloads\\2_Tabla_Estadistica.csv",
+      "copia": "datos/2_Tabla_Estadistica.csv",
+      "sha256": "8ddfafa4cb69d0e789069b6b0d12efa06ec0d4e3e4873c766c161ab26c19984b"
+    },
+    {
+      "fuente": "C:\\Users\\dbori\\Downloads\\3_Trazas_X1_X3_5002_Muestras.csv",
+      "copia": "datos/3_Trazas_X1_X3_5002_Muestras.csv",
+      "sha256": "3a3024792a51ce39e0f3c8c9724cfdb1568e9635f13f1669605f95ff3c9bded8"
+    },
+    {
+      "fuente": "C:\\Users\\dbori\\Downloads\\4_Curvas_IV_1500_Puntos.csv",
+      "copia": "datos/4_Curvas_IV_1500_Puntos.csv",
+      "sha256": "f8fc4ae98b707f35d542ad5c1fdb8a0aaa754878e5b3fbb08bccbebfd5b6218c"
+    }
+  ],
+  "old_figure_shas": {
+    "campaign_current_states.pdf": "b757fbab7b56d495f66c1e4f020d4f1df1dd88eb406b1f08920bc2f549d2541c",
+    "campaign_efficiency_35_groups.pdf": "9a8166ce1eb3668d027809d29ac4cbd46c18f18b4dcb837700e7fe8f851d0a59",
+    "campaign_IV_PV_all_windows.pdf": "f88b41de5d01c6b9e42d0e279ded2d95132a86bc36790f6ff20c11c5a1fedee2",
+    "campaign_IV_PV_selected.pdf": "0c9d6f702d4e80e34da1abf196223be9dc6317ffd85296253b10985ec81ef50d",
+    "campaign_probing_contrast.pdf": "0eea0d75f4270a319d71e25c3582f083865e6ca7429e6b239272614c29579fc4",
+    "campaign_time_X1_X3.pdf": "6b24989b20f794ef941027a26c747023345c316aff8aa42f9425f95483248289"
+  }
+}

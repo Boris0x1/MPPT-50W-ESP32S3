@@ -1,0 +1,27 @@
+[
+  {
+    "path": "validacion_experimental/campana_175_revision/localizadores_respuesta_3.tex",
+    "before": "figura 5, página 12",
+    "after": "figura 5, página 13"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/localizadores_respuesta_3.tex",
+    "before": "Sección 5.3, página 11",
+    "after": "Sección 5.3, página 12"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/localizadores_respuesta_3.tex",
+    "before": "Sección 5.4, página 13",
+    "after": "Sección 5.4, página 12"
+  },
+  {
+    "path": "validacion_experimental/observacion_4/localizadores_respuesta_4.tex",
+    "before": "sección 8, página 17",
+    "after": "sección 8, página 18"
+  },
+  {
+    "path": "validacion_experimental/observacion_8/localizadores_respuesta_8.tex",
+    "before": "Sección 8, página 17",
+    "after": "Sección 8, página 18"
+  }
+]

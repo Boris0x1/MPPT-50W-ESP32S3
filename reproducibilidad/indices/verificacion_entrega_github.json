@@ -1,0 +1,304 @@
+{
+  "fecha": "2026-11-26",
+  "repositorio": "https://github.com/Boris0x1/MPPT-50W-ESP32S3",
+  "revision_publica_consultada": "79ff909b13bace7604f7733f8a02c012274df6e1",
+  "alcance": "Migración de archivos y rutas de consulta; sin nuevas simulaciones, ensayos ni análisis científicos.",
+  "documentos": {
+    "main": {
+      "paginas": 38,
+      "bytes": 6872218,
+      "sha256": "cdc687a532c49105da6393cd395bcc6997533343292a8cef840a43f29fb22782"
+    },
+    "Respuestas_observaciones": {
+      "paginas": 38,
+      "bytes": 449289,
+      "sha256": "3c87d34c7d0343c5ecb64339a6f75446e436c9092bf0a35b6f38524817374a29"
+    },
+    "Suplemento_R9": {
+      "paginas": 2,
+      "bytes": 312996,
+      "sha256": "c4118ca57824a9f01c033cae996b47cccb76702a5c0d6d1674480b1187dfe046"
+    },
+    "Suplemento_Campana_175": {
+      "paginas": 8,
+      "bytes": 1276075,
+      "sha256": "76feb7dc8d536be92f107862c9f54684c3d2e5f9b4d6a230232fb36d56e43522"
+    },
+    "Suplemento_Incertidumbre": {
+      "paginas": 17,
+      "bytes": 451927,
+      "sha256": "b3f03e512e8a69414a415929485c013fea3e37cfc6a83550b150b4f9bb7d9e0f"
+    },
+    "Suplemento_Presupuesto_Conservador": {
+      "paginas": 3,
+      "bytes": 283253,
+      "sha256": "06a994f5b9f64f53c590754b6230db450819099d6724747b503cd8ac40186846"
+    },
+    "Informe_Verificacion_Campana_175": {
+      "paginas": 2,
+      "bytes": 136918,
+      "sha256": "bf83ba1b7796b639f763f799e0b3690665edbc03bfa782e5af15c31c19048fcd"
+    }
+  },
+  "paginas_guias": {
+    "M1": {
+      "consulta": 2,
+      "finconsulta": 2
+    },
+    "M2": {
+      "consulta": 3,
+      "finconsulta": 4
+    },
+    "M3": {
+      "consulta": 6,
+      "finconsulta": 7
+    },
+    "M4": {
+      "consulta": 9,
+      "finconsulta": 10
+    },
+    "C5": {
+      "consulta": 11,
+      "finconsulta": 12
+    },
+    "M5": {
+      "consulta": 15,
+      "finconsulta": 16
+    },
+    "M6": {
+      "consulta": 18,
+      "finconsulta": 19
+    },
+    "M7": {
+      "consulta": 21,
+      "finconsulta": 22
+    },
+    "M8": {
+      "consulta": 23,
+      "finconsulta": 25
+    },
+    "m1": {
+      "consulta": 26,
+      "finconsulta": 26
+    },
+    "m2": {
+      "consulta": 26,
+      "finconsulta": 27
+    },
+    "m3": {
+      "consulta": 27,
+      "finconsulta": 27
+    },
+    "m4": {
+      "consulta": 28,
+      "finconsulta": 28
+    },
+    "m5": {
+      "consulta": 28,
+      "finconsulta": 29
+    },
+    "m6": {
+      "consulta": 29,
+      "finconsulta": 30
+    },
+    "3c": {
+      "consulta": 31,
+      "finconsulta": 31
+    },
+    "3d": {
+      "consulta": 32,
+      "finconsulta": 32
+    },
+    "3e": {
+      "consulta": 32,
+      "finconsulta": 32
+    },
+    "3f": {
+      "consulta": 33,
+      "finconsulta": 33
+    },
+    "A8.1": {
+      "consulta": 33,
+      "finconsulta": 34
+    },
+    "A8.2": {
+      "consulta": 34,
+      "finconsulta": 34
+    },
+    "A8.3": {
+      "consulta": 35,
+      "finconsulta": 35
+    },
+    "A8.4": {
+      "consulta": 35,
+      "finconsulta": 36
+    },
+    "A8.5": {
+      "consulta": 36,
+      "finconsulta": 36
+    },
+    "A8.6": {
+      "consulta": 37,
+      "finconsulta": 37
+    }
+  },
+  "paginas_respuestas": {
+    "M1": 1,
+    "M2": 3,
+    "M3": 5,
+    "M4": 8,
+    "C5": 11,
+    "M5": 13,
+    "M6": 17,
+    "M7": 20,
+    "M8": 23,
+    "m1": 26,
+    "m2": 26,
+    "m3": 27,
+    "m4": 27,
+    "m5": 28,
+    "m6": 29,
+    "3c": 31,
+    "3d": 32,
+    "3e": 32,
+    "3f": 33,
+    "A8.1": 33,
+    "A8.2": 34,
+    "A8.3": 35,
+    "A8.4": 35,
+    "A8.5": 36,
+    "A8.6": 37
+  },
+  "pagina_disponibilidad": [
+    20
+  ],
+  "comprobaciones": [
+    {
+      "comprobacion": "Originales locales intactos",
+      "correcta": true,
+      "detalle": {
+        "archivos": 648,
+        "discrepancias": []
+      }
+    },
+    {
+      "comprobacion": "Datos, modelos, lógica y resultados de la entrega conservados",
+      "correcta": true,
+      "detalle": {
+        "archivos": 441,
+        "discrepancias": []
+      }
+    },
+    {
+      "comprobacion": "Firmware coincide con la revisión histórica Git",
+      "correcta": true,
+      "detalle": {
+        "archivos": 85,
+        "discrepancias": []
+      }
+    },
+    {
+      "comprobacion": "Valores numéricos de los cuatro CSV frente a GitHub",
+      "correcta": true,
+      "detalle": [
+        {
+          "archivo": "1_Campana_175_Corridas.csv",
+          "celdas_numericas": 1070,
+          "iguales": true
+        },
+        {
+          "archivo": "2_Tabla_Estadistica.csv",
+          "celdas_numericas": 319,
+          "iguales": true
+        },
+        {
+          "archivo": "3_Trazas_X1_X3_5002_Muestras.csv",
+          "celdas_numericas": 85034,
+          "iguales": true
+        },
+        {
+          "archivo": "4_Curvas_IV_1500_Puntos.csv",
+          "celdas_numericas": 6000,
+          "iguales": true
+        }
+      ]
+    },
+    {
+      "comprobacion": "Se conservan las 175 corridas",
+      "correcta": true,
+      "detalle": 175
+    },
+    {
+      "comprobacion": "Guías de las 25 respuestas localizadas",
+      "correcta": true,
+      "detalle": 25
+    },
+    {
+      "comprobacion": "Catálogo F01-F26 completo",
+      "correcta": true,
+      "detalle": {
+        "referencias": 101,
+        "faltantes": []
+      }
+    },
+    {
+      "comprobacion": "Los 42 CSV de validación coinciden con sus SHA-256",
+      "correcta": true,
+      "detalle": 42
+    },
+    {
+      "comprobacion": "PDF sin enlaces ni instrucciones de Google Drive",
+      "correcta": true,
+      "detalle": {
+        "enlaces_antiguos": [],
+        "paginas": []
+      }
+    },
+    {
+      "comprobacion": "Destinos GitHub de los PDF existen en la entrega",
+      "correcta": true,
+      "detalle": []
+    },
+    {
+      "comprobacion": "Compilación limpia: main",
+      "correcta": true,
+      "detalle": null
+    },
+    {
+      "comprobacion": "Compilación limpia: Respuestas_observaciones",
+      "correcta": true,
+      "detalle": null
+    },
+    {
+      "comprobacion": "Compilación limpia: Suplemento_R9",
+      "correcta": true,
+      "detalle": null
+    },
+    {
+      "comprobacion": "Compilación limpia: Suplemento_Campana_175",
+      "correcta": true,
+      "detalle": null
+    },
+    {
+      "comprobacion": "Compilación limpia: Suplemento_Incertidumbre",
+      "correcta": true,
+      "detalle": null
+    },
+    {
+      "comprobacion": "Compilación limpia: Suplemento_Presupuesto_Conservador",
+      "correcta": true,
+      "detalle": null
+    },
+    {
+      "comprobacion": "Compilación limpia: Informe_Verificacion_Campana_175",
+      "correcta": true,
+      "detalle": null
+    },
+    {
+      "comprobacion": "Manifiesto previo de fuentes sigue siendo coherente",
+      "correcta": true,
+      "detalle": []
+    }
+  ],
+  "tipo_de_verificacion": "Integridad local de los archivos y de las rutas de consulta de la entrega."
+}

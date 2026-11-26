@@ -1,0 +1,21 @@
+﻿profile,comparison,algorithm_a,algorithm_b,delta_eta_pp,delta_energy_J
+E1,Final vs prior probing,Combinación+ final,Sondeo previo,6.990998477565469,2.6076533999999967
+E1,Probing ablation,Combinación+ final,Combinación+ sin sondeo,0.7387883128949682,0.2755313999999913
+E1,Meng extension,Meng V/I+,Meng V/I original,2.440974171493224,0.9104728000000009
+E1,Final vs tuned P&O,Combinación+ final,P&O ajustado (h=0.004),3.250239278124141,1.2123703999999975
+U2,Final vs prior probing,Combinación+ final,Sondeo previo,1.2466558027668668,1.2405296000000163
+U2,Probing ablation,Combinación+ final,Combinación+ sin sondeo,-0.0344201108924409,-0.034199999999998454
+U2,Meng extension,Meng V/I+,Meng V/I original,0.8380668724597626,0.833931800000002
+U2,Final vs tuned P&O,Combinación+ final,P&O ajustado (h=0.004),1.362437405341197,1.3557964000000169
+X1,Final vs prior probing,Combinación+ final,Sondeo previo,1.375971560937998,1.358192599999981
+X1,Probing ablation,Combinación+ final,Combinación+ sin sondeo,6.69039239848307,6.60480179999999
+X1,Meng extension,Meng V/I+,Meng V/I original,2.9916664443244088,2.953489399999995
+X1,Final vs tuned P&O,Combinación+ final,P&O ajustado (h=0.004),6.883755485649942,6.795902999999981
+X3,Final vs prior probing,Combinación+ final,Sondeo previo,2.155819382397283,1.8454112000000151
+X3,Probing ablation,Combinación+ final,Combinación+ sin sondeo,8.80422255917125,7.536514000000025
+X3,Meng extension,Meng V/I+,Meng V/I original,3.290546133749686,2.816703199999992
+X3,Final vs tuned P&O,Combinación+ final,P&O ajustado (h=0.004),8.150993104617655,6.977263199999996
+X5,Final vs prior probing,Combinación+ final,Sondeo previo,3.1757419134587366,2.420149400000014
+X5,Probing ablation,Combinación+ final,Combinación+ sin sondeo,-0.9032130487983494,-0.6884318000000036
+X5,Meng extension,Meng V/I+,Meng V/I original,0.11743980057873671,0.08947320000000047
+X5,Final vs tuned P&O,Combinación+ final,P&O ajustado (h=0.004),-0.42138466419973497,-0.32118780000000413

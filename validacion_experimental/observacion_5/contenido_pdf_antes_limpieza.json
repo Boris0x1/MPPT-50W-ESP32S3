@@ -1,0 +1,22 @@
+{
+  "main": {
+    "pages": 19,
+    "text_sha256": "736b1088bed4c5243fb74ab7ed85e85eb299a948c59d2f8d915182f3c09d5959"
+  },
+  "Respuestas_observaciones": {
+    "pages": 7,
+    "text_sha256": "c74d39d430b1a2d668e0be5c429a1d56f84a178e5aba3b814f1fec1b44636c92"
+  },
+  "Suplemento_Campana_175": {
+    "pages": 8,
+    "text_sha256": "2acf1eaaf00d8966fadc3f077a6ba02ec9fe6b64456770ad24d2fefea8a3b720"
+  },
+  "Suplemento_Incertidumbre": {
+    "pages": 12,
+    "text_sha256": "e9f694584fdcffc23ee38b662e66a2f7a1a80641099339f6a2f4e9dd5e0f3a1e"
+  },
+  "Suplemento_Presupuesto_Conservador": {
+    "pages": 3,
+    "text_sha256": "3031370c65cc09bdc4316bb4d2e74e5218f4795617ca9de69e5396355bf2be0e"
+  }
+}

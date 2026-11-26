@@ -1,0 +1,21 @@
+\clearpage
+\pdfbookmark[0]{Observación mayor 8}{respuesta-M8}
+\section*{Observación mayor 8. Diagramas, firmware y correspondencia con el código}
+\textbf{Observación.} El evaluador solicitó: «Include complete flowcharts for all controllers and ablation variants, provide the ESP32 firmware source and build/configuration files, and add a mapping from flowchart states to code».
+
+\textbf{Respuesta.} Se incorporaron al manuscrito los ocho diagramas completos de P\&O, INC, Fixed-step Meng/Meng V/I, Adaptive Meng, P\&O with probing, Meng with probing, Adaptive Meng with probing y sus ablaciones. Se conservan los originales vectoriales y la nomenclatura actualizada. Los pseudocódigos describen las decisiones locales, los estados del supervisor, la prioridad de recuperación y auditoría, la espera adaptativa y el retorno direccional acelerado. La tabla de ablaciones identifica los mecanismos retirados, incluida la variante sin sondeo periódico que conserva recuperación y auditorías globales.
+
+El repositorio público
+\url{https://github.com/Boris0x1/MPPT-50W-ESP32S3}
+suministra los núcleos MATLAB de las variantes numéricas y el firmware de los siete controladores de la campaña física, con \path{CMakeLists.txt}, configuración ESP-IDF y dependencias. La documentación distingue los ocho diagramas del conjunto de siete estrategias físicas: Fixed-step Meng es numérico y Meng with probing corresponde al antecedente experimental separado; la campaña actual añade la ablación sin sondeo.
+
+\textbf{Correspondencia e instrucciones.} El repositorio contiene las tablas \path{Correspondencia_diagramas_codigo.csv} y \path{Correspondencia_estados_firmware.csv}, en \path{docs/diagramas/}. La primera relaciona los diagramas con \path{simulacion/nucleos_simulink/} y conserva las referencias a los ejecutores históricos. La segunda identifica las entradas de los siete modos físicos y los estados S0--S5, distinguiendo la recuperación local de su diagnóstico. La guía detalla la compilación y configuración y distingue las comprobaciones de lógica en el ordenador de la compilación completa para la placa y los ensayos físicos.
+
+\textbf{Evidencias y ubicación exacta.}
+La bitácora F26 relaciona cada ensayo con el algoritmo y la fuente C del firmware. El campo \texttt{modo\_firmware\_id} conserva la enumeración de catálogo 1--7 y no es el valor transmitido al ESP32-S3. \path{correspondencia_ids_firmware.csv} y la Tabla D.2 del manuscrito documentan su relación con \path{main/mppt_control.h} y el índice interno de \path{components/mppt/include/mppt.h}. El cotejo identifica los siete algoritmos, los archivos de configuración y la versión de fuentes depositada en Git, manteniendo separadas las pruebas de lógica archivadas y los registros experimentales.
+\input{validacion_experimental/observacion_8/localizadores_respuesta_8}
+
+\textbf{Estado. Corregida mediante documentación y archivos entregados.} Los diagramas completos, las variantes de ablación, el firmware, los archivos de construcción y configuración y las correspondencias entre estados y código están disponibles en el manuscrito, el repositorio y el paquete complementario adjunto. Las tablas y guías corregidas se identifican en este último, sin atribuirles una publicación remota posterior a la revisión comprobada. La simulación electrónica integral de la Observación 7 conserva su tratamiento separado.
+
+\input{revision_trazabilidad_20261119/evidencias_M8}
+

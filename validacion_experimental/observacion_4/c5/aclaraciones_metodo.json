@@ -1,0 +1,13 @@
+{
+  "fecha_incorporacion": "2026-11-18",
+  "tipo_fuente": "Descripción metodológica aportada durante la revisión; no es una bitácora contemporánea de adquisición",
+  "illumination_tex": "Banco LED de tres zonas independientes, una por cada grupo de 11 celdas, con drivers atenuables programados: escalones comunes en E1, rampas en U2 y niveles distintos por zona en X1/X3/X5. Cada condición se caracteriza por barridos I--V; no se calibró la iluminación en W/m$^2$.",
+  "load_tex": "En CN2, resistencia de 20 $\\Omega$ en serie con 10 $\\Omega$ puenteados por MOSFET. Puente cerrado: 20 $\\Omega$ en perfiles fijos; en X1 se abre en 1,67 s (30 $\\Omega$) y se cierra en 3,17 s (20 $\\Omega$).",
+  "calibration_traceability_tex": "Fechas de contraste y caracterización, número de serie y certificado de calibración vigente del Fluke: no documentados. El contraste se limita a una verificación funcional de rango.",
+  "calibration_dates_recorded": false,
+  "fluke_serial_recorded": false,
+  "fluke_calibration_certificate_available": false,
+  "radiometric_calibration_performed": false,
+  "independent_LED_response_time_record_available": false,
+  "independent_LED_thermal_effect_record_available": false
+}

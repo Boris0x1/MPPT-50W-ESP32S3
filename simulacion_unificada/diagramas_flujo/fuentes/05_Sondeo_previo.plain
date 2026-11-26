@@ -1,0 +1,21 @@
+graph 1 16.739 9.8991
+node reset 3.6417 9.3287 7.2834 1.1408 "Start / reset\nD=0.4; state=S0; initialize histories and timers" filled oval #334A56 #DDEEF0
+node s0 3.6417 7.9522 3.7594 0.80667 "S0 · WAIT\nKeep initial duty until t ≥ 0.020 s" rounded,filled box #334A56 #EAF3F3
+node s4 3.6417 6.3817 4.5728 1.09 "S4 · LOCAL REFINEMENT\nP&O local update; fill 32-sample window\nTest quietWindow after 120 ms" rounded,filled box #334A56 #EAF3F3
+node s3 3.6417 4.4361 4.6124 1.09 "S3 · VOLTAGE HOLD\nVoltage servo; fast/slow change detector\nEvaluate audit and probing eligibility" rounded,filled box #334A56 #EAF3F3
+node s5 2.7111 2.4906 4.5471 0.80667 "S5 · LOCAL RECOVERY\nVoltage-lead servo around retained Vref" rounded,filled box #334A56 #EAF3F3
+node s1 7.4334 2.4906 4.1532 1.09 "S1 · EXPLORATION\nScore separated, settled candidates\nFull audit: two ends; probe: one side" rounded,filled box #334A56 #EAF3F3
+node s2 7.4334 0.545 5.2811 1.09 "S2 · RETURN AND CONFIRM\nApproach selected target; then voltage servo\nConfirm 8 settled samples or wait up to 260 ms" rounded,filled box #334A56 #EAF3F3
+edge reset s0 4 3.6417 8.7507 3.6417 8.6654 3.6417 8.5777 3.6417 8.4933 solid #526B77
+edge s0 s4 4 3.6417 7.541 3.6417 7.3945 3.6417 7.2242 3.6417 7.0604 "t ≥ 20 ms" 4.0685 7.2378 solid #526B77
+edge s4 s3 10 3.6291 5.8291 3.6266 5.7222 3.6247 5.6422 3.6247 5.6422 3.6247 5.6422 3.6247 5.1756 3.6247 5.1756 3.6247 5.1756 3.6253 5.153 3.6261 5.1158 "32 samples and quiet\nSet Vref, Dcenter and slow anchors" 5.1541 5.4089 solid #526B77
+edge s3 s4 10 5.9247 4.9896 6.3747 5.096 6.7111 5.1756 6.7111 5.1756 6.7111 5.1756 6.7111 5.6422 6.7111 5.6422 6.7111 5.6422 6.4349 5.7075 6.0481 5.799 "4 confirmed change samples\nOther movement" 7.9541 5.4089 solid #526B77
+edge s3 s5 4 3.38 3.8829 3.2479 3.6108 3.0886 3.2824 2.9586 3.0145 "4 confirmed change samples\nOpposing V/I movement" 4.5301 3.4633 solid #526B77
+edge s3 s1 7 5.2813 3.8835 5.6066 3.7767 5.85 3.6967 5.85 3.6967 5.85 3.6967 6.2326 3.4086 6.6216 3.1157 "Enabled, stable and\nfullDue or scoutDue" 7.3128 3.4633 solid #526B77
+edge s5 s4 25 4.5491 2.9015 4.9048 2.9784 5.1695 3.0356 5.1695 3.0356 5.1695 3.0356 8.2528 3.23 8.2528 3.23 8.2528 3.23 8.2528 3.6967 8.2528 3.6967 8.2528 3.6967 7.5663 3.8911 7.5663 3.8911 7.5663 3.8911 7.5663 4.9811 7.5663 4.9811 7.5663 4.9811 9.2806 5.1756 9.2806 5.1756 9.2806 5.1756 9.2806 5.6422 9.2806 5.6422 9.2806 5.6422 7.5892 5.8598 6.0592 6.0567 "After 18 ms and |e|<0.30 V\nor after 82 ms" 8.7221 4.4361 solid #526B77
+edge s1 s1 7 9.517 2.6428 9.7409 2.6135 9.885 2.5628 9.885 2.4906 9.885 2.433 9.7935 2.3891 9.643 2.3588 "First audit end reached\nSwitch to second end" 10.879 2.4906 solid #526B77
+edge s1 s2 4 7.4334 1.9374 7.4334 1.7149 7.4334 1.4549 7.4334 1.221 "Final end / shallow probe complete\nSelect candidate or previous reference" 9.0979 1.5178 solid #526B77
+edge s2 s4 16 10.08 1.0307 10.857 1.1693 11.503 1.2844 11.503 1.2844 11.503 1.2844 14.558 1.9456 14.558 1.9456 14.558 1.9456 14.558 3.0356 14.558 3.0356 14.558 3.0356 9.5584 5.6422 9.5584 5.6422 9.5584 5.6422 7.6958 5.8706 6.0608 6.0711 "Other completed return cases" 15.458 3.4633 solid #526B77
+edge s2 s3 16 9.9746 1.0985 10.476 1.2049 10.85 1.2844 10.85 1.2844 10.85 1.2844 11.933 1.9456 11.933 1.9456 11.933 1.9456 11.933 3.0356 11.933 3.0356 11.933 3.0356 8.2528 3.6967 8.2528 3.6967 8.2528 3.6967 7.1838 3.8649 6.0753 4.0393 "Previous reference confirmed\nand power within margin" 13.203 2.4906 solid #526B77
+edge s2 s2 7 10.08 0.68732 10.307 0.65704 10.449 0.6096 10.449 0.545 10.449 0.49352 10.359 0.45294 10.207 0.42326 "Candidate fails confirmation / margin\nRestore previous reference and restart" 12.113 0.545 solid #526B77
+stop

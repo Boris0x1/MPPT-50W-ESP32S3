@@ -1,0 +1,60 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}\usepackage[utf8]{inputenc}\usepackage{lmodern}
+\usepackage[spanish,es-tabla,es-nodecimaldot]{babel}
+\usepackage[margin=1.8cm]{geometry}\usepackage{amsmath,booktabs,longtable,xurl,hyperref,microtype}
+\hypersetup{hidelinks}\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\renewcommand{\thetable}{S4.\arabic{table}}
+\begin{document}
+\begin{center}{\Large\bfseries Suplemento S4. Presupuesto eléctrico conservador}\\Sensibilidad basada en límites de especificación\end{center}
+\section{Alcance del análisis}
+Se propagan límites de especificación a las energías de los 175 registros, las 35 medias y los quince máximos discretos. Este análisis de sensibilidad utiliza envolventes \textbf{condicionales}, diferenciadas de la referencia adoptada del 0,3\%. Sus intervalos representan cotas bajo las condiciones del modelo, con un significado distinto de los IC95 y de las incertidumbres expandidas con $k=2$.
+
+El modelo usa tensión de bus y corriente obtenida del voltaje de shunt dividido por $R_0=0{,}01\,\Omega$. Se consideran límites de ganancia, offset y medio paso de lectura. Los pasos 1,25 mV y 0,25 mA definen la resolución nominal utilizada por el modelo. Su aplicación a los registros requiere conservar esa escala de conversión.
+
+\section{Límites publicados e hipótesis explícitas}
+Se utilizan dos escenarios derivados de la tabla 5.5 del INA226, SBOS547C \cite{viINA226}.
+\begin{center}\small\begin{tabular}{lrrr}\toprule Escenario & $g$ por canal & $b_V$ (V) & $b_I$ (A)\\\midrule
+Condiciones nominales de 25\,$^\circ$C & 0,001 & 0,008125 & 0,002328\\
+Derivas del rango nominal del INA226 & 0,006 & 0,012125 & 0,003328\\\bottomrule\end{tabular}\end{center}
+El primero corresponde a las condiciones nominales de especificación a 25\,$^\circ$C. El segundo añade al límite nominal las derivas máximas publicadas por $100\,{}^\circ$C, que es la máxima distancia a 25\,$^\circ$C dentro de $[-40,125]$\,$^\circ$C: ganancias 50 ppm/$^\circ$C y offsets 40 $\mu$V/$^\circ$C en bus y 0,1 $\mu$V/$^\circ$C en shunt. Estas sumas son límites, no contribuciones declaradas independientes.
+
+Los términos aditivos incluyen medio paso, con $b_V=7{,}5\,\mathrm{mV}+\text{deriva}+0{,}625\,\mathrm{mV}$ y $b_I=(10\,\mu\mathrm V+\text{deriva}+1{,}25\,\mu\mathrm V+b_{CM})/R_0$. Se añade $b_{CM}=24\,10^{-126/20}$ V, referido a shunt, usando el CMRR mínimo nominal de 126 dB y la distancia máxima a los 12 V de referencia dentro del dominio publicado. Se mantiene alimentación nominal de 3,3 V. No se atribuye un límite garantizado a la sensibilidad de alimentación indicada solo como típica. El escenario de derivas conserva el límite CMRR nominal como condición del modelo, no como certificación térmica adicional. No se añade otra cuantización de corriente del mismo origen como si fuera independiente. Una escala de registro distinta exigiría modificar este modelo.
+
+Se emplea el dominio publicado $0\le V_m\le36$ V y $0\le I_m\le8{,}192$ A, correspondiente al canal de shunt de 81,92 mV y a la conversión nominal indicada. Se utiliza $r=0{,}01$ para $R/R_0\in[1-r,1+r]$. La tolerancia nominal del 1\% fue comunicada por los autores. Extenderla al valor efectivo durante adquisición es una \textbf{condición del escenario}, no una comprobación de TCR o autocalentamiento. Las condiciones térmicas del INA226 no determinan las del shunt.
+
+\section{Propagación sin suponer independencia}
+Con $P_m=V_mI_m$, los intervalos de ganancia y offset del modelo conducen a
+\begin{align}
+P^-&=\frac{\max(0,V_m-b_V)\max(0,I_m-b_I)}{(1+g)^2(1+r)},\\
+P^+&=\frac{(V_m+b_V)(I_m+b_I)}{(1-g)^2(1-r)}.
+\end{align}
+Se calcula $C=b_VI_{\max}+b_IV_{\max}+b_Vb_I$, que da 0,150381 W y 0,219171 W en los dos escenarios. Para una energía registrada $E$ y duración nominal $T$, una envolvente más amplia calculable sin disponer de todas las muestras es
+\begin{equation}
+E^- =\frac{\max(0,E-CT)}{(1+g)^2(1+r)},\qquad
+E^+ =\frac{E+CT}{(1-g)^2(1-r)}.
+\end{equation}
+Se usan $T=1,3,4,6,6$ s para E1, U2, X1, X3 y X5, respectivamente. La aplicación a todos los registros supone que sus energías y ventanas corresponden a esas duraciones nominales. La falta de muestras completas no se sustituye por señales reconstruidas.
+
+Para $A=E_{PV}$ y $B=E_{GMPP}$, con $B^->0$,
+\begin{equation}
+\eta^- =100\frac{A^-}{B^+},\qquad
+\eta^+ =100\frac{A^+}{B^-}.
+\end{equation}
+Esta envolvente contiene combinaciones desfavorables, incluso cuando los errores podrían estar correlacionados. No exige fijar una correlación exacta ni asignarles independencia. Puede ser muy amplia. No se reduce por $\sqrt{N}$ ni por cinco repeticiones. La cota de la media muestral se obtiene promediando los extremos por corrida. No se presenta como IC de la media poblacional. Los IC de Student anteriores se conservan por separado. Los extremos superiores al 100\% se conservan íntegramente.
+
+En las quince curvas, se aplican las cotas punto a punto y se usa $\max_j P_j^-\le\max_j P_{j,\mathrm{corregida}}\le\max_j P_j^+$. La cota se aplica al máximo \emph{discreto de los puntos registrados}. La sensibilidad del máximo continuo y la correspondencia entre barridos y corridas se desarrollan en S3, en el análisis de la referencia GMPP.
+
+\section{Resultados numéricos conservados y envolventes adicionales}
+\input{validacion_experimental/observacion_5/tabla_envolventes.tex}
+
+En el escenario nominal, las envolventes de la diferencia de medias Adaptive Meng with probing menos P\&O son $[0{,}298;13{,}476]$ puntos en X1 y $[-0{,}123;16{,}435]$ en X3. Solo X1 conserva una cota inferior positiva bajo ese escenario. La envolvente de X3 incluye cero. No son intervalos de confianza. En el escenario de todo el rango térmico del INA226 pasan a $[-4{,}324;18{,}111]$ y $[-5{,}520;21{,}852]$, e incluyen cero bajo ese dominio amplio. X5 conserva su diferencia media desfavorable. Ambos escenarios se presentan para mostrar la sensibilidad a las condiciones térmicas del modelo.
+
+\section{Relación con el presupuesto de la campaña}
+La aplicación física de estas cotas depende de la escala de corriente y las conexiones de medida, del intervalo de resistencia efectiva del shunt durante operación y de la correspondencia temporal y ambiental entre energías y barridos. Las fuentes que queden fuera de los límites del modelo requieren una evaluación específica.
+
+Estas envolventes complementan el presupuesto de la campaña como análisis conservador de sensibilidad. S3 incorpora la caracterización térmica y los barridos por bloque, comprueba la asignación de las 175 referencias y presenta la propagación con covarianzas para la cadena común. Esa evaluación, junto con las repeticiones y los IC, sustenta la respuesta a la Observación mayor 5. El análisis de la referencia GMPP y su sensibilidad se presenta también en S3 para la Observación mayor 6.
+
+\section{Reproducción}
+Ejecutar \path{validacion_experimental/observacion_5/presupuesto_conservador.py}. Lee las energías originales y las medias ya verificadas. Genera \path{envolventes_condicionales_175.csv}, \path{envolventes_condicionales_35_grupos.csv}, \path{maximos_IV_envolventes.csv}, la tabla LaTeX y \path{presupuesto_conservador.json}, con todos los parámetros y condiciones. Verifica las huellas SHA-256 y conserva los CSV originales. No usa MATLAB/Simulink ni modifica los controladores.
+\bibliographystyle{plain}\bibliography{referencias_vi}
+\end{document}

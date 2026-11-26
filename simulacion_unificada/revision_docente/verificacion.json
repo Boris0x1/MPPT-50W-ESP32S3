@@ -1,0 +1,9 @@
+{
+  "correcta": true,
+  "trazas_originales": 74,
+  "celdas_adicionales": 38,
+  "max_delta_eta_pp": 1.1155520951433573E-11,
+  "pasos_evaluacion_congelados": true,
+  "mismo_panel_y_paso_electrico": true,
+  "ecuacion_energia_verificada": true
+}

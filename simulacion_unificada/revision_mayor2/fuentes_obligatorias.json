@@ -1,0 +1,28 @@
+{
+  "aclaracion_del_usuario": "Los nombres de OBSERVACIONES(2) y main con fecha corresponden al Word previo y al main del proyecto. El suplemento local de R9 conserva el documento de dos paginas entregado.",
+  "fuentes": [
+    {
+      "nombre_solicitado": "OBSERVACIONES(2).docx",
+      "archivo_local_utilizado": "C:\\Users\\dbori\\Downloads\\OBSERVACIONES.docx",
+      "sha256": "f9139dfef227df7ca9d3da5f3c58324a59321b05c1ccdff1a8eac9c11ceae15c"
+    },
+    {
+      "nombre_solicitado": "main(20261113-163320).pdf",
+      "archivo_local_utilizado": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\main.pdf",
+      "sha256": "536160822cdb095de2677a268104c83831bc05e93b0814c9f42ad0b68574d6ee",
+      "paginas": 13
+    },
+    {
+      "nombre_solicitado": "Respuestas_observaciones.pdf",
+      "archivo_local_utilizado": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\Respuestas_observaciones.pdf",
+      "sha256": "8bdf4adc049305ad30d063b866eae0859b6a81ef2420de8a1db1a117f1ed43c4",
+      "paginas": 2
+    },
+    {
+      "nombre_solicitado": "Suplemento_R9(1).pdf",
+      "archivo_local_utilizado": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\Suplemento_R9.pdf",
+      "sha256": "e9ef33e73672c125e2b5584ff68562187c32e39ee7dd91e13067fc8e59aaa89d",
+      "paginas": 2
+    }
+  ]
+}

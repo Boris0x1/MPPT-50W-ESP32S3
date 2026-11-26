@@ -1,0 +1,35 @@
+REVISIÓN DEL 18 DE NOVIEMBRE DE 2026 - OBSERVACIÓN 4 Y REQUISITO C5
+
+Artículo: 34 páginas. Respuestas: un único PDF de 19 páginas.
+Se corrige la contradicción de la sección 3.4 (página 6) con la sección 8
+(página 19). La revisión pública se identifica mediante el commit
+79ff909b13bace7604f7733f8a02c012274df6e1, consultado el 18 de noviembre.
+Se verifican 153 objetos de archivo Git y 102 coincidencias locales:
+13 archivos de simulación, 85 del firmware y cuatro CSV de campaña.
+
+La Tabla 13, página 12 del manuscrito, consolida 12 aspectos de configuración
+y comprobación instrumental. La respuesta de la Observación 4 está en la
+página 5 y la del requisito C5, en la página 6. Se distingue el diseño,
+el firmware, las lecturas de contraste y las hipótesis de incertidumbre.
+
+C5 incorpora el procedimiento comunicado para el banco LED de tres zonas,
+una por grupo de 11 celdas, y la carga de salida 20-30-20 ohm en X1, con
+cambios a 1,67 y 3,17 s. Los niveles se caracterizan por barridos I-V, sin
+calibración radiométrica ni medición independiente de la respuesta temporal
+o el efecto térmico de los LED. La descripción de método se distingue de
+una bitácora contemporánea.
+Las fechas, el número de serie y el certificado individual del Fluke se
+indican como no documentados. El contraste es funcional, no una calibración
+certificada. C5 se atiende documentalmente sin atribuir exactitud absoluta
+ni trazabilidad individual no acreditadas.
+
+Se adjunta SUPLEMENTO_REPRODUCIBILIDAD_MPPT_20261118.zip con modelos, código,
+los 210 MAT históricos de simulacion_unificada, registros, fuentes, guías,
+correspondencias y suplementos S1-S4. Incluye inventario SHA-256 y un
+verificador de integridad. La entrega complementaria no se presenta como
+publicada remotamente ni como una reproducción nueva de todos los resultados.
+
+Los datos, modelos y controladores originales permanecen intactos. No se
+ejecutaron nuevas simulaciones, experimentos ni compilaciones ESP-IDF.
+Las referencias de página y tabla de las otras respuestas se actualizaron
+por la nueva tabla; sus resultados se conservaron.

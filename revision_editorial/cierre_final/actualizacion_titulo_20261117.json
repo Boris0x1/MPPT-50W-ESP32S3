@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-17",
+  "title": "Diseño, implementación y evaluación experimental de algoritmos MPPT adaptativos basados en Meng mediante ESP32-S3 para sistemas fotovoltaicos de 50 W",
+  "previous_main_pdf_sha256": "7618820a6267c5bd83ba13ba25e090a67ce3636269073f4833b3623268358f76",
+  "main_pdf_sha256": "c234df3468d79c9a959db630f778d103c140949bf7cbe10bc3bf0432066cd89d",
+  "main_pages": 33,
+  "metadata_title_verified": true,
+  "page_labels_unchanged": true,
+  "protected_files_unchanged": 535,
+  "responses_pdf_unchanged": true,
+  "latex_errors": 0,
+  "undefined_references": 0,
+  "overfull_boxes": 0,
+  "manuscript_source_body_unchanged": true,
+  "visual_review": "Title renders on two lines, with no clipping or overlap"
+}

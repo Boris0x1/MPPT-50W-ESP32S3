@@ -1,0 +1,17 @@
+\begin{longtable}{p{.20\linewidth}p{.28\linewidth}p{.39\linewidth}}
+\caption{Presupuesto de entradas de la cadena INA226--shunt. Los límites de TI corresponden a SBOS547C, tabla 5.5, condiciones nominales de 25\,$^\circ$C, alimentación 3,3 V y modo común/bus de 12 V, salvo indicación. No son calibraciones del montaje.}\label{tab:s3_presupuesto}\\
+\toprule Fuente / magnitud & Límite y distribución adoptada & Incertidumbre estándar y sensibilidad\\\midrule\endfirsthead
+\toprule Fuente / magnitud & Límite y distribución adoptada & Incertidumbre estándar y sensibilidad\\\midrule\endhead
+Ganancia de bus $g_V$ & $\pm0{,}1\%$; rectangular & $u(g_V)=0{,}001/\sqrt3$; $c_V=V$.\\
+Offset de bus $o_V$ & $\pm7{,}5$ mV; rectangular & $u(o_V)=7{,}5/\sqrt3$ mV; $c_V=1$.\\
+Cuantización de bus & Paso $q_V=1{,}25$ mV; error uniforme en $\pm q_V/2$ & $u=q_V/\sqrt{12}$; $c_V=1$.\\
+Ganancia de shunt $g_S$ & $\pm0{,}1\%$; rectangular & $u(g_S)=0{,}001/\sqrt3$; $c_I=I$.\\
+Offset de shunt $o_S$ & $\pm10$ $\mu$V; rectangular & $u(o_S)=10/\sqrt3$ $\mu$V; $c_I=1/R$.\\
+Cuantización de shunt & Paso $q_S=2{,}5$ $\mu$V; error uniforme en $\pm q_S/2$ & $u=q_S/\sqrt{12}$; $c_I=1/R$. Equivale a 0,25 mA por paso al dividir por 0,01 $\Omega$.\\
+Shunt R010, 2512 & $R=0{,}01$ $\Omega$; $\pm1\%$ confirmado por autores; rectangular & $u_R=5{,}7735\,10^{-5}$ $\Omega$; $c_I=-I/R$. Usar residuo calibrado, si existe, en lugar de duplicar la tolerancia.\\
+Escala de corriente & \texttt{Current\_LSB} y registro de calibración no documentados en los CSV & No se asigna cifra. La cuantización de registro debe modelarse con la lectura utilizada, sin sumar dos veces la misma conversión.\\
+Temperatura del INA226 & Derivas máximas: ganancias 50 ppm/$^\circ$C; offset shunt 0,1 $\mu$V/$^\circ$C; bus 40 $\mu$V/$^\circ$C & Se necesita $T_{INA}$; la temperatura del panel no la sustituye. Con límite $a_T|T_{INA}-25|$, una evaluación rectangular daría ese límite dividido por $\sqrt3$.\\
+Temperatura del shunt & Caracterización adicional: variación máxima 0,015981\% en 6 s y 0,049940\% en 60 s & Envolvente empírica adoptada $b_R=0{,}00051$ relativo; $u=b_R/\sqrt3$. No se infiere un TCR del encapsulado. Procedimiento y dominio en la sección~\ref{sec:s3_cierre_bloques}.\\
+Referencia y conexiones & Registro por bloques: misma cadena INA226--R010 y comprobación pre/post & Deriva reportada máxima 0,13\%: $u_{G,cond,rel}=0{,}0013/\sqrt3$ como escenario Tipo B. Se evalúan errores comunes y no comunes sin duplicarlos.\\
+PWM / tiempo & MCPWM e IR2110; sin DAC; misma base de tiempo declarada para A y B & El factor de reloj común se cancela si escala ambas integrales por igual. El efecto del PWM sobre seguimiento no es resolución del sensor. La malla temporal registrada es de 2 ms.\\
+\bottomrule\end{longtable}

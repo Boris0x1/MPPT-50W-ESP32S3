@@ -1,0 +1,8 @@
+{
+  "correcta": true,
+  "delta_C_menos_PO_2us_pp": 0.0072647073287726016,
+  "delta_C_menos_PO_1us_pp": 0.1984125480521044,
+  "PO_cambio_1us_menos_2us_pp": -5.1575080419752339E-6,
+  "C_cambio_1us_menos_2us_pp": 0.19114268321528982,
+  "alcance": "Sensibilidad emparejada en X5; no demuestra convergencia general."
+}

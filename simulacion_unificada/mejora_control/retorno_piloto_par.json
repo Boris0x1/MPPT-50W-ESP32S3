@@ -1,0 +1,32 @@
+[
+  {
+    "perfil": "X3_lobulo_remoto",
+    "control": "Combinacion_ext",
+    "ganancia": 0.024,
+    "variante": "Completo",
+    "etapa": "retorno_piloto_par",
+    "eta_E": 90.44280900209958,
+    "energia_J": 77.455926504906188,
+    "referencia_J": 85.6407793604775,
+    "eta_final": 99.941750825720774,
+    "rizado_W": 0.00074111030430934477,
+    "exploraciones": 4,
+    "archivo": "datos_retorno/X3_lobulo_remoto__Completo__e8c045d3.mat",
+    "sha256": "7b019de60a923836546c4f7b11f2fecd431e29b0a458c1fa22ada075315b3291"
+  },
+  {
+    "perfil": "X5_lobulos_secundarios",
+    "control": "Combinacion_ext",
+    "ganancia": 0.024,
+    "variante": "Completo",
+    "etapa": "retorno_piloto_par",
+    "eta_E": 98.80237387786309,
+    "energia_J": 75.452115587119437,
+    "referencia_J": 76.366703172933242,
+    "eta_final": 99.695417472384349,
+    "rizado_W": 0.00084532439933582282,
+    "exploraciones": 3,
+    "archivo": "datos_retorno/X5_lobulos_secundarios__Completo__e8c045d3.mat",
+    "sha256": "114448b2f220974a871f5c29991bc36506aee65ff36a475d9758a479c909224f"
+  }
+]

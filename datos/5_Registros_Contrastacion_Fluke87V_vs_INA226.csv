@@ -1,0 +1,5 @@
+Punto_Prueba,V_Multimetro_Fluke87V_V,I_Multimetro_Fluke87V_A,V_INA226_ESP32_V,I_INA226_ESP32_A,Diferencia_V,Error_Relativo_V_pct,Diferencia_I_A,Error_Relativo_I_pct
+Baja Tensión,5.01,2.703,4.985,2.6965,-0.025,-0.499,-0.0065,-0.24
+Tensión Media,12.0,2.002,11.98,2.0045,-0.02,-0.167,0.0025,0.125
+Tensión Nominal,18.0,2.496,17.991,2.5,-0.009,-0.05,0.004,0.16
+Tensión Voc,21.99,0.099,21.991,0.0985,0.001,0.005,-0.0005,-0.505

@@ -1,0 +1,99 @@
+{
+  "fecha_utc": "2026-11-13T15:13:33.797649+00:00",
+  "referencias_obligatorias": {
+    "observaciones": {
+      "archivo": "C:/Users/dbori/Downloads/OBSERVACIONES.docx",
+      "sha256": "f9139dfef227df7ca9d3da5f3c58324a59321b05c1ccdff1a8eac9c11ceae15c",
+      "apartado": "5. Major Issues",
+      "numeracion_original": [
+        1,
+        3
+      ]
+    },
+    "articulo": {
+      "archivo": "main.pdf",
+      "paginas": 13,
+      "sha256": "536160822cdb095de2677a268104c83831bc05e93b0814c9f42ad0b68574d6ee",
+      "nombre_inicialmente_indicado": "main(20261113-144611).pdf",
+      "aclaracion_del_usuario": "El archivo main de 13 paginas de la carpeta del proyecto."
+    },
+    "fuentes_previas": {
+      "archivo": "antes_respuestas_estrictas_20261113.zip",
+      "contenido": [
+        "Respuesta_observaciones.tex",
+        "Respuesta_observaciones.pdf"
+      ]
+    }
+  },
+  "observaciones_incorporadas": [
+    {
+      "numero_mayor": 1,
+      "criterio": "C4",
+      "estado": "Corregida",
+      "evidencias": [
+        {
+          "pagina": 4,
+          "seccion": "3.2",
+          "ecuacion": 10
+        },
+        {
+          "pagina": 9,
+          "seccion": "5.1"
+        }
+      ]
+    },
+    {
+      "numero_mayor": 3,
+      "estado": "Corregida mediante la alternativa de delimitacion ofrecida por el evaluador",
+      "evidencias": [
+        {
+          "pagina": 1,
+          "seccion": "Resumen y cuarto aporte"
+        },
+        {
+          "pagina": 8,
+          "seccion": "Parrafo previo a la seccion 5"
+        },
+        {
+          "pagina": 11,
+          "seccion": "Cierre de 5.3, figura 5 y tabla 12"
+        },
+        {
+          "pagina": 12,
+          "seccion": "Cierre de 6 y 7"
+        }
+      ]
+    }
+  ],
+  "PDF": {
+    "archivo": "Respuestas_observaciones.pdf",
+    "paginas": 2,
+    "sha256": "8bdf4adc049305ad30d063b866eae0859b6a81ef2420de8a1db1a117f1ed43c4"
+  },
+  "fuente_editable": {
+    "archivo": "Respuestas_observaciones.tex",
+    "sha256": "ba3b10052749cf005458f5e41e7ef4333fa4a34bbab9aa70b5ca4943290d93af"
+  },
+  "compatibilidad": {
+    "fuente_anterior": "Respuesta_observaciones.tex",
+    "contenido": "input de la fuente plural vigente",
+    "pdf_duplicado_eliminado": "Respuesta_observaciones.pdf",
+    "motivo_eliminacion": "El usuario solicito conservar unicamente el PDF oficial en plural.",
+    "fecha_eliminacion_utc": "2026-11-13T16:35:23.540288+00:00"
+  },
+  "verificacion": {
+    "paginas_revisadas_visualmente": [
+      1,
+      2
+    ],
+    "errores_maquetacion": 0,
+    "advertencias_latex": [],
+    "numeros_originales_conservados": true,
+    "articulo_y_archivos_protegidos_sin_cambios": 14,
+    "resultados_o_experimentos_nuevos": false
+  },
+  "imagenes_revision": [
+    "C:\\Users\\dbori\\.codex\\visualizations\\2026\\11\\10\\01a1c582-2706-7613-a37a-b737a08fe2bd\\revision_respuestas_estricta_20261113\\respuestas_01.png",
+    "C:\\Users\\dbori\\.codex\\visualizations\\2026\\11\\10\\01a1c582-2706-7613-a37a-b737a08fe2bd\\revision_respuestas_estricta_20261113\\respuestas_02.png"
+  ]
+}

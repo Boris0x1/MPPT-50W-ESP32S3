@@ -1,0 +1,198 @@
+{
+  "objetivo": "Comparacion directa de V7 exacta recuperada frente a P&O e INC con h=0.004, sin modificar las entradas ni los comparadores.",
+  "codigo_sha256": "37588b149b009362e52fede1445fd0aeb9ba8d69e0bd716847c1ad39e301d35b",
+  "codigo_normalizado_sha256": "b8fc3054614495e93dea7d78e5bd84c610c2fba3a4a084e875787fd4d1b7e1c0",
+  "modelo_base_sha256": "6896a867f7f5d21dd32057c8b6facd566c9a05261815bfaa18c0e15a1aea38c7",
+  "paso_electrico_s": 2e-06,
+  "periodo_control_s": 0.002,
+  "panel_W": 50.005,
+  "modo": 11,
+  "paso_max": 0.02,
+  "intervalo_sondeo_s": 1.5,
+  "criterio": "Eficiencia energetica de todo el horizonte, rango final y tiempos de recuperacion. Un solo codigo y parametros para todos los perfiles; no se eliminan derrotas.",
+  "alcance": "Banco conocido durante el desarrollo historico de V7; no es validacion externa ciega. Meng V/I se conserva como replica publicada.",
+  "trabajos": [
+    {
+      "perfil": "E1_escalones_articulo",
+      "variante": "V7",
+      "memoria": 1,
+      "adaptativo": 1,
+      "sondeo": 1
+    },
+    {
+      "perfil": "E2_rampa20_articulo",
+      "variante": "V7",
+      "memoria": 1,
+      "adaptativo": 1,
+      "sondeo": 1
+    },
+    {
+      "perfil": "E3_rampa50_articulo",
+      "variante": "V7",
+      "memoria": 1,
+      "adaptativo": 1,
+      "sondeo": 1
+    },
+    {
+      "perfil": "U2_rampa",
+      "variante": "V7",
+      "memoria": 1,
+      "adaptativo": 1,
+      "sondeo": 1
+    },
+    {
+      "perfil": "PSC_fuerte",
+      "variante": "V7",
+      "memoria": 1,
+      "adaptativo": 1,
+      "sondeo": 1
+    },
+    {
+      "perfil": "PSC_moderado",
+      "variante": "V7",
+      "memoria": 1,
+      "adaptativo": 1,
+      "sondeo": 1
+    },
+    {
+      "perfil": "PSC_dinamico",
+      "variante": "V7",
+      "memoria": 1,
+      "adaptativo": 1,
+      "sondeo": 1
+    },
+    {
+      "perfil": "X1_escalones_y_carga",
+      "variante": "V7",
+      "memoria": 1,
+      "adaptativo": 1,
+      "sondeo": 1
+    },
+    {
+      "perfil": "X3_lobulo_remoto",
+      "variante": "V7",
+      "memoria": 1,
+      "adaptativo": 1,
+      "sondeo": 1
+    },
+    {
+      "perfil": "X5_lobulos_secundarios",
+      "variante": "V7",
+      "memoria": 1,
+      "adaptativo": 1,
+      "sondeo": 1
+    },
+    {
+      "perfil": "U2_rampa",
+      "variante": "Sin_memoria",
+      "memoria": 0,
+      "adaptativo": 1,
+      "sondeo": 1
+    },
+    {
+      "perfil": "U2_rampa",
+      "variante": "Sin_adaptativo",
+      "memoria": 1,
+      "adaptativo": 0,
+      "sondeo": 1
+    },
+    {
+      "perfil": "U2_rampa",
+      "variante": "Sin_sondeo",
+      "memoria": 1,
+      "adaptativo": 1,
+      "sondeo": 0
+    },
+    {
+      "perfil": "X1_escalones_y_carga",
+      "variante": "Sin_memoria",
+      "memoria": 0,
+      "adaptativo": 1,
+      "sondeo": 1
+    },
+    {
+      "perfil": "X1_escalones_y_carga",
+      "variante": "Sin_adaptativo",
+      "memoria": 1,
+      "adaptativo": 0,
+      "sondeo": 1
+    },
+    {
+      "perfil": "X1_escalones_y_carga",
+      "variante": "Sin_sondeo",
+      "memoria": 1,
+      "adaptativo": 1,
+      "sondeo": 0
+    },
+    {
+      "perfil": "X3_lobulo_remoto",
+      "variante": "Sin_memoria",
+      "memoria": 0,
+      "adaptativo": 1,
+      "sondeo": 1
+    },
+    {
+      "perfil": "X3_lobulo_remoto",
+      "variante": "Sin_adaptativo",
+      "memoria": 1,
+      "adaptativo": 0,
+      "sondeo": 1
+    },
+    {
+      "perfil": "X3_lobulo_remoto",
+      "variante": "Sin_sondeo",
+      "memoria": 1,
+      "adaptativo": 1,
+      "sondeo": 0
+    },
+    {
+      "perfil": "X5_lobulos_secundarios",
+      "variante": "Sin_memoria",
+      "memoria": 0,
+      "adaptativo": 1,
+      "sondeo": 1
+    },
+    {
+      "perfil": "X5_lobulos_secundarios",
+      "variante": "Sin_adaptativo",
+      "memoria": 1,
+      "adaptativo": 0,
+      "sondeo": 1
+    },
+    {
+      "perfil": "X5_lobulos_secundarios",
+      "variante": "Sin_sondeo",
+      "memoria": 1,
+      "adaptativo": 1,
+      "sondeo": 0
+    },
+    {
+      "perfil": "U2_rampa",
+      "variante": "Sin_memoria_ni_adaptativo",
+      "memoria": 0,
+      "adaptativo": 0,
+      "sondeo": 1
+    },
+    {
+      "perfil": "X1_escalones_y_carga",
+      "variante": "Sin_memoria_ni_adaptativo",
+      "memoria": 0,
+      "adaptativo": 0,
+      "sondeo": 1
+    },
+    {
+      "perfil": "X3_lobulo_remoto",
+      "variante": "Sin_memoria_ni_adaptativo",
+      "memoria": 0,
+      "adaptativo": 0,
+      "sondeo": 1
+    },
+    {
+      "perfil": "X5_lobulos_secundarios",
+      "variante": "Sin_memoria_ni_adaptativo",
+      "memoria": 0,
+      "adaptativo": 0,
+      "sondeo": 1
+    }
+  ]
+}

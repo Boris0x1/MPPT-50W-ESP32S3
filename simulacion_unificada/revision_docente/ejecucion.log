@@ -1,0 +1,36 @@
+TEST_MENG: reglas de memoria, igualdad, signo, ablacion y cotas verificados.
+TEST_SONDEO: equivalencia exacta de duty, paso, retencion y diagnostico en2001muestras.
+LISTO E1_escalones_articulo PO h=0.002 eta=87.559310340 rango=0.132797306 W elapsed=51.0s
+LISTO U2_rampa PO h=0.001 eta=93.551600293 rango=0.0106648785 W elapsed=30.8s
+LISTO PSC_moderado PO h=0.001 eta=94.364851057 rango=0.0102000076 W elapsed=21.4s
+LISTO X1_escalones_y_carga PO h=0.001 eta=73.182697345 rango=0.00879703527 W elapsed=38.4s
+LISTO U2_rampa PO h=0.004 eta=97.808807357 rango=0.0930281785 W elapsed=29.5s
+LISTO PSC_moderado PO h=0.004 eta=97.757991549 rango=0.105917625 W elapsed=19.3s
+LISTO X1_escalones_y_carga PO h=0.004 eta=86.492282622 rango=0.392917563 W elapsed=34.1s
+LISTO U2_rampa PO h=0.008 eta=97.999406417 rango=0.636069454 W elapsed=42.1s
+LISTO PSC_moderado PO h=0.008 eta=97.113028261 rango=0.397508165 W elapsed=22.1s
+LISTO X1_escalones_y_carga PO h=0.008 eta=86.624391761 rango=0.827915092 W elapsed=40.3s
+LISTO U2_rampa INC h=0.001 eta=93.450351927 rango=0.0106278537 W elapsed=30.8s
+LISTO PSC_moderado INC h=0.001 eta=93.930253886 rango=0.0103628407 W elapsed=20.2s
+LISTO X1_escalones_y_carga INC h=0.001 eta=72.881593324 rango=0.0153297028 W elapsed=41.9s
+LISTO U2_rampa INC h=0.004 eta=97.765993479 rango=0.254857126 W elapsed=31.5s
+LISTO PSC_moderado INC h=0.004 eta=97.848478023 rango=0.105479361 W elapsed=22.8s
+LISTO X1_escalones_y_carga INC h=0.004 eta=86.448605419 rango=0.211929794 W elapsed=35.8s
+LISTO U2_rampa INC h=0.008 eta=97.917370096 rango=0.755256066 W elapsed=36.4s
+LISTO PSC_moderado INC h=0.008 eta=97.190235416 rango=0.397504144 W elapsed=19.2s
+LISTO X1_escalones_y_carga INC h=0.008 eta=86.740240283 rango=0.893790389 W elapsed=37.1s
+LISTO E1_escalones_articulo PO h=0.004 eta=92.846746139 rango=0.394108076 W elapsed=11.2s
+LISTO E2_rampa20_articulo PO h=0.004 eta=96.445642264 rango=0.606691083 W elapsed=11.2s
+LISTO E3_rampa50_articulo PO h=0.004 eta=96.477708409 rango=0.586860481 W elapsed=11.2s
+LISTO PSC_fuerte PO h=0.004 eta=97.706041566 rango=0.137662766 W elapsed=19.1s
+LISTO PSC_dinamico PO h=0.004 eta=86.895267313 rango=0.262760483 W elapsed=36.9s
+LISTO X3_lobulo_remoto PO h=0.004 eta=85.560539100 rango=0.0940021759 W elapsed=87.3s
+LISTO X5_lobulos_secundarios PO h=0.004 eta=98.795109171 rango=0.137727553 W elapsed=79.5s
+LISTO E1_escalones_articulo INC h=0.004 eta=92.956665035 rango=0.392875535 W elapsed=16.1s
+LISTO E2_rampa20_articulo INC h=0.004 eta=96.429933453 rango=0.47423519 W elapsed=17.3s
+LISTO E3_rampa50_articulo INC h=0.004 eta=96.460945513 rango=0.515498626 W elapsed=16.4s
+LISTO PSC_fuerte INC h=0.004 eta=97.623948926 rango=0.137496814 W elapsed=26.5s
+LISTO PSC_dinamico INC h=0.004 eta=86.895887808 rango=0.272704581 W elapsed=37.5s
+LISTO X3_lobulo_remoto INC h=0.004 eta=85.545317199 rango=0.144418641 W elapsed=75.0s
+LISTO X5_lobulos_secundarios INC h=0.004 eta=98.794877882 rango=0.137721529 W elapsed=73.3s
+REVISION_COMPLETA 38 celdas; PO h=0.004; INC h=0.004

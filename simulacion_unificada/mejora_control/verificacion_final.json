@@ -1,0 +1,37 @@
+{
+  "correcta": true,
+  "codigo_original_conservado": true,
+  "modelo_original_conservado": true,
+  "ajuste": 24,
+  "evaluacion_version_previa": 14,
+  "combinacion_final_desarrollo": 10,
+  "ablacion_Meng": 4,
+  "ablacion_combinacion": 11,
+  "reservado": 4,
+  "seleccion_congelada": true,
+  "entradas_comunes_verificadas": true,
+  "panel_50W_verificado": true,
+  "regresion_retorno_desactivado_identica": true,
+  "potencia_y_referencia_integradas_independientemente": true,
+  "modelos_por_defecto": [
+    {
+      "modelo": "MPPT_50W_Extendido",
+      "modo": 7,
+      "ganancia": 0.032,
+      "paso_electrico_s": 2E-6,
+      "promedio_s": 0.001,
+      "adquisicion_s": 0.002,
+      "panel_W": 50.005
+    },
+    {
+      "modelo": "MPPT_50W_Combinacion_Mejorada",
+      "modo": 8,
+      "ganancia": 0.024,
+      "paso_electrico_s": 2E-6,
+      "promedio_s": 0.001,
+      "adquisicion_s": 0.002,
+      "panel_W": 50.005
+    }
+  ],
+  "max_delta_eta_pp": 1.1823431123048067E-11
+}

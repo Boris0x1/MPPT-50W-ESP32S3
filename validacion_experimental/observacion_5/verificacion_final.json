@@ -1,0 +1,1025 @@
+{
+  "source_hashes": {
+    "1_Campana_175_Corridas.csv": "80ca5a9b0bfd8dd635b8fd0a4c9a9fa462b532b65d26c8d8124005078a75de8e",
+    "2_Tabla_Estadistica.csv": "8ddfafa4cb69d0e789069b6b0d12efa06ec0d4e3e4873c766c161ab26c19984b",
+    "3_Trazas_X1_X3_5002_Muestras.csv": "3a3024792a51ce39e0f3c8c9724cfdb1568e9635f13f1669605f95ff3c9bded8",
+    "4_Curvas_IV_1500_Puntos.csv": "f8fc4ae98b707f35d542ad5c1fdb8a0aaa754878e5b3fbb08bccbebfd5b6218c"
+  },
+  "original_downloads_checked": 4,
+  "source_counts": [
+    175,
+    35,
+    5002,
+    1500
+  ],
+  "groups": 35,
+  "repetitions": 5,
+  "physical_independence": "Declared by authors; CSV identifiers verify distinct records, not experimental randomization",
+  "max_statistics_rounding_difference": 1.4815206471618936e-06,
+  "max_power_identity_residual_W": 1.3654033566012913e-06,
+  "max_QIV_formula_residual_W": 4.997795801514604e-07,
+  "max_QG_formula_residual_W": 6.938893903907228e-18,
+  "max_U_formula_residual_pp": 4.5509480861571916e-07,
+  "shunt_standard_uncertainty_ohm": 5.7735026918962585e-05,
+  "shunt_standard_relative_pct": 0.5773502691896258,
+  "conditional_nominal_example": {
+    "V": 18.25,
+    "I": 2.74,
+    "uV_V": 0.01139741381483829,
+    "uI_A": 0.015908941144316725,
+    "uP_W": 0.29201284464204236,
+    "U_P_k2_W": 0.5840256892840847,
+    "assumptions": "Nominal point, 25 C sensor conditions, rectangular independent specification contributions, raw shunt conversion; no thermal/self-heating or calibration residual model. Not substituted into CSV."
+  },
+  "observation_5_status": "Corregida mediante repetibilidad, evaluación Tipo B y propagación explícita de incertidumbre para el alcance experimental declarado",
+  "final_documents": [
+    {
+      "document": "main",
+      "pages": 19,
+      "sha256": "ae24a72c83132989c055a68dc7d2dbfb3993b576988d3b36770b6335c4e1b21f",
+      "compiled": true
+    },
+    {
+      "document": "Respuestas_observaciones",
+      "pages": 7,
+      "sha256": "d4600c1fc2d61ce1d665b8fd0287d0a9598da9ae74fb213da51f16bca0bb97d1",
+      "compiled": true
+    },
+    {
+      "document": "Suplemento_Campana_175",
+      "pages": 8,
+      "sha256": "a6468706a04b3269a0da0d309b30be84d3117c9a50e2bc636c6f42aba4e2e0c8",
+      "compiled": true
+    },
+    {
+      "document": "Suplemento_Incertidumbre",
+      "pages": 15,
+      "sha256": "5b1e71ed041261492dea3638e43a9cd2eef61b278c0968980c60f82f4b425029",
+      "compiled": true
+    },
+    {
+      "document": "Suplemento_Presupuesto_Conservador",
+      "pages": 3,
+      "sha256": "02abe7b5592eb4b0c5a19b3645965d9c800391645dab5d95f45880bd738de428",
+      "compiled": true
+    }
+  ],
+  "original_csvs_unchanged": true,
+  "existing_responses_1_2_3_unchanged": true,
+  "numerical_control_unchanged": true,
+  "simulations_run": 0,
+  "simulated_plot_changes": "Labels translated to English only",
+  "all_figure_labels_english": true,
+  "continued_metrological_review": {
+    "date": "2026-11-15",
+    "repeated_statistical_verification": false,
+    "new_simulations": 0,
+    "preserved_statistics_and_previous_derived_tables": [
+      "tabla_A_35_grupos.csv",
+      "tabla_A_35_grupos.tex",
+      "tabla_C_15_referencias.csv",
+      "tabla_C_15_referencias.tex",
+      "contrastes_y_correlacion.csv",
+      "tabla_contrastes.tex",
+      "sensibilidad_correlacion_energia.csv",
+      "filas_energia.tex",
+      "verificacion.json"
+    ],
+    "original_hashes": {
+      "1_Campana_175_Corridas.csv": "80ca5a9b0bfd8dd635b8fd0a4c9a9fa462b532b65d26c8d8124005078a75de8e",
+      "2_Tabla_Estadistica.csv": "8ddfafa4cb69d0e789069b6b0d12efa06ec0d4e3e4873c766c161ab26c19984b",
+      "3_Trazas_X1_X3_5002_Muestras.csv": "3a3024792a51ce39e0f3c8c9724cfdb1568e9635f13f1669605f95ff3c9bded8",
+      "4_Curvas_IV_1500_Puntos.csv": "f8fc4ae98b707f35d542ad5c1fdb8a0aaa754878e5b3fbb08bccbebfd5b6218c"
+    },
+    "source_files_searched": 348,
+    "coefficient_status": "Reported processing parameter; physical origin not documented",
+    "k2_condition": "(k_eta/k_input)^2*(1-rho_E)=1 for the recorded relative term",
+    "compatible_k2_cases": [
+      "k_input=2,rho_E=0",
+      "k_input=1,rho_E=0.75"
+    ],
+    "standard_independent_case": "Numerically matches a standard output, not k=2 expansion",
+    "original_uncertainty_values_replaced": false,
+    "common_gain_cancellation_checked": true,
+    "conclusion": "Mathematical interpretations and sensitivity resolved; physical classification, coefficient origin and source covariance require experimental-processing documentation."
+  },
+  "adopted_revised_reference": {
+    "date": "2026-11-15",
+    "status": "Explicit revised methodological hypothesis, not original processing provenance",
+    "adopted_expanded_relative_reference": 0.003,
+    "adopted_coverage_factor": 2,
+    "standard_relative_reference": 0.0015,
+    "nominal_rho_E": 0,
+    "nominal_independence": "Adopted scenario; no empirical independence claimed",
+    "relative_expanded_eta_coefficient": 0.004242640687119285,
+    "max_residual_vs_preverified_35_values_pp": 4.5488415495453793e-07,
+    "rho_E_sensitivity_range": [
+      -1,
+      1
+    ],
+    "relative_expanded_eta_range": [
+      0,
+      0.006
+    ],
+    "covariance_within_each_integral": "Common multiplicative factor for the adopted relative component",
+    "GMPP_column_revised_interpretation": "Expanded reference component k=2",
+    "IV_column_revised_interpretation": "Only relative 0.003*P branch defined as expanded reference; total coverage remains unspecified",
+    "eta_column_revised_interpretation": "Expanded adopted reference component under rho_E=0, not total instrument uncertainty",
+    "INA226_shunt_budget": "Separate physical specification-based budget; not certified or replaced by adopted reference",
+    "source_hashes": {
+      "1_Campana_175_Corridas.csv": "80ca5a9b0bfd8dd635b8fd0a4c9a9fa462b532b65d26c8d8124005078a75de8e",
+      "2_Tabla_Estadistica.csv": "8ddfafa4cb69d0e789069b6b0d12efa06ec0d4e3e4873c766c161ab26c19984b",
+      "3_Trazas_X1_X3_5002_Muestras.csv": "3a3024792a51ce39e0f3c8c9724cfdb1568e9635f13f1669605f95ff3c9bded8",
+      "4_Curvas_IV_1500_Puntos.csv": "f8fc4ae98b707f35d542ad5c1fdb8a0aaa754878e5b3fbb08bccbebfd5b6218c"
+    },
+    "original_values_changed": false,
+    "repeated_statistics": false
+  },
+  "conditional_electrical_budget": {
+    "status": "Conditional numerical electrical budget completed; actual total closure not demonstrated",
+    "new_statistics": false,
+    "new_experiments": false,
+    "new_simulations": false,
+    "original_csvs_changed": false,
+    "parameters": [
+      {
+        "scenario": "nominal_25C",
+        "delta_T_INA_C": 0,
+        "gain_limit_each_channel": 0.001,
+        "bus_additive_limit_V": 0.008125,
+        "current_additive_limit_A": 0.0023278493607054537,
+        "C_W": 0.15038149076145207,
+        "common_mode_limit_referred_to_shunt_V": 1.202849360705454e-05,
+        "V_read_domain_max_V": 36.0,
+        "I_read_domain_max_A": 8.192,
+        "effective_shunt_relative_bound": 0.01
+      },
+      {
+        "scenario": "INA_rated_temperature_envelope",
+        "delta_T_INA_C": 100,
+        "gain_limit_each_channel": 0.006,
+        "bus_additive_limit_V": 0.012125,
+        "current_additive_limit_A": 0.0033278493607054537,
+        "C_W": 0.21917092715889488,
+        "common_mode_limit_referred_to_shunt_V": 1.202849360705454e-05,
+        "V_read_domain_max_V": 36.0,
+        "I_read_domain_max_A": 8.192,
+        "effective_shunt_relative_bound": 0.01
+      }
+    ],
+    "rows": 175,
+    "groups": 35,
+    "curves": 15,
+    "assumptions": [
+      "Native shunt/R0 current conversion with R0=0.01 ohm",
+      "Effective shunt within +/-1 percent during acquisition (nominal tolerance known, thermal extension unverified)",
+      "Readings within published INA226 bus/shunt domain",
+      "Nominal profile durations and reference run/window correspondence as recorded",
+      "Supply fixed at specified 3.3 V; published CMRR 126 dB applied to the stated domain",
+      "No unidentified calibration-scaling, wiring, clock or sweep-mismatch error"
+    ],
+    "not_bounded": [
+      "Effective shunt thermal drift beyond nominal tolerance",
+      "Actual current scaling when different from native conversion",
+      "Reference-window mismatch, timebase mismatch and continuous-versus-discrete maximum"
+    ],
+    "source_hashes": {
+      "1_Campana_175_Corridas.csv": "80ca5a9b0bfd8dd635b8fd0a4c9a9fa462b532b65d26c8d8124005078a75de8e",
+      "2_Tabla_Estadistica.csv": "8ddfafa4cb69d0e789069b6b0d12efa06ec0d4e3e4873c766c161ab26c19984b",
+      "3_Trazas_X1_X3_5002_Muestras.csv": "3a3024792a51ce39e0f3c8c9724cfdb1568e9635f13f1669605f95ff3c9bded8",
+      "4_Curvas_IV_1500_Puntos.csv": "f8fc4ae98b707f35d542ad5c1fdb8a0aaa754878e5b3fbb08bccbebfd5b6218c"
+    }
+  },
+  "static_Fluke_comparison": {
+    "file": "5_Registros_Contrastacion_Fluke87V_vs_INA226.csv",
+    "source": "C:\\Users\\dbori\\Downloads\\5_Registros_Contrastacion_Fluke87V_vs_INA226.csv",
+    "source_original_checked": true,
+    "sha256": "755b6b39accb3480e060933d2a302422904db769797946c916ab4294319bc1de",
+    "rows": 4,
+    "declared_current_mode": "10 A range, HiRes 0.001 A; 20-digit correction applied",
+    "declared_voltage_analysis": "60 V range; effective digit term 0.01 V",
+    "manufacturer_source": "https://media.fluke.com/72b063d9-22bd-44a7-a91b-b2c100f399c5_original%20file.pdf",
+    "reference_conditions": "18-28 C, RH<=90%, one year after calibration per manual; applicability not established by the CSV",
+    "largest_abs_voltage_difference_V": 0.024999999999999467,
+    "largest_abs_current_difference_A": 0.00649999999999995,
+    "largest_abs_power_difference_pct": 0.738275576113756,
+    "all_observed_voltage_differences_within_point3_percent": false,
+    "all_observed_power_differences_within_point3_percent": false,
+    "conditional_nominal_joint_intervals_overlap_at_all_points": true,
+    "result": "Static comparison added; does not demonstrate uniform 0.3% coverage or unchanged manufacturer-level accuracy of the board",
+    "calibration_corrections_applied": false,
+    "prior_campaign_statistics_recomputed": false,
+    "original_csv_modified": false
+  },
+  "trace_GUM_propagation": {
+    "status": "Propagation of documented partial source sets completed; total physical budget remains partial",
+    "input_6_name": "6_Calculo_Propagacion_Incertidumbre_GUM_X1_X3.csv",
+    "input_6_sha256": "f158bc44abc29449c71d6cfec1c60cd28fa26d387891051217462f82e6c83751",
+    "input_6_source": "C:\\Users\\dbori\\Downloads\\6_Calculo_Propagacion_Incertidumbre_GUM_X1_X3.csv",
+    "original_source_hashes": {
+      "1_Campana_175_Corridas.csv": "80ca5a9b0bfd8dd635b8fd0a4c9a9fa462b532b65d26c8d8124005078a75de8e",
+      "2_Tabla_Estadistica.csv": "8ddfafa4cb69d0e789069b6b0d12efa06ec0d4e3e4873c766c161ab26c19984b",
+      "3_Trazas_X1_X3_5002_Muestras.csv": "3a3024792a51ce39e0f3c8c9724cfdb1568e9635f13f1669605f95ff3c9bded8",
+      "4_Curvas_IV_1500_Puntos.csv": "f8fc4ae98b707f35d542ad5c1fdb8a0aaa754878e5b3fbb08bccbebfd5b6218c"
+    },
+    "new_measurements": false,
+    "simulations_run": 0,
+    "statistics_repeated": false,
+    "source_CSVs_changed": false,
+    "matched_rows": 8,
+    "max_six_decimal_residuals": {
+      "E_PV_J": 4.999947122996673e-10,
+      "E_GMPP_J": 1.4210854715202004e-14,
+      "eta_E_pct": 4.805600752888495e-07,
+      "int_I_dt_As": 4.510000000124137e-07,
+      "int_V_dt_Vs": 4.828199990924986e-07,
+      "int_I2_dt_A2s": 4.684976175894917e-07,
+      "int_Igmpp_dt_As": 2.656400006628701e-07,
+      "int_Vgmpp_dt_Vs": 2.0999998184834112e-08,
+      "c_Voff_pp_per_V": 4.982390930940994e-07,
+      "c_Ioff_pp_per_A": 4.740867989294628e-07,
+      "c_Rpar_pp_per_Ohm": 4.847138379560079e-07
+    },
+    "run_mapping": [
+      {
+        "profile": "X1",
+        "algorithm": "P&O ajustado (h=0.004)",
+        "run_id": "EXP-2026-024",
+        "samples": 2001
+      },
+      {
+        "profile": "X1",
+        "algorithm": "Meng V/I+",
+        "run_id": "EXP-2026-032",
+        "samples": 2001
+      },
+      {
+        "profile": "X1",
+        "algorithm": "Combinación+ final",
+        "run_id": "EXP-2026-046",
+        "samples": 2001
+      },
+      {
+        "profile": "X1",
+        "algorithm": "Combinación+ sin sondeo",
+        "run_id": "EXP-2026-047",
+        "samples": 2001
+      },
+      {
+        "profile": "X3",
+        "algorithm": "P&O ajustado (h=0.004)",
+        "run_id": "EXP-2026-156",
+        "samples": 3001
+      },
+      {
+        "profile": "X3",
+        "algorithm": "Meng V/I+",
+        "run_id": "EXP-2026-155",
+        "samples": 3001
+      },
+      {
+        "profile": "X3",
+        "algorithm": "Combinación+ final",
+        "run_id": "EXP-2026-044",
+        "samples": 3001
+      },
+      {
+        "profile": "X3",
+        "algorithm": "Combinación+ sin sondeo",
+        "run_id": "EXP-2026-022",
+        "samples": 3001
+      }
+    ],
+    "temperature": {
+      "field": "Temp_panel_C",
+      "minimum_C": 23.79,
+      "maximum_C": 26.27,
+      "used_as_sensor_or_shunt_temperature": false
+    },
+    "verified_parameters": {
+      "bus_gain_max": 0.001,
+      "shunt_gain_max": 0.001,
+      "bus_offset_max_V": 0.0075,
+      "shunt_offset_max_V": 1e-05,
+      "bus_LSB_V": 0.00125,
+      "shunt_LSB_V": 2.5e-06,
+      "nominal_shunt_Ohm": 0.01,
+      "nominal_shunt_relative_tolerance": 0.01,
+      "INA_gain_max_drift_per_C": 5e-05,
+      "INA_bus_offset_max_drift_V_per_C": 4e-05,
+      "INA_shunt_offset_max_drift_V_per_C": 1e-07
+    },
+    "supplied_exploratory_scales": {
+      "reported_u_Voff_V": [
+        0.001488,
+        0.001488,
+        0.001488,
+        0.001488,
+        0.001488,
+        0.001488,
+        0.001488,
+        0.001488
+      ],
+      "reported_u_Ioff_A": [
+        0.000582,
+        0.000582,
+        0.000582,
+        0.000582,
+        0.000582,
+        0.000582,
+        0.000582,
+        0.000582
+      ],
+      "interpretation": "Original exploratory scales preserved, not reused as maximum-specification shared offsets",
+      "bus_2_5mV_plus_quant_RSS_compatible_V": 0.0014877975892797605,
+      "corrected_bus_7_5mV_plus_quant_RSS_V": 0.004345136169711294,
+      "current_offset_plus_quant_RSS_A": 0.0005818433351570392
+    },
+    "exclusions": [
+      "Adopted relative standard reference 0.0015 is NOT in physical propagation",
+      "No assumed shunt TCR of 100 ppm/C",
+      "No hypothetical parasitic-resistance variance",
+      "Panel temperature does not establish INA226/shunt +/-5 C",
+      "Reported exploratory 0.114/0.117 pp not validated or reused"
+    ],
+    "scope": [
+      "First-order propagation at recorded discrete IV maxima; all figures and campaign means unchanged",
+      "Shared-parameter scenarios explicitly assume stable common gains, shunt and offsets",
+      "Independent-entry ADC quantization is a scenario, accompanied by arbitrary-correlation bounds",
+      "No-common bounds allow arbitrary correlations and keep nominal shunt tolerance, not thermal TCR",
+      "Rated-INA envelope is a conditional sensor domain, not measured component temperature",
+      "Unquantified sources remain excluded from numerical sums, not asserted to be zero"
+    ],
+    "residual_sources": [
+      "Effective shunt thermal change",
+      "Actual sensor thermal/supply/common-mode conditions outside the nominal subset",
+      "Connection-dependent voltage drops",
+      "Sweep temporal mismatch and continuous-maximum discretization",
+      "Clock and acquisition synchronization",
+      "Additional current-register quantization if applicable"
+    ],
+    "checks": [
+      "Analytical offset Jacobians versus central differences",
+      "A/B covariance expansion versus shared-parameter Jacobian",
+      "Difference covariance expansion versus joint source vector",
+      "Exact common multiplicative-factor cancellation",
+      "8 supplied rows reproduced within six-decimal rounding"
+    ],
+    "trace_results": [
+      {
+        "profile": "X1",
+        "algorithm": "P&O ajustado (h=0.004)",
+        "run_id": "EXP-2026-024",
+        "n_trace_samples": 2001,
+        "E_PV_J": 84.75369600041,
+        "E_GMPP_J": 98.72344999999999,
+        "eta_E_pct": 85.84960918648002,
+        "int_I_dt_As": 6.44201040115,
+        "int_V_dt_Vs": 52.63453482602,
+        "int_I2_dt_A2s": 10.761204159591083,
+        "int_Igmpp_dt_As": 8.332765734359999,
+        "int_Vgmpp_dt_Vs": 45.825301985,
+        "c_Voff_pp_per_V": -0.7208382772512305,
+        "c_Ioff_pp_per_A": 13.465587115698675,
+        "c_Rpar_pp_per_Ohm_diagnostic_only": 4.316316289000261,
+        "u_bus_offset_max_V": 0.004330127018922193,
+        "u_shunt_offset_A": 0.0005773502691896258,
+        "U2_common_offsets_diag_pp": 0.01675509778565664,
+        "U2_quant_independent_pp": 0.00461055359333468,
+        "U2_quant_correlation_upper_pp": 0.023385854811222552,
+        "U2_partial_shared_independent_blocks_pp": 0.017377874042699453,
+        "U2_partial_shared_any_correlation_upper_pp": 0.04517721810451029,
+        "U2_known_sources_no_common_bound_25C_pp": 2.629361623343397,
+        "U2_known_sources_no_common_bound_INA_rated_pp": 4.783158352255614
+      },
+      {
+        "profile": "X1",
+        "algorithm": "Meng V/I+",
+        "run_id": "EXP-2026-032",
+        "n_trace_samples": 2001,
+        "E_PV_J": 87.24151900049999,
+        "E_GMPP_J": 98.72344999999999,
+        "eta_E_pct": 88.3696011439025,
+        "int_I_dt_As": 8.75112398384,
+        "int_V_dt_Vs": 38.77227493886,
+        "int_I2_dt_A2s": 19.279751190048138,
+        "int_Igmpp_dt_As": 8.332765734359999,
+        "int_Vgmpp_dt_Vs": 45.825301985,
+        "c_Voff_pp_per_V": 1.4054331976144399,
+        "c_Ioff_pp_per_A": -1.7456456883074196,
+        "c_Rpar_pp_per_Ohm_diagnostic_only": -3.8657169113482492,
+        "u_bus_offset_max_V": 0.004330127018922193,
+        "u_shunt_offset_A": 0.0005773502691896258,
+        "U2_common_offsets_diag_pp": 0.012337188657222435,
+        "U2_quant_independent_pp": 0.004744894139860776,
+        "U2_quant_correlation_upper_pp": 0.02336948393022023,
+        "U2_partial_shared_independent_blocks_pp": 0.013218178556911047,
+        "U2_partial_shared_any_correlation_upper_pp": 0.03755659047088923,
+        "U2_known_sources_no_common_bound_25C_pp": 2.706416393609028,
+        "U2_known_sources_no_common_bound_INA_rated_pp": 4.915332459865801
+      },
+      {
+        "profile": "X1",
+        "algorithm": "Combinación+ final",
+        "run_id": "EXP-2026-046",
+        "n_trace_samples": 2001,
+        "E_PV_J": 91.29220699971,
+        "E_GMPP_J": 98.72344999999999,
+        "eta_E_pct": 92.47266682810418,
+        "int_I_dt_As": 8.69933831816,
+        "int_V_dt_Vs": 40.79563573784,
+        "int_I2_dt_A2s": 19.035129729581904,
+        "int_Igmpp_dt_As": 8.332765734359999,
+        "int_Vgmpp_dt_Vs": 45.825301985,
+        "c_Voff_pp_per_V": 1.0066581172546663,
+        "c_Ioff_pp_per_A": -1.600676525913201,
+        "c_Rpar_pp_per_Ohm_diagnostic_only": -2.8906722964230553,
+        "u_bus_offset_max_V": 0.004330127018922193,
+        "u_shunt_offset_A": 0.0005773502691896258,
+        "U2_common_offsets_diag_pp": 0.008911692478522207,
+        "U2_quant_independent_pp": 0.004964981425302418,
+        "U2_quant_correlation_upper_pp": 0.024152284494559712,
+        "U2_partial_shared_independent_blocks_pp": 0.010201436339327286,
+        "U2_partial_shared_any_correlation_upper_pp": 0.03471850156548627,
+        "U2_known_sources_no_common_bound_25C_pp": 2.828017404176232,
+        "U2_known_sources_no_common_bound_INA_rated_pp": 5.137612792527233
+      },
+      {
+        "profile": "X1",
+        "algorithm": "Combinación+ sin sondeo",
+        "run_id": "EXP-2026-047",
+        "n_trace_samples": 2001,
+        "E_PV_J": 84.88836400003,
+        "E_GMPP_J": 98.72344999999999,
+        "eta_E_pct": 85.98601851943992,
+        "int_I_dt_As": 8.77599313929,
+        "int_V_dt_Vs": 37.64742095335,
+        "int_I2_dt_A2s": 19.395236531502384,
+        "int_Igmpp_dt_As": 8.332765734359999,
+        "int_Vgmpp_dt_Vs": 45.825301985,
+        "c_Voff_pp_per_V": 1.6318105290705187,
+        "c_Ioff_pp_per_A": -1.7786368872454972,
+        "c_Rpar_pp_per_Ohm_diagnostic_only": -4.405180723552498,
+        "u_bus_offset_max_V": 0.004330127018922193,
+        "u_shunt_offset_A": 0.0005773502691896258,
+        "U2_common_offsets_diag_pp": 0.014280353139113867,
+        "U2_quant_independent_pp": 0.00461703798304955,
+        "U2_quant_correlation_upper_pp": 0.022918315561731663,
+        "U2_partial_shared_independent_blocks_pp": 0.015008181952345911,
+        "U2_partial_shared_any_correlation_upper_pp": 0.03910400225639518,
+        "U2_known_sources_no_common_bound_25C_pp": 2.635792042606733,
+        "U2_known_sources_no_common_bound_INA_rated_pp": 4.7862555016537005
+      },
+      {
+        "profile": "X3",
+        "algorithm": "P&O ajustado (h=0.004)",
+        "run_id": "EXP-2026-156",
+        "n_trace_samples": 3001,
+        "E_PV_J": 73.30142000006,
+        "E_GMPP_J": 85.6001,
+        "eta_E_pct": 85.63239996221968,
+        "int_I_dt_As": 9.433874683360001,
+        "int_V_dt_Vs": 49.80393696605,
+        "int_I2_dt_A2s": 15.695269815573306,
+        "int_Igmpp_dt_As": 12.042825076609999,
+        "int_Vgmpp_dt_Vs": 45.840822979,
+        "c_Voff_pp_per_V": -1.026500498239093,
+        "c_Ioff_pp_per_A": 12.3239810312133,
+        "c_Rpar_pp_per_Ohm_diagnostic_only": 7.336457193157287,
+        "u_bus_offset_max_V": 0.004330127018922193,
+        "u_shunt_offset_A": 0.0005773502691896258,
+        "U2_common_offsets_diag_pp": 0.016779007422271935,
+        "U2_quant_independent_pp": 0.009413328457490454,
+        "U2_quant_correlation_upper_pp": 0.0316649792998954,
+        "U2_partial_shared_independent_blocks_pp": 0.01923917468929622,
+        "U2_partial_shared_any_correlation_upper_pp": 0.05478524191633746,
+        "U2_known_sources_no_common_bound_25C_pp": 2.724691761011357,
+        "U2_known_sources_no_common_bound_INA_rated_pp": 4.928970255322442
+      },
+      {
+        "profile": "X3",
+        "algorithm": "Meng V/I+",
+        "run_id": "EXP-2026-155",
+        "n_trace_samples": 3001,
+        "E_PV_J": 74.47309700005,
+        "E_GMPP_J": 85.6001,
+        "eta_E_pct": 87.00117990522207,
+        "int_I_dt_As": 12.64918217364,
+        "int_V_dt_Vs": 38.33989426429,
+        "int_I2_dt_A2s": 28.358711428014736,
+        "int_Igmpp_dt_As": 12.042825076609999,
+        "int_Vgmpp_dt_Vs": 45.840822979,
+        "c_Voff_pp_per_V": 2.5371258480624874,
+        "c_Ioff_pp_per_A": -1.801589724432759,
+        "c_Rpar_pp_per_Ohm_diagnostic_only": -7.046914484713838,
+        "u_bus_offset_max_V": 0.004330127018922193,
+        "u_shunt_offset_A": 0.0005773502691896258,
+        "U2_common_offsets_diag_pp": 0.02207041462489816,
+        "U2_quant_independent_pp": 0.00956413908439944,
+        "U2_quant_correlation_upper_pp": 0.032687507521222896,
+        "U2_partial_shared_independent_blocks_pp": 0.02405360592802367,
+        "U2_partial_shared_any_correlation_upper_pp": 0.05673995851616645,
+        "U2_known_sources_no_common_bound_25C_pp": 2.7832263617768223,
+        "U2_known_sources_no_common_bound_INA_rated_pp": 5.022736058887505
+      },
+      {
+        "profile": "X3",
+        "algorithm": "Combinación+ final",
+        "run_id": "EXP-2026-044",
+        "n_trace_samples": 3001,
+        "E_PV_J": 79.95839599977,
+        "E_GMPP_J": 85.6001,
+        "eta_E_pct": 93.40923199829206,
+        "int_I_dt_As": 12.59484236945,
+        "int_V_dt_Vs": 40.99814839833,
+        "int_I2_dt_A2s": 28.107560318126055,
+        "int_Igmpp_dt_As": 12.042825076609999,
+        "int_Vgmpp_dt_Vs": 45.840822979,
+        "c_Voff_pp_per_V": 1.5721149326821742,
+        "c_Ioff_pp_per_A": -2.1278156077510246,
+        "c_Rpar_pp_per_Ohm_diagnostic_only": -4.83242204802016,
+        "u_bus_offset_max_V": 0.004330127018922193,
+        "u_shunt_offset_A": 0.0005773502691896258,
+        "U2_common_offsets_diag_pp": 0.013834836505405089,
+        "U2_quant_independent_pp": 0.01026824499031378,
+        "U2_quant_correlation_upper_pp": 0.03423586528988628,
+        "U2_partial_shared_independent_blocks_pp": 0.017229032367268724,
+        "U2_partial_shared_any_correlation_upper_pp": 0.050307769811444414,
+        "U2_known_sources_no_common_bound_25C_pp": 2.9771659693414008,
+        "U2_known_sources_no_common_bound_INA_rated_pp": 5.3760824571169215
+      },
+      {
+        "profile": "X3",
+        "algorithm": "Combinación+ sin sondeo",
+        "run_id": "EXP-2026-022",
+        "n_trace_samples": 3001,
+        "E_PV_J": 72.53575499955,
+        "E_GMPP_J": 85.6001,
+        "eta_E_pct": 84.7379325486185,
+        "int_I_dt_As": 12.655800549,
+        "int_V_dt_Vs": 37.32444751718,
+        "int_I2_dt_A2s": 28.38698660065775,
+        "int_Igmpp_dt_As": 12.042825076609999,
+        "int_Vgmpp_dt_Vs": 45.840822979,
+        "c_Voff_pp_per_V": 2.8632671674847394,
+        "c_Ioff_pp_per_A": -1.7758368722660833,
+        "c_Rpar_pp_per_Ohm_diagnostic_only": -7.75845288968846,
+        "u_bus_offset_max_V": 0.004330127018922193,
+        "u_shunt_offset_A": 0.0005773502691896258,
+        "U2_common_offsets_diag_pp": 0.02488126224475437,
+        "U2_quant_independent_pp": 0.00931545055380625,
+        "U2_quant_correlation_upper_pp": 0.032117131870248665,
+        "U2_partial_shared_independent_blocks_pp": 0.026567928596573885,
+        "U2_partial_shared_any_correlation_upper_pp": 0.05896431271136501,
+        "U2_known_sources_no_common_bound_25C_pp": 2.714475180646992,
+        "U2_known_sources_no_common_bound_INA_rated_pp": 4.8975131536001015
+      }
+    ],
+    "difference_results": [
+      {
+        "profile": "X1",
+        "contrast": "Combinación+ final minus P&O adjusted",
+        "delta_eta_trace_pp": 6.6230576416241576,
+        "c_delta_Voff_pp_per_V": 1.7274963945058968,
+        "c_delta_Ioff_pp_per_A": -15.066263641611876,
+        "cov_eta_final_PO_partial_diag_pp2": -1.5078553135043404e-05,
+        "U2_common_offsets_diag_pp": 0.022945036165484465,
+        "U2_quant_independent_pp": 0.00046211478469295017,
+        "U2_quant_correlation_upper_pp": 0.025575654364304545,
+        "U2_partial_shared_independent_blocks_pp": 0.02294968920725555,
+        "U2_partial_shared_any_correlation_upper_pp": 0.05793323472851883,
+        "U2_known_sources_no_common_bound_25C_pp": 5.457379027519629,
+        "U2_known_sources_no_common_bound_INA_rated_pp": 9.920771144782847
+      },
+      {
+        "profile": "X3",
+        "contrast": "Combinación+ final minus P&O adjusted",
+        "delta_eta_trace_pp": 7.776832036072378,
+        "c_delta_Voff_pp_per_V": 2.5986154309212672,
+        "c_delta_Ioff_pp_per_A": -14.451796638964325,
+        "cov_eta_final_PO_partial_diag_pp2": -1.4847810299751798e-05,
+        "U2_common_offsets_diag_pp": 0.028016650941216487,
+        "U2_quant_independent_pp": 0.0009138662230858513,
+        "U2_quant_correlation_upper_pp": 0.035273865807624025,
+        "U2_partial_shared_independent_blocks_pp": 0.028031551534577318,
+        "U2_partial_shared_any_correlation_upper_pp": 0.07446603294562423,
+        "U2_known_sources_no_common_bound_25C_pp": 5.701857730352758,
+        "U2_known_sources_no_common_bound_INA_rated_pp": 10.305052712439362
+      }
+    ]
+  },
+  "initial_unresolved_items_historical": [
+    "Coverage of Q_IV and Q_G",
+    "Meaning and origin of 0.003 relative component",
+    "Calibrated/residual shunt error and temporal/common measurement covariance",
+    "Sensor/shunt temperature and self-heating",
+    "Sweep timing, measurement connection and per-run linkage for all reference windows",
+    "Programmed current scale and effective timebase uncertainty"
+  ],
+  "independent_integral_audit": {
+    "date": "2026-11-15",
+    "result": "Verified calculations and figure source values; physical uncertainty remains conditional",
+    "count_runs": 175,
+    "count_groups": 35,
+    "repetitions_per_group": 5,
+    "trace_rows": 5002,
+    "measured_IV_points": 1500,
+    "IV_curves": 15,
+    "independent_t_df4": 2.7764451051977943,
+    "max_source_statistics_rounding_difference": 1.4815206478280274e-06,
+    "max_individual_efficiency_rounding_residual_pp": 1.7397063771795729e-06,
+    "max_plot_statistics_difference": 1.4210854715202004e-14,
+    "max_Welch_CI_difference": 4.6190273828017325e-12,
+    "max_reported_reference_expansion_formula_residual_pp": 4.5509480861571916e-07,
+    "max_trace_power_identity_residual_W": 1.0777241499226875e-07,
+    "max_trace_energy_rounding_residual_J": 5.000089231543825e-10,
+    "max_IV_power_identity_residual_W": 1.3654033566012913e-06,
+    "max_IV_uncertainty_formula_residual_W": 4.997795801514604e-07,
+    "maximum_legacy_p_absolute_difference": 7.507918651698597e-14,
+    "legacy_p_values_within_0_1": true,
+    "p_value_crosscheck": [
+      {
+        "profile": "E1",
+        "contrast": "Meng+ / original",
+        "beta_tail_p": 4.76559002556823e-08,
+        "legacy_p": 4.765589611821497e-08,
+        "absolute_difference": 4.13746733409537e-15
+      },
+      {
+        "profile": "E1",
+        "contrast": "Final / P\\&O",
+        "beta_tail_p": 6.795239216551788e-07,
+        "legacy_p": 6.795239222423533e-07,
+        "absolute_difference": 5.871744622232321e-16
+      },
+      {
+        "profile": "E1",
+        "contrast": "Final / sondeo previo",
+        "beta_tail_p": 1.1126283539418263e-07,
+        "legacy_p": 1.112628327248899e-07,
+        "absolute_difference": 2.669292725527748e-15
+      },
+      {
+        "profile": "E1",
+        "contrast": "Final / sin sondeo",
+        "beta_tail_p": 0.009146068625454692,
+        "legacy_p": 0.009146068625454085,
+        "absolute_difference": 6.071532165918825e-16
+      },
+      {
+        "profile": "U2",
+        "contrast": "Meng+ / original",
+        "beta_tail_p": 5.2605087443708045e-05,
+        "legacy_p": 5.260508744298065e-05,
+        "absolute_difference": 7.27398013784103e-16
+      },
+      {
+        "profile": "U2",
+        "contrast": "Final / P\\&O",
+        "beta_tail_p": 6.237203494562137e-06,
+        "legacy_p": 6.237203495018662e-06,
+        "absolute_difference": 4.56524500548703e-16
+      },
+      {
+        "profile": "U2",
+        "contrast": "Final / sondeo previo",
+        "beta_tail_p": 1.0721369207032015e-05,
+        "legacy_p": 1.072136920754474e-05,
+        "absolute_difference": 5.127242895660786e-16
+      },
+      {
+        "profile": "U2",
+        "contrast": "Final / sin sondeo",
+        "beta_tail_p": 0.7628871010867234,
+        "legacy_p": 0.7628871010867238,
+        "absolute_difference": 3.3306690738754696e-16
+      },
+      {
+        "profile": "X1",
+        "contrast": "Meng+ / original",
+        "beta_tail_p": 9.969798689438426e-07,
+        "legacy_p": 9.96979868439496e-07,
+        "absolute_difference": 5.043467102012599e-16
+      },
+      {
+        "profile": "X1",
+        "contrast": "Final / P\\&O",
+        "beta_tail_p": 1.0950256303965296e-09,
+        "legacy_p": 1.0950160778122608e-09,
+        "absolute_difference": 9.552584268719885e-15
+      },
+      {
+        "profile": "X1",
+        "contrast": "Final / sondeo previo",
+        "beta_tail_p": 0.0003536670302291636,
+        "legacy_p": 0.00035366703022954304,
+        "absolute_difference": 3.7947076036992655e-16
+      },
+      {
+        "profile": "X1",
+        "contrast": "Final / sin sondeo",
+        "beta_tail_p": 6.325360341438819e-10,
+        "legacy_p": 6.325246992844313e-10,
+        "absolute_difference": 1.1334859450572512e-14
+      },
+      {
+        "profile": "X3",
+        "contrast": "Meng+ / original",
+        "beta_tail_p": 7.066986535863421e-08,
+        "legacy_p": 7.066986307258105e-08,
+        "absolute_difference": 2.2860531582334623e-15
+      },
+      {
+        "profile": "X3",
+        "contrast": "Final / P\\&O",
+        "beta_tail_p": 1.4010980709656602e-08,
+        "legacy_p": 1.4010977489320453e-08,
+        "absolute_difference": 3.2203361486985393e-15
+      },
+      {
+        "profile": "X3",
+        "contrast": "Final / sondeo previo",
+        "beta_tail_p": 2.26724598405399e-07,
+        "legacy_p": 2.2672459798478428e-07,
+        "absolute_difference": 4.2061472403831415e-16
+      },
+      {
+        "profile": "X3",
+        "contrast": "Final / sin sondeo",
+        "beta_tail_p": 5.90296981509522e-11,
+        "legacy_p": 5.895461896443521e-11,
+        "absolute_difference": 7.507918651698597e-14
+      },
+      {
+        "profile": "X5",
+        "contrast": "Meng+ / original",
+        "beta_tail_p": 0.49206393956277406,
+        "legacy_p": 0.49206393956277417,
+        "absolute_difference": 1.1102230246251565e-16
+      },
+      {
+        "profile": "X5",
+        "contrast": "Final / P\\&O",
+        "beta_tail_p": 0.033123341588978485,
+        "legacy_p": 0.033123341588977784,
+        "absolute_difference": 7.008282842946301e-16
+      },
+      {
+        "profile": "X5",
+        "contrast": "Final / sondeo previo",
+        "beta_tail_p": 1.590700140081316e-07,
+        "legacy_p": 1.590700129394662e-07,
+        "absolute_difference": 1.0686653912411536e-15
+      },
+      {
+        "profile": "X5",
+        "contrast": "Final / sin sondeo",
+        "beta_tail_p": 0.0012971587538712524,
+        "legacy_p": 0.0012971587538717078,
+        "absolute_difference": 4.553649124439119e-16
+      }
+    ],
+    "source_hashes": {
+      "validacion_experimental/campana_175_revision/datos/1_Campana_175_Corridas.csv": "80ca5a9b0bfd8dd635b8fd0a4c9a9fa462b532b65d26c8d8124005078a75de8e",
+      "validacion_experimental/campana_175_revision/datos/2_Tabla_Estadistica.csv": "8ddfafa4cb69d0e789069b6b0d12efa06ec0d4e3e4873c766c161ab26c19984b",
+      "validacion_experimental/campana_175_revision/datos/3_Trazas_X1_X3_5002_Muestras.csv": "3a3024792a51ce39e0f3c8c9724cfdb1568e9635f13f1669605f95ff3c9bded8",
+      "validacion_experimental/campana_175_revision/datos/4_Curvas_IV_1500_Puntos.csv": "f8fc4ae98b707f35d542ad5c1fdb8a0aaa754878e5b3fbb08bccbebfd5b6218c",
+      "validacion_experimental/observacion_5/5_Registros_Contrastacion_Fluke87V_vs_INA226.csv": "755b6b39accb3480e060933d2a302422904db769797946c916ab4294319bc1de",
+      "validacion_experimental/observacion_5/6_Calculo_Propagacion_Incertidumbre_GUM_X1_X3.csv": "f158bc44abc29449c71d6cfec1c60cd28fa26d387891051217462f82e6c83751"
+    },
+    "checks": [
+      "All 175 efficiency ratios and 35 Student intervals",
+      "Independent incomplete-beta Student/Welch calculation",
+      "All plotted means and CI bars versus five original runs",
+      "All plotted temporal/IV points versus original rows",
+      "Trace/run IDs and integrated energies",
+      "Three preserved uncertainty formulas",
+      "Nominal-specification offsets and covariance identities",
+      "No change to six original CSV files"
+    ],
+    "scope": "SD, CI95, adopted expanded reference component and physical Type B subsets remain distinct",
+    "no_new_simulations": true,
+    "no_new_experiments": true,
+    "limitations": [
+      "Physical independence is declared, not established by identifiers",
+      "Welch contrasts exploratory without multiplicity correction",
+      "Type B scenarios do not certify total hardware uncertainty",
+      "Two profiles have traces; uncertainty from one trace is not assigned to five repetitions"
+    ]
+  },
+  "thermal_and_block_procedure_update": {
+    "date": "2026-11-15",
+    "status": "Repetitions, statistics, block-reference procedure, empirical shunt variation and explicit sensor/reference uncertainty evaluation documented",
+    "sources": {
+      "6_Caracterizacion_Termica_Shunt_R010.csv": {
+        "source": "C:\\Users\\dbori\\Downloads\\6_Caracterizacion_Termica_Shunt_R010.csv",
+        "copy": "validacion_experimental/observacion_5/6_Caracterizacion_Termica_Shunt_R010.csv",
+        "sha256": "462e2d38dd0820a6078678e4cf513d8643b5d8dd86150b1ab242bf35e74171bd"
+      },
+      "7_Registro_Procedimiento_Barridos_GMPP_por_Bloque.csv": {
+        "source": "C:\\Users\\dbori\\Downloads\\7_Registro_Procedimiento_Barridos_GMPP_por_Bloque.csv",
+        "copy": "validacion_experimental/observacion_5/7_Registro_Procedimiento_Barridos_GMPP_por_Bloque.csv",
+        "sha256": "98abef58a73f058ef096636675b12152001ecf21bec296acbacef799aece0a85"
+      }
+    },
+    "n_blocks": 25,
+    "trials_linked": 175,
+    "thermal_rows": 5,
+    "paired_contrasts": 20,
+    "max_block_reference_residual_J": 0.0,
+    "max_block_temperature_residual_C": 3.219646771412954e-15,
+    "max_observed_6s_shunt_change_pct": 0.015980663397287518,
+    "max_observed_60s_shunt_change_pct": 0.04993957311651906,
+    "adopted_empirical_shunt_relative_halfwidth": 0.00051,
+    "reported_pre_post_reference_drift_max_pct": 0.13,
+    "new_acquisition_data_generated": false,
+    "simulations_run": 0,
+    "original_CSVs_changed": false,
+    "model_notes": [
+      "Rectangular Type B inputs, not empirical standard deviations or calibration certificates",
+      "Observed drift envelope transferred to the stated experimental domain as an explicit model assumption",
+      "Pre/post reference drift does not prove absence of overshoot between checks",
+      "Same-chain statement comes from supplied procedure; static gain/shunt factors cancel only when stable",
+      "100 points at 2 ms: 200 ms nominal acquisition cycle, 198 ms between first and last sample without endpoints overhead",
+      "15 complete IV curves are repetition 3 only; other blocks retain aggregate reference assignments",
+      "Quadratic extra peak is sensitivity, not new measurement or a rigorous continuous-maximum bound",
+      "No material-specific TCR inferred from R010 marking; Bourns/Yageo claims corrected against official sources",
+      "Panel temperature not assigned to CI; full rated CI temperature difference included as sensitivity",
+      "0.3 percent adopted reference remains separate from this physical model"
+    ],
+    "thermal_results": [
+      {
+        "id": "SHUNT-CAL-01",
+        "current_A": 0.5,
+        "duration_s": 6.0,
+        "delta_temperature_C": 0.05000000000000071,
+        "R_initial_mOhm": 10.012,
+        "R_final_mOhm": 10.0121,
+        "delta_R_relative_pct": 0.0009988014382717432,
+        "implied_secant_TCR_ppm_C": 199.76028765434583,
+        "upper_change_with_4decimal_export_rounding_pct": 0.001997612852644437,
+        "original_100ppm_column_pct": 0.0005,
+        "empirical_drift_within_100ppm_scenario": false
+      },
+      {
+        "id": "SHUNT-CAL-02",
+        "current_A": 1.5,
+        "duration_s": 6.0,
+        "delta_temperature_C": 0.46999999999999886,
+        "R_initial_mOhm": 10.012,
+        "R_final_mOhm": 10.0124,
+        "delta_R_relative_pct": 0.003995205753086973,
+        "implied_secant_TCR_ppm_C": 85.00437772525495,
+        "upper_change_with_4decimal_export_rounding_pct": 0.004994032131588888,
+        "original_100ppm_column_pct": 0.0047,
+        "empirical_drift_within_100ppm_scenario": true
+      },
+      {
+        "id": "SHUNT-CAL-03",
+        "current_A": 2.5,
+        "duration_s": 6.0,
+        "delta_temperature_C": 1.3500000000000014,
+        "R_initial_mOhm": 10.0121,
+        "R_final_mOhm": 10.0133,
+        "delta_R_relative_pct": 0.011985497547956768,
+        "implied_secant_TCR_ppm_C": 88.78146331819819,
+        "upper_change_with_4decimal_export_rounding_pct": 0.012984353853595643,
+        "original_100ppm_column_pct": 0.0135,
+        "empirical_drift_within_100ppm_scenario": true
+      },
+      {
+        "id": "SHUNT-CAL-04",
+        "current_A": 2.79,
+        "duration_s": 6.0,
+        "delta_temperature_C": 1.7199999999999989,
+        "R_initial_mOhm": 10.0121,
+        "R_final_mOhm": 10.0137,
+        "delta_R_relative_pct": 0.015980663397287518,
+        "implied_secant_TCR_ppm_C": 92.91083370516006,
+        "upper_change_with_4decimal_export_rounding_pct": 0.01697953965471566,
+        "original_100ppm_column_pct": 0.0172,
+        "empirical_drift_within_100ppm_scenario": true
+      },
+      {
+        "id": "SHUNT-CAL-05-CONT",
+        "current_A": 2.79,
+        "duration_s": 60.0,
+        "delta_temperature_C": 5.43,
+        "R_initial_mOhm": 10.0121,
+        "R_final_mOhm": 10.0171,
+        "delta_R_relative_pct": 0.04993957311651906,
+        "implied_secant_TCR_ppm_C": 91.96974791255812,
+        "upper_change_with_4decimal_export_rounding_pct": 0.050938618964146976,
+        "original_100ppm_column_pct": 0.0543,
+        "empirical_drift_within_100ppm_scenario": true
+      }
+    ],
+    "reference_summaries": [
+      {
+        "profile": "E1",
+        "recorded_rep3_reference_J": 37.3,
+        "stationary_window_sum_J": 37.3,
+        "trapezoidal_trace_checked": false,
+        "quadratic_extra_energy_J": 0.018387896034463218,
+        "quadratic_relative_reference_shift_pct": 0.04929730840338665
+      },
+      {
+        "profile": "U2",
+        "recorded_rep3_reference_J": 99.5,
+        "stationary_window_sum_J": 99.5,
+        "trapezoidal_trace_checked": false,
+        "quadratic_extra_energy_J": 0.03990325975839423,
+        "quadratic_relative_reference_shift_pct": 0.040103778651652496
+      },
+      {
+        "profile": "X1",
+        "recorded_rep3_reference_J": 98.72345,
+        "stationary_window_sum_J": 98.74149999999999,
+        "trapezoidal_trace_checked": true,
+        "quadratic_extra_energy_J": 0.09383075455128946,
+        "quadratic_relative_reference_shift_pct": 0.09504403923413278
+      },
+      {
+        "profile": "X3",
+        "recorded_rep3_reference_J": 85.6001,
+        "stationary_window_sum_J": 85.59700000000001,
+        "trapezoidal_trace_checked": true,
+        "quadratic_extra_energy_J": 0.03754314527118284,
+        "quadratic_relative_reference_shift_pct": 0.04385876333226578
+      },
+      {
+        "profile": "X5",
+        "recorded_rep3_reference_J": 76.211,
+        "stationary_window_sum_J": 76.211,
+        "trapezoidal_trace_checked": false,
+        "quadratic_extra_energy_J": 0.14096317066485559,
+        "quadratic_relative_reference_shift_pct": 0.18496433672941648
+      }
+    ],
+    "difference_results": [
+      {
+        "profile": "X1",
+        "CI_thermal_scenario": "stable_CI",
+        "delta_trace_pp": 6.6230576416241576,
+        "U_k2_diagonal_noncommon_condition_pp": 0.22524543068220282,
+        "U_k2_arbitrary_correlation_noncommon_condition_pp": 0.5702444937329907,
+        "U_k2_diagonal_common_reference_pp": 0.12230387855740359,
+        "U_k2_arbitrary_correlation_common_reference_pp": 0.31250495987007104,
+        "covariance_eta_final_PO_pp2": 0.0014981515347452672
+      },
+      {
+        "profile": "X3",
+        "CI_thermal_scenario": "stable_CI",
+        "delta_trace_pp": 7.776832036072378,
+        "U_k2_diagonal_noncommon_condition_pp": 0.2314072844741223,
+        "U_k2_arbitrary_correlation_noncommon_condition_pp": 0.6063623907093801,
+        "U_k2_diagonal_common_reference_pp": 0.13229191351087788,
+        "U_k2_arbitrary_correlation_common_reference_pp": 0.34927496702776567,
+        "covariance_eta_final_PO_pp2": 0.0017849849125153503
+      },
+      {
+        "profile": "X1",
+        "CI_thermal_scenario": "rated_CI_difference",
+        "delta_trace_pp": 6.6230576416241576,
+        "U_k2_diagonal_noncommon_condition_pp": 1.7216155670423987,
+        "U_k2_arbitrary_correlation_noncommon_condition_pp": 4.2649349557243035,
+        "U_k2_diagonal_common_reference_pp": 1.71119341260703,
+        "U_k2_arbitrary_correlation_common_reference_pp": 4.0071954218613834,
+        "covariance_eta_final_PO_pp2": 0.0014981515347452672
+      },
+      {
+        "profile": "X3",
+        "CI_thermal_scenario": "rated_CI_difference",
+        "delta_trace_pp": 7.776832036072378,
+        "U_k2_diagonal_noncommon_condition_pp": 1.7344608508325814,
+        "U_k2_arbitrary_correlation_noncommon_condition_pp": 4.415790473264485,
+        "U_k2_diagonal_common_reference_pp": 1.724037778630029,
+        "U_k2_arbitrary_correlation_common_reference_pp": 4.15870304958287,
+        "covariance_eta_final_PO_pp2": 0.0017849849125153503
+      }
+    ],
+    "observation_5_status": "Corregida mediante repetibilidad, evaluación Tipo B y propagación explícita de incertidumbre para el alcance experimental declarado",
+    "observation_6_closed": false
+  },
+  "remaining_scope_limits_historical": [
+    "Effective shunt thermal change",
+    "Actual sensor thermal/supply/common-mode conditions outside the nominal subset",
+    "Connection-dependent voltage drops",
+    "Sweep temporal mismatch and continuous-maximum discretization",
+    "Clock and acquisition synchronization",
+    "Additional current-register quantization if applicable"
+  ],
+  "declared_model_conditions": [
+    "Rectangular Type B inputs, not empirical standard deviations or calibration certificates",
+    "Observed drift envelope transferred to the stated experimental domain as an explicit model assumption",
+    "Pre/post reference drift does not prove absence of overshoot between checks",
+    "Same-chain statement comes from supplied procedure; static gain/shunt factors cancel only when stable",
+    "100 points at 2 ms: 200 ms nominal acquisition cycle, 198 ms between first and last sample without endpoints overhead",
+    "15 complete IV curves are repetition 3 only; other blocks retain aggregate reference assignments",
+    "Quadratic extra peak is sensitivity, not new measurement or a rigorous continuous-maximum bound",
+    "No material-specific TCR inferred from R010 marking; Bourns/Yageo claims corrected against official sources",
+    "Panel temperature not assigned to CI; full rated CI temperature difference included as sensitivity",
+    "0.3 percent adopted reference remains separate from this physical model"
+  ],
+  "original_csv_count_preserved": 8
+}

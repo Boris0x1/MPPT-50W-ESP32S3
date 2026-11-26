@@ -1,0 +1,236 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[spanish,es-tabla,es-nodecimaldot]{babel}
+\usepackage[margin=2.1cm]{geometry}
+\usepackage{amsmath,amssymb,microtype,xurl,hyperref}
+\usepackage{longtable,booktabs,array}
+\usepackage{needspace}
+\hypersetup{hidelinks,
+  pdftitle={Respuestas a las observaciones del evaluador},
+  pdfauthor={Chambi Caceres Diego Boris y Falcon Chavez Alejandro}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+
+\input{revision_trazabilidad_20261119/localizadores_generales}
+\begin{document}
+\begin{center}
+{\Large\bfseries Respuestas a las observaciones del evaluador}\par
+Chambi Caceres Diego Boris y Falcon Chavez Alejandro\par
+Revisión del 26 de noviembre de 2026
+\end{center}
+
+Se responde a las observaciones mayores 1--8 de \path{OBSERVACIONES.docx}, las seis menores y las recomendaciones adicionales, conservando su numeración. Las ubicaciones corresponden a \path{main.pdf}, 38 páginas.
+
+\textbf{Consulta de archivos.} Cada respuesta incluye una guía numerada para localizar en GitHub los archivos concretos que la respaldan y explica qué comprobar en ellos. El repositorio es \url{https://github.com/Boris0x1/MPPT-50W-ESP32S3}. Las rutas parten de su raíz; los índices están en \path{reproducibilidad/indices/}. Para descargar el conjunto, pulse \textit{Code} y después \textit{Download ZIP}. F01--F26 remiten a la Tabla \TablaArchivos, apéndice D del manuscrito, páginas \PaginaInicioArchivos--\PaginaFinArchivos.
+
+\textbf{Consulta directa de los CSV.} \path{reproducibilidad/indices/INDICE_CSV_VALIDACION.csv} reúne los enlaces individuales de los 42 CSV utilizados para verificar resultados. Permite abrir y descargar cada archivo desde GitHub sin recorrer manualmente todas las subcarpetas.
+
+\pdfbookmark[0]{Observación mayor 1}{respuesta-M1}
+\section*{Observación mayor 1 (C4). Eficiencia energética}
+
+\textbf{Observación.} El evaluador identificó que la ecuación (7) de la
+versión evaluada utilizaba \(P_{MPP}(t)\) en el numerador, aunque la
+eficiencia de seguimiento debe calcularse con la potencia efectivamente
+capturada, \(P_{pv}(t)\). Esta notación generaba ambigüedad en la métrica
+energética central del trabajo. Recomendó sustituir \(P_{MPP}\) por la
+potencia capturada, definir \(P_{pv}\) y \(P_{GMPP}\), y confirmar la
+coherencia de las tablas con esa expresión.
+
+\textbf{Respuesta.} Se corrigió la definición de la eficiencia
+energética en la ecuación (10), página 5.
+\[
+\eta_E=100\,
+\frac{\displaystyle\int_0^{t_f}\overline{P}_{pv}(t)\,\mathrm{d}t}
+     {\displaystyle\int_0^{t_f}P_{GMPP}(t)\,\mathrm{d}t}.
+\]
+El numerador integra la potencia realmente capturada por el panel y el
+denominador integra la potencia máxima global de referencia. Ambas
+energías se calculan durante el mismo intervalo \([0,t_f]\), donde
+\(t_f\) es la duración del perfil.
+
+El texto que acompaña a la ecuación define
+\(P_{pv,raw}(t)=V_{pv}(t)I_{pv}(t)\) como la potencia eléctrica capturada
+antes de la adquisición. La notación \(\overline{P}_{pv}(t)\) representa
+su promedio retenido de 1 ms, utilizado en la evaluación numérica.
+\(P_{GMPP}(t)\) es la potencia máxima de la referencia externa para el
+patrón aplicado. El numerador representa la energía obtenida por
+cada estrategia, incluidas las etapas de arranque, exploración, retorno
+y refinamiento.
+
+También se explicita que la integración utiliza la misma convención para
+todos los controles. Para los registros experimentales, la sección 5.1
+indica que las energías capturada y de referencia se integran por la regla
+trapezoidal sobre el mismo vector de tiempo relativo y que su cociente
+define \(\eta_E\) según la ecuación (10).
+La magnitud mide el aprovechamiento energético en el lado fotovoltaico.
+
+\textbf{Evidencias en el artículo.}
+\begin{itemize}
+\item La página 5, sección 3.2, «Métricas y ablación», presenta la
+ecuación (10), las definiciones de potencia y de \(t_f\) y la convención
+de integración común a todos los controles.
+\item La página 12, sección 5.1, describe la integración de los
+registros experimentales y remite a la ecuación (10).
+\end{itemize}
+
+\textbf{Estado.} Corregida. La ecuación y sus definiciones distinguen
+explícitamente la energía capturada de la energía máxima de referencia,
+resolviendo el error de notación señalado por el evaluador.
+
+\input{revision_trazabilidad_20261119/evidencias_M1}
+
+\clearpage
+\pdfbookmark[0]{Observación mayor 2}{respuesta-M2}
+\section*{Observación mayor 2. Comparación justa}
+
+\textbf{Observación.} El evaluador cuestionó que P\&O e INC se compararan
+únicamente con un paso fijo de 0,002, sin demostrar su competitividad,
+mientras las propuestas incorporaban reglas adaptativas. Recomendó:
+«Add a baseline step sweep or a fair tuning protocol and report comparative
+results under equivalent tuning budgets».
+
+\textbf{Respuesta.} Se realizó un barrido reproducible y una comparación
+principal con el mismo presupuesto de ajuste escalar para P\&O, INC,
+Adaptive Meng y Adaptive Meng with probing (conventional return), anterior
+a la modificación del retorno. Esta última es la implementación vinculada a la selección
+inicial archivada y se identifica por su código congelado. La selección
+de esta versión responde al protocolo de ajuste documentado.
+
+Cada control evalúa cuatro candidatos sobre U2, PSC-M y X1 y maximiza
+la media de \(\eta_E\), con igual peso por perfil. Son doce celdas por
+control y 48 en total. P\&O e INC usan
+\(h\in\{0{,}001;0{,}002;0{,}004;0{,}008\}\) y seleccionan 0,004.
+Las dos extensiones usan
+\(\kappa\in\{0{,}008;0{,}016;0{,}024;0{,}032\}\). Adaptive Meng
+selecciona 0,032 y Adaptive Meng with probing (conventional return), 0,024. Cada valor se mantiene
+para todos los perfiles, con códigos, planta de 50 W, adquisición y
+condiciones iniciales comunes.
+
+Los siete perfiles E se evalúan después de la selección inicial,
+manteniendo esos códigos y parámetros. Son 28 celdas posteriores.
+Las 76 celdas de selección y evaluación se reconstruyen de MAT existentes
+con huellas verificadas y energías previamente auditadas según la
+ecuación (10). Sus medias son 93,532\% para P\&O, 93,530\% para INC,
+94,605\% para Adaptive Meng y 95,783\% para Adaptive Meng with probing (conventional return). Los
+perfiles eran conocidos y no se presentan como validación externa ciega.
+
+Adaptive Meng with probing incorpora el retorno desarrollado después de observar
+X5 y X3 y se presenta en el grupo de desarrollo. Su presupuesto de ajuste
+incluye esa modificación adicional. La comparación conserva la pérdida
+de la versión previa en X5, la ventaja
+de INC a 0,002 en PSC-D y el resultado adverso de la final en R9.
+El recuento final de diez casos favorables se identifica como desarrollo.
+R9 permanece como comprobación posterior al cierre final, sin reajuste.
+Esta corrección no requirió nuevas simulaciones.
+
+\textbf{Evidencias en el artículo.}
+\begin{itemize}
+\item Sección 3.3, página 6: candidatos y selección única del paso. Sección 2.5, página 4: presupuesto común y separación del desarrollo posterior del retorno.
+\item Sección 4.5, páginas 8--10: comparación principal, medias y alcance de las versiones.
+\item Tabla 8, página 9: barrido de P\&O e INC. Tabla 9, página 10: perfiles A/E, ajuste común y desarrollo, con las referencias y los resultados adversos.
+\end{itemize}
+
+\textbf{Estado.} Corregida mediante una comparación principal con
+presupuestos de ajuste escalar equivalentes y la separación expresa
+del desarrollo posterior. No se afirma equivalencia del desarrollo
+completo de Adaptive Meng with probing ni superioridad universal.
+
+\input{revision_trazabilidad_20261119/evidencias_M2}
+
+\clearpage
+\pdfbookmark[0]{Observación mayor 3}{respuesta-M3}
+\section*{Observación mayor 3. Validación experimental}
+
+\textbf{Observación.} La comparación física anterior se limitaba a P\&O
+y Meng with probing en X1/X3 y no contrastaba directamente P\&O with probing
+ni una ablación. La recomendación original fue:
+\begin{quote}
+``Add experimental runs for Sondeo previo and at least one ablation, or
+explicitly restrict experimental claims to P\&O vs. Combination.''
+\end{quote}
+
+\textbf{Respuesta.} Se adoptó la primera alternativa mediante una campaña
+experimental con ESP32-S3 que comprende siete
+controladores, cinco perfiles (E1, U2, X1, X3 y X5) y cinco repeticiones
+por combinación, con 175 registros únicos. P\&O with probing tiene 25 registros.
+Adaptive Meng with probing y Adaptive Meng without periodic probing, otros 25 cada una. Se presentan
+sus eficiencias y variabilidad. El antecedente P\&O/Meng with probing se
+identifica por separado.
+
+\textbf{Metodología de ablación.} Se retira exclusivamente el sondeo
+periódico programado de Adaptive Meng with probing. Se conservan el núcleo Adaptive Meng, ganancia 0,024, adaptación y contracción, memoria y pausa acotada,
+retención de tensión, recuperación, retorno acelerado, auditorías globales
+completas y límites de duty. La variante sin sondeo mantiene, por tanto,
+las exploraciones iniciadas por auditoría. Cuatro pares MAT archivados
+comprueban la contraparte
+numérica de esta retirada, con diferencia exclusiva en \texttt{cfg(10)}.
+
+La bitácora F26 incorpora la vinculación documental de las 175 corridas con sus 25 bloques, las fuentes C y los archivos de configuración. Su cotejo con CSV1 y con el registro GMPP por bloque no presenta discrepancias. Los 25 pares de la versión final y su ablación conservan memoria, adaptación, recuperación, auditorías y retorno acelerado; difieren en la habilitación del sondeo periódico. La correspondencia de códigos de catálogo y modos serie se publica separadamente, sin modificar el CSV recibido.
+
+\textbf{Resultados y correspondencia.} Se recalculó cada eficiencia con
+la ecuación (10), promediando los cinco cocientes por grupo. Adaptive Meng
+obtiene mayores medias que el original en los cinco perfiles.
+Adaptive Meng with probing supera a P\&O en 6,884 y 8,151 puntos en X1/X3 y,
+frente a P\&O with probing, 1,376 y 2,156 puntos, respectivamente.
+Las diferencias entre Adaptive Meng with probing y la variante sin sondeo son
+\begin{itemize}
+\item En X1 se obtienen $+6{,}690$ puntos y $+6{,}605$ J, con 2/1 exploraciones.
+\item En X3 se obtienen $+8{,}804$ puntos y $+7{,}537$ J, con 4/0 exploraciones.
+\item En X5 se obtienen $-0{,}903$ puntos y $-0{,}688$ J, con 3/0 exploraciones.
+\end{itemize}
+Los recuentos son iguales en las cinco repeticiones de cada grupo.
+La tabla de correspondencia muestra la misma tendencia que la Tabla 10,
+con efecto prácticamente nulo en U2, ganancia energética en X1/X3 y coste
+en X5. El beneficio depende del perfil de operación.
+
+En E1, ambas variantes registran cero exploraciones, pero la diferencia
+es 0,739 puntos, con IC exploratorio de Welch del 95\%
+$[0{,}273;1{,}205]$. Bajo independencia y normalidad aproximada,
+la dispersión muestral registrada resulta insuficiente para explicar
+esa diferencia. Su causa permanece sin establecer, dado que el sondeo
+estuvo inactivo en ambas variantes.
+
+\newpage
+\textbf{Observación mayor 3 (continuación).}
+
+\textbf{Rectificación de recuperación.} Las 5002 muestras disponibles
+corresponden a ocho trazas de cuatro controles de la repetición 3.
+Cada traza representa una corrida. Con el criterio de al menos 95\% del GMPP
+durante 50 ms, los tiempos originales de 0,262 s en
+\texttt{EXP-2026-046} y 1,314 s en \texttt{EXP-2026-044} no se confirman.
+Se publican las métricas derivadas rectificadas $>0{,}740$ s y $>4{,}870$ s,
+respectivamente. Los valores originales permanecen en adquisición y
+\path{metricas_recuperacion_rectificadas.csv} registra los valores
+originales y rectificados, las ventanas y los umbrales. La censura se
+aplica únicamente a las corridas con traza disponible. Las energías,
+eficiencias y seis figuras se verificaron de forma independiente.
+
+\textbf{Evidencias y ubicación exacta.}
+\input{validacion_experimental/campana_175_revision/localizadores_respuesta_3.tex}
+
+\textbf{Alcance y limitaciones.} La ampliación incorpora P\&O with probing
+y una ablación experimental, conforme a los dos requisitos de la primera
+alternativa. El suplemento S2 identifica los cuatro CSV y sus huellas.
+La interpretación conserva la diferencia de causa no establecida en E1,
+las recuperaciones censuradas y el alcance de las trazas disponibles.
+
+\textbf{Estado.} Observación mayor 3 --- Corregida mediante ampliación
+de la validación experimental, en el alcance documentado anterior.
+Se incorporan P\&O with probing y una ablación con reglas conservadas,
+se mantienen los resultados de X5 y E1 y se rectifica la recuperación.
+
+\input{revision_trazabilidad_20261119/evidencias_M3}
+
+\input{validacion_experimental/observacion_4/respuesta_4}
+\input{validacion_experimental/observacion_5/respuesta_5}
+\input{validacion_experimental/observacion_6/respuesta_6}
+\input{validacion_experimental/observacion_7/respuesta_7}
+\input{validacion_experimental/observacion_8/respuesta_8}
+\input{revision_editorial/respuestas_menores}
+\input{revision_editorial/respuestas_recomendaciones}
+\clearpage
+\section*{Cuadro de verificación editorial}
+\input{revision_editorial/cuadro_verificacion}
+\end{document}

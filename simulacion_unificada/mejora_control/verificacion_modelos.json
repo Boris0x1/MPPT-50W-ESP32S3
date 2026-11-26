@@ -1,0 +1,19 @@
+{
+  "correcta": true,
+  "modelos": [
+    {
+      "modelo": "MPPT_50W_Extendido.slx",
+      "sha256": "8dc61972fef3cea2d8b720487f8b36bbab32adc9cec633425e2cc94ade704ee9",
+      "controlador_sha256": "6fb54ca0c6caa40a921162131cbf3ee5a48a5c19ce650d8a9c11e804e07dc257",
+      "componentes_identicos": 11,
+      "codigo_embebido_identico": true
+    },
+    {
+      "modelo": "MPPT_50W_Combinacion_Mejorada.slx",
+      "sha256": "4f2b6e2c2dc8aaa54f0a500548163c81cd66b86a693a62a99d75d7efb17e1b3f",
+      "controlador_sha256": "e8c045d339c498cdd2823339cbce255f5a7789cc9968a516ce493a9a0668215c",
+      "componentes_identicos": 11,
+      "codigo_embebido_identico": true
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+\input{simulacion_unificada/revision_docente/tabla_barrido.tex}
+La media de ajuste selecciona $h=0,004$ para P\&O y $h=0,004$ para INC (Tabla~\ref{tab:barrido_pasos}). La Tabla~\ref{tab:pasos_evaluacion} aplica esos pasos a todo el banco. El estudio adicional comprende 24 celdas de ajuste y catorce de evaluación. Se generan 33 simulaciones nuevas, incluida la regresión de E1; las demás celdas reutilizan trazas originales con huella verificada.
+
+\input{simulacion_unificada/revision_docente/tabla_evaluacion.tex}
+En E1, P\&O pasa de 87,559\% a 92,847\%, y el contraste Meng V/I menos P\&O cambia de $+6,180$ a $+0,893$ puntos porcentuales. Por tanto, la ventaja frente al paso de referencia no se interpreta como una propiedad independiente del ajuste del comparador.
+
+La Meng with probing conserva en E1 un rango final de 0,960\,mW, frente a 394,108\,mW de P\&O seleccionado, con eficiencias de 88,490\% y 92,847\%, respectivamente. El beneficio de estabilidad se presenta junto con su coste energético. El ajuste por media tampoco mejora todas las filas: en PSC-D, P\&O pasa de 95,001\% a 86,895\%. Se conservan ambos valores para mostrar ese compromiso.
+
+En los siete perfiles de evaluación, la Meng with probing captura más energía que P\&O seleccionado en 2/7 casos y que INC seleccionado en 2/7; P\&O with probing lo hace en 2/7 y 2/7, respectivamente. La ablación se conserva con sus parámetros comunes y sigue identificando los beneficios y costes condicionales de cada retirada. El rango de pasos es finito; si la selección alcanza su extremo superior, no demuestra que se haya encontrado el óptimo de esa familia. La comparación tampoco valida controladores globales no implementados ni generaliza fuera del banco.

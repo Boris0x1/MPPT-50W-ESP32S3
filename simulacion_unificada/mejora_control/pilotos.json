@@ -1,0 +1,62 @@
+[
+  {
+    "perfil": "U2_rampa",
+    "control": "Meng_ext",
+    "ganancia": 0.024,
+    "variante": "Completo",
+    "etapa": "pilotos",
+    "eta_E": 98.378738022982461,
+    "energia_J": 98.302418133043915,
+    "referencia_J": 99.922422373500353,
+    "eta_final": 100.04037956840088,
+    "rizado_W": 0.0045331604712792739,
+    "exploraciones": 0,
+    "archivo": "datos/U2_rampa__Meng_ext__g24000__Completo__6fb54ca0.mat",
+    "sha256": "5eb02f767500706f5357e8abd54bf412e427365daf60fb3fd559467e2deaea9a"
+  },
+  {
+    "perfil": "U2_rampa",
+    "control": "Combinacion_ext",
+    "ganancia": 0.024,
+    "variante": "Completo",
+    "etapa": "pilotos",
+    "eta_E": 98.662471354240154,
+    "energia_J": 98.58593135071763,
+    "referencia_J": 99.922422373500353,
+    "eta_final": 100.03522487308548,
+    "rizado_W": 0.00033825180924296205,
+    "exploraciones": 0,
+    "archivo": "datos/U2_rampa__Combinacion_ext__g24000__Completo__6fb54ca0.mat",
+    "sha256": "39f57c5b69720cad8a327b9b9bc5cb686e3aca630017960b4570181c8ccb160e"
+  },
+  {
+    "perfil": "X1_escalones_y_carga",
+    "control": "Meng_ext",
+    "ganancia": 0.024,
+    "variante": "Completo",
+    "etapa": "pilotos",
+    "eta_E": 87.727383604188276,
+    "energia_J": 86.907691323275856,
+    "referencia_J": 99.065636922889723,
+    "eta_final": 100.05114420413584,
+    "rizado_W": 0.0040253403645209573,
+    "exploraciones": 0,
+    "archivo": "datos/X1_escalones_y_carga__Meng_ext__g24000__Completo__6fb54ca0.mat",
+    "sha256": "250ea576ae73984e7c2725a2ada82e6653fd679f039b1291e02fdbbbf16fafc3"
+  },
+  {
+    "perfil": "X1_escalones_y_carga",
+    "control": "Combinacion_ext",
+    "ganancia": 0.024,
+    "variante": "Completo",
+    "etapa": "pilotos",
+    "eta_E": 87.826002314705448,
+    "energia_J": 87.005388576974823,
+    "referencia_J": 99.065636922889723,
+    "eta_final": 100.05001486203635,
+    "rizado_W": 0.00018502172741818868,
+    "exploraciones": 2,
+    "archivo": "datos/X1_escalones_y_carga__Combinacion_ext__g24000__Completo__6fb54ca0.mat",
+    "sha256": "efc99381fece77325db58d326455ef4b561d6b3b1d2452afb1e46c80a3b5b8a2"
+  }
+]

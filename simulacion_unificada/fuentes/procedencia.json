@@ -1,0 +1,22 @@
+{
+  "articulo": {
+    "path": "C:\\Users\\dbori\\Downloads\\1-s2.0-S2352484725002653-main.pdf",
+    "sha256": "8d221508229317872eed15c830fba8ab84e6172a4e69d34669c5ba15f087482c"
+  },
+  "modelo_sondeo_original": {
+    "path": "C:\\Users\\dbori\\Documents\\Codex\\2026-11-06\\ana\\outputs\\Sondeo_MPPT_VI\\MPPT_50W_VI_Sondeo.slx",
+    "sha256": "02e29d8d8ebc94069788e8b178547e612dadd8ec136388fe3354c4987df270ab"
+  },
+  "control_sondeo_original": {
+    "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\simulacion_unificada\\fuentes\\sondeo_original.m",
+    "sha256": "39fb775f99d67000c40343314cbca487666e6ad262a87dc144bdaab8377c6fdd"
+  },
+  "controlador_actual": {
+    "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\simulacion_unificada\\mppt_unificado_50w.m",
+    "sha256": "b92096986ba6383cecf954520fecaff7a73d7c7efcf332a0cf11223fffcad6d5"
+  },
+  "referencia_estatica": {
+    "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\simulacion_unificada\\fuentes\\referencia_psc.m",
+    "sha256": "0de99a9930e311c78e110333016893cdd0fa1992f9722cf30ee21a1b2447240e"
+  }
+}

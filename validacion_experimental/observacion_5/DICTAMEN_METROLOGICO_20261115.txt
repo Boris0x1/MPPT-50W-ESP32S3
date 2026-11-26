@@ -1,0 +1,35 @@
+DOCUMENTO HISTÓRICO DE UNA ETAPA ANTERIOR
+El dictamen vigente incorpora los registros térmicos y de barridos posteriores.
+Consultar DICTAMEN_FINAL_OBSERVACION_5.txt y cierre_bloques_verificacion.json.
+
+DICTAMEN ACTUALIZADO — CONVENCIÓN REVISADA k=2
+
+La hipótesis U_rel,ref=0.003, k=2 y u_rel,ref=0.0015 permite interpretar
+coherentemente la referencia GMPP y la componente relativa de potencia.
+La propagación nominal independiente reproduce U_eta,ref=0.003*sqrt(2)*eta.
+Se conserva la totalidad de los números originales.
+
+La independencia no está acreditada experimentalmente. Se conserva como
+escenario nominal y se evalúa rho_E en [-1,1], con rango relativo expandido
+[0,0.006]. Una ganancia común estable se cancela; offsets y residuos pueden persistir.
+
+Esta definición se adopta explícitamente en la metodología revisada. No se
+presenta como recuperación del procesamiento original ni especificación de TI.
+El presupuesto INA226–shunt se mantiene diferenciado y no se suma automáticamente.
+
+La cobertura del campo completo Incertidumbre_Combinada_W no queda fijada por
+la convención del término relativo. Sus dos ramas adicionales necesitan escalas
+y covarianzas definidas. Por ello se distingue coherencia de referencia de
+acreditación del presupuesto instrumental total, que permanece parcial.
+
+No se recalcularon las estadísticas de la campaña ni se alteraron los CSV.
+Las respuestas de las observaciones 1, 2 y 3 se conservan. No se cierra la 6.
+
+EVIDENCIA ESTÁTICA ADICIONAL
+Se incorporaron cuatro pares de contrastación Fluke 87V/INA226, sin cambios.
+La aclaración de Hi-Res resuelve la resolución declarada, no la exactitud:
+el manual conserva el efecto absoluto de los dígitos mediante factor diez.
+Se observa compatibilidad nominal conjunta en los cuatro puntos, pero no
+se demuestra cobertura uniforme de 0.3 % ni se aíslan errores de pistas/contactos.
+El cierre total se mantiene parcial. Ver sección de contrastación de S3 y
+contrastacion_fluke_verificacion.json para los cálculos y condiciones.

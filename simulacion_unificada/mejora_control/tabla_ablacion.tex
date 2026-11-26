@@ -1,0 +1,34 @@
+\begin{table*}[!t]\centering\small
+\caption{Ablación de las extensiones. $\Delta E=E_{variante}-E_{completo}$: un valor positivo favorece la retirada. El paso fijo es 0,004. El rango usa potencia sin promediar y $N$ cuenta exploraciones antes del fin. La retirada del sondeo conserva auditorías completas y recuperación.}\label{tab:ablacion_extension}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lllrrrr}\toprule
+Control & Perfil & Variante & $\eta_E$ (\%) & $\Delta E$ (J) & Rango (mW) & $N$ (conteo)\\\midrule
+Adaptive Meng & U2 & Completo & 98,507 & 0,000 & 38,428 & 0\\
+Adaptive Meng & U2 & Sin memoria & 98,460 & -0,048 & 8,921 & 0\\
+Adaptive Meng & U2 & Sin adaptación & 97,631 & -0,875 & 130,545 & 0\\
+\addlinespace[2pt]
+Adaptive Meng & X1 & Completo & 87,720 & 0,000 & 21,345 & 0\\
+Adaptive Meng & X1 & Sin memoria & 87,700 & -0,019 & 6,639 & 0\\
+Adaptive Meng & X1 & Sin adaptación & 86,507 & -1,202 & 392,574 & 0\\
+\addlinespace[2pt]
+Adaptive Meng with probing & U2 & Completo & 98,662 & 0,000 & 0,338 & 0\\
+Adaptive Meng with probing & U2 & Sin memoria & 98,543 & -0,119 & 0,209 & 0\\
+Adaptive Meng with probing & U2 & Sin adaptación & 97,920 & -0,742 & 0,269 & 0\\
+Adaptive Meng with probing & U2 & Sin sondeo & 98,662 & 0,000 & 0,338 & 0\\
+Adaptive Meng with probing & U2 & Sin memoria ni adaptación & 97,798 & -0,864 & 1,024 & 0\\
+\addlinespace[2pt]
+Adaptive Meng with probing & X1 & Completo & 87,826 & 0,000 & 0,185 & 2\\
+Adaptive Meng with probing & X1 & Sin memoria & 87,857 & 0,031 & 1,450 & 2\\
+Adaptive Meng with probing & X1 & Sin adaptación & 76,761 & -10,962 & 5,629 & 3\\
+Adaptive Meng with probing & X1 & Sin sondeo & 86,432 & -1,381 & 0,208 & 1\\
+Adaptive Meng with probing & X1 & Sin memoria ni adaptación & 76,754 & -10,969 & 36,865 & 3\\
+\addlinespace[2pt]
+Adaptive Meng with probing & X3 & Completo & 90,443 & 0,000 & 0,741 & 4\\
+Adaptive Meng with probing & X3 & Sin sondeo & 83,662 & -5,807 & 0,089 & 0\\
+\addlinespace[2pt]
+Adaptive Meng with probing & X5 & Completo & 98,802 & 0,000 & 0,845 & 3\\
+Adaptive Meng with probing & X5 & Sin sondeo & 99,510 & 0,540 & 0,801 & 0\\
+Adaptive Meng with probing & X5 & Sin retorno acelerado & 98,590 & -0,162 & 0,845 & 3\\
+\addlinespace[2pt]
+\bottomrule
+\end{tabular}\end{table*}

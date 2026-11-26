@@ -1,0 +1,14 @@
+{
+  "fecha_utc": "2026-11-13T06:10:31.887649+00:00",
+  "codigo_Meng_sha256": "6fb54ca0c6caa40a921162131cbf3ee5a48a5c19ce650d8a9c11e804e07dc257",
+  "codigo_Combinacion_sha256": "e8c045d339c498cdd2823339cbce255f5a7789cc9968a516ce493a9a0668215c",
+  "ganancia_Meng": 0.032,
+  "ganancia_Combinacion": 0.024,
+  "cambio": "Retorno direccional: solo al subir duty hacia un punto previamente medido se admite 0.10; al bajar duty se conserva 0.03. Sin identificar perfiles, irradiancia ni carga.",
+  "regla_ablacion": "cfg(1)=1 restaura el retorno original y reproduce V1.",
+  "estado": "Prototipo de desarrollo; R8 no ejecutado y no se presenta como validacion independiente de esta revision.",
+  "revision_fecha_utc": "2026-11-13T12:56:05.130392+00:00",
+  "resultado_retorno_solo_eta_X5": 98.70128075,
+  "confirmacion_pico": "Prototipo descartado: no cambio el resultado X5 respecto a retorno 0.05. Fuente y traza conservadas.",
+  "motivo": "Retorno 0.10 en ambas direcciones mejoro X5 pero redujo X3 a 85.15992437%; se descarta como mejora global. La regla direccional se prueba sin nueva ganancia."
+}

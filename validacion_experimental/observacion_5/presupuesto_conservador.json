@@ -1,0 +1,55 @@
+{
+  "status": "Conditional numerical electrical budget completed; actual total closure not demonstrated",
+  "new_statistics": false,
+  "new_experiments": false,
+  "new_simulations": false,
+  "original_csvs_changed": false,
+  "parameters": [
+    {
+      "scenario": "nominal_25C",
+      "delta_T_INA_C": 0,
+      "gain_limit_each_channel": 0.001,
+      "bus_additive_limit_V": 0.008125,
+      "current_additive_limit_A": 0.0023278493607054537,
+      "C_W": 0.15038149076145207,
+      "common_mode_limit_referred_to_shunt_V": 1.202849360705454e-05,
+      "V_read_domain_max_V": 36.0,
+      "I_read_domain_max_A": 8.192,
+      "effective_shunt_relative_bound": 0.01
+    },
+    {
+      "scenario": "INA_rated_temperature_envelope",
+      "delta_T_INA_C": 100,
+      "gain_limit_each_channel": 0.006,
+      "bus_additive_limit_V": 0.012125,
+      "current_additive_limit_A": 0.0033278493607054537,
+      "C_W": 0.21917092715889488,
+      "common_mode_limit_referred_to_shunt_V": 1.202849360705454e-05,
+      "V_read_domain_max_V": 36.0,
+      "I_read_domain_max_A": 8.192,
+      "effective_shunt_relative_bound": 0.01
+    }
+  ],
+  "rows": 175,
+  "groups": 35,
+  "curves": 15,
+  "assumptions": [
+    "Native shunt/R0 current conversion with R0=0.01 ohm",
+    "Effective shunt within +/-1 percent during acquisition (nominal tolerance known, thermal extension unverified)",
+    "Readings within published INA226 bus/shunt domain",
+    "Nominal profile durations and reference run/window correspondence as recorded",
+    "Supply fixed at specified 3.3 V; published CMRR 126 dB applied to the stated domain",
+    "No unidentified calibration-scaling, wiring, clock or sweep-mismatch error"
+  ],
+  "not_bounded": [
+    "Effective shunt thermal drift beyond nominal tolerance",
+    "Actual current scaling when different from native conversion",
+    "Reference-window mismatch, timebase mismatch and continuous-versus-discrete maximum"
+  ],
+  "source_hashes": {
+    "1_Campana_175_Corridas.csv": "80ca5a9b0bfd8dd635b8fd0a4c9a9fa462b532b65d26c8d8124005078a75de8e",
+    "2_Tabla_Estadistica.csv": "8ddfafa4cb69d0e789069b6b0d12efa06ec0d4e3e4873c766c161ab26c19984b",
+    "3_Trazas_X1_X3_5002_Muestras.csv": "3a3024792a51ce39e0f3c8c9724cfdb1568e9635f13f1669605f95ff3c9bded8",
+    "4_Curvas_IV_1500_Puntos.csv": "f8fc4ae98b707f35d542ad5c1fdb8a0aaa754878e5b3fbb08bccbebfd5b6218c"
+  }
+}

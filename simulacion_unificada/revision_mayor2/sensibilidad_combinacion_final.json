@@ -1,0 +1,134 @@
+[
+  {
+    "perfil": "U2_rampa",
+    "ganancia": 0.008,
+    "eta_E": 98.220937623316885,
+    "energia_J": 98.1447401511768,
+    "referencia_J": 99.92242237349403,
+    "archivo": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\simulacion_unificada\\revision_mayor2\\datos\\U2_rampa__g08000__barrido.mat",
+    "sha256": "930552ff3636aece0ad7965f840c9151649c0bce55b444fb71835e54a395abe4",
+    "origen": "nuevo",
+    "elapsed_s": 75.3570188
+  },
+  {
+    "perfil": "PSC_moderado",
+    "ganancia": 0.008,
+    "eta_E": 98.5307771207645,
+    "energia_J": 20.769245676890666,
+    "referencia_J": 21.0789423201593,
+    "archivo": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\simulacion_unificada\\revision_mayor2\\datos\\PSC_moderado__g08000__barrido.mat",
+    "sha256": "5e4a1e93b7f3b07685b8d5cc649703ce35b4615ddc75e057c3fee7523fabb20e",
+    "origen": "nuevo",
+    "elapsed_s": 50.3394177
+  },
+  {
+    "perfil": "X1_escalones_y_carga",
+    "ganancia": 0.008,
+    "eta_E": 72.26811046273734,
+    "energia_J": 71.5928639220482,
+    "referencia_J": 99.065636922889652,
+    "archivo": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\simulacion_unificada\\revision_mayor2\\datos\\X1_escalones_y_carga__g08000__barrido.mat",
+    "sha256": "3c390478d9c5854772d71e9f1ca663a629bac67b9d5ef44f785b75780983f211",
+    "origen": "nuevo",
+    "elapsed_s": 97.4249422
+  },
+  {
+    "perfil": "U2_rampa",
+    "ganancia": 0.016,
+    "eta_E": 98.08710543638297,
+    "energia_J": 98.011011788077013,
+    "referencia_J": 99.92242237349403,
+    "archivo": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\simulacion_unificada\\revision_mayor2\\datos\\U2_rampa__g16000__barrido.mat",
+    "sha256": "b2dd0dd375e33a76c0f2226ca4e690b036a79e83339f4b4d7f402abc433522f5",
+    "origen": "nuevo",
+    "elapsed_s": 76.3388161
+  },
+  {
+    "perfil": "PSC_moderado",
+    "ganancia": 0.016,
+    "eta_E": 98.612926849680633,
+    "energia_J": 20.786561970865062,
+    "referencia_J": 21.0789423201593,
+    "archivo": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\simulacion_unificada\\revision_mayor2\\datos\\PSC_moderado__g16000__barrido.mat",
+    "sha256": "bdf553fc8e71f65dcfeca107af60c3601690baa76fc25c62f7039d74d9b2aa55",
+    "origen": "nuevo",
+    "elapsed_s": 57.3754733
+  },
+  {
+    "perfil": "X1_escalones_y_carga",
+    "ganancia": 0.016,
+    "eta_E": 87.750878083165986,
+    "energia_J": 86.930966278516763,
+    "referencia_J": 99.065636922889652,
+    "archivo": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\simulacion_unificada\\revision_mayor2\\datos\\X1_escalones_y_carga__g16000__barrido.mat",
+    "sha256": "4d0989f9d698b289cf5ffc208dd55270e12703e1de8f436ee4a5cc633af70e74",
+    "origen": "nuevo",
+    "elapsed_s": 92.0584553
+  },
+  {
+    "perfil": "U2_rampa",
+    "ganancia": 0.024,
+    "eta_E": 98.6624713542473,
+    "energia_J": 98.585931350718553,
+    "referencia_J": 99.92242237349403,
+    "archivo": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\simulacion_unificada\\mejora_control\\datos_retorno\\U2_rampa__Completo__e8c045d3.mat",
+    "sha256": "a025f5c105d639f7ec27b8906fb859bd6d751ff29c166bd4060962967d634237",
+    "origen": "reutilizado",
+    "elapsed_s": 30.2847653
+  },
+  {
+    "perfil": "PSC_moderado",
+    "ganancia": 0.024,
+    "eta_E": 98.6201665437907,
+    "energia_J": 20.788088021810683,
+    "referencia_J": 21.0789423201593,
+    "archivo": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\simulacion_unificada\\mejora_control\\datos_retorno\\PSC_moderado__Completo__e8c045d3.mat",
+    "sha256": "ba6a2037210b9ad6d4bbb6f459bbb8c72a6073fc6be6bcda55b2bcd9fedf80b4",
+    "origen": "reutilizado",
+    "elapsed_s": 22.7067432
+  },
+  {
+    "perfil": "X1_escalones_y_carga",
+    "ganancia": 0.024,
+    "eta_E": 87.8260023147057,
+    "energia_J": 87.005388576975022,
+    "referencia_J": 99.065636922889652,
+    "archivo": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\simulacion_unificada\\mejora_control\\datos_retorno\\X1_escalones_y_carga__Completo__e8c045d3.mat",
+    "sha256": "97cf188d81956cb606d1c6a5bfa657ca7d4bfa12b91e5ed085cd59381936b36c",
+    "origen": "reutilizado",
+    "elapsed_s": 42.1296284
+  },
+  {
+    "perfil": "U2_rampa",
+    "ganancia": 0.032,
+    "eta_E": 98.682133441665144,
+    "energia_J": 98.605578184755657,
+    "referencia_J": 99.92242237349403,
+    "archivo": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\simulacion_unificada\\revision_mayor2\\datos\\U2_rampa__g32000__barrido.mat",
+    "sha256": "76fd3b34272cca6464217eaab04983167798cee64967e60bc66d64116c30aab6",
+    "origen": "nuevo",
+    "elapsed_s": 78.1822193
+  },
+  {
+    "perfil": "PSC_moderado",
+    "ganancia": 0.032,
+    "eta_E": 98.800971961241345,
+    "energia_J": 20.826199891466825,
+    "referencia_J": 21.0789423201593,
+    "archivo": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\simulacion_unificada\\revision_mayor2\\datos\\PSC_moderado__g32000__barrido.mat",
+    "sha256": "2e6adccd6405f78e51069055b30b2d9a696849ff3bd8266656a811286bf7a319",
+    "origen": "nuevo",
+    "elapsed_s": 48.4547023
+  },
+  {
+    "perfil": "X1_escalones_y_carga",
+    "ganancia": 0.032,
+    "eta_E": 72.624818372604082,
+    "energia_J": 71.94623888491202,
+    "referencia_J": 99.065636922889652,
+    "archivo": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\simulacion_unificada\\revision_mayor2\\datos\\X1_escalones_y_carga__g32000__barrido.mat",
+    "sha256": "0414819d3771b99be6f741bd558ee0a14d111ca1279d450ecec1486d61006271",
+    "origen": "nuevo",
+    "elapsed_s": 109.0118165
+  }
+]

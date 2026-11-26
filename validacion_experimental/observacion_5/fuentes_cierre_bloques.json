@@ -1,0 +1,12 @@
+{
+  "6_Caracterizacion_Termica_Shunt_R010.csv": {
+    "source": "C:\\Users\\dbori\\Downloads\\6_Caracterizacion_Termica_Shunt_R010.csv",
+    "copy": "validacion_experimental/observacion_5/6_Caracterizacion_Termica_Shunt_R010.csv",
+    "sha256": "462e2d38dd0820a6078678e4cf513d8643b5d8dd86150b1ab242bf35e74171bd"
+  },
+  "7_Registro_Procedimiento_Barridos_GMPP_por_Bloque.csv": {
+    "source": "C:\\Users\\dbori\\Downloads\\7_Registro_Procedimiento_Barridos_GMPP_por_Bloque.csv",
+    "copy": "validacion_experimental/observacion_5/7_Registro_Procedimiento_Barridos_GMPP_por_Bloque.csv",
+    "sha256": "98abef58a73f058ef096636675b12152001ecf21bec296acbacef799aece0a85"
+  }
+}

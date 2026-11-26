@@ -1,0 +1,16 @@
+{
+  "correcta": true,
+  "delta_eta_pp": 7.1480599217466079E-12,
+  "corrida": {
+    "perfil": "U2_rampa",
+    "ganancia": 0.024,
+    "eta_E": 98.6624713542473,
+    "energia_J": 98.585931350718553,
+    "referencia_J": 99.92242237349403,
+    "archivo": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\simulacion_unificada\\revision_mayor2\\datos\\U2_rampa__g24000__regresion.mat",
+    "sha256": "486116acf20aff3b4cee9fee404300b481a7ac7e5c6963a5a9a107a81e6c40b1",
+    "origen": "nuevo",
+    "elapsed_s": 166.0455359
+  },
+  "original": "datos_retorno/U2_rampa__Completo__e8c045d3.mat"
+}

@@ -1,0 +1,71 @@
+\section{Resultados de simulación}\label{sec:resultados}
+Los diez perfiles de la Tabla~\ref{tab:casos} constituyen el banco principal de desarrollo. Se presentan primero los controles de referencia para contextualizar la réplica publicada, la integración base y las extensiones propias. La sección~\ref{sec:resultados_ajuste} presenta la comparación ampliada. Las figuras se concentran en las variantes nuevas. Las trazas y figuras de referencia permanecen en el material complementario.
+
+\subsection{Banco de referencia}
+La Tabla~\ref{tab:energia_final} reúne las seis estrategias originales, con P\&O e INC a $h=0{,}002$. Meng V/I alcanza 93,739\% en E1, frente a 87,559\% de P\&O, y 98,506\% y 98,565\% en PSC-F y PSC-M. Su mayor paso acelera el arranque. En PSC-D, sin embargo, obtiene 85,896\%, frente a 95,054\% de INC, lo que muestra la dependencia respecto del perfil. En E2 y E3 también queda por debajo de P\&O. La comparación con Adaptive Meng se presenta en la evaluación ampliada.
+
+\input{simulacion_unificada/tabla_energia.tex}
+
+En E1, la integración base reduce el rango eléctrico final de 2,324 W de Meng V/I a 0,960 mW, con eficiencias de 93,739\% y 88,490\%, respectivamente. P\&O with probing alcanza 0,415 mW. La retención reduce oscilación, pero esa reducción no implica una ganancia simultánea de energía. El contraste con las extensiones y los clásicos seleccionados se presenta después con ambas métricas.
+
+\subsection{Máximos remotos y coste de explorar}
+En las seis configuraciones de referencia, P\&O with probing obtiene los mejores valores de X1 y X3, con 91,680\% y 91,327\%, frente a 80,827\% y 91,229\% de la Meng with probing. En X1, el supervisor previo confirma el 95\% durante 50 ms en \SI{0.260}{s} desde el cambio de \SI{2.43}{s}. Los cruces puntuales de Meng V/I no cumplen ese criterio sostenido. En X3, ambos supervisores confirman recuperación en \SI{1.972}{s}, mientras los cuatro controles locales no la confirman en los \SI{4.87}{s} observados. La Tabla~\ref{tab:remotos} conserva las censuras y tiempos confirmados.
+
+\input{simulacion_unificada/tabla_recuperacion.tex}
+
+En X5, Meng V/I alcanza 99,171\%, frente a 94,834\% de P\&O with probing y 94,789\% de la Meng with probing. Las visitas no compensan aquí su coste integral. La ablación mide ese balance sin retirar recuperación ni auditorías globales.
+
+\subsection{Ablación de la integración base}
+La Tabla~\ref{tab:ablacion_integrada} conserva las cinco configuraciones en los cuatro perfiles, incluidas las retiradas que superan al integrado. Un $\Delta E$ positivo favorece retirar el componente. En U2, retirar memoria eleva $\eta_E$ de 96,837\% a 97,232\%. Retirar adaptación la reduce a 95,613\%. Desactivar sólo el sondeo conserva 96,837\%, coherente con su habilitación condicional.
+
+\input{simulacion_unificada/tabla_ablacion.tex}
+
+En X1, retirar memoria alcanza 81,734\%, retirar adaptación 80,536\% y retirar ambas 91,680\%. Para los indicadores de memoria y adaptación, el contraste factorial
+\begin{equation}
+\mathcal I=\eta_{11}-\eta_{10}-\eta_{01}+\eta_{00}
+\label{eq:interaccion}
+\end{equation}
+es 10,237 puntos porcentuales en X1 y 0,938 en U2. Cuantifica interacción determinista, sin significancia estadística ni atribución aditiva. P\&O with probing inicia su visita corta en \SI{2.464}{s}, tras el cambio de \SI{2.43}{s}. La Meng with probing la inicia antes, en \SI{2.276}{s}, y su visita profunda llega en \SI{3.326}{s}. Cambiar el núcleo local altera así qué visita observa el máximo remoto.
+
+Mantener el sondeo añade \SI{8.055}{J} en X1 y \SI{2.183}{J} en X3, frente a su retirada. Las eficiencias pasan de 72,697\% a 80,827\% y de 88,680\% a 91,229\%. En X3 mejora la recuperación de 3,042 a \SI{1.972}{s}. En X5, retirar el sondeo recupera \SI{1.885}{J}, eleva la eficiencia a 97,258\% y reduce las exploraciones de cinco a una, conservando la auditoría global. El balance energético del sondeo depende, por tanto, del perfil.
+
+\subsection{Sensibilidad numérica del control base}
+\input{simulacion_unificada/tabla_sensibilidad.tex}
+Al reducir el paso eléctrico de 2 a \SI{0.5}{\micro\second}, $\eta_E$ cambia $-0{,}001828$ puntos porcentuales en U2 y $+0{,}164705$ en X1 (Tabla~\ref{tab:sensibilidad}). La comprobación no compensa la brecha de X1 frente al supervisor previo ni prueba convergencia general. Se conservan las ventanas y tasas de registro. La comprobación de las extensiones en X5 se presenta por separado.
+
+\subsection{Extensiones y comparación con paso seleccionado}\label{sec:resultados_ajuste}
+El ajuste de los comparadores clásicos y la Tabla~\ref{tab:barrido_pasos} se conservan como referencia.
+\input{simulacion_unificada/revision_docente/tabla_barrido.tex}
+\input{simulacion_unificada/mejora_control/resultados_manuscrito.tex}
+\input{simulacion_unificada/mejora_control/sensibilidad_manuscrito.tex}
+
+\begin{figure*}[!t]\centering
+\includegraphics[width=.98\linewidth]{comparacion_extensiones.pdf}
+\caption{Potencia simulada de Adaptive Meng, Adaptive Meng with probing (desarrollo) y P\&O seleccionado. Promedio retenido de \SI{1}{ms}, con puntos cada \SI{1}{ms}, sin suavizado adicional. La Tabla~\ref{tab:energia_final} reúne las seis estrategias del banco de referencia, incluida Fixed-step Meng; la Tabla~\ref{tab:pasos_evaluacion} distingue la comparación ampliada de la evolución final.}\label{fig:extensiones}
+\end{figure*}
+
+\begin{figure*}[!t]\centering
+\includegraphics[width=.98\linewidth]{rango_extensiones_E1.pdf}
+\caption{Potencia eléctrica simulada sin promediar al final de E1. El panel derecho amplía las desviaciones de las extensiones en la ventana mostrada. Los rangos numéricos usan la ventana completa de \SI{170}{ms}.}\label{fig:rango_extensiones}
+\end{figure*}
+
+\subsection{Ablación de las extensiones}
+\input{simulacion_unificada/mejora_control/ablacion_manuscrito.tex}
+
+\subsection{Comprobación adicional R9}
+\input{simulacion_unificada/mejora_control/reservado_manuscrito.tex}
+
+La sección siguiente presenta el antecedente experimental del control base y la campaña ampliada, con sus comparadores, métricas energéticas y verificación de recuperación.
+
+
+\begin{table*}[!t]\centering\small
+\caption{Relación entre afirmaciones y evidencia numérica o experimental. Se identifica el ámbito de cada afirmación y se conserva su alcance específico.}\label{tab:evidencia}
+\begin{tabular}{p{4.4cm}p{5.0cm}p{7.3cm}}\toprule
+Afirmación y ámbito & Evidencia & Alcance\\\midrule
+Simulación: la comparación principal conserva un ajuste escalar común & Tabla~\ref{tab:pasos_evaluacion}; secciones 3.3 y 3.5 & Cuatro controles, doce celdas de ajuste por control y siete perfiles posteriores conocidos; final separada como desarrollo.\\
+Simulación: energía, rango y seguimiento global son propiedades distintas & Fig.~\ref{fig:rango_extensiones}; Tabla~\ref{tab:pasos_evaluacion}; material suplementario S1 & E1 y R9: el rango pequeño no garantiza terminar cerca del GMPP.\\
+Simulación: el sondeo ayuda o cuesta energía según el perfil & Tablas~\ref{tab:ablacion_integrada} y~\ref{tab:ablacion_extension} & Retiradas en el control base y las extensiones, conservando auditorías globales.\\
+Simulación: memoria y adaptación interactúan en el supervisor & Tablas~\ref{tab:ablacion_integrada} y~\ref{tab:ablacion_extension}; ecuación~\eqref{eq:interaccion} & Contraste factorial determinista; no es significancia estadística ni atribución aditiva.\\
+Experimentación: mejoras medias de Adaptive Meng y ventajas de la final frente a P\&O en X1/X3 & Fig.~\ref{fig:campana_eficiencia}; Tabla~\ref{tab:campana_contrastes}; sección~\ref{sec:campana_fuentes} & Campaña de 175 corridas, siete controles y cinco perfiles; cinco repeticiones por grupo e IC95.\\
+Experimentación: beneficio y coste del sondeo & Fig.~\ref{fig:campana_ablacion}; Tabla~\ref{tab:correspondencia_ablacion}; sección~\ref{sec:campana_correspondencia} & Ablación con cinco repeticiones: beneficio en X1/X3 y coste en X5. E1 conserva una causa no establecida; las trazas representan corridas específicas.\\\bottomrule
+\end{tabular}\end{table*}

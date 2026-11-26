@@ -1,0 +1,14 @@
+[
+  {
+    "path": "simulacion_unificada/tabla_recuperacion.tex",
+    "decimal_commas_grouped": 9
+  },
+  {
+    "path": "simulacion_unificada/mejora_control/sensibilidad_manuscrito.tex",
+    "decimal_commas_grouped": 2
+  },
+  {
+    "path": "simulacion_unificada/mejora_control/ablacion_manuscrito.tex",
+    "decimal_commas_grouped": 3
+  }
+]

@@ -1,0 +1,15 @@
+Ejecucion comprobada del estudio de simulacion
+MATLAB 24.2 (R2024b) Update 10
+Simulink y Simscape Electrical Specialized Power Systems de esa instalacion.
+
+Generacion de las tablas de esta revision
+Python 3 con biblioteca estandar. No requiere NumPy, SciPy ni Matplotlib.
+
+Regeneracion de figuras y auditorias Python del banco historico
+NumPy 2.0 o posterior, SciPy y Matplotlib.
+El evaluador usa numpy.trapezoid y scipy.io.loadmat con simplify_cells.
+Estas bibliotecas no se duplican dentro del proyecto.
+
+Compilacion del articulo y de la respuesta
+pdfLaTeX, BibTeX y paquetes LaTeX indicados en los preambulos.
+La respuesta usa TikZ. Se utiliza MiKTeX en la laptop de los autores.

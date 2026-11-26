@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-14",
+  "checked_directory": "C:/Users/dbori/Downloads",
+  "recursive_filename_search_for_synthetic_labels": "no matches",
+  "current_supplied_files": [
+    {
+      "name": "1_Campana_175_Corridas.csv",
+      "sha256": "80ca5a9b0bfd8dd635b8fd0a4c9a9fa462b532b65d26c8d8124005078a75de8e",
+      "unchanged": true
+    },
+    {
+      "name": "2_Tabla_Estadistica.csv",
+      "sha256": "8ddfafa4cb69d0e789069b6b0d12efa06ec0d4e3e4873c766c161ab26c19984b",
+      "unchanged": true
+    },
+    {
+      "name": "3_Trazas_X1_X3_5002_Muestras.csv",
+      "sha256": "3a3024792a51ce39e0f3c8c9724cfdb1568e9635f13f1669605f95ff3c9bded8",
+      "unchanged": true
+    },
+    {
+      "name": "4_Curvas_IV_1500_Puntos.csv",
+      "sha256": "f8fc4ae98b707f35d542ad5c1fdb8a0aaa754878e5b3fbb08bccbebfd5b6218c",
+      "unchanged": true
+    }
+  ],
+  "previous_recorded_counterparts": [
+    {
+      "name": "1_Campana_175_Corridas_SINTETICAS.csv",
+      "currently_exists": false,
+      "previously_recorded_sha256": "838102f55411da128b9d07c1dd87313eab4988902688dc12cf317e56ccb3f369"
+    },
+    {
+      "name": "2_Tabla_Estadistica_SINTETICA_RECALCULADA.csv",
+      "currently_exists": false,
+      "previously_recorded_sha256": "3060b741a1659817cce82978240b65beeb551f96997310d3063630e1b819ab76"
+    },
+    {
+      "name": "3_Trazas_X1_X3_5002_Muestras_SINTETICAS.csv",
+      "currently_exists": false,
+      "previously_recorded_sha256": "e4d38f13af5b6ab8e94f3c43bdf80e035ec751b6b4065333d09a85262ef61ae1"
+    },
+    {
+      "name": "4_Curvas_IV_1500_Puntos_SINTETICAS.csv",
+      "currently_exists": false,
+      "previously_recorded_sha256": "acfc425bd6d3967e7ab48cd22631a5f32e4fe7075f6857f08ea32f992a2b2b31"
+    }
+  ],
+  "historical_record_retained": true,
+  "interpretation": "Historical comparison is distinct from current inventory; it cannot be repeated using the currently available counterpart files."
+}

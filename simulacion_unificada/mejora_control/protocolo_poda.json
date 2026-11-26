@@ -1,0 +1,18 @@
+{
+  "fecha_utc": "2026-11-13T05:48:47.955168+00:00",
+  "version_previa_sha256": "6fb54ca0c6caa40a921162131cbf3ee5a48a5c19ce650d8a9c11e804e07dc257",
+  "version_poda_sha256": "98fc658f9f358fc04becf008a9a5b6d1aca51ef543bee02ba4cd46dfef621098",
+  "motivo": "Version previa de Combinacion_ext obtiene 98.58960180% en X5 frente a 98.79510917% de PO seleccionado. Se conserva el contraejemplo y se incorpora poda basada en cotas fisicas.",
+  "parametro_transferido": 0.024,
+  "ganancia_Meng_sin_cambios": 0.032,
+  "alcance": "La nueva combinacion se reevalua en los diez perfiles ya conocidos como desarrollo; la evaluacion reservada final se generara despues de cerrar esta version. La version de Meng se conserva exactamente.",
+  "cotas": {
+    "Vmax_V": 24.0,
+    "Imax_A": 3.2,
+    "hipotesis": "Curva I-V estacionaria no creciente; limites nominales conservadores en el dominio de simulacion. En dinamica la regla se evalua empiricamente y no garantiza superioridad universal."
+  },
+  "version_poda_inicial_sha256": "1e44b26d59f7c3c651d1bb774507e99d37f64202967af05255afbcd2be5290fb",
+  "revision_cota_fecha_utc": "2026-11-13T05:59:58.181675+00:00",
+  "revision_cota_motivo": "La cota Voc*I no redujo el recorrido de X5. Se conserva el ensayo sin mejora y se anade una cota de potencia alcanzable por la impedancia de entrada del boost, estimada desde la referencia retenida y el duty, con margen conservador.",
+  "hipotesis_adicional": "Carga resistiva constante y convertidor cerca de equilibrio durante la visita; la comprobacion dinamica es empirica."
+}

@@ -1,0 +1,57 @@
+{
+  "fecha_utc": "2026-11-13T18:07:06.588041+00:00",
+  "verificacion_correcta": true,
+  "modelos": 3,
+  "tabla8_y_tabla9_verificadas": true,
+  "archivos_protegidos_sin_cambios": 265,
+  "ensayos_de_extensiones_conservados": 88,
+  "presupuesto_formal": {
+    "PO": 12,
+    "INC": 12,
+    "Meng_mas": 12,
+    "Combinacion_mas_version_previa": 12
+  },
+  "equivalencia_del_esfuerzo_historico_demostrada": false,
+  "estado_observacion_mayor_2": "Corregida",
+  "comparacion_principal_ajuste_escalar_equivalente": true,
+  "respuestas_1_y_3_sin_cambios": true,
+  "R9_sin_cambios_y_sin_reajuste": true,
+  "comprobacion_posterior_del_codigo_final": {
+    "correcta": true,
+    "codigo_sha256": "e8c045d339c498cdd2823339cbce255f5a7789cc9968a516ce493a9a0668215c",
+    "modelo_sha256": "4f2b6e2c2dc8aaa54f0a500548163c81cd66b86a693a62a99d75d7efb17e1b3f",
+    "protocolo_sha256": "8ceb6048d98da836c8d991245094835fd3a4af76ce51c520af820e438fb0e5f1",
+    "matlab": "24.2.0.3361896 (R2024b) Update 10",
+    "puntuaciones": [
+      {
+        "ganancia": 0.008,
+        "media_eta_E": 89.67327506893957,
+        "celdas": 3
+      },
+      {
+        "ganancia": 0.016,
+        "media_eta_E": 94.81697012307654,
+        "celdas": 3
+      },
+      {
+        "ganancia": 0.024,
+        "media_eta_E": 95.0362134042479,
+        "celdas": 3
+      },
+      {
+        "ganancia": 0.032,
+        "media_eta_E": 90.03597459183686,
+        "celdas": 3
+      }
+    ],
+    "mejor_candidato_descriptivo": 0.024,
+    "ganancia_publicada_conservada": 0.024,
+    "celdas": 12,
+    "celdas_nuevas": 9,
+    "celdas_historicas_reutilizadas": 3,
+    "regresiones_adicionales": 1,
+    "regresion_correcta": true,
+    "R9_sin_reajuste": true,
+    "alcance": "Comprobacion descriptiva posterior al cierre. No sustituye resultados publicados ni demuestra equivalencia historica de desarrollo."
+  }
+}

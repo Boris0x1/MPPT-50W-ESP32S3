@@ -1,0 +1,38 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}\usepackage[utf8]{inputenc}\usepackage{lmodern}
+\usepackage[spanish,es-tabla,es-nodecimaldot]{babel}
+\usepackage[margin=1.8cm]{geometry}\usepackage{amsmath,booktabs,graphicx,xurl,hyperref,microtype}
+\hypersetup{hidelinks}\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\begin{document}
+\begin{center}{\Large\bfseries Dictamen técnico de la Observación mayor 3}\\Cobertura experimental y verificación de resultados\end{center}
+\section{Exigencia evaluada y criterio del dictamen}
+El evaluador recomendó ``Add experimental runs for Sondeo previo and at least one ablation, or explicitly restrict experimental claims to P\&O vs. Combination.'' Este dictamen evalúa la primera alternativa mediante los ensayos de P\&O with probing y la ablación de Adaptive Meng without periodic probing.
+
+\textbf{Resultado.} La campaña experimental atiende la alternativa de ampliación. P\&O with probing dispone de 25 registros y Adaptive Meng with probing/sin sondeo de 25 cada una. El conjunto contiene 175 filas únicas de siete controladores, cinco perfiles y cinco repeticiones por combinación. Las cifras y las figuras se recalculan exclusivamente de los cuatro CSV originales identificados en el suplemento S2.
+
+\section{Verificación de los registros}
+Se comprobaron identificadores, perfiles, repeticiones, integrales, medias, desviaciones e intervalos. La correspondencia de ocho trazas con la repetición 3; 5002 muestras temporales y 1500 puntos I--V/P--V. Las seis figuras, disponibles en PDF vectorial y PNG, reproducen los datos originales y emplean textos internos en inglés.
+
+La ablación retira exclusivamente el sondeo periódico y conserva núcleo, ganancia, adaptación, memoria, pausa, retención, recuperación, retorno acelerado, auditorías y límites. Cuatro pares MAT archivados verifican la contraparte numérica de la retirada sin nuevas simulaciones.
+
+\section{Energía, exploraciones y correspondencia}
+La diferencia final menos sin sondeo es $+6{,}690$ puntos y $+6{,}605$ J en X1, $+8{,}804$ puntos y $+7{,}537$ J en X3, y $-0{,}903$ puntos y $-0{,}688$ J en X5. Los recuentos totales final/sin sondeo son 2/1, 4/0 y 3/0, respectivamente, en cada una de las cinco repeticiones. La variante sin sondeo conserva auditorías y recuperación, por lo que aún puede iniciar exploraciones. La clasificación de cada inicio requiere sus marcadores de estado.
+
+Adaptive Meng obtiene una media energética superior al original en los cinco escenarios: +2,441, +0,838, +2,992, +3,291 y +0,117 puntos en E1, U2, X1, X3 y X5. La final destaca frente a P\&O con +6,884 y +8,151 puntos en X1/X3. Frente a P\&O with probing, gana 1,376 y 2,156 puntos. La Tabla 10 numérica y la tabla de correspondencia nueva muestran el mismo signo en U2 (prácticamente nulo), X1/X3 (favorable) y X5 (adverso), con magnitudes diferentes. La coincidencia respalda una interpretación condicionada por el perfil de operación.
+
+\clearpage
+\section{E1 y rectificación de recuperación}
+En E1, la diferencia de 0,739 puntos se observa con cero exploraciones en ambas variantes. El IC exploratorio de Welch del 95\%, $[0{,}273;1{,}205]$, no incluye cero bajo independencia y normalidad aproximada. No se explica suficientemente por la variabilidad muestral registrada, pero tampoco se atribuye al sondeo inactivo. La causa de esta diferencia permanece sin establecer.
+
+Las trazas \texttt{EXP-2026-046} y \texttt{EXP-2026-044} no alcanzan el 95\% del GMPP suministrado. Aplicando la permanencia de 50 ms del artículo, los tiempos derivados se rectifican de 0,262 y 1,314 s a censuras $>0{,}740$ y $>4{,}870$ s. Los originales permanecen intactos. El archivo \path{metricas_recuperacion_rectificadas.csv} documenta original, rectificación, ventana y umbral de las ocho trazas. La rectificación se limita a las repeticiones con historial y mantiene los valores verificados de energía y eficiencia.
+
+\section{Inventario y alcance del cierre}
+Los cuatro CSV originales se identifican mediante huellas SHA-256. S2 recoge sus nombres, ubicación, correspondencia con los ensayos e historial de revisión. Las estadísticas se calculan exclusivamente a partir de esos archivos.
+
+El dictamen se refiere a la cobertura y al contraste de mecanismos de la campaña. La repetibilidad, la incertidumbre y el análisis de referencia GMPP se desarrollan en S3, con sus hipótesis y alcance específicos.
+
+\textbf{Estado.} Observación mayor 3 --- Corregida mediante ampliación de la validación experimental, en el alcance de sus dos requisitos literales. Se conserva E1 con causa no establecida y la recuperación se publica rectificada como métrica derivada. Las conclusiones describen beneficios dependientes del perfil.
+
+\section{Evidencias reproducibles}
+La carpeta \path{validacion_experimental/campana_175_revision/} conserva los cuatro CSV con huellas SHA-256, los seis PDF vectoriales/PNG, los scripts de análisis y \path{comparar_ablacion_campana.py}. Los resultados nuevos son \path{comparacion_simulacion_experimentacion.csv}, \path{metricas_recuperacion_rectificadas.csv} y sus JSON de auditoría. La tabla de correspondencia está en el artículo y en S2. Las páginas exactas figuran en la respuesta 3. El documento de respuestas reúne las ubicaciones verificables de estas evidencias en el manuscrito.
+\end{document}

@@ -1,0 +1,25 @@
+LIMPIEZA FINAL Y VERIFICACIÓN - 17 DE NOVIEMBRE DE 2026
+
+Tamaño inicial: 483.70 MiB.
+Tamaño final: 415.22 MiB.
+Reducción neta: 68.49 MiB.
+Archivos retirados, incluidos temporales de esta revisión: 820.
+
+Se retiraron seis carpetas de compilación, dos carpetas de preparación
+duplicadas, el ZIP histórico sustituido de la Observación 5, el registro
+temporal de TeX, la antigua fuente alias y los temporales de revisión visual.
+
+Se comprobaron 672 archivos científicos y técnicos:
+645 permanecen intactos en sus rutas y 27 eran copias de
+preparación idénticas a archivos conservados. Las dos versiones históricas
+únicas de scripts gráficos se preservaron sin modificar. Las auditorías
+útiles están en auditorias_previas/ y los registros de compilación, en
+compilacion/. Los documentos vigentes permanecen en la raíz del proyecto.
+
+Los MAT de resultados originales se conservan porque respaldan las tablas
+y la trazabilidad científica. No se borraron CSV originales, resultados
+únicos, controladores, firmware, modelos ni figuras del artículo.
+
+Las rutas exactas retiradas y sus tamaños están en limpieza_plan_verificado.json.
+La equivalencia de las copias retiradas consta en duplicados_retirados_verificados.json.
+Los PDF finales y sus huellas están en VERIFICACION_FINAL.json.

@@ -1,0 +1,22 @@
+{
+  "U2_rampa": {
+    "archivo_fuente": "C:\\Users\\dbori\\Documents\\Codex\\2026-11-06\\ana\\outputs\\Auditoria_MPPT_VI\\datos\\U2_rampa.mat",
+    "sha256": "84ce5110e76d5a0bc1d270b609bc6750354754d8f4c8409b51e248049c15f854"
+  },
+  "PSC_fuerte": {
+    "archivo_fuente": "C:\\Users\\dbori\\Documents\\Codex\\2026-11-06\\ana\\outputs\\Auditoria_MPPT_VI\\datos\\PSC_fuerte.mat",
+    "sha256": "d6d1e7f7ca2bdc39c34399c59e6116560498301aa5a766c8a605089e773fee57"
+  },
+  "PSC_moderado": {
+    "archivo_fuente": "C:\\Users\\dbori\\Documents\\Codex\\2026-11-06\\ana\\outputs\\Auditoria_MPPT_VI\\datos\\PSC_moderado.mat",
+    "sha256": "7ef7c8aa74376f3329ac27de11897a10af6342bb2f5c5d11657d1c2d3d41f3e6"
+  },
+  "PSC_dinamico": {
+    "archivo_fuente": "C:\\Users\\dbori\\Documents\\Codex\\2026-11-06\\ana\\outputs\\Auditoria_MPPT_VI\\datos\\PSC_dinamico.mat",
+    "sha256": "e430290be958e6de92c1b7a060b317ee063ddcbb10ebb0c2a1f5872fe2d95d03"
+  },
+  "X1_escalones_y_carga": {
+    "archivo_fuente": "C:\\Users\\dbori\\Documents\\Codex\\2026-11-06\\ana\\outputs\\Auditoria_MPPT_VI\\datos\\X1_escalones_y_carga.mat",
+    "sha256": "432a17ec4bdf8d47af7eebda70dfc762c31ba10e0ced536141bf0f932afbff7a"
+  }
+}

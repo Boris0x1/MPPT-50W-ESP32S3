@@ -1,0 +1,46 @@
+{
+  "package_root": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\ACTUALIZACION_REPOSITORIO",
+  "paths": [
+    "datos/README.md",
+    "docs/diagramas/README.md",
+    "docs/diagramas/Correspondencia_diagramas_codigo.csv",
+    "docs/diagramas/Correspondencia_estados_firmware.csv",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/README.md",
+    "docs/diagramas/fuentes_referencia/ejecutar_lote.m",
+    "docs/diagramas/fuentes_referencia/ejecutar_mejora.m",
+    "docs/diagramas/fuentes_referencia/ejecutar_retorno.m"
+  ],
+  "file_sha256": {
+    "datos/README.md": "ae50a1a50ba5d041befbce96eb41c1ce3b45598fd02003ee0977b5a206152730",
+    "docs/diagramas/README.md": "2028da604ad4610cc609ab825a534980c9c4a98fcd288bb797451ccc13a20a5d",
+    "docs/diagramas/Correspondencia_diagramas_codigo.csv": "2634ef396e4dbb6ffcf418ce544536a7062af55c5172c66d8a480b75b786a275",
+    "docs/diagramas/Correspondencia_estados_firmware.csv": "ce6dbefdbd34d15f763aeab431f1a531df7eaf2d2d0a1982ab231757fc10313e",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/README.md": "d8b484ddca9a8715e4209bd1c9b36c41874cb1cb326c776e6fd87a19ba4e2611",
+    "docs/diagramas/fuentes_referencia/ejecutar_lote.m": "eed579d3e2c3726e640d554b4cb55e7e463270b8fc262dcf0a5a6205c589af2b",
+    "docs/diagramas/fuentes_referencia/ejecutar_mejora.m": "5196df0398f6d75381f713b4813159d6709b2be07dc2af0748e959c0e1ba24e1",
+    "docs/diagramas/fuentes_referencia/ejecutar_retorno.m": "d232f88f7da8cacedcf1e7805758a19bbf594a953b11a6abd2b3aad0c6a3567b"
+  },
+  "node_rows": 135,
+  "preserved_node_ids_and_labels": true,
+  "same_kernel_path_updates": 126,
+  "ablation_nodes_remapped_to_implementation_points": 9,
+  "original_source_and_line_fields_retained": true,
+  "reference_runner_copies_identical": {
+    "ejecutar_lote.m": true,
+    "ejecutar_mejora.m": true,
+    "ejecutar_retorno.m": true
+  },
+  "state_table_rows": 19,
+  "six_internal_states_mapped": true,
+  "seven_physical_modes_mapped": true,
+  "source_intervals_within_existing_files": true,
+  "remote_files_modified": false,
+  "firmware_source_files_modified": false,
+  "acquisition_csv_files_modified": false,
+  "reference_commit": "79ff909b13bace7604f7733f8a02c012274df6e1",
+  "notes": [
+    "Ready for inclusion in a local update package; not uploaded to GitHub.",
+    "The configuration-node mapping identifies implementation points, preserving historical runner links separately.",
+    "Line numbering uses LF-delimited physical lines, matching GitHub source links."
+  ]
+}

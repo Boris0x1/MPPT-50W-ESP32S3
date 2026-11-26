@@ -1,0 +1,43 @@
+{
+  "source_hashes": {
+    "1_Campana_175_Corridas.csv": "17c0c88359884c29fdc54aa8f327a7456aa54a32094e5718ee1a9f5bdc3f2849",
+    "2_Tabla_Estadistica.csv": "11fbb8c9a6e4d470ad9a98bcfb27ff26ada8d6c17ac8133ab6e6c3def2fd74b4",
+    "3_Trazas_X1_X3_5002_Muestras.csv": "48cd5569ba9bf3793f17ed317cf3751f7f991b1a630ea50939f5bfa61bd463b1",
+    "4_Curvas_IV_1500_Puntos.csv": "fbfc1fbef67af5b97c09de3e293af47829ea47dd46679c40a6c10dc0d8f08f65"
+  },
+  "original_downloads_checked": 4,
+  "source_counts": [
+    175,
+    35,
+    5002,
+    1500
+  ],
+  "groups": 35,
+  "repetitions": 5,
+  "physical_independence": "Declared by authors; CSV identifiers verify distinct records, not experimental randomization",
+  "max_statistics_rounding_difference": 1.4815206471618936e-06,
+  "max_power_identity_residual_W": 1.3654033566012913e-06,
+  "max_QIV_formula_residual_W": 4.997795801514604e-07,
+  "max_QG_formula_residual_W": 6.938893903907228e-18,
+  "max_U_formula_residual_pp": 4.5509480861571916e-07,
+  "shunt_standard_uncertainty_ohm": 5.7735026918962585e-05,
+  "shunt_standard_relative_pct": 0.5773502691896258,
+  "conditional_nominal_example": {
+    "V": 18.25,
+    "I": 2.74,
+    "uV_V": 0.01139741381483829,
+    "uI_A": 0.015908941144316725,
+    "uP_W": 0.29201284464204236,
+    "U_P_k2_W": 0.5840256892840847,
+    "assumptions": "Nominal point, 25 C sensor conditions, rectangular independent specification contributions, raw shunt conversion; no thermal/self-heating or calibration residual model. Not substituted into CSV."
+  },
+  "observation_5_status": "Parcialmente corregida: estadística verificada y propagación documentada; falta vincular coberturas y correlaciones al presupuesto físico de la campaña.",
+  "unresolved": [
+    "Coverage of Q_IV and Q_G",
+    "Meaning and origin of 0.003 relative component",
+    "Calibrated/residual shunt error and temporal/common measurement covariance",
+    "Sensor/shunt temperature and self-heating",
+    "Sweep timing, measurement connection and per-run linkage for all reference windows",
+    "Programmed current scale and effective timebase uncertainty"
+  ]
+}

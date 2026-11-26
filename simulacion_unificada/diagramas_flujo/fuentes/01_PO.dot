@@ -1,0 +1,40 @@
+digraph controller {
+graph [rankdir=TB, bgcolor="transparent", pad="0.15", nodesep="0.38", ranksep="0.38", splines=polyline, outputorder=edgesfirst, charset="UTF-8"];
+node [shape=box, style="rounded,filled", color="#334A56", fillcolor="#F2F7F8", fontcolor="#152D38", fontname="Arial", fontsize=17, penwidth=1.25, margin="0.18,0.12"];
+edge [color="#526B77", fontcolor="#344F5A", fontname="Arial", fontsize=14, penwidth=1.2, arrowsize=0.75];
+start [label="Start / reset with first V, I", id="start", tooltip="localArticle",shape=oval,fillcolor="#DDEEF0",style=filled];
+init [label="Initialize once\nD=0.4; started=false\nVprev=V; Pprev=Pprev2=V I", id="init", tooltip="localArticle"];
+read [label="Read V, I, t\nP=V I; ΔP=P−Pprev; ΔV=V−Vprev", id="read", tooltip="localArticle"];
+valid [label="t ≥ 0.020 s\nand valid sample?", id="valid", tooltip="localArticle",shape=diamond,fillcolor="#FFF5DE",style=filled,margin="0.12,0.05",fontsize=16];
+keep [label="Keep D", id="keep", tooltip="localArticle"];
+first [label="First perturbation?", id="first", tooltip="localArticle",shape=diamond,fillcolor="#FFF5DE",style=filled,margin="0.12,0.05",fontsize=16];
+seed [label="s=−1\nstarted=true", id="seed", tooltip="localArticle"];
+apply [label="D ← clamp(D+s h, 0, 716/1024)", id="apply", tooltip="localArticle"];
+history [label="Update histories\nPprev2 ← Pprev; Pprev ← P; Vprev ← V", id="history", tooltip="localArticle"];
+out [label="Return D; next call after 2 ms", id="out", tooltip="localArticle",shape=oval,fillcolor="#DDEEF0",style=filled];
+dp [label="ΔP ≠ 0?", id="dp", tooltip="localArticle",shape=diamond,fillcolor="#FFF5DE",style=filled,margin="0.12,0.05",fontsize=16];
+sign [label="(ΔP > 0) = (ΔV > 0)?", id="sign", tooltip="localArticle",shape=diamond,fillcolor="#FFF5DE",style=filled,margin="0.12,0.05",fontsize=16];
+down [label="s=−1\nDecrease duty", id="down", tooltip="localArticle"];
+up [label="s=+1\nIncrease duty", id="up", tooltip="localArticle"];
+zero [label="s=0\nHold duty", id="zero", tooltip="localArticle"];
+start -> init;
+init -> read;
+read -> valid;
+valid -> keep [label="No"];
+valid -> first [label="Yes"];
+first -> seed [label="Yes"];
+keep -> history [constraint=false];
+apply -> history;
+history -> out;
+out -> read [label="Next update",constraint=false];
+first -> dp [label="No"];
+dp -> zero [label="No"];
+dp -> sign [label="Yes"];
+sign -> down [label="Yes"];
+sign -> up [label="No"];
+seed -> apply;
+down -> apply;
+up -> apply;
+zero -> apply;
+{rank=same; down;up;}
+}

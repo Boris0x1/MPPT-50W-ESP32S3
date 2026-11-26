@@ -1,0 +1,36 @@
+{
+  "correcta": true,
+  "modelos": [
+    {
+      "archivo": "simulacion_unificada\\MPPT_50W_Unificado.slx",
+      "sha256": "6896a867f7f5d21dd32057c8b6facd566c9a05261815bfaa18c0e15a1aea38c7",
+      "componentes_fisicos_e_iniciales_identicos": 11,
+      "funciones_comunes": {
+        "function D=amortiguamiento_vi_muestreado(V,Dbase)": "36a968e822c86b45f9baa552b980320121edaf66f96280d17607504bc44e5042",
+        "function y=medicion_ina_vi(u,N,Ts)": "a1307008fac03cf58db049e71a5a0a43e0f1434c77e4961811bfb291999bc14d",
+        "function gate=pwm_fraccional_12k(D,Ts)": "99039d338431be16b980b766292c39130a1aa4624b14313647feb5bbf98b0cb0"
+      }
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\MPPT_50W_Extendido.slx",
+      "sha256": "8dc61972fef3cea2d8b720487f8b36bbab32adc9cec633425e2cc94ade704ee9",
+      "componentes_fisicos_e_iniciales_identicos": 11,
+      "funciones_comunes": {
+        "function D=amortiguamiento_vi_muestreado(V,Dbase)": "36a968e822c86b45f9baa552b980320121edaf66f96280d17607504bc44e5042",
+        "function y=medicion_ina_vi(u,N,Ts)": "a1307008fac03cf58db049e71a5a0a43e0f1434c77e4961811bfb291999bc14d",
+        "function gate=pwm_fraccional_12k(D,Ts)": "99039d338431be16b980b766292c39130a1aa4624b14313647feb5bbf98b0cb0"
+      }
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\MPPT_50W_Combinacion_Mejorada.slx",
+      "sha256": "4f2b6e2c2dc8aaa54f0a500548163c81cd66b86a693a62a99d75d7efb17e1b3f",
+      "componentes_fisicos_e_iniciales_identicos": 11,
+      "funciones_comunes": {
+        "function D=amortiguamiento_vi_muestreado(V,Dbase)": "36a968e822c86b45f9baa552b980320121edaf66f96280d17607504bc44e5042",
+        "function y=medicion_ina_vi(u,N,Ts)": "a1307008fac03cf58db049e71a5a0a43e0f1434c77e4961811bfb291999bc14d",
+        "function gate=pwm_fraccional_12k(D,Ts)": "99039d338431be16b980b766292c39130a1aa4624b14313647feb5bbf98b0cb0"
+      }
+    }
+  ],
+  "alcance": "Componentes electricos e iniciales, adquisicion, amortiguamiento y PWM identicos. Tasas y configuracion contrastadas tambien en MATLAB."
+}

@@ -1,0 +1,6 @@
+ARCHIVO HISTÓRICO DE SCRIPTS GRÁFICOS
+
+Estos dos scripts se conservan sin modificar desde la entrega histórica de la
+Observación 5. Las versiones vigentes están en sus rutas originales del proyecto.
+El antiguo ZIP se retiró por contener documentos y figuras ya sustituidos.
+El inventario de esa entrega se conserva en revision_editorial/cierre_final/.

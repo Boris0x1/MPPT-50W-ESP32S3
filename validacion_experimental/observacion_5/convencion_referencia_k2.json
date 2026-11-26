@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-15",
+  "status": "Explicit revised methodological hypothesis, not original processing provenance",
+  "adopted_expanded_relative_reference": 0.003,
+  "adopted_coverage_factor": 2,
+  "standard_relative_reference": 0.0015,
+  "nominal_rho_E": 0,
+  "nominal_independence": "Adopted scenario; no empirical independence claimed",
+  "relative_expanded_eta_coefficient": 0.004242640687119285,
+  "max_residual_vs_preverified_35_values_pp": 4.5488415495453793e-07,
+  "rho_E_sensitivity_range": [
+    -1,
+    1
+  ],
+  "relative_expanded_eta_range": [
+    0,
+    0.006
+  ],
+  "covariance_within_each_integral": "Common multiplicative factor for the adopted relative component",
+  "GMPP_column_revised_interpretation": "Expanded reference component k=2",
+  "IV_column_revised_interpretation": "Only relative 0.003*P branch defined as expanded reference; total coverage remains unspecified",
+  "eta_column_revised_interpretation": "Expanded adopted reference component under rho_E=0, not total instrument uncertainty",
+  "INA226_shunt_budget": "Separate physical specification-based budget; not certified or replaced by adopted reference",
+  "source_hashes": {
+    "1_Campana_175_Corridas.csv": "80ca5a9b0bfd8dd635b8fd0a4c9a9fa462b532b65d26c8d8124005078a75de8e",
+    "2_Tabla_Estadistica.csv": "8ddfafa4cb69d0e789069b6b0d12efa06ec0d4e3e4873c766c161ab26c19984b",
+    "3_Trazas_X1_X3_5002_Muestras.csv": "3a3024792a51ce39e0f3c8c9724cfdb1568e9635f13f1669605f95ff3c9bded8",
+    "4_Curvas_IV_1500_Puntos.csv": "f8fc4ae98b707f35d542ad5c1fdb8a0aaa754878e5b3fbb08bccbebfd5b6218c"
+  },
+  "original_values_changed": false,
+  "repeated_statistics": false
+}

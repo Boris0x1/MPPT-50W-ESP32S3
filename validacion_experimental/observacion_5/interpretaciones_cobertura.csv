@@ -1,0 +1,6 @@
+﻿scenario,input_divisor,output_factor,rho_E,output_relative_pct,ratio_to_recorded,matches_value,compatible_with_k2_label,interpretation
+Entradas estándar; independencia,1,2,0,0.8485281374238571,2.0,False,False,Analytic scenario only; no historical coverage assigned
+Entradas expandidas con k=2; independencia,2,2,0,0.42426406871192857,1.0,True,True,Analytic scenario only; no historical coverage assigned
+Entradas estándar; correlación parcial,1,2,0.75,0.42426406871192857,1.0,True,True,Analytic scenario only; no historical coverage assigned
+Entradas estándar; salida estándar,1,1,0,0.42426406871192857,1.0,True,False,Analytic scenario only; no historical coverage assigned
+Límites rectangulares; independencia,1.7320508075688772,2,0,0.48989794855663565,1.1547005383792515,False,False,Analytic scenario only; no historical coverage assigned

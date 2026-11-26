@@ -1,0 +1,9 @@
+{
+  "fecha": "2026-11-14",
+  "procedencia_declarada": "Campaña física de 175 corridas con ESP32-C6, según la identificación experimental aportada por los autores.",
+  "inspeccion_firmware_declarada_realizada": true,
+  "firmware_declarado": "Combinación+ sin sondeo conserva todos los parámetros y mecanismos de la final; solo desactiva el sondeo periódico programado. Conserva auditorías globales y recuperación.",
+  "auditoria_independiente_firmware_en_esta_revision": false,
+  "tratamiento": "La revisión no tuvo acceso al firmware desplegado. Se distingue la inspección de implementación declarada de los controles reproducibles MATLAB/CSV efectivamente realizados.",
+  "rectificacion_tau95": "Los autores solicitan aplicar >=95% GMPP durante 50 ms. Para EXP-2026-046 y EXP-2026-044 se reemplazan las métricas derivadas por censuras >0.740 s y >4.870 s; los originales se conservan."
+}

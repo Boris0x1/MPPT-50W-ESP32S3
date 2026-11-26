@@ -1,0 +1,38 @@
+\clearpage
+\onecolumn
+\appendix
+\section{Documentación del sistema experimental MPPT}\label{anexo:placa}
+Este anexo reúne el esquemático eléctrico, la distribución 2D y la vista 3D de la placa ESP32-S3. Se incorporan también las fotografías de la implementación completa y del módulo fotovoltaico en las Figs.~\ref{fig:anexo_implementacion_completa} y~\ref{fig:anexo_modulo_fotovoltaico}. La fotografía de la placa implementada se mantiene en la Fig.~\ref{fig:placa_implementada}, dentro del cuerpo principal.
+\setcounter{figure}{0}
+\renewcommand{\thefigure}{A.\arabic{figure}}
+\renewcommand{\theHfigure}{A.\arabic{figure}}
+
+El esquemático y las vistas de este anexo se acompañan de las fuentes editables, las BOM, los Gerber y las netlists de F22--F23. Los enlaces de las dos carpetas de fabricación y el inventario con nombres individuales se incluyen en la sección~\ref{sec:disponibilidad} y el \ref{anexo:archivos}. Los archivos originales se conservan en la entrega de reproducción.
+
+\subsection{Esquemático eléctrico}
+\begin{figure}[!ht]\centering
+\includegraphics[width=\linewidth]{SCH_MPPT_ESP32-S3_2026-11-14.pdf}
+\caption{Esquemático eléctrico de la placa MPPT ESP32-S3 con microcontrolador, alimentación, driver MOSFET, convertidor Boost, sensor de tensión y corriente y terminales de conexión.}\label{fig:anexo_esquematico}
+\end{figure}
+
+\clearpage
+\subsection{Distribución y montaje de componentes}
+\begin{figure}[!ht]\centering
+\includegraphics[width=.96\linewidth,height=.36\textheight,keepaspectratio]{2D_PCB_MPPT_ESP32-S3_2026-11-14.png}
+\caption{Vista 2D de la placa MPPT ESP32-S3 con distribución de componentes y trazado de conexiones.}\label{fig:anexo_placa_2d}
+\end{figure}
+\begin{figure}[!ht]\centering
+\includegraphics[width=.96\linewidth,height=.36\textheight,keepaspectratio]{3D_PCB_MPPT_ESP32-S3_2026-11-14.png}
+\caption{Vista 3D del diseño de la placa MPPT ESP32-S3.}\label{fig:anexo_placa_3d}
+\end{figure}
+\clearpage
+\subsection{Implementación completa y módulo fotovoltaico}
+\begin{figure}[!ht]\centering
+\includegraphics[width=.95\linewidth,height=.38\textheight,keepaspectratio]{Implementacion_Completa.jpeg}
+\caption{Vista general del montaje experimental MPPT, con la placa de control y sus conexiones. Fotografía de los autores.}\label{fig:anexo_implementacion_completa}
+\end{figure}
+\begin{figure}[!ht]\centering
+\includegraphics[width=.90\linewidth,height=.32\textheight,keepaspectratio]{Modulo_fotovoltaico.jpeg}
+\caption{Módulo fotovoltaico del sistema experimental. Fotografía de los autores.}\label{fig:anexo_modulo_fotovoltaico}
+\end{figure}
+\clearpage

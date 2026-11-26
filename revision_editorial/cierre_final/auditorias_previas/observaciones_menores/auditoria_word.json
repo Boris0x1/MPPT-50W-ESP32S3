@@ -1,0 +1,332 @@
+{
+  "document": "C:\\Users\\dbori\\Downloads\\OBSERVACIONES.docx",
+  "document_sha256": "f9139dfef227df7ca9d3da5f3c58324a59321b05c1ccdff1a8eac9c11ceae15c",
+  "initial_pdf": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\main.pdf",
+  "initial_pdf_pages": 33,
+  "scope": "Read-only audit; source files were not modified by this agent.",
+  "literal_extract": {
+    "63": "3c. State of the Art Structure: PARTIAL — Prior art is positioned critically, but no comparative table of prior MPPT mechanisms is provided; add a compact table comparing P&O, INC, Meng, adaptive P&O, and probing supervisors [Section 1].",
+    "64": "3d. Results Narrative Flow: PARTIAL — Results build logically, but simulation and experimental claims are interleaved without a single evidence-traceability table; add a claim-to-evidence table [Sections 4–5].",
+    "65": "3e. Conclusions Structure: PARTIAL — Conclusions summarize evidence well but lack concrete technical future-work directions; add specific next steps for baseline tuning, uncertainty analysis, and broader experimental validation [Section 7].",
+    "66": "3f. Overall Rhetorical Coherence: PARTIAL — The problem-method-validation-impact chain is coherent, but the integration’s conditional superiority is sometimes rhetorically stronger than the evidence supports [Section 6].",
+    "157": "[Section 2.3, Paragraph 2]: “kV1kV1” should be “kVIkVI​” for notation consistency with Eq. (4).",
+    "158": "[Section 2.4, Paragraph 2]: “RnRn” should be “RnRn​” in prose.",
+    "159": "[Abstract]: “50,005 W” and “74 ejecuciones” are clear, but use a consistent decimal separator throughout.",
+    "160": "[Figure 2 caption]: “La tabla de energía incluye también Meng fijo” refers to a table not embedded in the figure; clarify which table.",
+    "161": "[Table 1]: Separate the PWM frequency and duty-resolution entries into distinct columns or rows for readability.",
+    "162": "[Section 5.1, Paragraph 2]: Clarify whether the 24-bit DAC sets the duty reference or an analog control signal, and how it interacts with the 10-bit model PWM.",
+    "202": "Identifier: Equation (7). Deficiency: Numerator uses PMPP(t)PMPP​(t) rather than captured Ppv(t)Ppv​(t), making the efficiency definition ambiguous. Correction: Replace with Ppv(t)Ppv​(t) and define all symbols.",
+    "203": "Identifier: Equation (4) and [Section 2.3, Paragraph 2]. Deficiency: kVIkVI​ and kV1kV1 notation are inconsistent. Correction: Use kVIkVI​ consistently and state its units.",
+    "204": "Identifier: Table 5. Deficiency: ΔEΔE sign convention is stated, but the table mixes energy and range units; ensure column headers explicitly state J, mW, and count. Correction: Add units in headers.",
+    "205": "Identifier: Table 7. Deficiency: Experimental energy and efficiency are reported without uncertainty or repetition count. Correction: Add mean ± SD/CI and NN.",
+    "206": "Identifier: Figure 6. Deficiency: The caption states successive aligned runs, but the number of repeats is not given. Correction: State NN and alignment procedure.",
+    "207": "Identifier: Table 4. Deficiency: Caption is not visible in the text layer; treated as extraction artifact, not a manuscript defect. Correction: None required if present in rendered PDF."
+  },
+  "audit": [
+    {
+      "id": "minor_1",
+      "original_word_paragraphs": [
+        157
+      ],
+      "original_request": "[Section 2.3, Paragraph 2]: “kV1kV1” should be “kVIkVI​” for notation consistency with Eq. (4).",
+      "status_before": "previamente corregida",
+      "current_evidence": "Sección2.3 usa k_{VI} en eq:meng_paso y texto; define kVI=0.002 1/ohm y h0adimensional.",
+      "minimal_change_recommended": "No renombrar; confirmar que nunca aparece kV1.",
+      "article_labels": [
+        "eq:meng_paso"
+      ],
+      "pages_in_initial_pdf": [
+        4
+      ],
+      "notes": "V/I tieneohm; kVIdebe1/ohm para obtener incremento dedutyadimensional. La fuente .m preserva multiplicaciónnumérica. El PDF inicialtieneecuación(4) enp4."
+    },
+    {
+      "id": "minor_2",
+      "original_word_paragraphs": [
+        158
+      ],
+      "original_request": "[Section 2.4, Paragraph 2]: “RnRn” should be “RnRn​” in prose.",
+      "status_before": "previamente corregida",
+      "current_evidence": "Sección2.4 y anexos usan R_n, definido como Vm/Im=6.6606ohm; texto explicaqueesconstante nominal.",
+      "minimal_change_recommended": "Ninguno; enunciado extraído pareceidéntico.",
+      "article_labels": [
+        "eq:paso_integrado"
+      ],
+      "pages_in_initial_pdf": [
+        4
+      ],
+      "notes": "No reemplazar expresióncorrecta ni confundirR_n con carga R(t) o factoradimensionalr_k."
+    },
+    {
+      "id": "minor_3",
+      "original_word_paragraphs": [
+        159
+      ],
+      "original_request": "[Abstract]: “50,005 W” and “74 ejecuciones” are clear, but use a consistent decimal separator throughout.",
+      "status_before": "comprobación editorial pendiente de cierre",
+      "current_evidence": "Babeles-nodecimaldot y siunitxoutput-decimal-marker coma; texto/tablas/ecuaciones mayormenteconcoma.",
+      "minimal_change_recommended": "Auditar literalesdecontenidomatemático fuera deSI/num; no modificar identificadores, URLs,código ni CSV.",
+      "article_labels": [
+        "sec:intro",
+        "tab:energia_final"
+      ],
+      "pages_in_initial_pdf": [
+        1,
+        7
+      ],
+      "notes": "Las figuras están eninglés; cualquier decisión de mantenerpuntoenfigurasinglesasdebeexplicitarse como convención de idioma, no cambio de dato."
+    },
+    {
+      "id": "minor_4",
+      "original_word_paragraphs": [
+        160
+      ],
+      "original_request": "[Figure 2 caption]: “La tabla de energía incluye también Meng fijo” refers to a table not embedded in the figure; clarify which table.",
+      "status_before": "frase ambigua eliminada; aclaración mínima conveniente",
+      "current_evidence": "Figura2actualmuestraextensionesyP&O; captionya remiteTabla9. El banco conFixed-stepMengestáenTabla4.",
+      "minimal_change_recommended": "Añadirreferenciaexplícita a tab:energia_final para banco de referencia, separada de Tabla9 de comparaciónampliada.",
+      "article_labels": [
+        "fig:extensiones",
+        "tab:energia_final",
+        "tab:pasos_evaluacion"
+      ],
+      "pages_in_initial_pdf": [
+        9,
+        7,
+        8
+      ],
+      "notes": ""
+    },
+    {
+      "id": "minor_5",
+      "original_word_paragraphs": [
+        161
+      ],
+      "original_request": "[Table 1]: Separate the PWM frequency and duty-resolution entries into distinct columns or rows for readability.",
+      "status_before": "previamente corregida",
+      "current_evidence": "AntiguaTabla1deplantacorrespondeahoraTabla2tab:planta. PWM75kHz y consigna10bitsestánenfilasseparadas. Tabla12y5.1describenhardwareMCPWM.",
+      "minimal_change_recommended": "Ninguno; no confundir Tabla1actualdeestado delarte conTabla1antigua.",
+      "article_labels": [
+        "tab:planta",
+        "tab:componentes_prototipo"
+      ],
+      "pages_in_initial_pdf": [
+        3,
+        11
+      ],
+      "notes": ""
+    },
+    {
+      "id": "minor_6",
+      "original_word_paragraphs": [
+        162
+      ],
+      "original_request": "[Section 5.1, Paragraph 2]: Clarify whether the 24-bit DAC sets the duty reference or an analog control signal, and how it interacts with the 10-bit model PWM.",
+      "status_before": "previamente corregida",
+      "current_evidence": "Modelo10bitsseccion2.2; ESP32-S3,INA226,MCPWM,IR2110secc5.1. FirmwareMCPWM2133ticks160MHz y sin DACcontrol.",
+      "minimal_change_recommended": "VerificarnocontengadescripciónactivaDAC24bitsniC6; conservarhardwareactual.",
+      "article_labels": [
+        "fig:arquitectura_unificada",
+        "sec:campana_fuentes",
+        "tab:componentes_prototipo"
+      ],
+      "pages_in_initial_pdf": [
+        3,
+        9,
+        11
+      ],
+      "notes": ""
+    },
+    {
+      "id": "structural_3c",
+      "original_word_paragraphs": [
+        63
+      ],
+      "original_request": "3c. State of the Art Structure: PARTIAL — Prior art is positioned critically, but no comparative table of prior MPPT mechanisms is provided; add a compact table comparing P&O, INC, Meng, adaptive P&O, and probing supervisors [Section 1].",
+      "status_before": "previamente corregida",
+      "current_evidence": "Tabla1tab:posicionamiento incluyemecanismos P&O/INC,Meng,adaptativocon saltos y supervisores.",
+      "minimal_change_recommended": "Ninguno; nometerotratablaredundante.",
+      "article_labels": [
+        "tab:posicionamiento"
+      ],
+      "pages_in_initial_pdf": [
+        3
+      ],
+      "notes": ""
+    },
+    {
+      "id": "structural_3d",
+      "original_word_paragraphs": [
+        64
+      ],
+      "original_request": "3d. Results Narrative Flow: PARTIAL — Results build logically, but simulation and experimental claims are interleaved without a single evidence-traceability table; add a claim-to-evidence table [Sections 4–5].",
+      "status_before": "parcialmente corregida",
+      "current_evidence": "Secciones4y5estánseparadas. Tabla11tab:evidenciareúneafirmacionesSOLOnuméricas.",
+      "minimal_change_recommended": "Ampliartablaexistenteconfilasexperimentales/ablación/repetición einstrumentaciónconalcance identificado, nootra tabla duplicada.",
+      "article_labels": [
+        "sec:resultados",
+        "sec:validacion_experimental",
+        "tab:evidencia",
+        "fig:campana_eficiencia",
+        "fig:campana_ablacion"
+      ],
+      "pages_in_initial_pdf": [
+        10,
+        11,
+        12,
+        14
+      ],
+      "notes": ""
+    },
+    {
+      "id": "structural_3e",
+      "original_word_paragraphs": [
+        65
+      ],
+      "original_request": "3e. Conclusions Structure: PARTIAL — Conclusions summarize evidence well but lack concrete technical future-work directions; add specific next steps for baseline tuning, uncertainty analysis, and broader experimental validation [Section 7].",
+      "status_before": "requiere cambio",
+      "current_evidence": "Conclusionesresumenbeneficiosyadversospero nocontienenpárrafo futurotécnicoconcreto.",
+      "minimal_change_recommended": "Añadir futuros no realizados: perfilesprospectivoscon códigoscongelados; ensayosruido/tolerancias; telemetríadeplazosCPU/colas y robustez; recuperación física enrepeticiones restantes. No decir que faltan barrido de pasos,IC oincertidumbreyahechos.",
+      "article_labels": [
+        "sec:conclusiones"
+      ],
+      "pages_in_initial_pdf": [
+        17
+      ],
+      "notes": ""
+    },
+    {
+      "id": "structural_3f",
+      "original_word_paragraphs": [
+        66
+      ],
+      "original_request": "3f. Overall Rhetorical Coherence: PARTIAL — The problem-method-validation-impact chain is coherent, but the integration’s conditional superiority is sometimes rhetorically stronger than the evidence supports [Section 6].",
+      "status_before": "previamente corregida",
+      "current_evidence": "Resumen/introduction/discusión/conclusionesidentificancontribuciónincremental y perfildependiente; no afirmanuniversalidad; PSC-D,X5,R9conservados.",
+      "minimal_change_recommended": "Revisióndelenguaje; no eliminar adversosni inventar teoría.",
+      "article_labels": [
+        "sec:intro",
+        "sec:discusion",
+        "sec:conclusiones"
+      ],
+      "pages_in_initial_pdf": [
+        1,
+        16,
+        17
+      ],
+      "notes": ""
+    },
+    {
+      "id": "audit_efficiency",
+      "original_word_paragraphs": [
+        202
+      ],
+      "original_request": "Identifier: Equation (7). Deficiency: Numerator uses PMPP(t)PMPP​(t) rather than captured Ppv(t)Ppv​(t), making the efficiency definition ambiguous. Correction: Replace with Ppv(t)Ppv​(t) and define all symbols.",
+      "status_before": "previamente corregida",
+      "current_evidence": "Ecuación10usa energíacapturadaPpv y referenciaPGMPP en igualintervalo;5.1documenta trapecios.",
+      "minimal_change_recommended": "Ninguno.",
+      "article_labels": [
+        "eq:eta",
+        "sec:campana_fuentes"
+      ],
+      "pages_in_initial_pdf": [
+        5,
+        10
+      ],
+      "notes": ""
+    },
+    {
+      "id": "audit_kVI_units",
+      "original_word_paragraphs": [
+        203
+      ],
+      "original_request": "Identifier: Equation (4) and [Section 2.3, Paragraph 2]. Deficiency: kVIkVI​ and kV1kV1 notation are inconsistent. Correction: Use kVIkVI​ consistently and state its units.",
+      "status_before": "previamente corregida",
+      "current_evidence": "Unidadesycoeficientesyaexplicitados; coincidecon menor1.",
+      "minimal_change_recommended": "Ninguno.",
+      "article_labels": [
+        "eq:meng_paso"
+      ],
+      "pages_in_initial_pdf": [
+        4
+      ],
+      "notes": ""
+    },
+    {
+      "id": "audit_table_units",
+      "original_word_paragraphs": [
+        204
+      ],
+      "original_request": "Identifier: Table 5. Deficiency: ΔEΔE sign convention is stated, but the table mixes energy and range units; ensure column headers explicitly state J, mW, and count. Correction: Add units in headers.",
+      "status_before": "previamente corregida",
+      "current_evidence": "AntiguaTabla5actualTabla6: ΔE(J),Rango(mW),N; captiondiceNcuentaexploracionesantesdelfin.",
+      "minimal_change_recommended": "OpcionalrotularN(exploraciones)encolumnapara cumplir literalmente unidades/recuentos, sinvalores.",
+      "article_labels": [
+        "tab:ablacion_integrada"
+      ],
+      "pages_in_initial_pdf": [
+        7
+      ],
+      "notes": ""
+    },
+    {
+      "id": "audit_experimental_stats",
+      "original_word_paragraphs": [
+        205
+      ],
+      "original_request": "Identifier: Table 7. Deficiency: Experimental energy and efficiency are reported without uncertainty or repetition count. Correction: Add mean ± SD/CI and NN.",
+      "status_before": "previamente corregida",
+      "current_evidence": "Campaña175y35gruposn5;Figura4Student95% yTablaS2.1 mediaSDIC; incertidumbreseparada5.6. Antecedentebaseesindependiente.",
+      "minimal_change_recommended": "Noasignarn5aTable15histórica; norecalcularalterarcorridas.",
+      "article_labels": [
+        "sec:campana_fuentes",
+        "fig:campana_eficiencia",
+        "tab:exp_energia"
+      ],
+      "pages_in_initial_pdf": [
+        9,
+        10,
+        12,
+        13,
+        14
+      ],
+      "notes": ""
+    },
+    {
+      "id": "audit_trace_caption",
+      "original_word_paragraphs": [
+        206
+      ],
+      "original_request": "Identifier: Figure 6. Deficiency: The caption states successive aligned runs, but the number of repeats is not given. Correction: State NN and alignment procedure.",
+      "status_before": "previamente corregida",
+      "current_evidence": "Figura6captiondice repetición3decuatrocontroladores,5002filas,corridasindividuales y alineaciónrelativanoacreditasimultaneidad.",
+      "minimal_change_recommended": "Ninguno; noextrapolartrazasatodos7 ni5repeticiones.",
+      "article_labels": [
+        "fig:campana_trazas"
+      ],
+      "pages_in_initial_pdf": [
+        14
+      ],
+      "notes": ""
+    },
+    {
+      "id": "audit_caption_artifact",
+      "original_word_paragraphs": [
+        207
+      ],
+      "original_request": "Identifier: Table 4. Deficiency: Caption is not visible in the text layer; treated as extraction artifact, not a manuscript defect. Correction: None required if present in rendered PDF.",
+      "status_before": "previamente corregida / sin cambio necesario",
+      "current_evidence": "Inspección visualdePDFp7confirma captionsTabla4,Tabla5yTabla6 completosylegibles. AntiguaTabla4=actualTabla5remotos.",
+      "minimal_change_recommended": "Ninguno; pérdida de captioneraartefactodeextracción.",
+      "article_labels": [
+        "tab:remotos",
+        "tab:energia_final"
+      ],
+      "pages_in_initial_pdf": [
+        7
+      ],
+      "notes": "Renderguardadoen .build_observaciones_menores/qa_auditoria/main_p7_tablas4_5_6.png"
+    }
+  ],
+  "rendered_caption_verification": true
+}

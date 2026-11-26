@@ -1,0 +1,221 @@
+0: STAGE 0 — MANUSCRIPT COMPLETENESS & READINESS SCREENING
+1: 0.1 Extraction Integrity Report
+2: Inspected text and rendered visual content for Pages 1–11. Page headers on all pages contain corrupted glyph sequences in the text layer, and some table cells contain HTML entities or lost symbols. These are EXTRACTION ARTIFACTS and are not reported as manuscript deficiencies. Table 4’s caption is not visible in the text layer, but the adjacent table content is legible and numbering is continuous from Table 3 to Table 5; I treat the caption loss as EXTRACTION ARTIFACT / NOT INSPECTABLE, not as a manuscript defect. No page was wholly uninspectable. Equations, tables, figures, and section text were sufficiently legible to support full scientific evaluation.
+3: 0.2 Readiness Status
+4: CONDITIONALLY READY
+5: 0.3 Justification
+6: The manuscript contains a complete abstract, introduction, plant/control description, simulation evaluation, ablation study, experimental validation, discussion, conclusions, and references. The core algorithmic rules, simulation profiles, metrics, and main results are sufficiently documented to permit technical assessment. Readiness is conditional because public code/data are not supplied, several experimental configuration and calibration details are unspecified, and some comparative claims require baseline-tuning and uncertainty evidence. These are reviewable deficiencies, not blocking omissions.
+7: 0.4 Completeness Audit Table
+8: Component / Requirement
+9: Evidence in Submission
+10: Status
+11: Blocking
+12: Required Action
+13: Submission components and essential sections
+14: Abstract, Sections 1–7, Tables 1–7, Figures 1–7, references
+15: COMPLETE
+16: NO
+17: None
+18: Objectives, engineering problem, and claimed contribution
+19: [Section 1, Paragraphs 4–6]; [Abstract]
+20: COMPLETE
+21: NO
+22: None
+23: Methods, models, algorithms, or system architecture
+24: [Sections 2.1–2.4]; [Equations (1)–(6)]
+25: COMPLETE
+26: NO
+27: None
+28: Data, experimental/simulation setup, and results
+29: [Table 2]; [Tables 3–7]; [Section 5.1]
+30: INCOMPLETE
+31: NO
+32: Add experimental calibration, uncertainty, and repeated-run protocol
+33: Figures, tables, equations, and references
+34: [Figures 1–7]; [Tables 1–7]; [Equations (1)–(8)]; [References 1–17]
+35: COMPLETE
+36: NO
+37: Clarify Eq. (7) numerator notation
+38: Supplementary materials and claimed artifacts
+39: MAT files mentioned in [Section 3.2, Paragraph 4] but not supplied
+40: MISSING
+41: NO
+42: Provide public repository or supplementary artifact package
+43: Applicable technical domains and methodologies
+44: PV energy, MPPT control, boost power electronics, embedded instrumentation, experimental validation
+45: COMPLETE
+46: NO
+47: Activate domain audits 13.1, 13.3, 13.4, 13.5, 13.6, 13.10
+48: Blocking Deficiencies: None.
+49: Scope of Subsequent Evaluation: Full evaluation proceeds with explicit limitations. Activated domain audits: embedded systems/firmware (13.1), control systems (13.3), instrumentation/measurement (13.4), power electronics (13.5), electrical power/energy systems (13.6), and cross-domain integration (13.10). Fuzzy, PLC, ML, and robotics audits are NOT APPLICABLE.
+50: 1. Executive Summary
+51: The manuscript evaluates MPPT under partial shading on a 50 W PV system, reproducing Meng et al.’s two-step P&O/V-I rule and integrating it with a voltage-retention and periodic-probing supervisor. It contributes a deterministic simulation bank, ablations, and a two-profile experimental comparison against P&O. The work is technically relevant and generally well presented, but the contribution is Incremental: it integrates existing mechanisms and reports conditional benefits rather than a new control theory. Central weaknesses are an ambiguous efficiency equation, unfair fixed-step baselines, limited experimental scope, missing uncertainty/repetition, and absent public artifacts. Recommendation: Major Rev.
+52: 2. Scorecard — Numerical Ratings
+53: Novelty: 2/5 — The study integrates existing Meng P&O, voltage retention, and probing; it is a useful comparative/ablation study but not a new method, and the integrated controller is not universally superior [Section 4.2]; [Section 4.3].
+54: Technical Rigor: 3/5 — The simulation bank, ablation design, and deterministic traceability are strong, but Eq. (7) is ambiguous and baseline tuning is not competitively established [Equation (7)]; [Section 2.3].
+55: Methodological Soundness: 3/5 — The methodology is coherent and the ablation is well designed, but experimental configuration, calibration, and repetition statistics are incomplete [Section 5.1].
+56: Experimental / Theoretical Validation: 3/5 — Simulation validation is extensive; experimental validation covers only P&O vs. Combination in X1/X3 and lacks uncertainty/repetition [Table 7].
+57: Reproducibility: 2/5 — Model parameters and profiles are largely present, but code, MAT traces, firmware, and experimental calibration are not publicly available [Section 3.2, Paragraph 4]; [Section 5.1].
+58: Clarity of Presentation: 4/5 — The manuscript is dense but well organized, with clear tables and figures; notation inconsistencies are minor [Section 2.3]; [Figure 4].
+59: Suitability for IEEE: Major Rev
+60: 3. Structural and Rhetorical Evaluation
+61: 3a. Abstract Structure: YES — Follows background/gap/method/quantified results/impact and includes appropriate keywords [Abstract].
+62: 3b. Introduction Structure: YES — Funnel structure is clear and the four contributions are defensible [Section 1, Paragraphs 4–6].
+63: 3c. State of the Art Structure: PARTIAL — Prior art is positioned critically, but no comparative table of prior MPPT mechanisms is provided; add a compact table comparing P&O, INC, Meng, adaptive P&O, and probing supervisors [Section 1].
+64: 3d. Results Narrative Flow: PARTIAL — Results build logically, but simulation and experimental claims are interleaved without a single evidence-traceability table; add a claim-to-evidence table [Sections 4–5].
+65: 3e. Conclusions Structure: PARTIAL — Conclusions summarize evidence well but lack concrete technical future-work directions; add specific next steps for baseline tuning, uncertainty analysis, and broader experimental validation [Section 7].
+66: 3f. Overall Rhetorical Coherence: PARTIAL — The problem-method-validation-impact chain is coherent, but the integration’s conditional superiority is sometimes rhetorically stronger than the evidence supports [Section 6].
+67: 4. Unified IEEE Technical, Compliance, and Reproducibility Audit
+68: Part 4A: Core IEEE Technical & Scope Audit (C1–C9)
+69: C1. IEEE Scope & Engineering Problem Statement
+70: YES — The work addresses a clear PV MPPT/partial-shading engineering problem within IEEE energy/control/power-electronics scope [Section 1, Paragraph 1].
+71: C2. Novelty & Defensible Contribution
+72: PARTIAL — The contribution is an integration and ablation study, not a new algorithm; the manuscript appropriately reports conditional gains, but the novelty bar for a high-selectivity IEEE Transactions venue is only partially met [Section 1, Paragraph 5]; [Section 4.2].Severity: Important. Remediation: Reframe novelty explicitly as a rigorously quantified integration/ablation study and reduce any implication of universal superiority. Technical Impact: Aligns claims with evidence and improves credibility.
+73: C3. Literature Placement, Baseline Vintage & Equivalence
+74: PARTIAL — Prior art is relevant and recent, but P&O and INC use a fixed step of 0.002 without tuning or a step-sensitivity study, while Meng V/I and the Combination use adaptive rules [Section 2.3, Paragraph 3]; [Section 3.1, Paragraph 4].Severity: Important. Remediation: Tune fixed-step baselines or report a step sweep with equivalent tuning budget. Technical Impact: Prevents overstating the proposed integration’s relative benefit.
+75: C4. Mathematical, Physical & Theoretical Correctness
+76: PARTIAL — The one-diode model and control equations are standard and dimensionally plausible, but Eq. (7) uses PMPP(t)PMPP​(t) in the numerator although tracking efficiency requires captured Ppv(t)Ppv​(t); taken literally, the ratio would be 100% [Equation (7)].Severity: Important. Remediation: Replace PMPPPMPP​ with PpvPpv​ and define every term. Technical Impact: Removes ambiguity in the central energy metric.
+77: C5. Methodological, Requirements, Setup & Computational Completeness
+78: PARTIAL — Simulation profiles, parameters, and acquisition timing are well specified, but experimental boost parameters, sensor calibration, DAC interface, PWM resolution, load, irradiance/shading generation, and reference-sweep procedure are incomplete [Section 5.1]; [Table 1].Severity: Important. Remediation: Add a complete experimental configuration and calibration table. Provide the full electrical schematic and an ESP32-level circuit simulation in Proteus/CirKit Designer or equivalent Technical Impact: Enables independent hardware reproduction.
+79: C6. Verification, Validation, Ablation & Statistical Rigor
+80: PARTIAL — Ablation is a strength, but experimental validation lacks repeated runs, variance/confidence intervals, and measurement-uncertainty propagation; simulation is deterministic and correctly not treated as statistical replication [Section 4.3]; [Section 5.3].Severity: Important. Remediation: Repeat experimental profiles and report mean ± SD/CI and uncertainty budget. Technical Impact: Supports the claimed percentage-point differences.
+81: C7. Presentation, Units, Figures & Statistical Clarity
+82: YES — Figures and tables are generally clear, units are mostly consistent, and experimental/simulation provenance is distinguished [Figure 4]; [Table 7]. Minor notation issues remain but do not invalidate interpretation.
+83: C8. Limitations, Safety, Security & Practical Applicability
+84: YES — Limitations are explicitly discussed, including deterministic simulation, limited profiles, reference discrepancy, and >100% ηfηf​ [Section 6, Paragraphs 5–6]. No cybersecurity or safety claim is made; low-voltage experimental safety is not a central omission.
+85: C9. Computational / Experimental Reproducibility Verdict
+86: PARTIAL — Simulation parameters and algorithms are largely reproducible, but public code/data/firmware and full experimental calibration are missing [Section 3.2, Paragraph 4]; [Section 5.1].Severity: Important. Remediation: Release models, scripts, MAT traces, firmware, and calibration files. Release firmware source, build instructions, and complete control-flow/state-machine flowcharts.” Technical Impact: Converts traceability claims into verifiable reproducibility.
+87: Part 4B: Granular Reproducibility & Artifact Matrix
+88: Reproducibility Requirement
+89: Status
+90: Evidence Location
+91: Minimum Required If Not PRESENT
+92: 1. Algorithm / Pseudocode / Formal Simulation or Execution Workflow
+93: PARTIAL
+94: [Sections 2.3–2.4]; [Equations (2)–(6)] equations and prose rules are present, but complete flowcharts/state-machine diagrams are missing.
+95: None
+96: 2. Mathematical Model, Assumptions, Initial & Boundary Conditions
+97: PRESENT
+98: [Section 2.1]; [Equation (1)]; [Table 1]
+99: None
+100: 3. Data Sources, Dataset Specifications, or Input Signal / Test Profiles
+101: PRESENT
+102: [Table 2]
+103: None
+104: 4. Train / Validation / Test Splits & Random Seeds
+105: NOT APPLICABLE
+106: Deterministic simulation and control
+107: None
+108: 5. Hyperparameters, System Parameters, Timing, and Simulation Duration
+109: PARTIAL
+110: [Table 1]; [Section 2.3]; [Table 2]
+111: Full experimental boost, load, DAC, PWM, and calibration parameters
+112: 6. Software Environment, Versions, Dependencies, and Execution Tools
+113: PARTIAL
+114: [Section 3.1, Paragraph 1]
+115: Dependency list and execution instructions
+116: 7. Hardware, Firmware, Instrumentation, and Configuration
+117: INCOMPLETE
+118: [Section 5.1]; [Figure 5]; [Figure 7]
+119: Board schematic, firmware, sensor calibration, DAC/PWM configuration. “no electrical schematic and no ESP32 circuit simulation in Proteus/CirKit Designer or equivalent.”
+120: 8. Evaluation Metrics, Error Measures, Measurement Procedures, and Statistical Tests
+121: PARTIAL
+122: [Section 3.2]; [Equation (7)]
+123: Corrected Eq. (7), uncertainty propagation, repeated-run statistics
+124: 9. Baseline Configurations and Equivalence Justification
+125: INCOMPLETE
+126: [Section 2.3]; [Section 3.1]
+127: Baseline tuning protocol or step sweep
+128: 10. Source Code, Executable Scripts, PLC Programs, or Configuration Files
+129: MISSING
+130: Not supplied; MAT files mentioned in [Section 3.2, Paragraph 4]
+131: Public repository with Simulink models, scripts, and firmware. control code and flowcharts are not supplied.
+132: 11. Raw / Processed Data, Model Weights, Design Files, or Other Required Artifacts
+133: INCOMPLETE
+134: [Section 5.1, Paragraph 4] claims 5002 samples but no file
+135: CSV/MAT traces and reference GMPP data
+136: 12. Domain-Specific Parameters, Interfaces, I/O Maps, Rule Bases, or Protocol Settings
+137: INCOMPLETE
+138: [Section 2.2]; [Section 5.1]
+139: INA226/DAC/ESP32-C6 interface and timing details. ESP32/INA226/DAC/PWM I/O map and protocol/timing documentation are incomplete.
+140: Simulation / Computational Reproducibility Determination: PARTIAL.Repository Verification Outcome: NOT CLAIMED (no public URL/DOI; MAT files mentioned but not supplied).Physical Reproducibility Status: ASSESSED (Hardware/Experimental Study); incomplete.Domain-Specific Artifact Reproducibility: PARTIAL — PV/boost parameters and profiles are present, but firmware, calibration, and experimental interface artifacts are missing.
+141: Part 4C: Activated Domain Audits
+142: Power electronics / energy systems (13.5–13.6): Boost topology and PV-side energy are described, but experimental converter losses, thermal/EMC considerations, and complete component values are not fully reported. Not central to the MPPT claim, but relevant to experimental reproducibility.
+143: Control systems (13.3): Empirical tracking, recovery, oscillation, and ablation are reported; no formal stability claim is made. The absence of a stability proof is acceptable, but robustness to measurement noise and plant variation is only partially addressed.
+144: Instrumentation (13.4): INA226 timing/quantization is described; calibration, uncertainty, and traceability of the experimental GMPP reference are incomplete.
+145: Embedded systems (13.1): ESP32-C6 and 24-bit DAC are identified; firmware structure, execution latency, and PWM/DAC timing are incomplete.
+146: Cross-domain integration (13.10): The manuscript distinguishes simulation from experiment and reports interfaces, but end-to-end hardware timing and calibration evidence are partial.
+147: 5. Major Issues
+148: Problem: Eq. (7) uses PMPP(t)PMPP​(t) in the numerator, conflicting with the tracking-efficiency definition and with PpvPpv​ used elsewhere [Section 3.2, Equation (7)]. Severity: Important. Technical Impact: The central energy metric is ambiguous; correcting it ensures all reported ηEηE​ values are mathematically defined. Actionable Fix: Replace PMPPPMPP​ with PpvPpv​, define PGMPPPGMPP​ and PpvPpv​, and confirm that all tables use the corrected expression.
+149: Problem: P&O and INC are fixed-step baselines at 0.002 without tuning or step-sensitivity evidence, while the proposed methods use adaptive or memory-based rules [Section 2.3, Paragraph 3]; [Section 3.1, Paragraph 4]. Severity: Important. Technical Impact: Untuned baselines can exaggerate the relative benefit of the integration. Actionable Fix: Add a baseline step sweep or a fair tuning protocol and report comparative results under equivalent tuning budgets.
+150: Problem: Experimental validation covers only P&O vs. Combination in X1/X3, while the integration’s central claims involve the previous supervisor, Meng V/I, and ablations [Section 5.1, Paragraph 3]; [Table 7]. Severity: Important. Technical Impact: The experimental evidence does not directly validate the integration’s claimed mechanism-level advantages. Actionable Fix: Add experimental runs for Sondeo previo and at least one ablation, or explicitly restrict experimental claims to P&O vs. Combination.
+151: Problem: Public code, MAT traces, firmware, board files, and calibration data are not supplied despite claims of traceable MAT files [Section 3.2, Paragraph 4]; [Section 5.1]. Severity: Important. Technical Impact: Independent reproduction is not possible at the claimed level. Actionable Fix: Provide a repository or supplementary package with models, scripts, MAT/CSV data, firmware, and calibration/configuration files.
+152: Problem: Experimental claims lack repeated runs, variance/confidence intervals, and a measurement-uncertainty budget for INA226, DAC, and GMPP reference [Section 5.1, Paragraph 4]; [Section 5.3]. Severity: Important. Technical Impact: The reported 7.014 and 5.837 percentage-point differences are not statistically or metrologically bounded. Actionable Fix: Repeat each profile at least five times, report mean ± SD/CI, and propagate sensor/reference uncertainty.
+153: Problem: The GMPP reference is reconstructed from prior I–V sweeps, and some ηfηf​ values exceed 100%, which the authors explain but do not quantify as reference/measurement bias [Section 2.1, Paragraph 3]; [Section 5.1, Paragraph 5]; [Table 4]. Severity: Important. Technical Impact: Reference mismatch can affect absolute efficiency and percentage-point comparisons. Actionable Fix: Perform independent per-window I–V sweeps, report reference uncertainty, and add a bias/sensitivity analysis for ηEηE​ and ηfηf​.
+154: Problem: No electrical schematic or executable circuit-level simulation of the ESP32-based hardware is provided. The manuscript shows a 3D board rendering and a photograph, but it does not provide the schematic, netlist, wiring/interface diagram, power tree, INA226 I²C connections, DAC output stage, PWM interface, or boost-control interface. There is no Proteus, CirKit/Circuit Designer, or equivalent simulation circuit that models the ESP32 and its peripherals. Severity: Important — in practice blocking for independent hardware reproduction. Technical Impact: The hardware implementation, interface timing, and control-board behavior cannot be independently verified from the manuscript. Actionable Fix: Provide the full schematic, BOM, netlist, wiring/interface diagram, and a Proteus/CirKit Designer (or equivalent) simulation of the ESP32 control board, including INA226, DAC, PWM, and boost interface; document the simulation setup and results.
+155: Problem: The control code and flowcharts are missing. The manuscript describes algorithms and supervisor states in prose and equations, but it does not provide firmware source, build instructions, state-machine flowcharts, or pseudo-code/flowcharts for P&O, INC, Meng V/I, the prior supervisor, the Combination, and each ablation variant. Severity: Important — reproducibility-critical. Technical Impact: The claimed state transitions, bounded pauses, probing, retention, recovery, and ablation behavior cannot be independently verified or reproduced. Actionable Fix: Include complete flowcharts for all controllers and ablation variants, provide the ESP32 firmware source and build/configuration files, and add a mapping from flowchart states to code.
+156: 6. Minor Issues
+157: [Section 2.3, Paragraph 2]: “kV1kV1” should be “kVIkVI​” for notation consistency with Eq. (4).
+158: [Section 2.4, Paragraph 2]: “RnRn” should be “RnRn​” in prose.
+159: [Abstract]: “50,005 W” and “74 ejecuciones” are clear, but use a consistent decimal separator throughout.
+160: [Figure 2 caption]: “La tabla de energía incluye también Meng fijo” refers to a table not embedded in the figure; clarify which table.
+161: [Table 1]: Separate the PWM frequency and duty-resolution entries into distinct columns or rows for readability.
+162: [Section 5.1, Paragraph 2]: Clarify whether the 24-bit DAC sets the duty reference or an analog control signal, and how it interacts with the 10-bit model PWM.
+163: 7. Data and Results Quality Assessment
+164: The simulation evidence is strong for a deterministic comparative study: profiles, parameters, acquisition timing, metrics, ablations, and sensitivity checks are reported. The experimental evidence is weaker: only two profiles and two controllers are tested, with no repeated runs, no uncertainty budget, and incomplete hardware calibration. The ablation study is a genuine strength and supports the conditional interpretation of memory, adaptation, and probing.
+165: Engineering Requirement / Claim
+166: Implementation or Design Evidence
+167: Verification Test / Evidence
+168: Validation Result Against Intended Use
+169: Status / Deficiency
+170: Track GMPP under partial shading
+171: MPPT supervisor and Meng integration [Sections 2.3–2.4]
+172: Simulation X1/X3 and experimental X1/X3 [Tables 3–7]
+173: Partially supported; conditional and profile-dependent
+174: PARTIAL
+175: Reproduce Meng two-step P&O/V-I
+176: Eqs. (2)–(4); fixed parameters [Section 2.3]
+177: Simulation E1, PSC-F, PSC-M, X5 [Table 3]
+178: Reproduced algorithmically, not as original hardware
+179: PARTIAL
+180: Reduce final oscillation via retention
+181: Retention and servo described [Section 2.4]
+182: Simulation E1 range [Figure 3]
+183: Supported in E1; not experimentally isolated
+184: PARTIAL
+185: Recover remote maximum
+186: Probing supervisor [Section 2.4]
+187: Simulation τ95τ95​ in X1/X3 [Table 4]
+188: Supported in simulation; experimental recovery not quantified by τ95τ95​
+189: PARTIAL
+190: Experimental superiority over P&O
+191: P&O vs. Combination [Table 7]
+192: 5002 samples across X1/X3
+193: Directionally supported; lacks repetition and uncertainty
+194: PARTIAL
+195: Ablation of memory/adaptation/probing
+196: Four variants [Table 5]
+197: Simulation U2/X1/X3/X5
+198: Strong simulation evidence; no experimental ablation
+199: PARTIAL
+200: Verification vs. Validation: The manuscript verifies the algorithm and simulation workflow reasonably well. Validation against intended engineering use is partial: simulation covers many profiles, but hardware validation is limited to two profiles and one baseline. Performance evaluation is supported by energy, recovery, oscillation, and exploration counts, but not by statistical or metrological uncertainty.
+201: 8. Figures, Tables, Equations, and Notation Audit
+202: Identifier: Equation (7). Deficiency: Numerator uses PMPP(t)PMPP​(t) rather than captured Ppv(t)Ppv​(t), making the efficiency definition ambiguous. Correction: Replace with Ppv(t)Ppv​(t) and define all symbols.
+203: Identifier: Equation (4) and [Section 2.3, Paragraph 2]. Deficiency: kVIkVI​ and kV1kV1 notation are inconsistent. Correction: Use kVIkVI​ consistently and state its units.
+204: Identifier: Table 5. Deficiency: ΔEΔE sign convention is stated, but the table mixes energy and range units; ensure column headers explicitly state J, mW, and count. Correction: Add units in headers.
+205: Identifier: Table 7. Deficiency: Experimental energy and efficiency are reported without uncertainty or repetition count. Correction: Add mean ± SD/CI and NN.
+206: Identifier: Figure 6. Deficiency: The caption states successive aligned runs, but the number of repeats is not given. Correction: State NN and alignment procedure.
+207: Identifier: Table 4. Deficiency: Caption is not visible in the text layer; treated as extraction artifact, not a manuscript defect. Correction: None required if present in rendered PDF.
+208: 9. Ethics, Safety, Privacy, Cybersecurity, and Compliance Check
+209: No human/animal ethics, privacy, or cybersecurity issues are identified within the scope of the submitted work. The experimental system is a low-voltage 50 W PV/boost setup; no safety certification or grid-compliance claim is made. If the authors claim laboratory electrical safety or equipment compliance, they should add the relevant institutional/laboratory safety statement. Otherwise: No ethics, safety, privacy, cybersecurity, or compliance issues identified within the scope of the submitted work.
+210: 10. Final Recommendation
+211: Final Decision: Major Rev
+212: Core Justification:
+213: The manuscript provides a useful deterministic simulation bank and ablation study, but the contribution is Incremental and the integrated controller is not universally superior [Section 4.3]; [Section 6].
+214: The central energy metric is ambiguously defined in Eq. (7), and baseline fairness, experimental uncertainty, and repetition statistics are insufficient for the comparative claims [Equation (7)]; [Table 7].
+215: Reproducibility is partial because public code/data/firmware and complete experimental calibration are missing [Section 3.2, Paragraph 4]; [Section 5.1].
+216: Conditions for Reconsideration: Correct Eq. (7); add baseline tuning/sensitivity; expand or explicitly restrict experimental claims; report repeated-run uncertainty and GMPP-reference uncertainty; and provide public artifacts or a detailed supplementary reproducibility package.
+217: Provide a complete electrical schematic and an executable ESP32 circuit simulation in Proteus/CirKit Designer or equivalent, covering INA226, DAC, PWM, and boost interface.
+218: Provide complete control flowcharts and firmware source/build instructions for all controllers and ablation variants.
+219: 
+220: 

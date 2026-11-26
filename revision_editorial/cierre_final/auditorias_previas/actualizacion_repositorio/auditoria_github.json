@@ -1,0 +1,1017 @@
+{
+  "checked_at_utc": "2026-11-17T17:07:52.724395+00:00",
+  "repository_url": "https://github.com/Boris0x1/MPPT-50W-ESP32S3",
+  "anonymous_api_http_status": 200,
+  "public": true,
+  "default_branch": "main",
+  "commit_sha": "79ff909b13bace7604f7733f8a02c012274df6e1",
+  "commit_url": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/commit/79ff909b13bace7604f7733f8a02c012274df6e1",
+  "tree_sha": "634e4745f94c3dee850a1c608ae261f489bcf8c3",
+  "tree_truncated": false,
+  "paths": [
+    "datos/1_Campana_175_Corridas.csv",
+    "datos/2_Tabla_Estadistica.csv",
+    "datos/3_Trazas_X1_X3_5002_Muestras.csv",
+    "datos/4_Curvas_IV_1500_Puntos.csv",
+    "datos/README.md",
+    "docs/diagramas/Configuraciones_ablacion.csv",
+    "docs/diagramas/Correspondencia_diagramas_codigo.csv",
+    "docs/diagramas/Diagramas_MPPT.pdf",
+    "docs/diagramas/README.md",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/CMakeLists.txt",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/CMakeLists.txt",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/minOrMax.c",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/minOrMax.h",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mod.c",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mod.h",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_combinacion_mejorada_50w.c",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_combinacion_mejorada_50w.h",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_extendido_50w.c",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_extendido_50w.h",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference.c",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference.h",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference_data.h",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference_initialize.c",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference_initialize.h",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference_terminate.c",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference_terminate.h",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference_types.h",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_unificado_50w.c",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_unificado_50w.h",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/rtGetInf.c",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/rtGetInf.h",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/rtGetNaN.c",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/rtGetNaN.h",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/rt_nonfinite.c",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/rt_nonfinite.h",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/rtwtypes.h",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/adaptive_meng_mppt.h",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/adaptive_meng_with_probing_mppt.h",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/adaptive_meng_without_probing_mppt.h",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/additional_mppt.h",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/ina226_port.h",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/inc_mppt.h",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/meng_vi_mppt.h",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/model_output.h",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/mppt.h",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/mppt_parameters.h",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/po_mppt.h",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/po_with_probing_mppt.h",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/pwm_mapping.h",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/adaptive_meng_mppt.c",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/adaptive_meng_with_probing_mppt.c",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/adaptive_meng_without_probing_mppt.c",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/ina226_port.c",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/inc_mppt.c",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/local_article.c",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/meng_vi_mppt.c",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/model_output.c",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/mppt.c",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/po_mppt.c",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/po_with_probing_mppt.c",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/pwm_mapping.c",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/dependencies.lock",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/main/CMakeLists.txt",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/main/acquisition_gate.c",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/main/acquisition_gate.h",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/main/acquisition_pipeline.c",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/main/acquisition_pipeline.h",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/main/acquisition_worker.c",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/main/acquisition_worker.h",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/main/environment_sensors.c",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/main/environment_sensors.h",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/main/environment_state.c",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/main/environment_state.h",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/main/idf_component.yml",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/main/ina226_bus.c",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/main/ina226_bus.h",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/main/load_trial.c",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/main/load_trial.h",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/main/load_trial_worker.c",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/main/load_trial_worker.h",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/main/main.c",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/main/mosfet_pwm.c",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/main/mosfet_pwm.h",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/main/mppt_config.h",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/main/mppt_control.c",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/main/mppt_control.h",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/main/mppt_hot.lf",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/main/mppt_loads.c",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/main/mppt_loads.h",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/main/quiet_window.c",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/main/serial_link.c",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/main/serial_link.h",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/sdkconfig",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/sdkconfig.defaults",
+    "hardware/2D_PCB_MPPT_ESP32-S3_2026-11-14.png",
+    "hardware/3D_PCB_MPPT_ESP32-S3_2026-11-14.png",
+    "hardware/README.md",
+    "hardware/SCH_MPPT_ESP32-S3_2026-11-14.pdf",
+    "reproducibilidad/README.md",
+    "reproducibilidad/apoyo/asignar_perfil.m",
+    "reproducibilidad/apoyo/cargar_perfil.m",
+    "reproducibilidad/apoyo/fijar_configuracion.m",
+    "reproducibilidad/apoyo/fuentes/muestras_equivalencia.mat",
+    "reproducibilidad/apoyo/fuentes/perfiles_50w.mat",
+    "reproducibilidad/apoyo/fuentes/perfiles_reservados.json",
+    "reproducibilidad/apoyo/fuentes/referencia_psc.m",
+    "reproducibilidad/apoyo/preparar_configuracion_variable.m",
+    "reproducibilidad/configuracion/FIRMWARE_SHA256.json",
+    "reproducibilidad/configuracion/INDICE_ALGORITMOS.csv",
+    "reproducibilidad/configuracion/MANIFIESTO_ARCHIVOS.json",
+    "reproducibilidad/configuracion/PARAMETROS_CONTROLADORES.json",
+    "reproducibilidad/evidencias/CORRECCION_RUTA_FIRMWARE.txt",
+    "reproducibilidad/evidencias/RESUMEN_VERIFICACION.txt",
+    "reproducibilidad/evidencias/comparacion_firmware_archivada.json",
+    "reproducibilidad/evidencias/compilacion_paquete_host.log",
+    "reproducibilidad/evidencias/ejecucion_paquete_matlab.log",
+    "reproducibilidad/evidencias/equivalencia_firmware_archivada.json",
+    "reproducibilidad/evidencias/equivalencia_matlab_archivada.json",
+    "reproducibilidad/evidencias/preparacion_modelos_matlab.log",
+    "reproducibilidad/evidencias/preparacion_modelos_verificada.json",
+    "reproducibilidad/evidencias/prueba_paquete_firmware.json",
+    "reproducibilidad/evidencias/prueba_paquete_matlab.json",
+    "reproducibilidad/pruebas/comprobar_integridad.py",
+    "reproducibilidad/pruebas/host_wrapper.c",
+    "reproducibilidad/pruebas/verificar_algoritmos.m",
+    "reproducibilidad/pruebas/verificar_firmware.py",
+    "reproducibilidad/referencias/cierre_final.json",
+    "reproducibilidad/referencias/comparacion_principal.csv",
+    "reproducibilidad/referencias/evolucion_retorno.csv",
+    "reproducibilidad/referencias/perfil_R9.json",
+    "reproducibilidad/referencias/protocolo_ganancias.json",
+    "reproducibilidad/referencias/protocolo_paso_POINC.json",
+    "reproducibilidad/referencias/resultados_R9_archivados.json",
+    "reproducibilidad/referencias/resultados_ablacion_archivados.json",
+    "reproducibilidad/referencias/resultados_simulacion_final_archivados.json",
+    "reproducibilidad/referencias/seleccion_ganancias.json",
+    "reproducibilidad/referencias/seleccion_paso_POINC.json",
+    "reproducibilidad/scripts/ejecutar_caso.m",
+    "reproducibilidad/scripts/preparar_simulacion.m",
+    "simulacion/README.md",
+    "simulacion/algoritmos/adaptive_meng_mppt.m",
+    "simulacion/algoritmos/adaptive_meng_with_probing_mppt.m",
+    "simulacion/algoritmos/adaptive_meng_without_probing_mppt.m",
+    "simulacion/algoritmos/inc_mppt.m",
+    "simulacion/algoritmos/meng_vi_mppt.m",
+    "simulacion/algoritmos/po_mppt.m",
+    "simulacion/algoritmos/po_with_probing_mppt.m",
+    "simulacion/modelos/MPPT_50W_Combinacion_Mejorada.slx",
+    "simulacion/modelos/MPPT_50W_Extendido.slx",
+    "simulacion/modelos/MPPT_50W_Unificado.slx",
+    "simulacion/nucleos_simulink/mppt_combinacion_mejorada_50w.m",
+    "simulacion/nucleos_simulink/mppt_extendido_50w.m",
+    "simulacion/nucleos_simulink/mppt_unificado_50w.m"
+  ],
+  "file_identity_checks": [
+    {
+      "group": "simulation",
+      "repository_path": "simulacion/algoritmos/adaptive_meng_mppt.m",
+      "local_sha256": "02b5672f8148bebf3aa4ae25bf488693a89feac97d8956f54168902889d81d0e",
+      "git_blob_sha_local": "45ed040d2a1a2f8ee186158bd7124924a71cc0da",
+      "git_blob_sha_remote": "45ed040d2a1a2f8ee186158bd7124924a71cc0da",
+      "status": "PASS"
+    },
+    {
+      "group": "simulation",
+      "repository_path": "simulacion/algoritmos/adaptive_meng_without_probing_mppt.m",
+      "local_sha256": "15ffa18127674102251e1ec10cb0ef468f4085537fd72fd8c376729783b979d9",
+      "git_blob_sha_local": "7c9ea020b6cd3ccc7bc77e449f569f4cd24418d3",
+      "git_blob_sha_remote": "7c9ea020b6cd3ccc7bc77e449f569f4cd24418d3",
+      "status": "PASS"
+    },
+    {
+      "group": "simulation",
+      "repository_path": "simulacion/algoritmos/adaptive_meng_with_probing_mppt.m",
+      "local_sha256": "1b24017d2f8bdd9c96095ae3f30590efbf74eea75409c9ac687e1987d8353f7e",
+      "git_blob_sha_local": "4e0b8591681d3c3cc395628dd0c820b8ce256c18",
+      "git_blob_sha_remote": "4e0b8591681d3c3cc395628dd0c820b8ce256c18",
+      "status": "PASS"
+    },
+    {
+      "group": "simulation",
+      "repository_path": "simulacion/algoritmos/inc_mppt.m",
+      "local_sha256": "af0c20c8ca82c6e2a5c5cdc1c95b7ee9f7ca8dd361da1fc125c28ba673809b8a",
+      "git_blob_sha_local": "4182e54a011960490b38eb4998559187db5c68e8",
+      "git_blob_sha_remote": "4182e54a011960490b38eb4998559187db5c68e8",
+      "status": "PASS"
+    },
+    {
+      "group": "simulation",
+      "repository_path": "simulacion/algoritmos/meng_vi_mppt.m",
+      "local_sha256": "c6eeeef8f9223ede7137e19515982be596223a5922d9ba0b345f59c8308776ee",
+      "git_blob_sha_local": "0577c7f25ea28da454a22ceb4004ce89d1c5384d",
+      "git_blob_sha_remote": "0577c7f25ea28da454a22ceb4004ce89d1c5384d",
+      "status": "PASS"
+    },
+    {
+      "group": "simulation",
+      "repository_path": "simulacion/algoritmos/po_mppt.m",
+      "local_sha256": "4cb4d25d0a99241eb863248493f3f53a02eca9c3be002e194a0445d3fd4efb31",
+      "git_blob_sha_local": "1a7f02c86887bafb67803e6f31386b965870b345",
+      "git_blob_sha_remote": "1a7f02c86887bafb67803e6f31386b965870b345",
+      "status": "PASS"
+    },
+    {
+      "group": "simulation",
+      "repository_path": "simulacion/algoritmos/po_with_probing_mppt.m",
+      "local_sha256": "f117d2b4ffc9b0453669d67e621310f98cf5460c4f2b5260db74970d829167de",
+      "git_blob_sha_local": "9bc2535fb8af8e1414427b400811f2790288c9d1",
+      "git_blob_sha_remote": "9bc2535fb8af8e1414427b400811f2790288c9d1",
+      "status": "PASS"
+    },
+    {
+      "group": "simulation",
+      "repository_path": "simulacion/modelos/MPPT_50W_Combinacion_Mejorada.slx",
+      "local_sha256": "4f2b6e2c2dc8aaa54f0a500548163c81cd66b86a693a62a99d75d7efb17e1b3f",
+      "git_blob_sha_local": "8e2b263a7f9c3fad6a0a5dc646f4d59aa2723929",
+      "git_blob_sha_remote": "8e2b263a7f9c3fad6a0a5dc646f4d59aa2723929",
+      "status": "PASS"
+    },
+    {
+      "group": "simulation",
+      "repository_path": "simulacion/modelos/MPPT_50W_Extendido.slx",
+      "local_sha256": "8dc61972fef3cea2d8b720487f8b36bbab32adc9cec633425e2cc94ade704ee9",
+      "git_blob_sha_local": "3ac9a00d9180568114182c809895ba12227dace1",
+      "git_blob_sha_remote": "3ac9a00d9180568114182c809895ba12227dace1",
+      "status": "PASS"
+    },
+    {
+      "group": "simulation",
+      "repository_path": "simulacion/modelos/MPPT_50W_Unificado.slx",
+      "local_sha256": "6896a867f7f5d21dd32057c8b6facd566c9a05261815bfaa18c0e15a1aea38c7",
+      "git_blob_sha_local": "320f6425183b259b7d9165261d606c2efbb4f734",
+      "git_blob_sha_remote": "320f6425183b259b7d9165261d606c2efbb4f734",
+      "status": "PASS"
+    },
+    {
+      "group": "simulation",
+      "repository_path": "simulacion/nucleos_simulink/mppt_combinacion_mejorada_50w.m",
+      "local_sha256": "e8c045d339c498cdd2823339cbce255f5a7789cc9968a516ce493a9a0668215c",
+      "git_blob_sha_local": "1c2e75becdb572cf9bb02730ae58f07028bd0dba",
+      "git_blob_sha_remote": "1c2e75becdb572cf9bb02730ae58f07028bd0dba",
+      "status": "PASS"
+    },
+    {
+      "group": "simulation",
+      "repository_path": "simulacion/nucleos_simulink/mppt_extendido_50w.m",
+      "local_sha256": "6fb54ca0c6caa40a921162131cbf3ee5a48a5c19ce650d8a9c11e804e07dc257",
+      "git_blob_sha_local": "1785197889e44739b64669c30244484e437f0552",
+      "git_blob_sha_remote": "1785197889e44739b64669c30244484e437f0552",
+      "status": "PASS"
+    },
+    {
+      "group": "simulation",
+      "repository_path": "simulacion/nucleos_simulink/mppt_unificado_50w.m",
+      "local_sha256": "03432af1d82c238e8e3f7e34e02c019ddaa3f725e8dc74ac545fb0db82335c5c",
+      "git_blob_sha_local": "40762cbebcf8ce05ec4150716a3686aab4243cc3",
+      "git_blob_sha_remote": "40762cbebcf8ce05ec4150716a3686aab4243cc3",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/CMakeLists.txt",
+      "local_sha256": "c789f63a97edc9af3975a9f65145275dda4b20ce1cd5970ed6e4d90cd9ecac0e",
+      "git_blob_sha_local": "45d2881613acd0cc0b1aae5ac855ce19bad68259",
+      "git_blob_sha_remote": "45d2881613acd0cc0b1aae5ac855ce19bad68259",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/dependencies.lock",
+      "local_sha256": "d5d140f540e9dd2c1c4219ed023cc4be1976e68aed92a631961d8a7857a64289",
+      "git_blob_sha_local": "f6ce8f16f85cd404388cda958c4ec3a76d8d3617",
+      "git_blob_sha_remote": "f6ce8f16f85cd404388cda958c4ec3a76d8d3617",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/sdkconfig",
+      "local_sha256": "22fd4d7b3f179146e953ff1626350110436eca2928abe66e86229bcac0218bc2",
+      "git_blob_sha_local": "f6631df4b6f38852311281562abe3e85410f9f21",
+      "git_blob_sha_remote": "f6631df4b6f38852311281562abe3e85410f9f21",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/sdkconfig.defaults",
+      "local_sha256": "45d7b0353eb2fd130f76ed701c149240f2baf30cc4b4d23ebb20b60d0b9174c2",
+      "git_blob_sha_local": "c92c4a73dfe6c2d671178f9b935e88b348088da5",
+      "git_blob_sha_remote": "c92c4a73dfe6c2d671178f9b935e88b348088da5",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/acquisition_gate.c",
+      "local_sha256": "703d00f8be152778e5dbdfabceb0a54a41f213f16cd08bb62abe15bed686ad20",
+      "git_blob_sha_local": "d7f58bdae309deeba1f41bf54e4a76c4dc047715",
+      "git_blob_sha_remote": "d7f58bdae309deeba1f41bf54e4a76c4dc047715",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/acquisition_gate.h",
+      "local_sha256": "786224085dafd6cdfbed04810a4b6efa647d7d4b90629fd6475983331e68f23a",
+      "git_blob_sha_local": "49a2f4235704e2c769488ace7d99b77bf79e34c2",
+      "git_blob_sha_remote": "49a2f4235704e2c769488ace7d99b77bf79e34c2",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/acquisition_pipeline.c",
+      "local_sha256": "e349bd368f1dc5d095f789b0ae3365a33fe5c31e8f5f238619d9e2142eef666b",
+      "git_blob_sha_local": "f345a421ed1ba62b93a894ba683a1c7b9fae4a87",
+      "git_blob_sha_remote": "f345a421ed1ba62b93a894ba683a1c7b9fae4a87",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/acquisition_pipeline.h",
+      "local_sha256": "c67a4f29c3622de6c01a9bed6c92c14d44f237544943dfd74ec7b7fbff440166",
+      "git_blob_sha_local": "1e2804a3ab18232a234716926966fc05083c08d5",
+      "git_blob_sha_remote": "1e2804a3ab18232a234716926966fc05083c08d5",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/acquisition_worker.c",
+      "local_sha256": "9e12ce1a6350e30899f11c23cc457efbbc5ac1ceda5b5051a62c7834be96c5ad",
+      "git_blob_sha_local": "73f700c080d41b7d73d0a6e8bfa095085318f358",
+      "git_blob_sha_remote": "73f700c080d41b7d73d0a6e8bfa095085318f358",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/acquisition_worker.h",
+      "local_sha256": "623452340696ac70a606f2e2ad58937b25c410a48c0cafbf950c232a41536372",
+      "git_blob_sha_local": "56e41f697f6425d59792ec80cdf6e26234136f35",
+      "git_blob_sha_remote": "56e41f697f6425d59792ec80cdf6e26234136f35",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/CMakeLists.txt",
+      "local_sha256": "428752a4f91c6db407d2263ec1a2d492ece380621de5197a29f55510c29f0d89",
+      "git_blob_sha_local": "0370a3f52f4309f69cef4e1cec40fe4b0f0e3413",
+      "git_blob_sha_remote": "0370a3f52f4309f69cef4e1cec40fe4b0f0e3413",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/environment_sensors.c",
+      "local_sha256": "00fbd8d6d4e103f8d3c4d9d68b0e1c299dd5d19d5872167fb2f672360218ec31",
+      "git_blob_sha_local": "f0e38fc6aaceb85b8d34e9657aa1d3756d00340f",
+      "git_blob_sha_remote": "f0e38fc6aaceb85b8d34e9657aa1d3756d00340f",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/environment_sensors.h",
+      "local_sha256": "4a5f7ca76cc640190fe6b97701176ac6b9f78d7748cf80ed14f52fdbb9bf9238",
+      "git_blob_sha_local": "01fc16d2e07464c71b0b5df1bcaf23db35b41ce2",
+      "git_blob_sha_remote": "01fc16d2e07464c71b0b5df1bcaf23db35b41ce2",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/environment_state.c",
+      "local_sha256": "5572197a5961a77086d6c8cc460b45ba07aed7d18fd00985e94e1a479d9e2289",
+      "git_blob_sha_local": "861a3a517b4e11893a75c345742be131cd742820",
+      "git_blob_sha_remote": "861a3a517b4e11893a75c345742be131cd742820",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/environment_state.h",
+      "local_sha256": "a59f98c2d506cde41edbf6eaa316e641f22cfcb0e4042b6be89f9fb3a33d3af5",
+      "git_blob_sha_local": "ab04511ec1546b7321ba958940dbecb1feee6d59",
+      "git_blob_sha_remote": "ab04511ec1546b7321ba958940dbecb1feee6d59",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/idf_component.yml",
+      "local_sha256": "c4e5f3609611ea6f00b5c688028a6c3cba5428767a7a9ffb9191b48ed3a7b9a1",
+      "git_blob_sha_local": "917cc7f60d1373229d12cf76d6706dbbe5a62ed0",
+      "git_blob_sha_remote": "917cc7f60d1373229d12cf76d6706dbbe5a62ed0",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/ina226_bus.c",
+      "local_sha256": "ae62d37d0cc272045de337c86895f4c463b379902b924387fd844b046923b1be",
+      "git_blob_sha_local": "f05c6ce69bcbf211c17dd5e77214d5843a79227c",
+      "git_blob_sha_remote": "f05c6ce69bcbf211c17dd5e77214d5843a79227c",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/ina226_bus.h",
+      "local_sha256": "5943ba7d71a6759aa0026fe8fda88051026219216ace45f3b5a62a98e5d13c66",
+      "git_blob_sha_local": "d830edbb78a17eea3be0dfb65f360db1e5c7c694",
+      "git_blob_sha_remote": "d830edbb78a17eea3be0dfb65f360db1e5c7c694",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/load_trial.c",
+      "local_sha256": "f9cd21ed42baf514f777708fd1c040995b6420ce633f7600ca3008ee02730353",
+      "git_blob_sha_local": "e869c34dd49b4d2d25b9ecfdfe13e4e533c57c81",
+      "git_blob_sha_remote": "e869c34dd49b4d2d25b9ecfdfe13e4e533c57c81",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/load_trial.h",
+      "local_sha256": "86e4bfc078c789b509f3354ba30a038c41a458ba2c9553c0a12be4115763ed04",
+      "git_blob_sha_local": "1883a163d2f8ba78ac179519b67d3552203bfaad",
+      "git_blob_sha_remote": "1883a163d2f8ba78ac179519b67d3552203bfaad",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/load_trial_worker.c",
+      "local_sha256": "1955944a2827640cd2c8ca0a197fdb455ed9bdac0c52a71470cc4148a54f22d5",
+      "git_blob_sha_local": "1756eb8cd57883fcc768f33e4b9dc531857f5545",
+      "git_blob_sha_remote": "1756eb8cd57883fcc768f33e4b9dc531857f5545",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/load_trial_worker.h",
+      "local_sha256": "97b177fcbce8f404d5234c50ad75aff137630fce4a91a53d62ddbdd75fec9341",
+      "git_blob_sha_local": "e96332443464013daa917b6bc719f29318ce9291",
+      "git_blob_sha_remote": "e96332443464013daa917b6bc719f29318ce9291",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/main.c",
+      "local_sha256": "4de7d55cc81a538dbe7c9017c9d0203c963ba7939e77e8731f2b7191efe33ab9",
+      "git_blob_sha_local": "a21e23552abae933f0e8e1535c07f43875b7efc3",
+      "git_blob_sha_remote": "a21e23552abae933f0e8e1535c07f43875b7efc3",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/mosfet_pwm.c",
+      "local_sha256": "7dcd0a1101d934b6cd2719509266dbedeeb2cd379a2e830d829137c6857914bc",
+      "git_blob_sha_local": "3a00e8e93f28ea865c5a174c5de703a426e0f324",
+      "git_blob_sha_remote": "3a00e8e93f28ea865c5a174c5de703a426e0f324",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/mosfet_pwm.h",
+      "local_sha256": "6a2946faaa88a462796f4f6ad1d3a377764417a0ef38edcc3e13531b730fd083",
+      "git_blob_sha_local": "5ed0171163e920c5199767fc47fc037c342c3e52",
+      "git_blob_sha_remote": "5ed0171163e920c5199767fc47fc037c342c3e52",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/mppt_config.h",
+      "local_sha256": "a1ec4ce830bba7d15f630601d223900c651a9ce9f89c9b0154bda32dfca6ef7b",
+      "git_blob_sha_local": "69fa1af2c7146350614735e859f559189c020d7f",
+      "git_blob_sha_remote": "69fa1af2c7146350614735e859f559189c020d7f",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/mppt_control.c",
+      "local_sha256": "e85f5bb1461c534f911e6e283e87bf42a0ee5b4cbbbefc974b13cb26f438d6c7",
+      "git_blob_sha_local": "093749ea77e0739a1b81ff9db6e2cc5ca5df543a",
+      "git_blob_sha_remote": "093749ea77e0739a1b81ff9db6e2cc5ca5df543a",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/mppt_control.h",
+      "local_sha256": "392a8b81128b0233af5542d60fa25c740acd1f6bfc8811544f4c24f3fb631929",
+      "git_blob_sha_local": "22a1cdfbce1e5c94e5e8af13d638a5348d5b2309",
+      "git_blob_sha_remote": "22a1cdfbce1e5c94e5e8af13d638a5348d5b2309",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/mppt_hot.lf",
+      "local_sha256": "02f3fa40bad06c23f20242132b0dc85a47422f435a9b674a2fd97320d0dd4aa8",
+      "git_blob_sha_local": "b63d4b56c20d21420ec604d04ba3620ed5e6c74d",
+      "git_blob_sha_remote": "b63d4b56c20d21420ec604d04ba3620ed5e6c74d",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/mppt_loads.c",
+      "local_sha256": "1ea8db9822ea4d6d6af0452fcebecf3c0f2d842138966fc7fe2da5dfb158a2dd",
+      "git_blob_sha_local": "b523700f730414589fcc120889c4dba479b20f48",
+      "git_blob_sha_remote": "b523700f730414589fcc120889c4dba479b20f48",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/mppt_loads.h",
+      "local_sha256": "39ac731b6f9ab796fa55dffcfcf2460173311736e2c16fca3b2fb454d41924e4",
+      "git_blob_sha_local": "c6da08dcb789183a9615f78861399b3e4e33f0d6",
+      "git_blob_sha_remote": "c6da08dcb789183a9615f78861399b3e4e33f0d6",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/quiet_window.c",
+      "local_sha256": "7d79d7e996b7e22e7581e4a4af2f92fb2f10a0dce71480f711e4a01e61e59ad7",
+      "git_blob_sha_local": "515e1494a192741c02302c7d08f63bef909204d5",
+      "git_blob_sha_remote": "515e1494a192741c02302c7d08f63bef909204d5",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/serial_link.c",
+      "local_sha256": "bb5a9d516d458461a9a2505709adab69a1f83ee8aa41953f5d811e6379d35542",
+      "git_blob_sha_local": "8ab3142217c618a03862eb7b206f231a71b46c88",
+      "git_blob_sha_remote": "8ab3142217c618a03862eb7b206f231a71b46c88",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/serial_link.h",
+      "local_sha256": "94a4eebbc512515f65ae545eede62c2026b91bff04dd6c72e06f37cf8793c47f",
+      "git_blob_sha_local": "24c38a516d7a3b258ba7b55388ee21b906f475ab",
+      "git_blob_sha_remote": "24c38a516d7a3b258ba7b55388ee21b906f475ab",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/CMakeLists.txt",
+      "local_sha256": "b2bdc81ccdccb1949a5b860b04af2e3ce6458cf3e6ae040fe9533c97ec8d1623",
+      "git_blob_sha_local": "ca9a4ae3b67d6747beab844ada96648ed46d7520",
+      "git_blob_sha_remote": "ca9a4ae3b67d6747beab844ada96648ed46d7520",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/minOrMax.c",
+      "local_sha256": "07ff3a76e31cf698afa41511aef7851e18299429b9741138844a4c1c80eebf43",
+      "git_blob_sha_local": "2bf1e7817fa10bd72ae16c654383f80bee9bd0cb",
+      "git_blob_sha_remote": "2bf1e7817fa10bd72ae16c654383f80bee9bd0cb",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/minOrMax.h",
+      "local_sha256": "b18c3e8f642726e093a162bf775a16a946e40c8eb45ac3359a4bc427d6ee79a6",
+      "git_blob_sha_local": "f36334409fb9cd7c9905c4b998718acc2d683555",
+      "git_blob_sha_remote": "f36334409fb9cd7c9905c4b998718acc2d683555",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mod.c",
+      "local_sha256": "47c8e47cac38985d5d5529c8c764f2d13dbeef5f7690d2dd0065f89e0f162fa8",
+      "git_blob_sha_local": "bcd56a50e789f914bff566ca8932700a73e5f4ed",
+      "git_blob_sha_remote": "bcd56a50e789f914bff566ca8932700a73e5f4ed",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mod.h",
+      "local_sha256": "c80c13fdc859bc77fb2e365a3304ce3eff054127d0a05f555467166a4064d6ac",
+      "git_blob_sha_local": "5d9eeaef051b5b588a2f0dcf714073c9369632e7",
+      "git_blob_sha_remote": "5d9eeaef051b5b588a2f0dcf714073c9369632e7",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_combinacion_mejorada_50w.c",
+      "local_sha256": "23877ed6cc593f22b62ca34ee4f2be02c59dd1c6a7df125cf9e9e4068c0054b6",
+      "git_blob_sha_local": "a23bdb9fb454c9b7b7e5e484a9344462e3fe147b",
+      "git_blob_sha_remote": "a23bdb9fb454c9b7b7e5e484a9344462e3fe147b",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_combinacion_mejorada_50w.h",
+      "local_sha256": "0dfd32434859ce84925feb0c255237faeff8cd4fc2649b5e5c95f13605d3efdd",
+      "git_blob_sha_local": "11d02701e2004982883193851afaa727ee2ea44b",
+      "git_blob_sha_remote": "11d02701e2004982883193851afaa727ee2ea44b",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_extendido_50w.c",
+      "local_sha256": "aa389b6b40a530183e58210bc89857c81514ac617d2e02c009be0a1ee196fdb1",
+      "git_blob_sha_local": "94a610040c13d0ac99d1d6f6ed6ce710c6e91199",
+      "git_blob_sha_remote": "94a610040c13d0ac99d1d6f6ed6ce710c6e91199",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_extendido_50w.h",
+      "local_sha256": "fe2936174e03e3c663d6f84553dc128849f626911ad3cc500a8f62b9afab665a",
+      "git_blob_sha_local": "12cfbe34a29f70037b40a57ed420e604a171019c",
+      "git_blob_sha_remote": "12cfbe34a29f70037b40a57ed420e604a171019c",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference.c",
+      "local_sha256": "ee92d3389bc98709bb949306e1afdaa57189ec10c791977356b08dee4ad69daa",
+      "git_blob_sha_local": "a498e5edf0d01263692274bf697f92a229245304",
+      "git_blob_sha_remote": "a498e5edf0d01263692274bf697f92a229245304",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference.h",
+      "local_sha256": "4f6fbec9c90a514bebb6c3adf3726529d2db6c2f8fa21c36940c9145b1bd8838",
+      "git_blob_sha_local": "7c80ec6ea78ec48577cea1bcc97ac33cb49b1efb",
+      "git_blob_sha_remote": "7c80ec6ea78ec48577cea1bcc97ac33cb49b1efb",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference_data.h",
+      "local_sha256": "2bf2694f0b2fe6b4fa62d3595095619dabeb844f24d081ce228374fc85b2ba8e",
+      "git_blob_sha_local": "d80df0ce83e1759628d78c3c60fc39ae7e2d0e90",
+      "git_blob_sha_remote": "d80df0ce83e1759628d78c3c60fc39ae7e2d0e90",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference_initialize.c",
+      "local_sha256": "db1f355acac41bdee40f5498016d17f083fc323f664af6ac256435296ab5e25e",
+      "git_blob_sha_local": "420768a0c3155ca9909b56b202ce1c1724f78ae4",
+      "git_blob_sha_remote": "420768a0c3155ca9909b56b202ce1c1724f78ae4",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference_initialize.h",
+      "local_sha256": "325e6e9a6dc58f373f23dd652e19d77aef3961160cd4d8710a67269c03bff1c2",
+      "git_blob_sha_local": "22b569a0cb50a4e977e5b173983bc6b96ac8ae9e",
+      "git_blob_sha_remote": "22b569a0cb50a4e977e5b173983bc6b96ac8ae9e",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference_terminate.c",
+      "local_sha256": "d24f16c65107276efa11f051c88839f788afa22ea3bed1a32f3bbd0d3c324c4c",
+      "git_blob_sha_local": "eccf17fef6ebdcc2cf5a87d726f58ca1233a9464",
+      "git_blob_sha_remote": "eccf17fef6ebdcc2cf5a87d726f58ca1233a9464",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference_terminate.h",
+      "local_sha256": "b3fb5ade232b3a36555171d5884a5045c620d40f93fe1b7f9fdbb1754b1089d0",
+      "git_blob_sha_local": "938ca35ebbc01f70bce26c62fa569f0260148987",
+      "git_blob_sha_remote": "938ca35ebbc01f70bce26c62fa569f0260148987",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference_types.h",
+      "local_sha256": "d4a90ed7edf651203a355f15d470c02798644dd3d77262047e87e03949b41a3f",
+      "git_blob_sha_local": "7d9e9feff95da16f1dc7a589b1ba07bfc428a06e",
+      "git_blob_sha_remote": "7d9e9feff95da16f1dc7a589b1ba07bfc428a06e",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_unificado_50w.c",
+      "local_sha256": "992bc18eb9ab85a80df59dcded676805b8a57f78ccdbcc87d33ff72577908f3a",
+      "git_blob_sha_local": "6eab56946c7d93e3fb3fcd75d0a72f321e8e9b4c",
+      "git_blob_sha_remote": "6eab56946c7d93e3fb3fcd75d0a72f321e8e9b4c",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_unificado_50w.h",
+      "local_sha256": "6d0fb2b4f39e0969fb78ebe4ea6602b111910f5c666117ae2aec54f42e982c58",
+      "git_blob_sha_local": "ca0abef35e6eddb089ed8622772e362fc9803ec2",
+      "git_blob_sha_remote": "ca0abef35e6eddb089ed8622772e362fc9803ec2",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/rtGetInf.c",
+      "local_sha256": "402b754dbea1989471eda8a5ce182442067d3015985d43d51592be9751771b9c",
+      "git_blob_sha_local": "a7a65f31e84b16225a0f3ca767c19db81a080e64",
+      "git_blob_sha_remote": "a7a65f31e84b16225a0f3ca767c19db81a080e64",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/rtGetInf.h",
+      "local_sha256": "400323eb74e33ede4168022dbb8db6e420fcd00d0efbb016d93f4b843731f143",
+      "git_blob_sha_local": "8be5d616035bdc0ca60fd5d1991d92317d1a5579",
+      "git_blob_sha_remote": "8be5d616035bdc0ca60fd5d1991d92317d1a5579",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/rtGetNaN.c",
+      "local_sha256": "d40a6b01d58d454358031b8b59ebf2600342758bd679e41cde223932e7c10be1",
+      "git_blob_sha_local": "afc6b870b095561d66fcbca766a80aa3aa7df69a",
+      "git_blob_sha_remote": "afc6b870b095561d66fcbca766a80aa3aa7df69a",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/rtGetNaN.h",
+      "local_sha256": "f6a2dc7cb749fa23dfd661098b880b598e429fc3f849f5b2c0fe5c3310ed4037",
+      "git_blob_sha_local": "667fb04e92768b666ed02979a6e1a5a7d988aaf6",
+      "git_blob_sha_remote": "667fb04e92768b666ed02979a6e1a5a7d988aaf6",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/rtwtypes.h",
+      "local_sha256": "8e7de1effbb152585d26f232c7cdbf3f3e2ab18c3dd4cef312056a7df5911b37",
+      "git_blob_sha_local": "d4456df73db83fa89afb0c7e31fcf86a6b964737",
+      "git_blob_sha_remote": "d4456df73db83fa89afb0c7e31fcf86a6b964737",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/rt_nonfinite.c",
+      "local_sha256": "7fda6e8b4236508cf7c7034a57f5ed0e03d0fabbc2c3454bcbb9a538045e107a",
+      "git_blob_sha_local": "7d6e964410075f5457ce8e4ce6e9852e4ef84ba9",
+      "git_blob_sha_remote": "7d6e964410075f5457ce8e4ce6e9852e4ef84ba9",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/rt_nonfinite.h",
+      "local_sha256": "00cec6c944e8ae0dbd3a38716dcca571a02cfb188146b9b316681eeceab0ed96",
+      "git_blob_sha_local": "ccdfe3e7f6d3162ce034f4c461a3f872dc932382",
+      "git_blob_sha_remote": "ccdfe3e7f6d3162ce034f4c461a3f872dc932382",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/adaptive_meng_mppt.h",
+      "local_sha256": "a2f9aac82ee2480531daffe9e7ec3159c93743861c5f82210154efd2fd8ebe89",
+      "git_blob_sha_local": "fc876f4ed737b59244274e1e76039516f8107121",
+      "git_blob_sha_remote": "fc876f4ed737b59244274e1e76039516f8107121",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/adaptive_meng_without_probing_mppt.h",
+      "local_sha256": "91f0f441afb1d7a68be6a83dce232a1884e2bb22c9b9ca1cb642b6eecce8f755",
+      "git_blob_sha_local": "e09ce4407b5edc8b0a8e0f6d49a454ddc4dc51a1",
+      "git_blob_sha_remote": "e09ce4407b5edc8b0a8e0f6d49a454ddc4dc51a1",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/adaptive_meng_with_probing_mppt.h",
+      "local_sha256": "66d39d4d68712e48b126020532cfe3f9a1b390b83c773ccd6a4d9409dd651282",
+      "git_blob_sha_local": "03f3361e3189ae29050b138d9cccbdac5a98e2b0",
+      "git_blob_sha_remote": "03f3361e3189ae29050b138d9cccbdac5a98e2b0",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/additional_mppt.h",
+      "local_sha256": "4e5d4abbef160e79e24758f82d43f9989f3fe69e15477e97a356b067279b40f1",
+      "git_blob_sha_local": "3e7fed2036d339d4b144749411bb30f1313bb51e",
+      "git_blob_sha_remote": "3e7fed2036d339d4b144749411bb30f1313bb51e",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/ina226_port.h",
+      "local_sha256": "7ae2079519af3e6fc5c62cb1e0164acdd1515c8bbe86e7097c53b00131fb5439",
+      "git_blob_sha_local": "5db0498d1024cb6f7ef67169b496e1aba285ae5d",
+      "git_blob_sha_remote": "5db0498d1024cb6f7ef67169b496e1aba285ae5d",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/inc_mppt.h",
+      "local_sha256": "32279e7199d4e4a2e5eceff35e95c3796c335b9e6254210c835989d77c8c9170",
+      "git_blob_sha_local": "bcfac57b779b25e317fec0986611807d77f6fb8b",
+      "git_blob_sha_remote": "bcfac57b779b25e317fec0986611807d77f6fb8b",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/meng_vi_mppt.h",
+      "local_sha256": "e85f7fb5001f2a099f5261aea0e63e393c09efff08cc6d2ea393127a625a51e3",
+      "git_blob_sha_local": "d413a065de2d1d537904e688815e36df4ac47806",
+      "git_blob_sha_remote": "d413a065de2d1d537904e688815e36df4ac47806",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/model_output.h",
+      "local_sha256": "62449bb1fc881fc6cd3d5918d9718bce98df836ca5476d81990784c26cb38af2",
+      "git_blob_sha_local": "c0ee427ee431c1e5bb2dac28688cc46e60c9f041",
+      "git_blob_sha_remote": "c0ee427ee431c1e5bb2dac28688cc46e60c9f041",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/mppt.h",
+      "local_sha256": "e4b1f8a0bcc216fd5d74b7341cb276657af369ed87a5d0895289e01da64c4662",
+      "git_blob_sha_local": "e0be640ee6c107ff522fb90e6026ee5f36bd37fd",
+      "git_blob_sha_remote": "e0be640ee6c107ff522fb90e6026ee5f36bd37fd",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/mppt_parameters.h",
+      "local_sha256": "15b3125297d650de89cfab660762ecb9193f46b6031ba26c184f233b9e55e887",
+      "git_blob_sha_local": "ef7283675f3163341c68a8a5de401b751f6c5f30",
+      "git_blob_sha_remote": "ef7283675f3163341c68a8a5de401b751f6c5f30",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/po_mppt.h",
+      "local_sha256": "01830a313a37216ba35894ce87f3041d82d101f99b4c532cceb8539d7286b67a",
+      "git_blob_sha_local": "520b62ef80385e1c4344f43ece5bca855011759e",
+      "git_blob_sha_remote": "520b62ef80385e1c4344f43ece5bca855011759e",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/po_with_probing_mppt.h",
+      "local_sha256": "314a22625a07cfb71f86970f6479bdead3713c84be0a7b3a17c0cdcf93e31e0c",
+      "git_blob_sha_local": "07c6cb3ba1009457af38a416b0de30a35b147310",
+      "git_blob_sha_remote": "07c6cb3ba1009457af38a416b0de30a35b147310",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/pwm_mapping.h",
+      "local_sha256": "b27595dc5d51b16fb2888dc311d5cdf1d7e34de2ad54ef44bcd9ff948999cee5",
+      "git_blob_sha_local": "1325aef985d26be7f7773ae3ca8e0824443f524f",
+      "git_blob_sha_remote": "1325aef985d26be7f7773ae3ca8e0824443f524f",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/adaptive_meng_mppt.c",
+      "local_sha256": "68ff043fe6364f363a73b6d1db3cbcafcef4282aa81f8398799ced345a009cd5",
+      "git_blob_sha_local": "00ced38ab356725a3388c53812a5e47316e3b2a2",
+      "git_blob_sha_remote": "00ced38ab356725a3388c53812a5e47316e3b2a2",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/adaptive_meng_without_probing_mppt.c",
+      "local_sha256": "f35f0c8b052b1269eaf549d201c7a7981573a5613fa00a1e098127593d9e5e26",
+      "git_blob_sha_local": "7a612a395b12e104402e403b19e86ae5966f9109",
+      "git_blob_sha_remote": "7a612a395b12e104402e403b19e86ae5966f9109",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/adaptive_meng_with_probing_mppt.c",
+      "local_sha256": "8201d445bbbd0d8ace3834ffaf112c9a54d6e7df5bc03abbcd066468d268f9c2",
+      "git_blob_sha_local": "31bc110ab0901d085744c3e0153a748cd518530c",
+      "git_blob_sha_remote": "31bc110ab0901d085744c3e0153a748cd518530c",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/ina226_port.c",
+      "local_sha256": "689c4e770552c81f5b3113721f4abfa569a553d50e7dd5321fe96c5cbf7cab9c",
+      "git_blob_sha_local": "f998f97e5a565946819649ab88e06bb9c2c9753e",
+      "git_blob_sha_remote": "f998f97e5a565946819649ab88e06bb9c2c9753e",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/inc_mppt.c",
+      "local_sha256": "f2e76e72fe9c5ce23fe3cc5ed448c8af109744722fc15ecbab7b54d4ce862d30",
+      "git_blob_sha_local": "56f8999e47cb2dd56eb18a76c6e92fa4a362dcf6",
+      "git_blob_sha_remote": "56f8999e47cb2dd56eb18a76c6e92fa4a362dcf6",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/local_article.c",
+      "local_sha256": "c08e6302dec5a114f8f342010e614eeb53be24853945f6bcfd959c2aec9c225f",
+      "git_blob_sha_local": "d16e195be353a2e2f1fabded08aee7e0327530d3",
+      "git_blob_sha_remote": "d16e195be353a2e2f1fabded08aee7e0327530d3",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/meng_vi_mppt.c",
+      "local_sha256": "afd2be2d5bd126bc45b57a8df1ee474c649dc0aa9e706c1248f8114b859dcb48",
+      "git_blob_sha_local": "2089dac46d1d520b8baec5fbbdec01bd9b144521",
+      "git_blob_sha_remote": "2089dac46d1d520b8baec5fbbdec01bd9b144521",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/model_output.c",
+      "local_sha256": "df3badc64794751e53f5d6b3b393f3f18b70cf2c9615a08863cdc45465adec17",
+      "git_blob_sha_local": "19822c2dce0cb066deff604eced9de95da278bba",
+      "git_blob_sha_remote": "19822c2dce0cb066deff604eced9de95da278bba",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/mppt.c",
+      "local_sha256": "74ebe076f71973aa37076d3d6ae5f7c215cde8de59c07d1595c96a58610e5068",
+      "git_blob_sha_local": "22d7c0d2e7963919e174f5b1b75a227de2467799",
+      "git_blob_sha_remote": "22d7c0d2e7963919e174f5b1b75a227de2467799",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/po_mppt.c",
+      "local_sha256": "66e9a1138af9dc37bc0d8fcb5523821e852a103713ee178c23f175fca1294fc7",
+      "git_blob_sha_local": "a354ca162e709814480592c8e9107484eade81c7",
+      "git_blob_sha_remote": "a354ca162e709814480592c8e9107484eade81c7",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/po_with_probing_mppt.c",
+      "local_sha256": "4c5f1cab540a908629b83ac503e747b888e8c0cb9ff9887a206a8e5148007809",
+      "git_blob_sha_local": "84937f433fa6695f2c7308733316c188ead4481d",
+      "git_blob_sha_remote": "84937f433fa6695f2c7308733316c188ead4481d",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "repository_path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/pwm_mapping.c",
+      "local_sha256": "3e9a7e225e9c60960573bd84846eb2871399237e31b36b5fd90094328a2e4013",
+      "git_blob_sha_local": "94593ef7e19c47dab7105eb7c8e5811d9e600aa3",
+      "git_blob_sha_remote": "94593ef7e19c47dab7105eb7c8e5811d9e600aa3",
+      "status": "PASS"
+    },
+    {
+      "group": "experimental_data",
+      "repository_path": "datos/1_Campana_175_Corridas.csv",
+      "local_sha256": "80ca5a9b0bfd8dd635b8fd0a4c9a9fa462b532b65d26c8d8124005078a75de8e",
+      "git_blob_sha_local": "c750849cadcf1fced791908d61251b515acb907d",
+      "git_blob_sha_remote": "c750849cadcf1fced791908d61251b515acb907d",
+      "status": "PASS"
+    },
+    {
+      "group": "experimental_data",
+      "repository_path": "datos/2_Tabla_Estadistica.csv",
+      "local_sha256": "8ddfafa4cb69d0e789069b6b0d12efa06ec0d4e3e4873c766c161ab26c19984b",
+      "git_blob_sha_local": "b21ec5e91c282b5ee13cc7aa24edec9434756c0c",
+      "git_blob_sha_remote": "b21ec5e91c282b5ee13cc7aa24edec9434756c0c",
+      "status": "PASS"
+    },
+    {
+      "group": "experimental_data",
+      "repository_path": "datos/3_Trazas_X1_X3_5002_Muestras.csv",
+      "local_sha256": "3a3024792a51ce39e0f3c8c9724cfdb1568e9635f13f1669605f95ff3c9bded8",
+      "git_blob_sha_local": "0bb105651f7eaccaa19b1139338750bb32dfc9c6",
+      "git_blob_sha_remote": "0bb105651f7eaccaa19b1139338750bb32dfc9c6",
+      "status": "PASS"
+    },
+    {
+      "group": "experimental_data",
+      "repository_path": "datos/4_Curvas_IV_1500_Puntos.csv",
+      "local_sha256": "f8fc4ae98b707f35d542ad5c1fdb8a0aaa754878e5b3fbb08bccbebfd5b6218c",
+      "git_blob_sha_local": "d258fce6fb4b8cb20cacd8ad8afaf652f5d1576b",
+      "git_blob_sha_remote": "d258fce6fb4b8cb20cacd8ad8afaf652f5d1576b",
+      "status": "PASS"
+    }
+  ],
+  "identity_summary": {
+    "simulation": {
+      "total": 13,
+      "pass": 13
+    },
+    "firmware": {
+      "total": 85,
+      "pass": 85
+    },
+    "experimental_data": {
+      "total": 4,
+      "pass": 4
+    }
+  },
+  "readme_contents": {
+    "reproducibilidad/README.md": "Reproducibilidad del proyecto MPPT\n\nEsta carpeta está destinada a la documentación necesaria para reproducir los resultados numéricos y experimentales del sistema fotovoltaico de 50 W.\n",
+    "datos/README.md": "Colocar aquí los CSV y MAT originales con sus sumas SHA-256 y condiciones de adquisición. La campaña de 175 corridas y las 15 curvas I–V no se incluyen todavía porque no forman parte de este ZIP de firmware.\n",
+    "docs/diagramas/README.md": "Diagramas de flujo de los algoritmos MPPT\n\nEsta carpeta contiene los diagramas de flujo correspondientes a los algoritmos y mecanismos estudiados en la investigación sobre MPPT de un sistema fotovoltaico de 50 W.\n\nEl archivo `Diagramas_MPPT.pdf` reúne ocho diagramas:\n\n1. P&O.\n2. INC.\n3. Meng original.\n4. Meng V/I+.\n5. Sondeo previo.\n6. Combinación base.\n7. Combinación+.\n8. Variantes de ablación.\n\nLos diagramas documentan la lógica de las estrategias numéricas y experimentales descritas en el artículo.\n\nLa campaña experimental principal comprende siete estrategias y 175 corridas. Los diagramas también documentan algoritmos y variantes adicionales estudiados en las simulaciones.\n\nLa correspondencia detallada con el firmware ESP32-S3 debe verificarse por separado.\n"
+  },
+  "requested_complement_paths_not_present": [
+    "datos/5_Registros_Contrastacion_Fluke87V_vs_INA226.csv",
+    "datos/6_Caracterizacion_Termica_Shunt_R010.csv",
+    "datos/7_Registro_Procedimiento_Barridos_GMPP_por_Bloque.csv",
+    "reproducibilidad/README.txt"
+  ],
+  "numerical_output_mat_files": [],
+  "notes": [
+    "Repository publication and listed file identity verified without authentication.",
+    "No remote writes performed.",
+    "Current node-to-code mapping retains simulacion_unificada paths, while the repository uses simulacion/nucleos_simulink.",
+    "The remote reproducibilidad README is a placeholder; the full local README.txt was not found.",
+    "Experimental CSVs are published despite the stale datos README stating they are not included."
+  ]
+}

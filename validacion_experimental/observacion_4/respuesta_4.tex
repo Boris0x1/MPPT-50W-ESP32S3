@@ -1,0 +1,40 @@
+\clearpage
+\pdfbookmark[0]{Observación mayor 4}{respuesta-M4}
+\section*{Observación mayor 4. Disponibilidad de modelos, datos y código}
+\textbf{Observación.} El evaluador solicitó: «Provide a repository or supplementary package with models, scripts, MAT/CSV data, firmware, and calibration/configuration files». La revisión posterior detectó una contradicción entre las secciones 3.4 y 8 y señaló que el material complementario citado no estaba entre los archivos auditados.
+
+\textbf{Corrección del manuscrito.} Se eliminó la frase desactualizada «El depósito público con URL o DOI queda pendiente». Las secciones 3.4 y 8 identifican ahora el mismo repositorio y identifican sus archivos y las evidencias complementarias de esta revisión. La dirección es
+\url{https://github.com/Boris0x1/MPPT-50W-ESP32S3}.
+
+\textbf{Verificación de la revisión pública.} El 18 de noviembre de 2026 se consultó el commit \path{79ff909b13bace7604f7733f8a02c012274df6e1}. Se verificaron los identificadores de contenido Git de sus 153 archivos. Los trece archivos de simulación, los 85 del firmware y los cuatro CSV de campaña coinciden con las versiones locales revisadas. Los perfiles MAT de entrada se distinguen de las trazas históricas.
+
+\textbf{Material complementario identificable.} El repositorio reúne la revisión histórica identificada y los materiales complementarios de esta entrega. La descarga completa mediante \textit{Code} $\rightarrow$ \textit{Download ZIP} conserva los modelos, controladores y archivos de construcción; los MAT de entradas, resultados y trazas; los CSV experimentales e instrumentales originales; los scripts y sus resultados archivados; los diagramas y las correspondencias de estados; y los suplementos S1--S4. Incluye los PDF y las fuentes de esta revisión.
+
+La guía \path{README.md} explica la estructura y los procedimientos; \path{reproducibilidad/indices/Inventario_SHA256.csv} registra la ruta, el tamaño y la huella de cada archivo. La correspondencia de evidencias identifica qué material respalda cada parte de la respuesta. La integridad de los archivos se verifica sin alterar los registros originales. La entrega de los archivos se distingue de una nueva ejecución integral de todas las simulaciones, de una compilación ESP-IDF para la placa y de la aceptación del material por el evaluador; esas verificaciones no se atribuyen a esta corrección documental.
+
+\textbf{Registros experimentales y trazabilidad por ensayo.} F26 incorpora \path{datos/8_Bitacora_Ejecucion_Firmware_175_Corridas-v2.csv}, exportada de los registros conservados durante las mediciones. Sus 175 identificadores enlazan sin discrepancias con CSV1 y con las 25 asignaciones GMPP por bloque. Se contrastan los algoritmos, las fuentes C, los cuatro archivos de construcción y configuración y el commit \path{79ff909b13bace7604f7733f8a02c012274df6e1}; sus 85 archivos de firmware coinciden con las fuentes conservadas. El commit identifica el depósito posterior de esas fuentes. La bitácora no añade trazas a las 167 corridas conservadas como resumen ni aporta lecturas automáticas de la huella del binario grabado. Su original y SHA-256 se conservan intactos, junto con el procedimiento y los resultados del cotejo. Esta incorporación cierra el pendiente de vinculación documental por ensayo y no reabre la publicación de M4, ya resuelta.
+
+\textbf{Evidencias y ubicación.}
+\input{validacion_experimental/observacion_4/localizadores_respuesta_4}
+
+\textbf{Estado. Corregida mediante armonización documental y entrega de materiales verificables.} Se elimina la contradicción y se identifica cada material mediante su ruta de GitHub y su inventario. Las comprobaciones archivadas se distinguen de una reproducción completa de resultados; no se atribuyen ejecuciones que no se hayan realizado.
+
+\input{revision_trazabilidad_20261119/evidencias_M4}
+
+\clearpage
+\pdfbookmark[0]{Requisito C5}{respuesta-C5}
+\subsection*{Requisito C5. Configuración y comprobación instrumental}
+\textbf{Observación.} El apartado C5 del dictamen original solicita «Add a complete experimental configuration and calibration table». La tabla de componentes no reunía por sí sola la configuración de adquisición, las condiciones experimentales y los resultados de contrastación.
+
+\textbf{Respuesta.} Se incorpora una tabla específica que consolida la plataforma, la conversión INA226 de 16 bits, el shunt, las interfaces, el periodo MPPT y el PWM; las condiciones registradas de la campaña; el procedimiento de referencia GMPP; la contrastación Fluke y la caracterización térmica. Cada fila distingue parámetros configurados, valores nominales, lecturas experimentales e hipótesis de incertidumbre. La tabla incluye las fuentes identificadas en el manifiesto y se conserva también en formato CSV derivado, sin modificar los originales.
+
+\input{validacion_experimental/observacion_4/c5/localizadores_respuesta_C5}
+
+\textbf{Procedimiento físico incorporado.} Se describe el banco LED de tres zonas independientes, una por cada grupo de 11 celdas: escalones comunes en E1, rampas en U2 y niveles distintos entre zonas en X1/X3/X5. Las condiciones se verifican eléctricamente mediante barridos I--V; no se declara una calibración radiométrica en W/m$^2$. La carga de CN2 consta de 20 $\Omega$ en serie con 10 $\Omega$ puenteados por MOSFET: 20 $\Omega$ en perfiles fijos y secuencia 20--30--20 $\Omega$ en X1, con cambios en 1,67 y 3,17 s. La descripción se incorpora durante esta revisión; no se presenta como una bitácora contemporánea ni como una medición independiente de la respuesta temporal o del efecto térmico de los LED.
+
+\textbf{Calibración y trazabilidad.} Las fechas de la contrastación y de la caracterización térmica, el número de serie y el certificado de calibración vigente del Fluke 87V se indican como «no documentados». El multímetro se utilizó como equipo de laboratorio para una verificación funcional de rango. Sus cuatro pares de lecturas se conservan; no se presentan como calibración certificada, como trazabilidad metrológica individual ni como acreditación del 0,3\% adoptado. El tratamiento condicional de las especificaciones y de la incertidumbre permanece en S3.
+
+\textbf{Estado. Requisito C5 atendido en su alcance documental mediante la tabla consolidada y la descripción del procedimiento.} Se identifican los parámetros configurados, las mediciones disponibles y los campos no documentados, sin sustituirlos por valores de simulación ni atribuir certificaciones inexistentes. Esta corrección de presentación y trazabilidad no certifica por sí sola la exactitud instrumental absoluta.
+
+\input{revision_trazabilidad_20261119/evidencias_C5}
+

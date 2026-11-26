@@ -1,0 +1,194 @@
+{
+  "date": "2026-11-15",
+  "status": "Repetitions, statistics, block-reference procedure, empirical shunt variation and explicit sensor/reference uncertainty evaluation documented",
+  "sources": {
+    "6_Caracterizacion_Termica_Shunt_R010.csv": {
+      "source": "C:\\Users\\dbori\\Downloads\\6_Caracterizacion_Termica_Shunt_R010.csv",
+      "copy": "validacion_experimental/observacion_5/6_Caracterizacion_Termica_Shunt_R010.csv",
+      "sha256": "462e2d38dd0820a6078678e4cf513d8643b5d8dd86150b1ab242bf35e74171bd"
+    },
+    "7_Registro_Procedimiento_Barridos_GMPP_por_Bloque.csv": {
+      "source": "C:\\Users\\dbori\\Downloads\\7_Registro_Procedimiento_Barridos_GMPP_por_Bloque.csv",
+      "copy": "validacion_experimental/observacion_5/7_Registro_Procedimiento_Barridos_GMPP_por_Bloque.csv",
+      "sha256": "98abef58a73f058ef096636675b12152001ecf21bec296acbacef799aece0a85"
+    }
+  },
+  "n_blocks": 25,
+  "trials_linked": 175,
+  "thermal_rows": 5,
+  "paired_contrasts": 20,
+  "max_block_reference_residual_J": 0.0,
+  "max_block_temperature_residual_C": 3.219646771412954e-15,
+  "max_observed_6s_shunt_change_pct": 0.015980663397287518,
+  "max_observed_60s_shunt_change_pct": 0.04993957311651906,
+  "adopted_empirical_shunt_relative_halfwidth": 0.00051,
+  "reported_pre_post_reference_drift_max_pct": 0.13,
+  "new_acquisition_data_generated": false,
+  "simulations_run": 0,
+  "original_CSVs_changed": false,
+  "model_notes": [
+    "Rectangular Type B inputs, not empirical standard deviations or calibration certificates",
+    "Observed drift envelope transferred to the stated experimental domain as an explicit model assumption",
+    "Pre/post reference drift does not prove absence of overshoot between checks",
+    "Same-chain statement comes from supplied procedure; static gain/shunt factors cancel only when stable",
+    "100 points at 2 ms: 200 ms nominal acquisition cycle, 198 ms between first and last sample without endpoints overhead",
+    "15 complete IV curves are repetition 3 only; other blocks retain aggregate reference assignments",
+    "Quadratic extra peak is sensitivity, not new measurement or a rigorous continuous-maximum bound",
+    "No material-specific TCR inferred from R010 marking; Bourns/Yageo claims corrected against official sources",
+    "Panel temperature not assigned to CI; full rated CI temperature difference included as sensitivity",
+    "0.3 percent adopted reference remains separate from this physical model"
+  ],
+  "thermal_results": [
+    {
+      "id": "SHUNT-CAL-01",
+      "current_A": 0.5,
+      "duration_s": 6.0,
+      "delta_temperature_C": 0.05000000000000071,
+      "R_initial_mOhm": 10.012,
+      "R_final_mOhm": 10.0121,
+      "delta_R_relative_pct": 0.0009988014382717432,
+      "implied_secant_TCR_ppm_C": 199.76028765434583,
+      "upper_change_with_4decimal_export_rounding_pct": 0.001997612852644437,
+      "original_100ppm_column_pct": 0.0005,
+      "empirical_drift_within_100ppm_scenario": false
+    },
+    {
+      "id": "SHUNT-CAL-02",
+      "current_A": 1.5,
+      "duration_s": 6.0,
+      "delta_temperature_C": 0.46999999999999886,
+      "R_initial_mOhm": 10.012,
+      "R_final_mOhm": 10.0124,
+      "delta_R_relative_pct": 0.003995205753086973,
+      "implied_secant_TCR_ppm_C": 85.00437772525495,
+      "upper_change_with_4decimal_export_rounding_pct": 0.004994032131588888,
+      "original_100ppm_column_pct": 0.0047,
+      "empirical_drift_within_100ppm_scenario": true
+    },
+    {
+      "id": "SHUNT-CAL-03",
+      "current_A": 2.5,
+      "duration_s": 6.0,
+      "delta_temperature_C": 1.3500000000000014,
+      "R_initial_mOhm": 10.0121,
+      "R_final_mOhm": 10.0133,
+      "delta_R_relative_pct": 0.011985497547956768,
+      "implied_secant_TCR_ppm_C": 88.78146331819819,
+      "upper_change_with_4decimal_export_rounding_pct": 0.012984353853595643,
+      "original_100ppm_column_pct": 0.0135,
+      "empirical_drift_within_100ppm_scenario": true
+    },
+    {
+      "id": "SHUNT-CAL-04",
+      "current_A": 2.79,
+      "duration_s": 6.0,
+      "delta_temperature_C": 1.7199999999999989,
+      "R_initial_mOhm": 10.0121,
+      "R_final_mOhm": 10.0137,
+      "delta_R_relative_pct": 0.015980663397287518,
+      "implied_secant_TCR_ppm_C": 92.91083370516006,
+      "upper_change_with_4decimal_export_rounding_pct": 0.01697953965471566,
+      "original_100ppm_column_pct": 0.0172,
+      "empirical_drift_within_100ppm_scenario": true
+    },
+    {
+      "id": "SHUNT-CAL-05-CONT",
+      "current_A": 2.79,
+      "duration_s": 60.0,
+      "delta_temperature_C": 5.43,
+      "R_initial_mOhm": 10.0121,
+      "R_final_mOhm": 10.0171,
+      "delta_R_relative_pct": 0.04993957311651906,
+      "implied_secant_TCR_ppm_C": 91.96974791255812,
+      "upper_change_with_4decimal_export_rounding_pct": 0.050938618964146976,
+      "original_100ppm_column_pct": 0.0543,
+      "empirical_drift_within_100ppm_scenario": true
+    }
+  ],
+  "reference_summaries": [
+    {
+      "profile": "E1",
+      "recorded_rep3_reference_J": 37.3,
+      "stationary_window_sum_J": 37.3,
+      "trapezoidal_trace_checked": false,
+      "quadratic_extra_energy_J": 0.018387896034463218,
+      "quadratic_relative_reference_shift_pct": 0.04929730840338665
+    },
+    {
+      "profile": "U2",
+      "recorded_rep3_reference_J": 99.5,
+      "stationary_window_sum_J": 99.5,
+      "trapezoidal_trace_checked": false,
+      "quadratic_extra_energy_J": 0.03990325975839423,
+      "quadratic_relative_reference_shift_pct": 0.040103778651652496
+    },
+    {
+      "profile": "X1",
+      "recorded_rep3_reference_J": 98.72345,
+      "stationary_window_sum_J": 98.74149999999999,
+      "trapezoidal_trace_checked": true,
+      "quadratic_extra_energy_J": 0.09383075455128946,
+      "quadratic_relative_reference_shift_pct": 0.09504403923413278
+    },
+    {
+      "profile": "X3",
+      "recorded_rep3_reference_J": 85.6001,
+      "stationary_window_sum_J": 85.59700000000001,
+      "trapezoidal_trace_checked": true,
+      "quadratic_extra_energy_J": 0.03754314527118284,
+      "quadratic_relative_reference_shift_pct": 0.04385876333226578
+    },
+    {
+      "profile": "X5",
+      "recorded_rep3_reference_J": 76.211,
+      "stationary_window_sum_J": 76.211,
+      "trapezoidal_trace_checked": false,
+      "quadratic_extra_energy_J": 0.14096317066485559,
+      "quadratic_relative_reference_shift_pct": 0.18496433672941648
+    }
+  ],
+  "difference_results": [
+    {
+      "profile": "X1",
+      "CI_thermal_scenario": "stable_CI",
+      "delta_trace_pp": 6.6230576416241576,
+      "U_k2_diagonal_noncommon_condition_pp": 0.22524543068220282,
+      "U_k2_arbitrary_correlation_noncommon_condition_pp": 0.5702444937329907,
+      "U_k2_diagonal_common_reference_pp": 0.12230387855740359,
+      "U_k2_arbitrary_correlation_common_reference_pp": 0.31250495987007104,
+      "covariance_eta_final_PO_pp2": 0.0014981515347452672
+    },
+    {
+      "profile": "X3",
+      "CI_thermal_scenario": "stable_CI",
+      "delta_trace_pp": 7.776832036072378,
+      "U_k2_diagonal_noncommon_condition_pp": 0.2314072844741223,
+      "U_k2_arbitrary_correlation_noncommon_condition_pp": 0.6063623907093801,
+      "U_k2_diagonal_common_reference_pp": 0.13229191351087788,
+      "U_k2_arbitrary_correlation_common_reference_pp": 0.34927496702776567,
+      "covariance_eta_final_PO_pp2": 0.0017849849125153503
+    },
+    {
+      "profile": "X1",
+      "CI_thermal_scenario": "rated_CI_difference",
+      "delta_trace_pp": 6.6230576416241576,
+      "U_k2_diagonal_noncommon_condition_pp": 1.7216155670423987,
+      "U_k2_arbitrary_correlation_noncommon_condition_pp": 4.2649349557243035,
+      "U_k2_diagonal_common_reference_pp": 1.71119341260703,
+      "U_k2_arbitrary_correlation_common_reference_pp": 4.0071954218613834,
+      "covariance_eta_final_PO_pp2": 0.0014981515347452672
+    },
+    {
+      "profile": "X3",
+      "CI_thermal_scenario": "rated_CI_difference",
+      "delta_trace_pp": 7.776832036072378,
+      "U_k2_diagonal_noncommon_condition_pp": 1.7344608508325814,
+      "U_k2_arbitrary_correlation_noncommon_condition_pp": 4.415790473264485,
+      "U_k2_diagonal_common_reference_pp": 1.724037778630029,
+      "U_k2_arbitrary_correlation_common_reference_pp": 4.15870304958287,
+      "covariance_eta_final_PO_pp2": 0.0017849849125153503
+    }
+  ],
+  "observation_5_status": "Corregida mediante repetibilidad, evaluación Tipo B y propagación explícita de incertidumbre para el alcance experimental declarado",
+  "observation_6_closed": false
+}

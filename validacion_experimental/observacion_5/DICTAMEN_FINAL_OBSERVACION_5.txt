@@ -1,0 +1,50 @@
+DICTAMEN FINAL DE LA OBSERVACIÓN MAYOR 5
+15 de noviembre de 2026
+
+ESTADO VIGENTE
+Corregida mediante repetibilidad, evaluación Tipo B y propagación explícita
+de incertidumbre para el procedimiento y dominio experimental declarados.
+
+REQUISITO ORIGINAL
+Repeat each profile at least five times, report mean ± SD/CI, and propagate
+sensor/reference uncertainty.
+
+EVIDENCIA VERIFICADA
+- 175 corridas y 35 grupos de cinco repeticiones, con media, SD e IC95.
+- 25 bloques de siete controles. Sus referencias coinciden con los 175
+  denominadores originales. El registro documenta barrido pre/post, cadena
+  INA226-R010 compartida y reloj ESP32-S3.
+- Cinco condiciones de caracterización térmica. Máximas variaciones
+  observadas de resistencia de 0,015981% en 6 s y 0,049940% en 60 s.
+- Envolvente empírica de 0,051% para el modelo, incluido el redondeo
+  de las resistencias a cuatro decimales en mOhm.
+- Referencia pre/post reportada entre 0,04% y 0,13%; se evalúan escenarios
+  de perturbación común y específica de corrida.
+- Jacobianos y covarianzas en potencia, energía, eficiencia y diferencias.
+- 20 contrastes complementarios emparejados por bloque. Las ganancias
+  de Adaptive Meng with probing frente a P&O en X1/X3 mantienen IC95 positivos.
+
+ALCANCE DEL MODELO
+Las envolventes se transfieren al dominio experimental como hipótesis
+explícitas Tipo B. La caracterización no incluye una incertidumbre de
+calibración de las lecturas R/T. Las comprobaciones pre/post representan
+la evolución dentro del bloque bajo la hipótesis declarada de envolvente.
+El máximo discreto es la referencia de las métricas. El ajuste cuadrático
+de puntos vecinos es un análisis complementario de sensibilidad.
+Las escalas 2u y sus cotas no son los IC95 estadísticos.
+La identificación comercial de las capturas se corrigió frente a las
+fuentes oficiales y el cálculo usa la caracterización recibida.
+
+CRITERIO DE CIERRE
+Se cumple la corrección de reportar repetibilidad y evaluar y propagar
+incertidumbre con el modelo y las condiciones expresos. El dictamen no
+requiere demostrar una exactitud absoluta universal del 0,3% ni certificar
+cada componente. El 0,3% permanece como referencia metodológica adoptada.
+La Observación 6 conserva su alcance y estado propios.
+
+REPRODUCCIÓN
+integrar_registros_cierre.py verifica ambas entradas adicionales, sus
+SHA-256, los 25 bloques, los cinco registros térmicos y la propagación.
+cierre_bloques_verificacion.json y las tablas/CSV contienen los resultados.
+Las respuestas 1, 2 y 3, los controladores, modelos, MAT y los ocho CSV
+recibidos conservan su integridad.

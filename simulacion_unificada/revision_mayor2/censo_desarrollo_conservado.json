@@ -1,0 +1,1171 @@
+{
+  "alcance": "Limite inferior de ensayos conservados de mejora_control; incluye desarrollo, ablaciones y comprobaciones. No mide decisiones manuales o intentos no archivados. Los comparadores tienen su archivo separado revision_docente y no se contabilizan en este censo de extensiones.",
+  "trazas_unicas_documentadas": 88,
+  "por_control": {
+    "Combinacion_ext": 61,
+    "Meng_ext": 24,
+    "PO": 2,
+    "INC": 1
+  },
+  "trazas": [
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\E1_escalones_articulo__Combinacion_ext__g24000__Completo__6fb54ca0.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Completo",
+      "etapa": "evaluacion",
+      "perfil": "E1_escalones_articulo",
+      "eta_E": 95.93276631107382,
+      "sha256": "a4c440e99f4c0e14bc7ded219e14083738e261414cb421b37a7743cbe8b73281",
+      "manifiestos": [
+        "evaluacion.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\E1_escalones_articulo__Meng_ext__g32000__Completo__6fb54ca0.mat",
+      "control": "Meng_ext",
+      "ganancia": 0.032,
+      "variante": "Completo",
+      "etapa": "evaluacion",
+      "perfil": "E1_escalones_articulo",
+      "eta_E": 96.29964741207057,
+      "sha256": "a6357d15566456cf3f624737a06a36d66599d28d6f5d025c8920914c4975e110",
+      "manifiestos": [
+        "evaluacion.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\E2_rampa20_articulo__Combinacion_ext__g24000__Completo__6fb54ca0.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Completo",
+      "etapa": "evaluacion",
+      "perfil": "E2_rampa20_articulo",
+      "eta_E": 96.68244473962187,
+      "sha256": "60b3d8105fa0757ff5768ad0ea4c3075b4333ed315ec94f78bc702e2562173b2",
+      "manifiestos": [
+        "evaluacion.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\E2_rampa20_articulo__Meng_ext__g32000__Completo__6fb54ca0.mat",
+      "control": "Meng_ext",
+      "ganancia": 0.032,
+      "variante": "Completo",
+      "etapa": "evaluacion",
+      "perfil": "E2_rampa20_articulo",
+      "eta_E": 96.76621327022717,
+      "sha256": "62b7633a7f3df7263f8493cb323de49ead70bec80d3528807af6563d06134157",
+      "manifiestos": [
+        "evaluacion.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\E3_rampa50_articulo__Combinacion_ext__g24000__Completo__6fb54ca0.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Completo",
+      "etapa": "evaluacion",
+      "perfil": "E3_rampa50_articulo",
+      "eta_E": 96.67507207523127,
+      "sha256": "101f14b75590fba4270281cd21cf5a7505ca8c518e4fedc72f6981e2a54eb176",
+      "manifiestos": [
+        "evaluacion.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\E3_rampa50_articulo__Meng_ext__g32000__Completo__6fb54ca0.mat",
+      "control": "Meng_ext",
+      "ganancia": 0.032,
+      "variante": "Completo",
+      "etapa": "evaluacion",
+      "perfil": "E3_rampa50_articulo",
+      "eta_E": 96.78444108736778,
+      "sha256": "06c1490a91cab5838663d106d774df9d87413a62c37c51ffefd591e217096da7",
+      "manifiestos": [
+        "evaluacion.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\PSC_dinamico__Combinacion_ext__g24000__Completo__6fb54ca0.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Completo",
+      "etapa": "evaluacion",
+      "perfil": "PSC_dinamico",
+      "eta_E": 93.87259232445494,
+      "sha256": "b3c09fbdf76eb8c7bf7052dc760473e789379adb5939394856d278dd2e1439e0",
+      "manifiestos": [
+        "evaluacion.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\PSC_dinamico__Meng_ext__g32000__Completo__6fb54ca0.mat",
+      "control": "Meng_ext",
+      "ganancia": 0.032,
+      "variante": "Completo",
+      "etapa": "evaluacion",
+      "perfil": "PSC_dinamico",
+      "eta_E": 87.52169122421081,
+      "sha256": "5e1e446c6b7ca2840023048af0827e725f2407c5b5608c7de57497c3146ee440",
+      "manifiestos": [
+        "evaluacion.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\PSC_fuerte__Combinacion_ext__g24000__Completo__6fb54ca0.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Completo",
+      "etapa": "evaluacion",
+      "perfil": "PSC_fuerte",
+      "eta_E": 98.25845690817629,
+      "sha256": "67b20e0bc4c26f4fe1a5e103037d8500034570e30ab14779043442e3e22f718a",
+      "manifiestos": [
+        "evaluacion.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\PSC_fuerte__Meng_ext__g32000__Completo__6fb54ca0.mat",
+      "control": "Meng_ext",
+      "ganancia": 0.032,
+      "variante": "Completo",
+      "etapa": "evaluacion",
+      "perfil": "PSC_fuerte",
+      "eta_E": 99.11169031954067,
+      "sha256": "027323bb5c5d66b9c6691b015b6412a2f6dad5df59eb83276a5f14aa16ac968e",
+      "manifiestos": [
+        "evaluacion.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\PSC_moderado__Combinacion_ext__g08000__Completo__6fb54ca0.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.008,
+      "variante": "Completo",
+      "etapa": "ajuste",
+      "perfil": "PSC_moderado",
+      "eta_E": 98.55395956404612,
+      "sha256": "e536fed119d2609c4db99fb981972075bf1865cf0d9768c9b780a790a6560449",
+      "manifiestos": [
+        "ajuste.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\PSC_moderado__Combinacion_ext__g16000__Completo__6fb54ca0.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.016,
+      "variante": "Completo",
+      "etapa": "ajuste",
+      "perfil": "PSC_moderado",
+      "eta_E": 98.62967494093245,
+      "sha256": "0b483541c09b02c43cd0454517848c6daa923faca52a2c7c004721fefb1010fd",
+      "manifiestos": [
+        "ajuste.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\PSC_moderado__Combinacion_ext__g24000__Completo__6fb54ca0.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Completo",
+      "etapa": "ajuste",
+      "perfil": "PSC_moderado",
+      "eta_E": 98.64321419627414,
+      "sha256": "345690c9d4c39b10a59ab593b78c514621fc11b3f3ab75c835e0aa0c77db4ed8",
+      "manifiestos": [
+        "ajuste.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\PSC_moderado__Combinacion_ext__g32000__Completo__6fb54ca0.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.032,
+      "variante": "Completo",
+      "etapa": "ajuste",
+      "perfil": "PSC_moderado",
+      "eta_E": 98.82216934610169,
+      "sha256": "bebe18b7e4f716b67b19273af2226caa20855a038869436ea505b5e42d857b6b",
+      "manifiestos": [
+        "ajuste.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\PSC_moderado__Meng_ext__g08000__Completo__6fb54ca0.mat",
+      "control": "Meng_ext",
+      "ganancia": 0.008,
+      "variante": "Completo",
+      "etapa": "ajuste",
+      "perfil": "PSC_moderado",
+      "eta_E": 98.92937798547236,
+      "sha256": "c8cc0309e85d55ef0d4b7c7c9e53e8125f840e8b27c55b7d971360fe568041dd",
+      "manifiestos": [
+        "ajuste.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\PSC_moderado__Meng_ext__g16000__Completo__6fb54ca0.mat",
+      "control": "Meng_ext",
+      "ganancia": 0.016,
+      "variante": "Completo",
+      "etapa": "ajuste",
+      "perfil": "PSC_moderado",
+      "eta_E": 98.96689502621163,
+      "sha256": "53303aae3eb820542b2e8b040cbed36914dc247913e3a39e4fddde0182b8c483",
+      "manifiestos": [
+        "ajuste.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\PSC_moderado__Meng_ext__g24000__Completo__6fb54ca0.mat",
+      "control": "Meng_ext",
+      "ganancia": 0.024,
+      "variante": "Completo",
+      "etapa": "ajuste",
+      "perfil": "PSC_moderado",
+      "eta_E": 99.08022260145275,
+      "sha256": "b5e10c555fac3c5793a5091dfb8cd0aa278c8a9db428d5f442e4461f16a260aa",
+      "manifiestos": [
+        "ajuste.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\PSC_moderado__Meng_ext__g32000__Completo__6fb54ca0.mat",
+      "control": "Meng_ext",
+      "ganancia": 0.032,
+      "variante": "Completo",
+      "etapa": "ajuste",
+      "perfil": "PSC_moderado",
+      "eta_E": 99.18709013667369,
+      "sha256": "ee236321a19dd082c08804eba1357ceaa76fdf404b4dda987d07cfda25205b9d",
+      "manifiestos": [
+        "ajuste.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\U2_rampa__Combinacion_ext__g08000__Completo__6fb54ca0.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.008,
+      "variante": "Completo",
+      "etapa": "ajuste",
+      "perfil": "U2_rampa",
+      "eta_E": 98.22093762331076,
+      "sha256": "727c624daa9d577f7441c36b6f11edb6f99a38156627c6f37ae2cc32210d54c8",
+      "manifiestos": [
+        "ajuste.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\U2_rampa__Combinacion_ext__g16000__Completo__6fb54ca0.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.016,
+      "variante": "Completo",
+      "etapa": "ajuste",
+      "perfil": "U2_rampa",
+      "eta_E": 98.08710543637645,
+      "sha256": "159547887bd2ae7deb970a092c7b00f77de61b7b05446e2e715222e4b26c7bc1",
+      "manifiestos": [
+        "ajuste.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\U2_rampa__Combinacion_ext__g24000__Completo__6fb54ca0.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Completo",
+      "etapa": "ajuste",
+      "perfil": "U2_rampa",
+      "eta_E": 98.66247135424015,
+      "sha256": "39f57c5b69720cad8a327b9b9bc5cb686e3aca630017960b4570181c8ccb160e",
+      "manifiestos": [
+        "ajuste.json",
+        "diseno_congelado.json",
+        "pilotos.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\U2_rampa__Combinacion_ext__g24000__Paso_fijo__6fb54ca0.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Paso_fijo",
+      "etapa": "ablacion",
+      "perfil": "U2_rampa",
+      "eta_E": 97.91976737769579,
+      "sha256": "528f763578906bb42fc83272bc785f5c01c67801ff2bdef4880b86bfefc8b295",
+      "manifiestos": [
+        "ablacion.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\U2_rampa__Combinacion_ext__g24000__Sin_memoria__6fb54ca0.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Sin_memoria",
+      "etapa": "ablacion",
+      "perfil": "U2_rampa",
+      "eta_E": 98.54340262941378,
+      "sha256": "92b58a9a956a970d717a4173ef9e79aaa0d64db2fe6fcdc32046aa5f83648395",
+      "manifiestos": [
+        "ablacion.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\U2_rampa__Combinacion_ext__g24000__Sin_memoria_adaptacion__6fb54ca0.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Sin_memoria_adaptacion",
+      "etapa": "ablacion",
+      "perfil": "U2_rampa",
+      "eta_E": 97.79753755022655,
+      "sha256": "05bc43266942fa0804e3b1e4d18d4952d1b3bbd411574b98b1d0685951d6146a",
+      "manifiestos": [
+        "ablacion.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\U2_rampa__Combinacion_ext__g24000__Sin_sondeo__6fb54ca0.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Sin_sondeo",
+      "etapa": "ablacion",
+      "perfil": "U2_rampa",
+      "eta_E": 98.66247135418658,
+      "sha256": "5a977f84460ff46bc98a1e4870eef77e467fd82885721d787af07053e026c9ad",
+      "manifiestos": [
+        "ablacion.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\U2_rampa__Combinacion_ext__g32000__Completo__6fb54ca0.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.032,
+      "variante": "Completo",
+      "etapa": "ajuste",
+      "perfil": "U2_rampa",
+      "eta_E": 98.68213344165827,
+      "sha256": "7e28486584ee8428a49a6531b6db2f303a6c1d86858638006a7b001993d92304",
+      "manifiestos": [
+        "ajuste.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\U2_rampa__Meng_ext__g08000__Completo__6fb54ca0.mat",
+      "control": "Meng_ext",
+      "ganancia": 0.008,
+      "variante": "Completo",
+      "etapa": "ajuste",
+      "perfil": "U2_rampa",
+      "eta_E": 95.17761215254951,
+      "sha256": "a0120db62d6e280d308d0a25f17ecda65c3f2c05bda0a97e49f2ae46dbe59d4f",
+      "manifiestos": [
+        "ajuste.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\U2_rampa__Meng_ext__g16000__Completo__6fb54ca0.mat",
+      "control": "Meng_ext",
+      "ganancia": 0.016,
+      "variante": "Completo",
+      "etapa": "ajuste",
+      "perfil": "U2_rampa",
+      "eta_E": 97.86698174916611,
+      "sha256": "e8bbd87ad59e88ae84d3aa1203a8898e4b0628feed2556eece746caeb3b28983",
+      "manifiestos": [
+        "ajuste.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\U2_rampa__Meng_ext__g24000__Completo__6fb54ca0.mat",
+      "control": "Meng_ext",
+      "ganancia": 0.024,
+      "variante": "Completo",
+      "etapa": "ajuste",
+      "perfil": "U2_rampa",
+      "eta_E": 98.37873802298246,
+      "sha256": "5eb02f767500706f5357e8abd54bf412e427365daf60fb3fd559467e2deaea9a",
+      "manifiestos": [
+        "ajuste.json",
+        "diseno_congelado.json",
+        "pilotos.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\U2_rampa__Meng_ext__g32000__Completo__6fb54ca0.mat",
+      "control": "Meng_ext",
+      "ganancia": 0.032,
+      "variante": "Completo",
+      "etapa": "ajuste",
+      "perfil": "U2_rampa",
+      "eta_E": 98.50737761025613,
+      "sha256": "f15ae3810494d9eb9397a8ce17d571623ed17b630eb6752a44c7c1b1729246ff",
+      "manifiestos": [
+        "ajuste.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\U2_rampa__Meng_ext__g32000__Paso_fijo__6fb54ca0.mat",
+      "control": "Meng_ext",
+      "ganancia": 0.032,
+      "variante": "Paso_fijo",
+      "etapa": "ablacion_meng",
+      "perfil": "U2_rampa",
+      "eta_E": 97.63147395025182,
+      "sha256": "f255b005c21dc77b8ab64d76b981ae87796286507af9e0c05b37e524d37facc7",
+      "manifiestos": [
+        "ablacion_meng.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\U2_rampa__Meng_ext__g32000__Sin_memoria__6fb54ca0.mat",
+      "control": "Meng_ext",
+      "ganancia": 0.032,
+      "variante": "Sin_memoria",
+      "etapa": "ablacion_meng",
+      "perfil": "U2_rampa",
+      "eta_E": 98.45962828740373,
+      "sha256": "8e2a63a691873b20b3e65f9779f780139a306f87385b562970cf4ed485285198",
+      "manifiestos": [
+        "ablacion_meng.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\X1_escalones_y_carga__Combinacion_ext__g08000__Completo__6fb54ca0.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.008,
+      "variante": "Completo",
+      "etapa": "ajuste",
+      "perfil": "X1_escalones_y_carga",
+      "eta_E": 72.41299128054213,
+      "sha256": "dedf1484057cb5fcb0496451171e27400693b4f8d43fc1fbe4d3600621dc6f2a",
+      "manifiestos": [
+        "ajuste.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\X1_escalones_y_carga__Combinacion_ext__g16000__Completo__6fb54ca0.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.016,
+      "variante": "Completo",
+      "etapa": "ajuste",
+      "perfil": "X1_escalones_y_carga",
+      "eta_E": 87.7508780831657,
+      "sha256": "139111d39bc770d247eb68fc20b28773c076d0a591c30ccac38d0a96427ff0f1",
+      "manifiestos": [
+        "ajuste.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\X1_escalones_y_carga__Combinacion_ext__g24000__Completo__6fb54ca0.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Completo",
+      "etapa": "ajuste",
+      "perfil": "X1_escalones_y_carga",
+      "eta_E": 87.82600231470545,
+      "sha256": "efc99381fece77325db58d326455ef4b561d6b3b1d2452afb1e46c80a3b5b8a2",
+      "manifiestos": [
+        "ajuste.json",
+        "diseno_congelado.json",
+        "pilotos.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\X1_escalones_y_carga__Combinacion_ext__g24000__Sin_memoria__6fb54ca0.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Sin_memoria",
+      "etapa": "ablacion",
+      "perfil": "X1_escalones_y_carga",
+      "eta_E": 87.85682806629642,
+      "sha256": "87c339bf69dcd6e9df786f82416e0815c5acb706695d07ce3ae52ada715bdd43",
+      "manifiestos": [
+        "ablacion.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\X1_escalones_y_carga__Combinacion_ext__g32000__Completo__6fb54ca0.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.032,
+      "variante": "Completo",
+      "etapa": "ajuste",
+      "perfil": "X1_escalones_y_carga",
+      "eta_E": 72.7674143923996,
+      "sha256": "877fe9b225069eb9bf72c72d372a7c8d85ff747dbeb492e2b2a5aedb7793bdf1",
+      "manifiestos": [
+        "ajuste.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\X1_escalones_y_carga__Meng_ext__g08000__Completo__6fb54ca0.mat",
+      "control": "Meng_ext",
+      "ganancia": 0.008,
+      "variante": "Completo",
+      "etapa": "ajuste",
+      "perfil": "X1_escalones_y_carga",
+      "eta_E": 87.32498337904428,
+      "sha256": "c64c6500a7059d6c6da9afa7b4755c125e5824de27570d45b5e88f6f35b74513",
+      "manifiestos": [
+        "ajuste.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\X1_escalones_y_carga__Meng_ext__g16000__Completo__6fb54ca0.mat",
+      "control": "Meng_ext",
+      "ganancia": 0.016,
+      "variante": "Completo",
+      "etapa": "ajuste",
+      "perfil": "X1_escalones_y_carga",
+      "eta_E": 87.54151861024539,
+      "sha256": "1d884fd5d2661f335269ed485b386e906637ee50e832c5d510b8d858d3021a21",
+      "manifiestos": [
+        "ajuste.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\X1_escalones_y_carga__Meng_ext__g24000__Completo__6fb54ca0.mat",
+      "control": "Meng_ext",
+      "ganancia": 0.024,
+      "variante": "Completo",
+      "etapa": "ajuste",
+      "perfil": "X1_escalones_y_carga",
+      "eta_E": 87.72738360418828,
+      "sha256": "250ea576ae73984e7c2725a2ada82e6653fd679f039b1291e02fdbbbf16fafc3",
+      "manifiestos": [
+        "ajuste.json",
+        "diseno_congelado.json",
+        "pilotos.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\X1_escalones_y_carga__Meng_ext__g32000__Completo__6fb54ca0.mat",
+      "control": "Meng_ext",
+      "ganancia": 0.032,
+      "variante": "Completo",
+      "etapa": "ajuste",
+      "perfil": "X1_escalones_y_carga",
+      "eta_E": 87.72000270723362,
+      "sha256": "a76be0277ea3c061621cf405fc6e17308e29dae9e5dc884e121658b275226b02",
+      "manifiestos": [
+        "ajuste.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\X1_escalones_y_carga__Meng_ext__g32000__Paso_fijo__6fb54ca0.mat",
+      "control": "Meng_ext",
+      "ganancia": 0.032,
+      "variante": "Paso_fijo",
+      "etapa": "ablacion_meng",
+      "perfil": "X1_escalones_y_carga",
+      "eta_E": 86.50663180372287,
+      "sha256": "e7ea1d32edd58605d4951fa0f7163d07ffb48cb2f91b769b841c7e855b04b9a5",
+      "manifiestos": [
+        "ablacion_meng.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\X1_escalones_y_carga__Meng_ext__g32000__Sin_memoria__6fb54ca0.mat",
+      "control": "Meng_ext",
+      "ganancia": 0.032,
+      "variante": "Sin_memoria",
+      "etapa": "ablacion_meng",
+      "perfil": "X1_escalones_y_carga",
+      "eta_E": 87.70038909249664,
+      "sha256": "2ab183082c9ba9438feca636703ba978edbcc44954553b19532730ad56f06e67",
+      "manifiestos": [
+        "ablacion_meng.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\X3_lobulo_remoto__Combinacion_ext__g24000__Completo__6fb54ca0.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Completo",
+      "etapa": "evaluacion",
+      "perfil": "X3_lobulo_remoto",
+      "eta_E": 90.4727403138533,
+      "sha256": "30d3d123478fed3b2b9f5151e6b8d20efb51c994547c4d5c4aaf635ca3fe4ade",
+      "manifiestos": [
+        "evaluacion.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\X3_lobulo_remoto__Meng_ext__g32000__Completo__6fb54ca0.mat",
+      "control": "Meng_ext",
+      "ganancia": 0.032,
+      "variante": "Completo",
+      "etapa": "evaluacion",
+      "perfil": "X3_lobulo_remoto",
+      "eta_E": 86.01353995812421,
+      "sha256": "9c2ee47f5c417a053e23b3bad4b6eeeb8cef6dc630e05719c98fa4bd3f1cebbc",
+      "manifiestos": [
+        "evaluacion.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\X5_lobulos_secundarios__Combinacion_ext__g24000__Completo__6fb54ca0.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Completo",
+      "etapa": "evaluacion",
+      "perfil": "X5_lobulos_secundarios",
+      "eta_E": 98.58960180128592,
+      "sha256": "76b52bb70688ae1c189be67e8547e3a8a3b73429ff2d33616e58abf61bd70f68",
+      "manifiestos": [
+        "evaluacion.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\X5_lobulos_secundarios__Meng_ext__g32000__Completo__6fb54ca0.mat",
+      "control": "Meng_ext",
+      "ganancia": 0.032,
+      "variante": "Completo",
+      "etapa": "evaluacion",
+      "perfil": "X5_lobulos_secundarios",
+      "eta_E": 99.7392825592637,
+      "sha256": "3afc4e58e36db3110044f3092308ad84d7e17bd223f1d6c31abd03ccd6f57a93",
+      "manifiestos": [
+        "evaluacion.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_reservado\\R9__Combinacion_ext__e8c045d3.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Completo",
+      "etapa": "reservado_final",
+      "perfil": "R9",
+      "eta_E": 94.7549579112152,
+      "sha256": "650a0e8ab85582ca738c493c8a6e5f018126bc61602239bbe100996fea8c9689",
+      "manifiestos": [
+        "reservado_final.json",
+        "resumen_final.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_reservado\\R9__INC__6fb54ca0.mat",
+      "control": "INC",
+      "ganancia": 0.004,
+      "variante": "Completo",
+      "etapa": "reservado_final",
+      "perfil": "R9",
+      "eta_E": 95.7406327313849,
+      "sha256": "f0aaab819bc85f803c0f4e5b897ebc467f5d0487f7f9a1a1d72899ddfe2a31b2",
+      "manifiestos": [
+        "reservado_final.json",
+        "resumen_final.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_reservado\\R9__Meng_ext__6fb54ca0.mat",
+      "control": "Meng_ext",
+      "ganancia": 0.032,
+      "variante": "Completo",
+      "etapa": "reservado_final",
+      "perfil": "R9",
+      "eta_E": 96.20899275500376,
+      "sha256": "393172e9b7414d67994004d8b02cbb243c1c4ea019a081cbac818c956a8f2511",
+      "manifiestos": [
+        "reservado_final.json",
+        "resumen_final.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_reservado\\R9__PO__6fb54ca0.mat",
+      "control": "PO",
+      "ganancia": 0.004,
+      "variante": "Completo",
+      "etapa": "reservado_final",
+      "perfil": "R9",
+      "eta_E": 95.76691196270431,
+      "sha256": "af58e71bcc34864dce69cef4dd9d3dbb93c4bc1f00a8d24c6cd3a0172b35ff8b",
+      "manifiestos": [
+        "reservado_final.json",
+        "resumen_final.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\E1_escalones_articulo__Completo__4e7fdaa3.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Completo",
+      "etapa": "retorno_completo",
+      "perfil": "E1_escalones_articulo",
+      "eta_E": 95.93276631066902,
+      "sha256": "90674af31862b8ba918a72a339d7a55226ae3d5fa89dea291d6dd71cf28d2003",
+      "manifiestos": [
+        "retorno_010_completo.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\E1_escalones_articulo__Completo__e8c045d3.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Completo",
+      "etapa": "retorno_completo",
+      "perfil": "E1_escalones_articulo",
+      "eta_E": 95.93276631066902,
+      "sha256": "0d6e4e78bcde5dd032cb6044fcea4233e2bd9dc22bfe3de42dcdb9ffae8905d6",
+      "manifiestos": [
+        "retorno_completo.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\E2_rampa20_articulo__Completo__4e7fdaa3.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Completo",
+      "etapa": "retorno_completo",
+      "perfil": "E2_rampa20_articulo",
+      "eta_E": 96.6824447398463,
+      "sha256": "b59586a9dcdfa32e44fc7b5393fff9385df2311815d94cab8b8a0dc4c44554b7",
+      "manifiestos": [
+        "retorno_010_completo.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\E2_rampa20_articulo__Completo__e8c045d3.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Completo",
+      "etapa": "retorno_completo",
+      "perfil": "E2_rampa20_articulo",
+      "eta_E": 96.6824447398463,
+      "sha256": "86197613663072ef74b4bdcfcb9e0eaff129e3a4aa702f981dcf1895b893956b",
+      "manifiestos": [
+        "retorno_completo.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\E3_rampa50_articulo__Completo__4e7fdaa3.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Completo",
+      "etapa": "retorno_completo",
+      "perfil": "E3_rampa50_articulo",
+      "eta_E": 96.67507207498005,
+      "sha256": "d81e93ff9137bc0a7c0025fcbbeee0a3a1bc398e2e2c6fc257dcb259e528bc64",
+      "manifiestos": [
+        "retorno_010_completo.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\E3_rampa50_articulo__Completo__e8c045d3.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Completo",
+      "etapa": "retorno_completo",
+      "perfil": "E3_rampa50_articulo",
+      "eta_E": 96.67507207498005,
+      "sha256": "5a0e41ce8133a365a390c6b1297c87f50be75e824c6494fa94522695437752bd",
+      "manifiestos": [
+        "retorno_completo.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\PSC_dinamico__Completo__4e7fdaa3.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Completo",
+      "etapa": "retorno_completo",
+      "perfil": "PSC_dinamico",
+      "eta_E": 93.84368032748027,
+      "sha256": "fb3458936023c1b587ebda75c011e1bf564eb177b25acc6c7032fce3eade7274",
+      "manifiestos": [
+        "retorno_010_completo.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\PSC_dinamico__Completo__e8c045d3.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Completo",
+      "etapa": "retorno_completo",
+      "perfil": "PSC_dinamico",
+      "eta_E": 93.87259232964885,
+      "sha256": "ff6cd76ff20e95d931fbbdffdd92b6ac94f4e8d8baae668f447278af528089fb",
+      "manifiestos": [
+        "retorno_completo.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\PSC_fuerte__Completo__4e7fdaa3.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Completo",
+      "etapa": "retorno_completo",
+      "perfil": "PSC_fuerte",
+      "eta_E": 98.29342873051291,
+      "sha256": "7e495d095468dcea7f1f960df97796330fbd329db37fbd28088262eaee6871c2",
+      "manifiestos": [
+        "retorno_010_completo.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\PSC_fuerte__Completo__e8c045d3.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Completo",
+      "etapa": "retorno_completo",
+      "perfil": "PSC_fuerte",
+      "eta_E": 98.29342873051291,
+      "sha256": "0feb0e179397a1e25ba78e5c1eb2220e9825f0ef9c8323526d8dfa4911a04afb",
+      "manifiestos": [
+        "retorno_completo.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\PSC_moderado__Completo__4e7fdaa3.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Completo",
+      "etapa": "retorno_completo",
+      "perfil": "PSC_moderado",
+      "eta_E": 98.6201665437897,
+      "sha256": "35ed9050fd942041c0b894f88a181a560a14dc941ca6f84ad58a9f501c4a90f8",
+      "manifiestos": [
+        "retorno_010_completo.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\PSC_moderado__Completo__e8c045d3.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Completo",
+      "etapa": "retorno_completo",
+      "perfil": "PSC_moderado",
+      "eta_E": 98.6201665437897,
+      "sha256": "ba6a2037210b9ad6d4bbb6f459bbb8c72a6073fc6be6bcda55b2bcd9fedf80b4",
+      "manifiestos": [
+        "retorno_completo.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\U2_rampa__Completo__4e7fdaa3.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Completo",
+      "etapa": "retorno_completo",
+      "perfil": "U2_rampa",
+      "eta_E": 98.66247135424015,
+      "sha256": "b9f6e6b4c208d45e91cc2afd2f15ba22b76723a8b6fcf9cdfe41e1046988a326",
+      "manifiestos": [
+        "retorno_010_completo.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\U2_rampa__Completo__e8c045d3.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Completo",
+      "etapa": "retorno_completo",
+      "perfil": "U2_rampa",
+      "eta_E": 98.66247135424015,
+      "sha256": "a025f5c105d639f7ec27b8906fb859bd6d751ff29c166bd4060962967d634237",
+      "manifiestos": [
+        "retorno_completo.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\U2_rampa__Paso_fijo__4e7fdaa3.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Paso_fijo",
+      "etapa": "retorno_ablacion",
+      "perfil": "U2_rampa",
+      "eta_E": 97.91976737769579,
+      "sha256": "327eac4c56785f8b6bbabbbf2a1e1e0663755e4587580f06769183e308131a17",
+      "manifiestos": [
+        "retorno_010_ablacion_incompleta.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\U2_rampa__Paso_fijo__e8c045d3.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Paso_fijo",
+      "etapa": "retorno_ablacion",
+      "perfil": "U2_rampa",
+      "eta_E": 97.91976737769579,
+      "sha256": "8cd2987165b76b5615f988c59d39dcc113332765f3f5cd2548c0c4c2c0f272b2",
+      "manifiestos": [
+        "retorno_ablacion.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\U2_rampa__Sin_memoria__4e7fdaa3.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Sin_memoria",
+      "etapa": "retorno_ablacion",
+      "perfil": "U2_rampa",
+      "eta_E": 98.54340262941378,
+      "sha256": "697e4d710ee84e2ffc8a8e67a59c1ef36bd4222729dd3377780b30fe0eade864",
+      "manifiestos": [
+        "retorno_010_ablacion_incompleta.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\U2_rampa__Sin_memoria__e8c045d3.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Sin_memoria",
+      "etapa": "retorno_ablacion",
+      "perfil": "U2_rampa",
+      "eta_E": 98.54340262941378,
+      "sha256": "f07de9482e6f67495894668622896782cfe9d5664cbc4e408ecf83580f671982",
+      "manifiestos": [
+        "retorno_ablacion.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\U2_rampa__Sin_memoria_adaptacion__e8c045d3.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Sin_memoria_adaptacion",
+      "etapa": "retorno_ablacion",
+      "perfil": "U2_rampa",
+      "eta_E": 97.79753755022655,
+      "sha256": "8a30e81b7effdb378998184828361f4505bba660c071eb8026e51b26a277502f",
+      "manifiestos": [
+        "retorno_ablacion.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\U2_rampa__Sin_sondeo__4e7fdaa3.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Sin_sondeo",
+      "etapa": "retorno_ablacion",
+      "perfil": "U2_rampa",
+      "eta_E": 98.66247135418658,
+      "sha256": "e05cb5635d38600f6e189b18db12931cf956ad23fef135fc62ecb225879d059e",
+      "manifiestos": [
+        "retorno_010_ablacion_incompleta.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\U2_rampa__Sin_sondeo__e8c045d3.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Sin_sondeo",
+      "etapa": "retorno_ablacion",
+      "perfil": "U2_rampa",
+      "eta_E": 98.66247135418658,
+      "sha256": "f8c47add19ed5c8466a26fb777b238b4435bc5f4fe08775272249ab1fd80cba7",
+      "manifiestos": [
+        "retorno_ablacion.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\X1_escalones_y_carga__Completo__4e7fdaa3.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Completo",
+      "etapa": "retorno_completo",
+      "perfil": "X1_escalones_y_carga",
+      "eta_E": 87.96202347263832,
+      "sha256": "e34937715b70148e3884a9d9818c50b193a033b0aa58dd1719066f2607665d6a",
+      "manifiestos": [
+        "retorno_010_completo.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\X1_escalones_y_carga__Completo__e8c045d3.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Completo",
+      "etapa": "retorno_completo",
+      "perfil": "X1_escalones_y_carga",
+      "eta_E": 87.82600231470545,
+      "sha256": "97cf188d81956cb606d1c6a5bfa657ca7d4bfa12b91e5ed085cd59381936b36c",
+      "manifiestos": [
+        "retorno_completo.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\X1_escalones_y_carga__Paso_fijo__e8c045d3.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Paso_fijo",
+      "etapa": "retorno_ablacion",
+      "perfil": "X1_escalones_y_carga",
+      "eta_E": 76.76105173801643,
+      "sha256": "9f975eb112a1962370b1023662a8892ffce0f6c4e70505bc46a1cba9b2484da1",
+      "manifiestos": [
+        "retorno_ablacion.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\X1_escalones_y_carga__Sin_memoria__e8c045d3.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Sin_memoria",
+      "etapa": "retorno_ablacion",
+      "perfil": "X1_escalones_y_carga",
+      "eta_E": 87.85682806629642,
+      "sha256": "e7536ed71611d4d0ee0a1fce2f1e2d4ed3d4b5da9870a4c54cfa7c18b052cc63",
+      "manifiestos": [
+        "retorno_ablacion.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\X1_escalones_y_carga__Sin_memoria_adaptacion__e8c045d3.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Sin_memoria_adaptacion",
+      "etapa": "retorno_ablacion",
+      "perfil": "X1_escalones_y_carga",
+      "eta_E": 76.75364220859203,
+      "sha256": "eecaba98133dfc651e1c6746299766feb83185ba550b054bb8de8bd6dc8271b4",
+      "manifiestos": [
+        "retorno_ablacion.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\X1_escalones_y_carga__Sin_sondeo__e8c045d3.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Sin_sondeo",
+      "etapa": "retorno_ablacion",
+      "perfil": "X1_escalones_y_carga",
+      "eta_E": 86.43171130803889,
+      "sha256": "fcbc54789de292b25ec77d2d9aaffe20df3a83cdfeea846d280d881ea9ea6a62",
+      "manifiestos": [
+        "retorno_ablacion.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\X3_lobulo_remoto__Completo__4e7fdaa3.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Completo",
+      "etapa": "retorno_completo",
+      "perfil": "X3_lobulo_remoto",
+      "eta_E": 85.15992436577238,
+      "sha256": "7f78025f8e05bed179af1da9ca5fc15e7b2fa35375dd323edb6da061a2f61923",
+      "manifiestos": [
+        "retorno_010_completo.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\X3_lobulo_remoto__Completo__e8c045d3.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Completo",
+      "etapa": "retorno_completo",
+      "perfil": "X3_lobulo_remoto",
+      "eta_E": 90.44280900209958,
+      "sha256": "7b019de60a923836546c4f7b11f2fecd431e29b0a458c1fa22ada075315b3291",
+      "manifiestos": [
+        "retorno_completo.json",
+        "retorno_piloto_par.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\X3_lobulo_remoto__Sin_sondeo__e8c045d3.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Sin_sondeo",
+      "etapa": "retorno_ablacion",
+      "perfil": "X3_lobulo_remoto",
+      "eta_E": 83.66186656080828,
+      "sha256": "862f30d8b6be5f9c2efc66f4b88fcb1b8bd0bb29861dba24fb6cbfe7b8189de6",
+      "manifiestos": [
+        "retorno_ablacion.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\X5_lobulos_secundarios__Completo__4e7fdaa3.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Completo",
+      "etapa": "retorno_completo",
+      "perfil": "X5_lobulos_secundarios",
+      "eta_E": 98.80237387786309,
+      "sha256": "6f221914ce6f85b66d4d934d66c7a02a9f736390e98d5062f6851b34ce8d7487",
+      "manifiestos": [
+        "retorno_010_completo.json",
+        "retorno_piloto.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\X5_lobulos_secundarios__Completo__b232d9ad.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Completo",
+      "etapa": "retorno_piloto",
+      "perfil": "X5_lobulos_secundarios",
+      "eta_E": 98.70128074988888,
+      "sha256": "0e50de412c9c822757b90ae1bf709e68b0be4ecbe4a3dcba3dc08d6b4b7d8c5c",
+      "manifiestos": [
+        "poda_piloto.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\X5_lobulos_secundarios__Completo__e8c045d3.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Completo",
+      "etapa": "retorno_completo",
+      "perfil": "X5_lobulos_secundarios",
+      "eta_E": 98.80237387786309,
+      "sha256": "114448b2f220974a871f5c29991bc36506aee65ff36a475d9758a479c909224f",
+      "manifiestos": [
+        "retorno_completo.json",
+        "retorno_piloto_par.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\X5_lobulos_secundarios__Retorno_original_regresion__e8c045d3.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Retorno_original_regresion",
+      "etapa": "retorno_ablacion",
+      "perfil": "X5_lobulos_secundarios",
+      "eta_E": 98.58960180128592,
+      "sha256": "de8088984d16ee63194386b62dfcdcd71f21c3a4e8e2bf6f25b9c0aa0eebe432",
+      "manifiestos": [
+        "retorno_ablacion.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\X5_lobulos_secundarios__Sin_sondeo__e8c045d3.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": "Sin_sondeo",
+      "etapa": "retorno_ablacion",
+      "perfil": "X5_lobulos_secundarios",
+      "eta_E": 99.50956992314858,
+      "sha256": "2a9031c1742154a3c3e12e9eaf5cf2cb9ed12be65ec12df0b3e53ea7c7f74ba0",
+      "manifiestos": [
+        "retorno_ablacion.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_sensibilidad\\X5__Combinacion_ext__1us__e8c045d3.mat",
+      "control": "Combinacion_ext",
+      "ganancia": 0.024,
+      "variante": null,
+      "etapa": null,
+      "perfil": "X5_lobulos_secundarios",
+      "eta_E": 98.99351656107838,
+      "sha256": "473d9c40d5caabfa109f3aeb3ab30f753c67fc2a6b1d274ff3ae13fe26c3e64d",
+      "manifiestos": [
+        "sensibilidad_final.json"
+      ]
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_sensibilidad\\X5__PO__1us__e8c045d3.mat",
+      "control": "PO",
+      "ganancia": 0.004,
+      "variante": null,
+      "etapa": null,
+      "perfil": "X5_lobulos_secundarios",
+      "eta_E": 98.79510401302628,
+      "sha256": "404d989668930dc093003fd02709a41fa77cc9c0f76f03f654c7e4930686f98b",
+      "manifiestos": [
+        "sensibilidad_final.json"
+      ]
+    }
+  ]
+}

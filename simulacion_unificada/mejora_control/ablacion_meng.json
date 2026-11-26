@@ -1,0 +1,62 @@
+[
+  {
+    "perfil": "U2_rampa",
+    "control": "Meng_ext",
+    "ganancia": 0.032,
+    "variante": "Sin_memoria",
+    "etapa": "ablacion_meng",
+    "eta_E": 98.459628287403731,
+    "energia_J": 98.383245644717988,
+    "referencia_J": 99.922422373500353,
+    "eta_final": 100.03636872357853,
+    "rizado_W": 0.0089206804240689053,
+    "exploraciones": 0,
+    "archivo": "datos/U2_rampa__Meng_ext__g32000__Sin_memoria__6fb54ca0.mat",
+    "sha256": "8e2a63a691873b20b3e65f9779f780139a306f87385b562970cf4ed485285198"
+  },
+  {
+    "perfil": "U2_rampa",
+    "control": "Meng_ext",
+    "ganancia": 0.032,
+    "variante": "Paso_fijo",
+    "etapa": "ablacion_meng",
+    "eta_E": 97.631473950251817,
+    "energia_J": 97.555733770044583,
+    "referencia_J": 99.922422373500353,
+    "eta_final": 99.976208495491662,
+    "rizado_W": 0.13054547433936392,
+    "exploraciones": 0,
+    "archivo": "datos/U2_rampa__Meng_ext__g32000__Paso_fijo__6fb54ca0.mat",
+    "sha256": "f255b005c21dc77b8ab64d76b981ae87796286507af9e0c05b37e524d37facc7"
+  },
+  {
+    "perfil": "X1_escalones_y_carga",
+    "control": "Meng_ext",
+    "ganancia": 0.032,
+    "variante": "Sin_memoria",
+    "etapa": "ablacion_meng",
+    "eta_E": 87.700389092496636,
+    "energia_J": 86.8809490383343,
+    "referencia_J": 99.065636922889723,
+    "eta_final": 100.05366398425201,
+    "rizado_W": 0.0066390265961189243,
+    "exploraciones": 0,
+    "archivo": "datos/X1_escalones_y_carga__Meng_ext__g32000__Sin_memoria__6fb54ca0.mat",
+    "sha256": "2ab183082c9ba9438feca636703ba978edbcc44954553b19532730ad56f06e67"
+  },
+  {
+    "perfil": "X1_escalones_y_carga",
+    "control": "Meng_ext",
+    "ganancia": 0.032,
+    "variante": "Paso_fijo",
+    "etapa": "ablacion_meng",
+    "eta_E": 86.506631803722868,
+    "energia_J": 85.698345776897156,
+    "referencia_J": 99.065636922889723,
+    "eta_final": 99.917734302668123,
+    "rizado_W": 0.39257443133616476,
+    "exploraciones": 0,
+    "archivo": "datos/X1_escalones_y_carga__Meng_ext__g32000__Paso_fijo__6fb54ca0.mat",
+    "sha256": "e7ea1d32edd58605d4951fa0f7163d07ffb48cb2f91b769b841c7e855b04b9a5"
+  }
+]

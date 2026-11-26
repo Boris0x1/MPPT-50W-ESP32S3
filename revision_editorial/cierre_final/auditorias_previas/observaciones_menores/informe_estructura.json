@@ -1,0 +1,25 @@
+{
+  "edited_file": "secciones/06_conclusiones.tex",
+  "edit_type": "append-only future-work paragraph",
+  "previous_conclusion_bytes_preserved": 2538,
+  "simulations_run": 0,
+  "new_references_added": 0,
+  "recommendations": {
+    "3c": {
+      "status": "previamente corregida",
+      "evidence": "Tabla tab:posicionamiento in secciones/01_introduccion.tex; P&O/INC, Meng V/I, adaptive P&O and probing supervisors with existing citations."
+    },
+    "3d": {
+      "status": "needs minimal extension by parent",
+      "evidence": "Separate Sections4 simulation and5 experimental already exist. Existing tab:evidencia maps numerical claims only; add experimental rows there instead of a duplicate table."
+    },
+    "3e": {
+      "status": "corregida",
+      "evidence": "New final paragraph in sec:conclusiones; prospective unseen profiles with frozen controllers, timing/jitter under acquisition/telemetry load, verified electronic integration and full recovery traces."
+    },
+    "3f": {
+      "status": "previamente corregida",
+      "evidence": "Abstract, introduction, discussion and original conclusions delimit known development profiles, conditional benefits and adverse PSC-D/X5/R9/E1 results; no universal superiority assertion found."
+    }
+  }
+}

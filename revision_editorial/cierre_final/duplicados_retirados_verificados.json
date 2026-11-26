@@ -1,0 +1,137 @@
+[
+  {
+    "removed_staging_copy": "PARA_GITHUB_REPRODUCIBILIDAD/apoyo/asignar_perfil.m",
+    "identical_retained_file": "reproducibilidad/apoyo/asignar_perfil.m",
+    "sha256": "0e89778a172795c687efff642a40b55fa9ea5679d290a50e44a6ba0c8080bb79"
+  },
+  {
+    "removed_staging_copy": "PARA_GITHUB_REPRODUCIBILIDAD/apoyo/cargar_perfil.m",
+    "identical_retained_file": "reproducibilidad/apoyo/cargar_perfil.m",
+    "sha256": "0c29c572e0beef27495328c714924cd8756ab481e1d7645c9fcf9ac24014ddc6"
+  },
+  {
+    "removed_staging_copy": "PARA_GITHUB_REPRODUCIBILIDAD/apoyo/fijar_configuracion.m",
+    "identical_retained_file": "reproducibilidad/apoyo/fijar_configuracion.m",
+    "sha256": "a583b616442279e15a90c90e6958a124704f6eb59ec80bb77d201937aca6eefd"
+  },
+  {
+    "removed_staging_copy": "PARA_GITHUB_REPRODUCIBILIDAD/apoyo/preparar_configuracion_variable.m",
+    "identical_retained_file": "reproducibilidad/apoyo/preparar_configuracion_variable.m",
+    "sha256": "cbab03479b1087c27061294aa05da225e07393bb4c3994ac5aa13f32d36605df"
+  },
+  {
+    "removed_staging_copy": "PARA_GITHUB_REPRODUCIBILIDAD/configuracion/INDICE_ALGORITMOS.csv",
+    "identical_retained_file": "reproducibilidad/configuracion/INDICE_ALGORITMOS.csv",
+    "sha256": "4b0ca4f94ecadc5929f1a4266dae912ca148ac58de87ebde150f3b99a31941b0"
+  },
+  {
+    "removed_staging_copy": "PARA_GITHUB_REPRODUCIBILIDAD/pruebas/host_wrapper.c",
+    "identical_retained_file": "reproducibilidad/pruebas/host_wrapper.c",
+    "sha256": "d73192b24b4dbfae31eff3441b8c060072988b487c6a085d0e2a28548555b6c5"
+  },
+  {
+    "removed_staging_copy": "PARA_GITHUB_REPRODUCIBILIDAD/pruebas/verificar_algoritmos.m",
+    "identical_retained_file": "reproducibilidad/pruebas/verificar_algoritmos.m",
+    "sha256": "f14de46f46b2750bbedfe414fc4cab9c1c86845ffd00abd8f50455f1d84e1c51"
+  },
+  {
+    "removed_staging_copy": "PARA_GITHUB_REPRODUCIBILIDAD/referencias/comparacion_principal.csv",
+    "identical_retained_file": "simulacion_unificada/revision_mayor2/comparacion_principal.csv",
+    "sha256": "caed15e88c693b7967ae5dfd1b82487c3c060cd1e308a392cf23458c345970d6"
+  },
+  {
+    "removed_staging_copy": "PARA_GITHUB_REPRODUCIBILIDAD/referencias/evolucion_retorno.csv",
+    "identical_retained_file": "simulacion_unificada/revision_mayor2/evolucion_retorno.csv",
+    "sha256": "c072898c41f27906e5dbbef385bb90ba81c859a4de4804278d0eb55434bc9e5e"
+  },
+  {
+    "removed_staging_copy": "PARA_GITHUB_REPRODUCIBILIDAD/scripts/ejecutar_caso.m",
+    "identical_retained_file": "reproducibilidad/scripts/ejecutar_caso.m",
+    "sha256": "2565ee87ce98c5aa42e6759c9b0f415c70465bb0d6842c57e2d7698ba81578ed"
+  },
+  {
+    "removed_staging_copy": "PARA_GITHUB_REPRODUCIBILIDAD/scripts/preparar_simulacion.m",
+    "identical_retained_file": "reproducibilidad/scripts/preparar_simulacion.m",
+    "sha256": "8f733d0c5445100d7bc1779219f6e6adc404a3d746922c29c46f3661f48626ab"
+  },
+  {
+    "removed_staging_copy": "PARA_GITHUB_REPRODUCIBILIDAD/apoyo/fuentes/muestras_equivalencia.mat",
+    "identical_retained_file": "simulacion_unificada/fuentes/muestras_equivalencia.mat",
+    "sha256": "735cc541d099808955695cc837b06e60205a46d9361b0f47118edd3028852d6a"
+  },
+  {
+    "removed_staging_copy": "PARA_GITHUB_REPRODUCIBILIDAD/apoyo/fuentes/perfiles_50w.mat",
+    "identical_retained_file": "simulacion_unificada/fuentes/perfiles_50w.mat",
+    "sha256": "b55a82e0368c7e41fd5dba233c05b0a58581987d782540f3014173204ffe78c2"
+  },
+  {
+    "removed_staging_copy": "PARA_GITHUB_REPRODUCIBILIDAD/apoyo/fuentes/referencia_psc.m",
+    "identical_retained_file": "simulacion_unificada/fuentes/referencia_psc.m",
+    "sha256": "0de99a9930e311c78e110333016893cdd0fa1992f9722cf30ee21a1b2447240e"
+  },
+  {
+    "removed_staging_copy": "PARA_GITHUB_SIMULACION/algoritmos/adaptive_meng_mppt.m",
+    "identical_retained_file": "simulacion/algoritmos/adaptive_meng_mppt.m",
+    "sha256": "02b5672f8148bebf3aa4ae25bf488693a89feac97d8956f54168902889d81d0e"
+  },
+  {
+    "removed_staging_copy": "PARA_GITHUB_SIMULACION/algoritmos/adaptive_meng_without_probing_mppt.m",
+    "identical_retained_file": "simulacion/algoritmos/adaptive_meng_without_probing_mppt.m",
+    "sha256": "15ffa18127674102251e1ec10cb0ef468f4085537fd72fd8c376729783b979d9"
+  },
+  {
+    "removed_staging_copy": "PARA_GITHUB_SIMULACION/algoritmos/adaptive_meng_with_probing_mppt.m",
+    "identical_retained_file": "simulacion/algoritmos/adaptive_meng_with_probing_mppt.m",
+    "sha256": "1b24017d2f8bdd9c96095ae3f30590efbf74eea75409c9ac687e1987d8353f7e"
+  },
+  {
+    "removed_staging_copy": "PARA_GITHUB_SIMULACION/algoritmos/inc_mppt.m",
+    "identical_retained_file": "simulacion/algoritmos/inc_mppt.m",
+    "sha256": "af0c20c8ca82c6e2a5c5cdc1c95b7ee9f7ca8dd361da1fc125c28ba673809b8a"
+  },
+  {
+    "removed_staging_copy": "PARA_GITHUB_SIMULACION/algoritmos/meng_vi_mppt.m",
+    "identical_retained_file": "simulacion/algoritmos/meng_vi_mppt.m",
+    "sha256": "c6eeeef8f9223ede7137e19515982be596223a5922d9ba0b345f59c8308776ee"
+  },
+  {
+    "removed_staging_copy": "PARA_GITHUB_SIMULACION/algoritmos/po_mppt.m",
+    "identical_retained_file": "simulacion/algoritmos/po_mppt.m",
+    "sha256": "4cb4d25d0a99241eb863248493f3f53a02eca9c3be002e194a0445d3fd4efb31"
+  },
+  {
+    "removed_staging_copy": "PARA_GITHUB_SIMULACION/algoritmos/po_with_probing_mppt.m",
+    "identical_retained_file": "simulacion/algoritmos/po_with_probing_mppt.m",
+    "sha256": "f117d2b4ffc9b0453669d67e621310f98cf5460c4f2b5260db74970d829167de"
+  },
+  {
+    "removed_staging_copy": "PARA_GITHUB_SIMULACION/modelos/MPPT_50W_Combinacion_Mejorada.slx",
+    "identical_retained_file": "simulacion_unificada/mejora_control/MPPT_50W_Combinacion_Mejorada.slx",
+    "sha256": "4f2b6e2c2dc8aaa54f0a500548163c81cd66b86a693a62a99d75d7efb17e1b3f"
+  },
+  {
+    "removed_staging_copy": "PARA_GITHUB_SIMULACION/modelos/MPPT_50W_Extendido.slx",
+    "identical_retained_file": "simulacion_unificada/mejora_control/MPPT_50W_Extendido.slx",
+    "sha256": "8dc61972fef3cea2d8b720487f8b36bbab32adc9cec633425e2cc94ade704ee9"
+  },
+  {
+    "removed_staging_copy": "PARA_GITHUB_SIMULACION/modelos/MPPT_50W_Unificado.slx",
+    "identical_retained_file": "simulacion_unificada/mejora_control/MPPT_50W_Combinado_V7.slx",
+    "sha256": "6896a867f7f5d21dd32057c8b6facd566c9a05261815bfaa18c0e15a1aea38c7"
+  },
+  {
+    "removed_staging_copy": "PARA_GITHUB_SIMULACION/nucleos_simulink/mppt_combinacion_mejorada_50w.m",
+    "identical_retained_file": "simulacion_unificada/mejora_control/mppt_combinacion_mejorada_50w.m",
+    "sha256": "e8c045d339c498cdd2823339cbce255f5a7789cc9968a516ce493a9a0668215c"
+  },
+  {
+    "removed_staging_copy": "PARA_GITHUB_SIMULACION/nucleos_simulink/mppt_extendido_50w.m",
+    "identical_retained_file": "simulacion_unificada/mejora_control/mppt_extendido_50w.m",
+    "sha256": "6fb54ca0c6caa40a921162131cbf3ee5a48a5c19ce650d8a9c11e804e07dc257"
+  },
+  {
+    "removed_staging_copy": "PARA_GITHUB_SIMULACION/nucleos_simulink/mppt_unificado_50w.m",
+    "identical_retained_file": "simulacion/nucleos_simulink/mppt_unificado_50w.m",
+    "sha256": "03432af1d82c238e8e3f7e34e02c019ddaa3f725e8dc74ac545fb0db82335c5c"
+  }
+]

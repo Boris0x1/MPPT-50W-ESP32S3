@@ -1,1 +1,5 @@
-Colocar aquí los CSV y MAT originales con sus sumas SHA-256 y condiciones de adquisición. La campaña de 175 corridas y las 15 curvas I–V no se incluyen todavía porque no forman parte de este ZIP de firmware.
+# Datos experimentales
+
+Los cuatro CSV de campaña y la bitácora CSV8 conservan sus bytes originales de la entrega vigente. Las copias usadas por los scripts están en `validacion_experimental/campana_175_revision/datos/`. Los registros instrumentales adicionales se conservan bajo `validacion_experimental/observacion_5/`.
+
+Consulte `../reproducibilidad/indices/INDICE_CSV_VALIDACION.csv` para acceder a los 42 CSV de verificación y sus SHA-256.

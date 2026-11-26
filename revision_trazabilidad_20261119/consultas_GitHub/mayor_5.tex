@@ -1,0 +1,44 @@
+\Needspace{6\baselineskip}\label{consulta:M5}\par\textbf{Cómo llegar a los archivos en GitHub y qué comprobar.}\par\nopagebreak
+\begin{enumerate}\setlength{\itemsep}{4pt}\setlength{\parsep}{3pt}
+\item Abra el repositorio \url{https://github.com/Boris0x1/MPPT-50W-ESP32S3}. Para descargar todos los archivos, pulse \textit{Code} y luego \textit{Download ZIP}; descomprima el archivo conservando sus carpetas. Para descargar un archivo individual, ábralo y pulse \textit{Download raw file}. Los pasos siguientes parten de la raíz del repositorio.
+\item Regrese a la raíz del repositorio.
+\item Abra la carpeta \path{validacion_experimental}.
+\item Abra la carpeta \path{campana_175_revision}.
+\item Abra la carpeta \path{datos}.
+\item Descargue de esa carpeta los siguientes archivos y revíselos según se indica:
+\begin{itemize}\setlength{\itemsep}{2pt}\setlength{\parsep}{2pt}
+\item \path{1_Campana_175_Corridas.csv}: Contiene los 175 ensayos. Permite identificar perfil, controlador y repetición, y comprobar las energías y la eficiencia de cada corrida.
+\item \path{2_Tabla_Estadistica.csv}: Contiene los 35 grupos de cinco repeticiones; permite contrastar medias, desviaciones e intervalos de confianza.
+\item \path{3_Trazas_X1_X3_5002_Muestras.csv}: Contiene las 5002 filas temporales disponibles de X1 y X3, con los identificadores de las ocho corridas representadas.
+\item \path{4_Curvas_IV_1500_Puntos.csv}: Contiene las quince curvas I–V de cien puntos; permite revisar los máximos de potencia muestreados por ventana.
+\end{itemize}
+\item Regrese a la raíz del repositorio.
+\item Abra la carpeta \path{validacion_experimental}.
+\item Abra la carpeta \path{observacion_5}.
+\item Descargue de esa carpeta los siguientes archivos y revíselos según se indica:
+\begin{itemize}\setlength{\itemsep}{2pt}\setlength{\parsep}{2pt}
+\item \path{5_Registros_Contrastacion_Fluke87V_vs_INA226.csv}: Permite revisar el alcance funcional de la contrastación estática.
+\item \path{6_Caracterizacion_Termica_Shunt_R010.csv}: Sustenta la envolvente térmica documentada del shunt.
+\item \path{7_Registro_Procedimiento_Barridos_GMPP_por_Bloque.csv}: Documenta los 25 bloques y las referencias compartidas entre sus siete controles.
+\item \path{contrastes_pareados_5_bloques.csv}: Presenta las cinco diferencias por perfil y los intervalos de confianza de los contrastes.
+\item \path{presupuesto_actualizado_8_trazas.csv}: Detalla el presupuesto actualizado para las ocho trazas y sus escenarios.
+\item \path{presupuesto_actualizado_diferencias.csv}: Propaga las contribuciones y covarianzas hacia las diferencias entre controladores.
+\item \path{convencion_referencia_k2.json}: Define la convención adoptada del 0,3 \% con factor de cobertura k=2, separada del presupuesto físico.
+\item \path{integrar_registros_cierre.py}: Comprueba los bloques y la caracterización, y genera los resultados actualizados.
+\item \path{cierre_bloques_verificacion.json}: Registra el enlace entre los bloques, las corridas y las verificaciones del presupuesto.
+\item \path{auditoria_integral.py}: Comprueba independientemente estadísticas, contrastes, trazas y curvas I–V.
+\end{itemize}
+\item Regrese a la raíz del repositorio para consultar los suplementos.
+\item Descargue de esa carpeta los siguientes archivos y revíselos según se indica:
+\begin{itemize}\setlength{\itemsep}{2pt}\setlength{\parsep}{2pt}
+\item \path{Suplemento_Campana_175.pdf}: Revise la tabla completa de los 35 grupos con medias, SD e IC95.
+\item \path{Suplemento_Incertidumbre.pdf}: Revise el presupuesto, las covarianzas y las tablas de contrastes con sus hipótesis.
+\item \path{Suplemento_Presupuesto_Conservador.pdf}: Revise las envolventes conservadoras y el dominio en que se aplican.
+\end{itemize}
+\item Para ejecutar los scripts o modelos, utilice la descarga completa obtenida mediante \textit{Code} $\rightarrow$ \textit{Download ZIP}. Conserve todas las subcarpetas. Las instrucciones de ejecución están en \path{LEEME.txt}, en la raíz del repositorio.
+\item Regrese a la raíz del repositorio.
+\item Descargue de esa carpeta los siguientes archivos y revíselos según se indica:
+\begin{itemize}\setlength{\itemsep}{2pt}\setlength{\parsep}{2pt}
+\item \path{main.pdf}: Abra el manuscrito y contraste las secciones, ecuaciones, tablas o figuras indicadas en la ubicación de esta respuesta.
+\end{itemize}
+\end{enumerate}\label{finconsulta:M5}

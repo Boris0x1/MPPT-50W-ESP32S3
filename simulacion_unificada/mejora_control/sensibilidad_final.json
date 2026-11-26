@@ -1,0 +1,26 @@
+[
+  {
+    "perfil": "X5_lobulos_secundarios",
+    "control": "PO",
+    "ganancia": 0.004,
+    "paso_electrico_s": 1E-6,
+    "eta_E": 98.795104013026275,
+    "energia_J": 75.446563831018437,
+    "referencia_J": 76.366703172933242,
+    "rizado_W": 0.13652924283781331,
+    "archivo": "datos_sensibilidad/X5__PO__1us__e8c045d3.mat",
+    "sha256": "404d989668930dc093003fd02709a41fa77cc9c0f76f03f654c7e4930686f98b"
+  },
+  {
+    "perfil": "X5_lobulos_secundarios",
+    "control": "Combinacion_ext",
+    "ganancia": 0.024,
+    "paso_electrico_s": 1E-6,
+    "eta_E": 98.99351656107838,
+    "energia_J": 75.598084952647241,
+    "referencia_J": 76.366703172933242,
+    "rizado_W": 0.00018675285094715832,
+    "archivo": "datos_sensibilidad/X5__Combinacion_ext__1us__e8c045d3.mat",
+    "sha256": "473d9c40d5caabfa109f3aeb3ab30f753c67fc2a6b1d274ff3ae13fe26c3e64d"
+  }
+]

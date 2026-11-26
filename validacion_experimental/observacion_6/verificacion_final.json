@@ -1,0 +1,132 @@
+{
+  "input_sha256": {
+    "validacion_experimental/campana_175_revision/datos/1_Campana_175_Corridas.csv": "80ca5a9b0bfd8dd635b8fd0a4c9a9fa462b532b65d26c8d8124005078a75de8e",
+    "validacion_experimental/campana_175_revision/datos/2_Tabla_Estadistica.csv": "8ddfafa4cb69d0e789069b6b0d12efa06ec0d4e3e4873c766c161ab26c19984b",
+    "validacion_experimental/campana_175_revision/datos/3_Trazas_X1_X3_5002_Muestras.csv": "3a3024792a51ce39e0f3c8c9724cfdb1568e9635f13f1669605f95ff3c9bded8",
+    "validacion_experimental/campana_175_revision/datos/4_Curvas_IV_1500_Puntos.csv": "f8fc4ae98b707f35d542ad5c1fdb8a0aaa754878e5b3fbb08bccbebfd5b6218c",
+    "validacion_experimental/observacion_5/7_Registro_Procedimiento_Barridos_GMPP_por_Bloque.csv": "98abef58a73f058ef096636675b12152001ecf21bec296acbacef799aece0a85",
+    "validacion_experimental/observacion_5/tabla_A_35_grupos.csv": "d5719b654ef748dda5a2ae4d303cf2ca1040b3599720acbcd5e483719b58f034",
+    "validacion_experimental/observacion_5/referencias_y_sensibilidad_5_perfiles.csv": "cddc34e33e60cee6bb374df1af55ba8ed301df063c65e250f2e8110c26101e3c",
+    "simulacion_unificada/metricas.csv": "a789b3ca8017008c023ee483b4ed1ca1b60d87172e29e4e7852d91ba68b3776f"
+  },
+  "n_curves": 15,
+  "points_per_curve": 100,
+  "n_blocks": 25,
+  "assigned_runs": 175,
+  "reference_integrals_rep3_J": {
+    "E1": 37.3,
+    "U2": 99.5,
+    "X1": 98.72344999999999,
+    "X3": 85.6001,
+    "X5": 76.211
+  },
+  "n_statistical_means_reused": 35,
+  "n_energy_contrasts": 20,
+  "n_trace_samples": 5002,
+  "n_trace_controllers": 8,
+  "experimental_samples_above_100": 0,
+  "largest_experimental_instantaneous_pct": 94.94290915824918,
+  "adopted_reference_relative_expanded": 0.003,
+  "adopted_coverage_factor": 2,
+  "independent_procedure_evidence": "Supplied procedure: pre-block 100-point full I-V sweeps for each window; one reference assigned to all seven controllers before their runs; same sensor is allowed.",
+  "independent_instrument_claimed": false,
+  "complete_IV_data_scope": "repetition 3; other blocks aggregate records",
+  "model_scope": "Fixed measured numerator; shared reference is the documented case. Separate perturbations and grid-fit shifts are sensitivity alternatives, not additive uncertainty sources or measured bias corrections.",
+  "new_simulations": 0,
+  "new_measurements": 0,
+  "campaign_statistics_recalculated": false,
+  "original_csvs_unchanged": true,
+  "protected_file_count": 101,
+  "numerical_excess_results": [
+    {
+      "profile": "X1",
+      "algorithm": "Sondeo previo",
+      "metric": "eta_final; mean power ratio on final 170 ms",
+      "recorded_eta_final_pct": 100.04655594224009,
+      "reference_increase_to_reach_100_pct": 0.046555942240090076,
+      "numerical_reference_test_pct": 0.027,
+      "eta_if_reference_plus_test_pct": 100.01955066356093,
+      "eta_if_reference_minus_test_pct": 100.07357580770817,
+      "residual_excess_after_positive_test_pp": 0.019550663560934822,
+      "source_file": "simulacion_unificada/metricas.csv",
+      "source_mat": "final__X1_escalones_y_carga__Sondeo_base.mat",
+      "interpretation": "0.027% is numerical check scale; not experimental U or an all-case bound"
+    },
+    {
+      "profile": "X1",
+      "algorithm": "Combinación base",
+      "metric": "eta_final; mean power ratio on final 170 ms",
+      "recorded_eta_final_pct": 100.02896125281639,
+      "reference_increase_to_reach_100_pct": 0.028961252816387173,
+      "numerical_reference_test_pct": 0.027,
+      "eta_if_reference_plus_test_pct": 100.00196072342106,
+      "eta_if_reference_minus_test_pct": 100.05597636643532,
+      "residual_excess_after_positive_test_pp": 0.0019607234210639035,
+      "source_file": "simulacion_unificada/metricas.csv",
+      "source_mat": "final__X1_escalones_y_carga__Integrado.mat",
+      "interpretation": "0.027% is numerical check scale; not experimental U or an all-case bound"
+    }
+  ],
+  "observation_6_status": "Corregida en el alcance documentado: barridos por ventana independientes del seguimiento, incertidumbre reportada y análisis cuantitativo de sesgo/sensibilidad",
+  "evaluator_document": {
+    "path": "C:\\Users\\dbori\\Downloads\\OBSERVACIONES.docx",
+    "sha256": "f9139dfef227df7ca9d3da5f3c58324a59321b05c1ccdff1a8eac9c11ceae15c",
+    "original_actionable_fix": "Perform independent per-window I–V sweeps, report reference uncertainty, and add a bias/sensitivity analysis for ηEηE​ and ηfηf​."
+  },
+  "documents": [
+    {
+      "document": "main",
+      "pages": 20,
+      "sha256": "121d446209f14813354b5e501b99d52a19f6b37d872ad87ab0542665ddd803bf",
+      "unresolved_references": 0,
+      "overfull_warnings": 0
+    },
+    {
+      "document": "Respuestas_observaciones",
+      "pages": 9,
+      "sha256": "e6e277597557f1ea1a6c7fc2e9c5727864c9e47b72923fe53631b3f6a6ff4298",
+      "unresolved_references": 0,
+      "overfull_warnings": 0
+    },
+    {
+      "document": "Suplemento_Incertidumbre",
+      "pages": 17,
+      "sha256": "512f9d49554529ba80aa5d97d96d922057d880bee4da7dc4c5cb8d21c9e890bc",
+      "unresolved_references": 0,
+      "overfull_warnings": 0
+    }
+  ],
+  "source_changes": "Append Observation 6 sections and response; prior scientific sections unchanged",
+  "observation_1_2_3_5_preserved": true,
+  "protected_controller_model_data_files": 308,
+  "locators": {
+    "main_section": [
+      "5.7",
+      15
+    ],
+    "main_table": [
+      "15",
+      16
+    ],
+    "main_equation": [
+      "16",
+      15
+    ],
+    "S3_section": [
+      "8",
+      15
+    ],
+    "S3_instantaneous_table": [
+      "S3.16",
+      16
+    ],
+    "S3_simulation_table": [
+      "S3.17",
+      16
+    ]
+  },
+  "response_6_pages": [
+    8,
+    9
+  ]
+}

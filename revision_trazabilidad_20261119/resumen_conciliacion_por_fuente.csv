@@ -1,0 +1,25 @@
+﻿fuente,comprobaciones,discrepancias,max_residuo
+simulacion_unificada/metricas.csv,296,0,1.0516032489249483e-12
+simulacion_unificada/revision_docente/resultados.csv,152,0,6.679101716144942e-13
+simulacion_unificada/mejora_control/resultados_completos.csv,274,0,4.831690603168681e-13
+revision_mayor2/comparacion_controlada.json,86,0,6.679101716144942e-13
+simulacion_unificada/tabla_energia.tex,60,0,0.0004966854494057316
+simulacion_unificada/tabla_recuperacion.tex,12,0,0.0004440577599922335
+simulacion_unificada/tabla_ablacion.tex,40,0,0.0004966854494057316
+simulacion_unificada/tabla_sensibilidad.tex,6,0,0.0004966854494057316
+simulacion_unificada/revision_docente/tabla_barrido.tex,8,0,0.0004070630047579016
+simulacion_unificada/mejora_control/tabla_comparativa.tex,120,0,0.0004981522314153608
+simulacion_unificada/mejora_control/tabla_ablacion.tex,42,0,0.00048702015450077796
+1_Campana_175_Corridas.csv,175,0,1.7397063771795729e-06
+2_Tabla_Estadistica.csv,210,0,1.4815206470508713e-06
+Meng+ / original,20,0,1.021405182655144e-14
+Final / P/&O,20,0,1.2434497875801753e-14
+Final / sondeo previo,20,0,7.993605777301127e-15
+Final / sin sondeo,20,0,7.993605777301127e-15
+contrastes_y_correlacion.csv,60,0,4.6190273828017325e-12
+validacion_experimental/campana_175_revision/tabla_contrastes.tex,12,0,0.0004538662503139612
+validacion_experimental/campana_175_revision/tabla_antecedente_base.tex,4,0,0.000612602939540352
+3_Trazas_X1_X3_5002_Muestras.csv,5018,0,5.000089231543825e-10
+4_Curvas_IV_1500_Puntos.csv,3000,0,1.3654033566012913e-06
+referencias_GMPP_15_ventanas.csv,15,0,0.0
+7_Registro_Procedimiento_Barridos_GMPP_por_Bloque.csv,175,0,0.0

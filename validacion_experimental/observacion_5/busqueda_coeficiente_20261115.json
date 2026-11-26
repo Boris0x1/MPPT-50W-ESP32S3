@@ -1,0 +1,322 @@
+{
+  "scope": "Current project source/configuration files; .git, build, dependency and private directories excluded",
+  "files_searched": 348,
+  "matches": [
+    {
+      "file": "Suplemento_Incertidumbre.tex",
+      "line": 31,
+      "text": "Como comprobación dimensional y de orden de magnitud, en el punto nominal $V=18{,}25$ V, $I=2{,}74$ A y bajo las condiciones nominales de la tabla, se obtiene $u_V=0{,}011397$ V, $u_I=0{,}015909$ A, $u_P=0{,}292013$ W y $2u_P=0{,}584026$ W. Son resultados calculados bajo hipótesis de entradas independientes y sin deriva térmica; no son mediciones ni límites completos de esta campaña. El shunt por sí solo aporta $0{,}577\\%$ relativo estándar a corriente si se utiliza su valor nominal sin calibración. Por ello un término relativo del 0,3\\% no demuestra por sí solo que esa contribución esté cubie"
+    },
+    {
+      "file": "Suplemento_Incertidumbre.tex",
+      "line": 36,
+      "text": "Q_G&=0{,}003P_{GMPP},\\label{eq:s3_qg}\\\\"
+    },
+    {
+      "file": "Suplemento_Incertidumbre.tex",
+      "line": 37,
+      "text": "Q_{IV}&=\\sqrt{(0{,}003P)^2+(0{,}00125\\,{\\rm V}\\ I)^2+(0{,}00025\\,{\\rm A}\\ V)^2},\\label{eq:s3_qiv}\\\\"
+    },
+    {
+      "file": "Suplemento_Incertidumbre.tex",
+      "line": 38,
+      "text": "U_{rep}&=0{,}003\\sqrt2\\,\\bar\\eta.\\label{eq:s3_urep}"
+    },
+    {
+      "file": "Suplemento_Incertidumbre.tex",
+      "line": 40,
+      "text": "La segunda expresión es dimensionalmente una potencia. Los coeficientes 1,25 mV y 0,25 mA coinciden con pasos nominales de la cadena bus y shunt/$R$, pero su uso como incertidumbres estándar o expandidas no queda establecido por la coincidencia. Un paso de cuantización con error uniforme requeriría dividir por $\\sqrt{12}$ para obtener su incertidumbre estándar. El término del 0,3\\% tampoco queda desglosado en ganancias, offsets, resistencia y temperatura. No se le agrega de nuevo un presupuesto independiente sin conocer sus componentes."
+    },
+    {
+      "file": "Suplemento_Incertidumbre.tex",
+      "line": 49,
+      "text": "En la tabla, $Q_{IV}$ es el valor de \\path{Incertidumbre_Combinada_W} en el máximo; $Q_{G,tr}$ es \\path{u_GMPP_W} de la referencia temporal correspondiente, disponible en cinco ventanas X1/X3. Ambas columnas no son idénticas: la primera incluye términos dependientes de V e I y la segunda solo el 0,3\\% del GMPP. No se suman como fuentes independientes ni se usa su diferencia como calibración. La cobertura no se convierte automáticamente a $k=2$."
+    },
+    {
+      "file": "Suplemento_Incertidumbre.tex",
+      "line": 84,
+      "text": "\\item \\textbf{Información adicional del procesamiento:} definición y base física del 0,3\\%, clasificación y factores de las escalas de entrada, y desglose de correcciones y fuentes compartidas/residuales. Ese desglose debe permitir aplicar el presupuesto INA226--shunt a captura y barrido. Puede sustentarse mediante documentación y una evaluación tipo B con límites justificados; no se impone medir un coeficiente de correlación exacto ni repetir corridas por defecto."
+    },
+    {
+      "file": "secciones/02_modelado_metodologia.tex",
+      "line": 88,
+      "text": "Combinación+ utiliza ese núcleo en el supervisor y mantiene la ventana de 32 pares, el margen de mejora y ocho muestras de confirmación. La retención se habilita tras al menos \\SI{80}{ms} de refinamiento; su servo usa ganancia 0,003 y límite de duty 0,006 por llamada. El recorrido y la aproximación a candidatos nuevos usan límite 0,030. Al regresar a una referencia ya medida y sin candidato por validar, la aproximación admite 0,100 por llamada sólo si aumenta el duty; al disminuirlo conserva 0,030; su servo posterior usa ganancia 0,004 y límite 0,010. La confirmación sigue siendo necesaria y p"
+    },
+    {
+      "file": "secciones/04m_incertidumbre_experimental.tex",
+      "line": 36,
+      "text": "Los valores existentes se reproducen como $Q_G=0{,}003P_{GMPP}$, $Q_{IV}=\\sqrt{(0{,}003P)^2+(0{,}00125I)^2+(0{,}00025V)^2}$ y $Q_\\eta=0{,}003\\sqrt2\\,\\bar\\eta$. Se conservan los valores y la etiqueta $k=2$ de la última columna; $Q_\\eta=U_{rep}$ designa aquí la escala reportada, sin certificar esa cobertura. La raíz cuadrática combina términos; no aplica por sí sola un factor de cobertura. Si el 0,3\\% representa entradas estándar independientes, $Q_\\eta$ es una combinación estándar y su expansión $k=2$ sería el doble. Si ambas entradas son expansiones $k_0=2$ e independientes, el número registra"
+    },
+    {
+      "file": "secciones/04m_incertidumbre_experimental.tex",
+      "line": 38,
+      "text": "La búsqueda documental no localiza una derivación del 0,003 como especificación instrumental o resultado de calibración. Se identifica como parámetro reportado del procesamiento experimental, pendiente de definición y desglose; las ganancias de control del mismo valor son ajenas a este presupuesto. No se atribuye al INA226 ni se da por incluida la tolerancia del shunt. S3 separa interpretaciones compatibles, fuentes compartidas y cotas de sensibilidad. Sin fijar un $\\rho_E$ exacto, puede usarse la cota $u_\\eta/\\eta\\le s_A+s_B$, si las incertidumbres relativas estándar marginales $s_A,s_B$ está"
+    },
+    {
+      "file": "ENTREGA_ESP32S3_MPPT/docs/GUIA_IMPLEMENTACION.md",
+      "line": 49,
+      "text": "| Retención | Ganancia 0,003; slew 0,006 por llamada | Banda muerta max(0,035 V;0,0025Vref) |"
+    },
+    {
+      "file": "ENTREGA_ESP32S3_MPPT/docs/GUIA_IMPLEMENTACION.md",
+      "line": 50,
+      "text": "| Recuperación acotada | Ganancia 0,003; slew 0,006; máximo 82 ms | Retorna al refinamiento |"
+    },
+    {
+      "file": "ENTREGA_ESP32S3_MPPT/components/mppt/generated/mppt_combinacion_mejorada_50w.c",
+      "line": 402,
+      "text": "          D = 0.003 * SD->pd->b_previousV;"
+    },
+    {
+      "file": "ENTREGA_ESP32S3_MPPT/components/mppt/generated/mppt_combinacion_mejorada_50w.c",
+      "line": 587,
+      "text": "          D = 0.003 * localStep;"
+    },
+    {
+      "file": "simulacion_unificada/mejora_control/ablacion_manuscrito.tex",
+      "line": 4,
+      "text": "El contraste factorial de memoria y adaptación es -0,003 puntos porcentuales en U2. El contraste factorial de memoria y adaptación es -0,038 puntos porcentuales en X1. Las diferencias son deterministas y condicionales; no constituyen un contraste de significancia estadística ni contribuciones aditivas independientes."
+    },
+    {
+      "file": "simulacion_unificada/mejora_control/actualizar_documentos.py",
+      "line": 95,
+      "text": "Combinación+ utiliza ese núcleo en el supervisor y mantiene la ventana de 32 pares, el margen de mejora y ocho muestras de confirmación. La retención se habilita tras al menos \\SI{80}{ms} de refinamiento; su servo usa ganancia 0,003 y límite de duty 0,006 por llamada. El recorrido y la aproximación a candidatos nuevos usan límite 0,030. Al regresar a una referencia ya medida y sin candidato por validar, la aproximación admite 0,100 por llamada sólo si aumenta el duty; al disminuirlo conserva 0,030; su servo posterior usa ganancia 0,004 y límite 0,010. La confirmación sigue siendo necesaria y p"
+    },
+    {
+      "file": "simulacion_unificada/mejora_control/DESCRIPCION_EXTENSION.md",
+      "line": 57,
+      "text": "- Servo de retención con ganancia 0.003 y límite de duty 0.006 por llamada."
+    },
+    {
+      "file": "validacion_experimental/observacion_5/busqueda_coeficiente_20261115.json",
+      "line": 13,
+      "text": "      \"text\": \"Q_G&=0{,}003P_{GMPP},\\\\label{eq:s3_qg}\\\\\\\\\""
+    },
+    {
+      "file": "validacion_experimental/observacion_5/busqueda_coeficiente_20261115.json",
+      "line": 18,
+      "text": "      \"text\": \"Q_{IV}&=\\\\sqrt{(0{,}003P)^2+(0{,}00125\\\\,{\\\\rm V}\\\\ I)^2+(0{,}00025\\\\,{\\\\rm A}\\\\ V)^2},\\\\label{eq:s3_qiv}\\\\\\\\\""
+    },
+    {
+      "file": "validacion_experimental/observacion_5/busqueda_coeficiente_20261115.json",
+      "line": 23,
+      "text": "      \"text\": \"U_{rep}&=0{,}003\\\\sqrt2\\\\,\\\\bar\\\\eta.\\\\label{eq:s3_urep}\""
+    },
+    {
+      "file": "validacion_experimental/observacion_5/busqueda_coeficiente_20261115.json",
+      "line": 33,
+      "text": "      \"text\": \"Si $Q_G/P=0{,}003$ fuera estándar y ambas energías tuvieran igual contribución relativa independiente, la expansión $k=2$ daría $U_\\\\eta=2\\\\sqrt2\\\\,0{,}003\\\\eta$, el doble del valor registrado. La fórmula registrada es compatible con dos contribuciones relativas estándar de 0,0015 y $k=2$, o con una elección distinta de correlación. Son interpretaciones matemáticas alternativas, no evidencia de la interpretación física aplicada. Hace falta documentar cuál se utilizó.\""
+    },
+    {
+      "file": "validacion_experimental/observacion_5/busqueda_coeficiente_20261115.json",
+      "line": 48,
+      "text": "      \"text\": \"Combinación+ utiliza ese núcleo en el supervisor y mantiene la ventana de 32 pares, el margen de mejora y ocho muestras de confirmación. La retención se habilita tras al menos \\\\SI{80}{ms} de refinamiento; su servo usa ganancia 0,003 y límite de duty 0,006 por llamada. El recorrido y la aproximación a candidatos nuevos usan límite 0,030. Al regresar a una referencia ya medida y sin candidato por validar, la aproximación admite 0,100 por llamada sólo si aumenta el duty; al disminuirlo conserva 0,030; su servo posterior usa ganancia 0,004 y límite 0,010. La confirmación sigue sien"
+    },
+    {
+      "file": "validacion_experimental/observacion_5/busqueda_coeficiente_20261115.json",
+      "line": 53,
+      "text": "      \"text\": \"Los valores existentes se reproducen como $Q_G=0{,}003P_{GMPP}$, $Q_{IV}=\\\\sqrt{(0{,}003P)^2+(0{,}00125I)^2+(0{,}00025V)^2}$ y $U_{rep}=0{,}003\\\\sqrt2\\\\,\\\\bar\\\\eta$. Los residuos máximos son $6{,}94\\\\,10^{-18}$ W, $5{,}00\\\\,10^{-7}$ W y $4{,}56\\\\,10^{-7}$ puntos, respectivamente. Se usa $Q$ para evitar atribuir cobertura no documentada a las dos primeras columnas. $U_{rep}$ conserva la etiqueta $k=2$ del archivo, sin identificarla automáticamente con un IC del 95\\\\% o con un presupuesto validado. Su interpretación requiere aclarar la cobertura de $Q_G,Q_{IV}$ y la incorporación "
+    },
+    {
+      "file": "validacion_experimental/observacion_5/busqueda_coeficiente_20261115.json",
+      "line": 58,
+      "text": "      \"text\": \"| Retención | Ganancia 0,003; slew 0,006 por llamada | Banda muerta max(0,035 V;0,0025Vref) |\""
+    },
+    {
+      "file": "validacion_experimental/observacion_5/busqueda_coeficiente_20261115.json",
+      "line": 63,
+      "text": "      \"text\": \"| Recuperación acotada | Ganancia 0,003; slew 0,006; máximo 82 ms | Retorna al refinamiento |\""
+    },
+    {
+      "file": "validacion_experimental/observacion_5/busqueda_coeficiente_20261115.json",
+      "line": 68,
+      "text": "      \"text\": \"          D = 0.003 * SD->pd->b_previousV;\""
+    },
+    {
+      "file": "validacion_experimental/observacion_5/busqueda_coeficiente_20261115.json",
+      "line": 73,
+      "text": "      \"text\": \"          D = 0.003 * localStep;\""
+    },
+    {
+      "file": "validacion_experimental/observacion_5/busqueda_coeficiente_20261115.json",
+      "line": 78,
+      "text": "      \"text\": \"El contraste factorial de memoria y adaptación es -0,003 puntos porcentuales en U2. El contraste factorial de memoria y adaptación es -0,038 puntos porcentuales en X1. Las diferencias son deterministas y condicionales; no constituyen un contraste de significancia estadística ni contribuciones aditivas independientes.\""
+    },
+    {
+      "file": "validacion_experimental/observacion_5/busqueda_coeficiente_20261115.json",
+      "line": 83,
+      "text": "      \"text\": \"Combinación+ utiliza ese núcleo en el supervisor y mantiene la ventana de 32 pares, el margen de mejora y ocho muestras de confirmación. La retención se habilita tras al menos \\\\SI{80}{ms} de refinamiento; su servo usa ganancia 0,003 y límite de duty 0,006 por llamada. El recorrido y la aproximación a candidatos nuevos usan límite 0,030. Al regresar a una referencia ya medida y sin candidato por validar, la aproximación admite 0,100 por llamada sólo si aumenta el duty; al disminuirlo conserva 0,030; su servo posterior usa ganancia 0,004 y límite 0,010. La confirmación sigue sien"
+    },
+    {
+      "file": "validacion_experimental/observacion_5/busqueda_coeficiente_20261115.json",
+      "line": 88,
+      "text": "      \"text\": \"- Servo de retención con ganancia 0.003 y límite de duty 0.006 por llamada.\""
+    },
+    {
+      "file": "validacion_experimental/observacion_5/busqueda_coeficiente_20261115.json",
+      "line": 93,
+      "text": "      \"text\": \"1. Coberturas de Q_IV y Q_G y desglose del término relativo 0,003.\""
+    },
+    {
+      "file": "validacion_experimental/observacion_5/busqueda_coeficiente_20261115.json",
+      "line": 98,
+      "text": "      \"text\": \"Q_G&=0{,}003P_{GMPP},\\\\\\\\\""
+    },
+    {
+      "file": "validacion_experimental/observacion_5/busqueda_coeficiente_20261115.json",
+      "line": 103,
+      "text": "      \"text\": \"Q_{IV}&=\\\\sqrt{(0{,}003P)^2+(0{,}00125I)^2+(0{,}00025V)^2},\\\\\\\\\""
+    },
+    {
+      "file": "validacion_experimental/observacion_5/busqueda_coeficiente_20261115.json",
+      "line": 108,
+      "text": "      \"text\": \"U_{rep}&=0{,}003\\\\sqrt2\\\\,\\\\bar\\\\eta.\""
+    },
+    {
+      "file": "validacion_experimental/observacion_5/busqueda_coeficiente_20261115.json",
+      "line": 118,
+      "text": "      \"text\": \"    \\\"Meaning and origin of 0.003 relative component\\\",\""
+    },
+    {
+      "file": "validacion_experimental/observacion_5/busqueda_coeficiente_20261115.json",
+      "line": 123,
+      "text": "      \"text\": \"    \\\"Meaning and origin of 0.003 relative component\\\",\""
+    },
+    {
+      "file": "validacion_experimental/observacion_5/busqueda_coeficiente_20261115.json",
+      "line": 128,
+      "text": "      \"text\": \"        unresolved=['Coverage of Q_IV and Q_G','Meaning and origin of 0.003 relative component','Calibrated/residual shunt error and temporal/common measurement covariance','Sensor/shunt temperature and self-heating','Sweep timing, measurement connection and per-run linkage for all reference windows','Programmed current scale and effective timebase uncertainty'])\""
+    },
+    {
+      "file": "validacion_experimental/observacion_5/clasificacion_y_origen.tex",
+      "line": 4,
+      "text": "\\item \\path{u_GMPP_W}, designada $Q_G$: el coeficiente 0,003 puede representar una incertidumbre relativa estándar, una expansión con factor declarado o un límite. La igualdad numérica con el 0,3\\% de la potencia no distingue esas opciones."
+    },
+    {
+      "file": "validacion_experimental/observacion_5/clasificacion_y_origen.tex",
+      "line": 6,
+      "text": "\\item \\path{u_instrumental_k2_pp}: se conserva como $Q_\\eta=U_{rep}$, escala reportada en puntos porcentuales y etiquetada $k=2$. La etiqueta es un dato del archivo, no una deducción de la fórmula. Si dos entradas relativas estándar de 0,003 fueran independientes, $Q_\\eta$ coincidiría con $u_\\eta$, y llamarla expansión $k=2$ sería incoherente bajo esa hipótesis concreta. Esto no prueba que esa hipótesis sea la del procesamiento original."
+    },
+    {
+      "file": "validacion_experimental/observacion_5/clasificacion_y_origen.tex",
+      "line": 9,
+      "text": "Sea $a=0{,}003$ la escala relativa reportada y $k_0$ su divisor para obtener una entrada estándar igual en ambas energías: $s_A=s_B=a/k_0$. Se define $\\rho_E$ para los errores de medición del modelo; no se estima con la correlación empírica entre energías de perfiles diferentes. En el modelo de primer orden, con $\\rho_E=\\operatorname{Corr}(A,B)$,"
+    },
+    {
+      "file": "validacion_experimental/observacion_5/clasificacion_y_origen.tex",
+      "line": 19,
+      "text": "Con salida $k_\\eta=2$, son compatibles $(k_0,\\rho_E)=(2,0)$ y $(1,0{,}75)$. La primera interpreta el 0,3\\% de entrada como expansión $k_0=2$; la segunda lo interpreta como estándar con correlación parcial. Ninguna queda seleccionada por los números disponibles. Si el 0,3\\% fuera un límite rectangular, $k_0=\\sqrt3$ y la misma salida requeriría $\\rho_E=0{,}25$; este divisor expresa una distribución, no un factor de cobertura atribuido al archivo."
+    },
+    {
+      "file": "validacion_experimental/observacion_5/clasificacion_y_origen.tex",
+      "line": 23,
+      "text": "\\subsection{Origen documental del 0,3\\%}\\label{sec:s3_origen}"
+    },
+    {
+      "file": "validacion_experimental/observacion_5/clasificacion_y_origen.tex",
+      "line": 24,
+      "text": "Se revisaron las fuentes de código, documentos y configuraciones actuales del proyecto. El registro \\path{busqueda_coeficiente_20261115.json} documenta el alcance, el número de archivos de texto examinados y las coincidencias. No se encontró una fuente que derive el 0,003 de una especificación instrumental, límite experimental, calibración o evaluación tipo A/B del montaje. Las fórmulas de la revisión anterior verifican su uso, pero no acreditan su origen. Las ganancias 0,003 del servo y del retorno pertenecen al control y no son evidencia metrológica."
+    },
+    {
+      "file": "validacion_experimental/observacion_5/clasificacion_y_origen.tex",
+      "line": 26,
+      "text": "Por ello el 0,3\\% se denomina \\textbf{parámetro reportado del procedimiento de procesamiento experimental, de origen físico no documentado}. No se atribuye automáticamente al INA226: sus especificaciones distinguen ganancias, offsets y pasos de lectura, y la tolerancia del shunt es externa \\cite{viINA226}. La clasificación pendiente es si ese parámetro era un límite, una incertidumbre estándar o una expansión, qué efectos incluía y con qué condiciones o correcciones. Una constante agregada del 0,3\\% no demuestra por sí sola la inclusión de una tolerancia de shunt cuya incertidumbre relativa es"
+    },
+    {
+      "file": "validacion_experimental/observacion_5/correlacion_compartida.tex",
+      "line": 20,
+      "text": "Un ejemplo algebraico ilustra la no unicidad: con contribución estándar común $c$ y residuo independiente $q$ de igual tamaño en las dos energías, $s_A^2=s_B^2=c^2+q^2$, $\\rho_E=c^2/(c^2+q^2)$ y $u_\\eta/\\eta=\\sqrt2 q$. La combinación $q=0{,}0015$ y $c=\\sqrt{0{,}003^2-0{,}0015^2}$ reproduce $Q_\\eta$ como expansión $k=2$ y da $\\rho_E=0{,}75$. Es una demostración de compatibilidad, no una calibración ni una estimación de la correlación de la campaña."
+    },
+    {
+      "file": "validacion_experimental/observacion_5/DICTAMEN_METROLOGICO_20261115.txt",
+      "line": 11,
+      "text": "La escala Q_eta = 0.003*sqrt(2)*eta conserva su etiqueta reportada k=2."
+    },
+    {
+      "file": "validacion_experimental/observacion_5/DICTAMEN_METROLOGICO_20261115.txt",
+      "line": 13,
+      "text": "  - entradas expandidas de 0.3 %, ambas con k=2, y rho_E=0;"
+    },
+    {
+      "file": "validacion_experimental/observacion_5/DICTAMEN_METROLOGICO_20261115.txt",
+      "line": 14,
+      "text": "  - entradas estándar de 0.3 % y rho_E=0.75."
+    },
+    {
+      "file": "validacion_experimental/observacion_5/DICTAMEN_METROLOGICO_20261115.txt",
+      "line": 27,
+      "text": "experimental o de calibración del 0.003. Se identifica como parámetro"
+    },
+    {
+      "file": "validacion_experimental/observacion_5/DICTAMEN_METROLOGICO_20261115.txt",
+      "line": 29,
+      "text": "de control. Falta precisar qué significa ese 0.3 % y desglosar qué fuentes,"
+    },
+    {
+      "file": "validacion_experimental/observacion_5/finalizar_revision.py",
+      "line": 26,
+      "text": "    for key,description in [('sec:s3_clasificacion','clasificación y condición de compatibilidad de cobertura'),('sec:s3_origen','origen documental del coeficiente 0,003'),('sec:s3_correlacion','ganancias compartidas, residuos y cotas sin correlación exacta')]:"
+    },
+    {
+      "file": "validacion_experimental/observacion_5/LEEME.txt",
+      "line": 45,
+      "text": "1. Coberturas de Q_IV y Q_G y desglose del término relativo 0,003."
+    },
+    {
+      "file": "validacion_experimental/observacion_5/localizadores_respuesta_5.tex",
+      "line": 9,
+      "text": "\\item Suplemento S3, sección 4.2, página 3: origen documental del coeficiente 0,003."
+    },
+    {
+      "file": "validacion_experimental/observacion_5/respuesta_5.tex",
+      "line": 15,
+      "text": "Q_G&=0{,}003P_{GMPP},\\\\"
+    },
+    {
+      "file": "validacion_experimental/observacion_5/respuesta_5.tex",
+      "line": 16,
+      "text": "Q_{IV}&=\\sqrt{(0{,}003P)^2+(0{,}00125I)^2+(0{,}00025V)^2},\\\\"
+    },
+    {
+      "file": "validacion_experimental/observacion_5/respuesta_5.tex",
+      "line": 17,
+      "text": "U_{rep}&=0{,}003\\sqrt2\\,\\bar\\eta."
+    },
+    {
+      "file": "validacion_experimental/observacion_5/respuesta_5.tex",
+      "line": 23,
+      "text": "\\textbf{Clasificación y coherencia de cobertura.} La combinación cuadrática no aplica un factor de cobertura. Si las dos entradas relativas de 0,003 fueran estándar e independientes, el número conservado correspondería a una incertidumbre estándar combinada; su expansión $k=2$ sería el doble. En cambio, la cifra sí es compatible con $k=2$ si ambas entradas de 0,003 son expansiones $k_0=2$ e independientes, o si son estándar con correlación $\\rho_E=0{,}75$. En el modelo de entradas iguales, la condición general es $(k_\\eta/k_0)^2(1-\\rho_E)=1$. Se presenta el conjunto de interpretaciones, conser"
+    },
+    {
+      "file": "validacion_experimental/observacion_5/respuesta_5.tex",
+      "line": 25,
+      "text": "\\textbf{Origen del 0,3\\% y errores compartidos.} La búsqueda en las fuentes y configuraciones del proyecto no localizó una derivación instrumental o experimental del 0,003. Se identifica como parámetro reportado del procesamiento, cuya definición y desglose físico requieren documentación. No se atribuye automáticamente al INA226 ni a las ganancias del controlador del mismo valor. La ganancia multiplicativa de una misma cadena estable se cancela en el cociente de energías; esa cancelación no elimina automáticamente offsets, deriva y residuos de barridos distintos. Se diferencia la correlación c"
+    },
+    {
+      "file": "validacion_experimental/observacion_5/respuesta_5.tex",
+      "line": 33,
+      "text": "\\textbf{Estado: parcialmente corregida en su acreditación metrológica.} La parte de repeticiones y estadística ya estaba subsanada. Esta continuación resuelve la distinción entre combinación y cobertura, las interpretaciones compatibles con $k=2$ y la propagación con ganancias comunes, residuos y cotas de sensibilidad. Para el cierre completo falta documentar qué representa físicamente el 0,3\\%, las coberturas de las escalas de entrada y su relación con las correcciones y fuentes compartidas/residuales de la cadena INA226--shunt. No se requiere conocer un coeficiente de correlación exacto si s"
+    },
+    {
+      "file": "validacion_experimental/observacion_5/tabla_rho_energia.tex",
+      "line": 2,
+      "text": "\\caption{Sensibilidad a $\\rho_E=\\operatorname{Corr}(E_{PV},E_{GMPP})$ para $k_\\eta=2$. Las entradas relativas iguales son, alternativamente, $0{,}003$ estándar o $0{,}003$ expandida con $k=2$. Son escenarios analíticos, no valores de campaña sustituidos.}\\label{tab:s3_rho_energia}"
+    },
+    {
+      "file": "validacion_experimental/observacion_5/verificacion.json",
+      "line": 37,
+      "text": "    \"Meaning and origin of 0.003 relative component\","
+    },
+    {
+      "file": "validacion_experimental/observacion_5/verificacion_final.json",
+      "line": 37,
+      "text": "    \"Meaning and origin of 0.003 relative component\","
+    },
+    {
+      "file": "validacion_experimental/observacion_5/verificar_incertidumbre.py",
+      "line": 138,
+      "text": "        unresolved=['Coverage of Q_IV and Q_G','Meaning and origin of 0.003 relative component','Calibrated/residual shunt error and temporal/common measurement covariance','Sensor/shunt temperature and self-heating','Sweep timing, measurement connection and per-run linkage for all reference windows','Programmed current scale and effective timebase uncertainty'])"
+    }
+  ],
+  "conclusion": "No explicit derivation or calibration source for the uncertainty coefficient found. Review reconstruction is not original provenance. Servo gains are unrelated."
+}

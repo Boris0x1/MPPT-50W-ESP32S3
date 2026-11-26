@@ -1,0 +1,16 @@
+﻿profile,window_s,n_points,GMPP_measured_max_W,IV_uncertainty_recorded_at_peak_W,IV_total_coverage,adopted_U_reference_k2_W,adopted_u_reference_W,trace_u_GMPP_field_W,trace_reference_match,max_power_identity_residual_W,complete_curve_repetition
+E1,0.00 - 0.30,100,25.0,0.075158,not assigned; relative component only has revised k=2,0.075,0.0375,,False,7.041176999234011e-07,3
+E1,0.30 - 0.50,100,49.5,0.14861,not assigned; relative component only has revised k=2,0.1485,0.07425,,False,1.3654033566012913e-06,3
+E1,0.50 - 1.00,100,39.8,0.119519,not assigned; relative component only has revised k=2,0.11939999999999999,0.059699999999999996,,False,1.0948228500451407e-06,3
+U2,0.00 - 0.50,100,20.0,0.060187,not assigned; relative component only has revised k=2,0.06,0.03,,False,5.950153187939122e-07,3
+U2,0.50 - 1.50,100,34.75,0.104378,not assigned; relative component only has revised k=2,0.10425,0.052125,,False,9.616067195850064e-07,3
+U2,1.50 - 2.50,100,39.75,0.119369,not assigned; relative component only has revised k=2,0.11925000000000001,0.059625000000000004,,False,1.113671977748254e-06,3
+U2,2.50 - 3.00,100,30.0,0.090139,not assigned; relative component only has revised k=2,0.09,0.045,,False,8.5340107247589e-07,3
+X1,0.00 - 0.83,100,44.55,0.133763,not assigned; relative component only has revised k=2,0.13365,0.066825,0.13365,True,1.2841291479048778e-06,3
+X1,0.83 - 2.43,100,12.6,0.037911,not assigned; relative component only has revised k=2,0.0378,0.0189,0.0378,True,1.0054538799320056e-06,3
+X1,2.43 - 4.00,100,26.5,0.079606,not assigned; relative component only has revised k=2,0.0795,0.03975,0.0795,True,1.3120453790094189e-06,3
+X3,0.00 - 1.13,100,11.75,0.0354,not assigned; relative component only has revised k=2,0.035250000000000004,0.017625000000000002,0.03525,True,5.35249370159363e-07,3
+X3,1.13 - 6.00,100,14.85,0.044669,not assigned; relative component only has revised k=2,0.04455,0.022275,0.04455,True,1.1428632000765049e-06,3
+X5,0.00 - 1.19,100,5.5,0.016612,not assigned; relative component only has revised k=2,0.0165,0.00825,,False,4.4338139981725533e-07,3
+X5,1.19 - 2.71,100,12.5,0.037611,not assigned; relative component only has revised k=2,0.0375,0.01875,,False,9.911201599432928e-07,3
+X5,2.71 - 6.00,100,15.4,0.046322,not assigned; relative component only has revised k=2,0.046200000000000005,0.023100000000000002,,False,1.225600279930461e-06,3

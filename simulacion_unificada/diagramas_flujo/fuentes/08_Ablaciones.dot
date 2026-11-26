@@ -1,0 +1,25 @@
+digraph controller {
+graph [rankdir=TB, bgcolor="transparent", pad="0.15", nodesep="0.38", ranksep="0.38", splines=polyline, outputorder=edgesfirst, charset="UTF-8"];
+node [shape=box, style="rounded,filled", color="#334A56", fillcolor="#F2F7F8", fontcolor="#152D38", fontname="Arial", fontsize=17, penwidth=1.25, margin="0.18,0.12"];
+edge [color="#526B77", fontcolor="#344F5A", fontname="Arial", fontsize=14, penwidth=1.2, arrowsize=0.75];
+start [label="Choose controller family and evaluated variant", id="start", tooltip="ejecutar_mejora",shape=oval,fillcolor="#DDEEF0",style=filled];
+family [label="Controller family", id="family", tooltip="ejecutar_mejora",shape=diamond,fillcolor="#FFF5DE",style=filled,margin="0.12,0.05",fontsize=16];
+base [label="Meng with probing / previous supervisor\nMode 6; h0=0.002; step cap=0.006", id="base", tooltip="ejecutar_lote"];
+meng [label="Adaptive Meng\nMode 7; κ=0.032", id="meng", tooltip="ejecutar_mejora"];
+plus [label="Adaptive Meng with probing\nMode 8; κ=0.024", id="plus", tooltip="ejecutar_retorno"];
+flags [label="Set M, A, S and F as applicable\nUse the configuration table below", id="flags", tooltip="ejecutar_retorno"];
+freeze [label="Freeze configuration and reset all persistent states", id="freeze", tooltip="ejecutar_retorno"];
+run [label="Run the corresponding controller diagram\nwith common inputs, limits and sampling period", id="run", tooltip="ejecutar_retorno",shape=box,peripheries=2,fillcolor="#E7EFF8",style=filled];
+out [label="Log controller outputs and state", id="out", tooltip="ejecutar_retorno",shape=oval,fillcolor="#DDEEF0",style=filled];
+start -> family;
+family -> base [label="Base"];
+family -> meng [label="Adaptive Meng"];
+family -> plus [label="Adaptive Meng with probing"];
+base -> flags;
+meng -> flags;
+plus -> flags;
+flags -> freeze;
+freeze -> run;
+run -> out;
+{rank=same; base;meng;plus;}
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "perfil": "U2_rampa",
+    "control": "Combinacion_ext",
+    "ganancia": 0.024,
+    "variante": "Sin_memoria",
+    "etapa": "retorno_ablacion",
+    "eta_E": 98.543402629413777,
+    "energia_J": 98.466954996581876,
+    "referencia_J": 99.922422373500353,
+    "eta_final": 100.00648872472216,
+    "rizado_W": 0.00020860554991131153,
+    "exploraciones": 0,
+    "archivo": "datos_retorno/U2_rampa__Sin_memoria__4e7fdaa3.mat",
+    "sha256": "697e4d710ee84e2ffc8a8e67a59c1ef36bd4222729dd3377780b30fe0eade864"
+  },
+  {
+    "perfil": "U2_rampa",
+    "control": "Combinacion_ext",
+    "ganancia": 0.024,
+    "variante": "Paso_fijo",
+    "etapa": "retorno_ablacion",
+    "eta_E": 97.919767377695791,
+    "energia_J": 97.8438035462902,
+    "referencia_J": 99.922422373500353,
+    "eta_final": 100.03647679236028,
+    "rizado_W": 0.00026945861118576886,
+    "exploraciones": 0,
+    "archivo": "datos_retorno/U2_rampa__Paso_fijo__4e7fdaa3.mat",
+    "sha256": "327eac4c56785f8b6bbabbbf2a1e1e0663755e4587580f06769183e308131a17"
+  },
+  {
+    "perfil": "U2_rampa",
+    "control": "Combinacion_ext",
+    "ganancia": 0.024,
+    "variante": "Sin_sondeo",
+    "etapa": "retorno_ablacion",
+    "eta_E": 98.662471354186579,
+    "energia_J": 98.585931350664112,
+    "referencia_J": 99.922422373500353,
+    "eta_final": 100.03522487363506,
+    "rizado_W": 0.00033825181134616855,
+    "exploraciones": 0,
+    "archivo": "datos_retorno/U2_rampa__Sin_sondeo__4e7fdaa3.mat",
+    "sha256": "e05cb5635d38600f6e189b18db12931cf956ad23fef135fc62ecb225879d059e"
+  }
+]

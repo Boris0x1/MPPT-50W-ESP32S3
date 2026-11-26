@@ -1,0 +1,29 @@
+{
+  "protected_files": 572,
+  "scientific_files_unchanged": true,
+  "major_response_prose_unchanged": true,
+  "numeric_table_cells_unchanged": true,
+  "new_simulations": 0,
+  "new_experiments": 0,
+  "ESP_IDF_build_performed": false,
+  "reviewed_items": 16,
+  "new_corrections": 5,
+  "previously_corrected": 11,
+  "pending_minor_items": 0,
+  "pdf_pages": {
+    "main": 33,
+    "Respuestas_observaciones": 18,
+    "Verificacion_observaciones_menores": 1
+  },
+  "latex_overfull": 0,
+  "latex_undefined": 0,
+  "page_locators_updated": 5,
+  "source_zip": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\FUENTES_CORRECCION_EDITORIAL.zip",
+  "source_files": 21,
+  "pdf_sha256": {
+    "main": "628cebcd460d6b042e9a88211659f14d6e279ac5189ab6b1525e92bb45d124fd",
+    "Respuestas_observaciones": "ad2f3166f778e2932443713454b1d8dbbe35ed5fe579c4084e89fcc40fa8ed90",
+    "Verificacion_observaciones_menores": "66c1f75fff73117330af8c2cc9f7bf092d50adfa01a607927f9c7a7ebe829bf6"
+  },
+  "source_zip_bytes": 38560
+}

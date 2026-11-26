@@ -1,0 +1,33 @@
+\section{Introducción}\label{sec:intro}
+El seguimiento del punto de máxima potencia (MPPT) busca aprovechar la energía disponible del generador fotovoltaico con un coste reducido de perturbación y búsqueda \cite{esram2007,ishaque2013}. Bajo sombreado parcial, la actuación de los diodos de bypass puede originar varios máximos en la curva potencia--tensión. Un punto de operación estable puede corresponder a un máximo local distinto del máximo global (GMPP) \cite{patel2008,patelModelo2008}. Esta distinción resulta relevante en sistemas pequeños, donde una exploración prolongada también reduce la energía capturada durante el ensayo.
+
+La perturbación y observación (P\&O) y la conductancia incremental (INC) son referencias habituales. Su comparación exige especificar el paso, el muestreo y las reglas de implementación discreta \cite{femia2005,sera2013}. La adaptación del paso se ha estudiado también para INC \cite{liu2008}, por lo que la evaluación de paso fijo tiene un alcance específico dentro de esa familia. La evaluación debe considerar conjuntamente energía capturada, respuesta transitoria y oscilación, en lugar de limitarse al rizado final \cite{hohm2003,brito2013}.
+
+Meng et al. \cite{meng2025} proponen emplear dos incrementos consecutivos de potencia y escalar la perturbación mediante $V/I$. Estas operaciones requieren tensión y corriente del panel y permiten estudiar su incorporación al sistema de \SI{50}{W} del proyecto. La búsqueda global bajo sombreado parcial también ha motivado estrategias de P\&O adaptativo que incorporan mecanismos de salto para acelerar el seguimiento global \cite{ahmed2023}. En este contexto, conviene distinguir el refinamiento local de la exploración necesaria para detectar un máximo remoto.
+
+Meng et al. implementaron su estrategia en un DSP TI TMS320F28379D \cite{meng2025}. Este trabajo incorpora también su traslado a una plataforma comercial orientada a bajo coste, con ESP32-S3, adquisición mediante el ADC de 16 bits del INA226 y accionamiento mediante MCPWM e IR2110. La adquisición digital de tensión y corriente permite conservar las entradas de los algoritmos al trasladarlos al microcontrolador, con la resolución de medida y la incertidumbre documentadas en la sección experimental. El doble núcleo y los periféricos del ESP32-S3 permiten distribuir adquisición y control, mientras el PWM se genera mediante hardware \cite{esp32s3_datasheet,viEspressifMCPWM}. El aporte de implementación consiste en conservar la lógica de los algoritmos y evaluarla en el prototipo de \SI{50}{W}; la comparación con el DSP se establece por la tarea de control realizada, sin equiparar las prestaciones generales de ambos procesadores.
+
+El supervisor de referencia combina retención de tensión, recuperación local y sondeos programados. Sustituir su núcleo local puede modificar tanto el refinamiento como los instantes en que se habilita una exploración. Por tanto, la utilidad de integrar dos mecanismos debe establecerse mediante comparaciones y retiradas controladas de componentes.
+
+La pregunta de investigación es cómo interactúan la memoria de potencia, la adaptación del paso y el sondeo al compartir un supervisor de tensión. La contribución es un estudio incremental de extensión, integración y ablación cuantificado sobre una planta común de \SI{50}{W}. La pausa acotada y la normalización se evalúan como decisiones de implementación. El alcance de la contribución se establece mediante los perfiles, los comparadores y las ablaciones considerados. La Tabla~\ref{tab:posicionamiento} sitúa esta contribución respecto de los mecanismos utilizados y del contexto bibliográfico.
+
+\begin{table*}[!t]\centering\small
+\caption{Posicionamiento de mecanismos y alcance de la contribución. La comparación distingue métodos reproducidos y contexto bibliográfico.}\label{tab:posicionamiento}
+\begin{tabular}{p{3.1cm}p{5.5cm}p{8.1cm}}\toprule
+Referencia & Mecanismo relevante & Papel en este estudio\\\midrule
+P\&O e INC \cite{esram2007,sera2013} & Decisión local mediante incrementos de potencia o conductancia & Comparadores con adquisición y planta comunes; se estudia la sensibilidad a su paso fijo.\\
+Meng et al. \cite{meng2025} & Dos incrementos de potencia y paso proporcional a $V/I$ & Reproducción algorítmica a \SI{50}{W}, con convenciones digitales identificadas.\\
+P\&O adaptativo con saltos \cite{ahmed2023} & Adaptación y saltos para búsqueda global bajo sombreado & Contexto bibliográfico; no se presenta como comparador implementado ni se afirma superarlo.\\
+P\&O with probing del proyecto & Retención de tensión, recuperación y visitas programadas & Comparador que permite aislar el cambio del núcleo local.\\
+Adaptive Meng y Adaptive Meng with probing & Pendiente normalizada, contracción y pausa acotada; integración con retención, espera adaptativa y retorno acelerado & Extensiones propias contrastadas con referencias conservadas y una ganancia por control; ablación de mecanismos y perfil posterior al cierre.\\\bottomrule
+\end{tabular}\end{table*}
+
+Los aportes del trabajo son los siguientes.
+\begin{enumerate}
+\item Una reproducción algorítmica del P\&O de Meng et al. para el panel de \SI{50}{W}, con las reglas de la fuente y las convenciones de implementación identificadas.
+\item Dos extensiones propias, Adaptive Meng y Adaptive Meng with probing, con contracción del paso y memoria acotada. La segunda incorpora retención, espera adaptativa y retorno acelerado a puntos ya medidos. La réplica de Meng y la integración base se conservan como referencias.
+\item Una comparación con selección explícita de parámetros y ablación de memoria, adaptación y sondeo, que conserva los casos favorables y desfavorables y evalúa energía, oscilación y exploración.
+\item Una campaña ampliada de 175 corridas de siete controladores, con intervalos de confianza y ablación del sondeo, junto al antecedente experimental de P\&O/Meng with probing. Las trazas permiten contrastar la captación energética y verificar el criterio de recuperación.
+\item Una implementación reproducible con ESP32-S3, INA226 y control de compuerta mediante IR2110, con adquisición y control asignados a núcleos distintos, actualización programada cada \SI{2}{ms} y equivalencia de la lógica MATLAB--C verificada.
+\end{enumerate}
+La simulación y la ablación permiten estudiar la interacción entre mecanismos. La evaluación experimental amplía el contraste a siete controladores, con las condiciones de medida, los registros disponibles y los límites de recuperación documentados en la sección experimental.

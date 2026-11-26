@@ -1,0 +1,8 @@
+﻿algoritmo,id_catalogo_csv8,id_serie_firmware,indice_interno_mppt_kind,archivo_c,sha256_c,fuente_id_serie
+P&O,1,2,0,firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/po_mppt.c,66e9a1138af9dc37bc0d8fcb5523821e852a103713ee178c23f175fca1294fc7,firmware\MPPT_ESP32-S3_7_algoritmos\main\mppt_control.h
+INC,2,5,3,firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/inc_mppt.c,f2e76e72fe9c5ce23fe3cc5ed448c8af109744722fc15ecbab7b54d4ce862d30,firmware\MPPT_ESP32-S3_7_algoritmos\main\mppt_control.h
+Meng V/I,3,6,4,firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/meng_vi_mppt.c,afd2be2d5bd126bc45b57a8df1ee474c649dc0aa9e706c1248f8114b859dcb48,firmware\MPPT_ESP32-S3_7_algoritmos\main\mppt_control.h
+Adaptive Meng,4,3,1,firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/adaptive_meng_mppt.c,68ff043fe6364f363a73b6d1db3cbcafcef4282aa81f8398799ced345a009cd5,firmware\MPPT_ESP32-S3_7_algoritmos\main\mppt_control.h
+P&O with probing,5,7,5,firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/po_with_probing_mppt.c,4c5f1cab540a908629b83ac503e747b888e8c0cb9ff9887a206a8e5148007809,firmware\MPPT_ESP32-S3_7_algoritmos\main\mppt_control.h
+Adaptive Meng with probing,6,4,2,firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/adaptive_meng_with_probing_mppt.c,8201d445bbbd0d8ace3834ffaf112c9a54d6e7df5bc03abbcd066468d268f9c2,firmware\MPPT_ESP32-S3_7_algoritmos\main\mppt_control.h
+Adaptive Meng without periodic probing,7,8,6,firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/adaptive_meng_without_probing_mppt.c,f35f0c8b052b1269eaf549d201c7a7981573a5613fa00a1e098127593d9e5e26,firmware\MPPT_ESP32-S3_7_algoritmos\main\mppt_control.h

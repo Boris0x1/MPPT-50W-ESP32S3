@@ -1,0 +1,16 @@
+﻿profile,window,recorded_max_W,discrete_max_lower_conditional_W,discrete_max_upper_conditional_W,scope
+E1,0.00 - 0.30,25.0,24.382523597755583,25.63736213402621,Recorded discrete maximum only; grid and sweep mismatch excluded
+E1,0.30 - 0.50,49.5,48.33481389741435,50.70189575210328,Recorded discrete maximum only; grid and sweep mismatch excluded
+E1,0.50 - 1.00,39.8,38.85179697754857,40.77824400501285,Recorded discrete maximum only; grid and sweep mismatch excluded
+U2,0.00 - 0.50,20.0,19.49434586188559,20.5221039521893,Recorded discrete maximum only; grid and sweep mismatch excluded
+U2,0.50 - 1.50,34.75,33.91461068850533,35.611967902887,Recorded discrete maximum only; grid and sweep mismatch excluded
+U2,1.50 - 2.50,39.75,38.80291304360671,40.72709368100306,Recorded discrete maximum only; grid and sweep mismatch excluded
+U2,2.50 - 3.00,30.0,29.270755441645473,30.75256050586878,Recorded discrete maximum only; grid and sweep mismatch excluded
+X1,0.00 - 0.83,44.55,43.49570416161288,45.6378795194836,Recorded discrete maximum only; grid and sweep mismatch excluded
+X1,0.83 - 2.43,12.6,12.282785413592162,12.92754833314741,Recorded discrete maximum only; grid and sweep mismatch excluded
+X1,2.43 - 4.00,26.5,25.8594758058317,27.16096870895902,Recorded discrete maximum only; grid and sweep mismatch excluded
+X3,0.00 - 1.13,11.75,11.444452151698533,12.06562621088597,Recorded discrete maximum only; grid and sweep mismatch excluded
+X3,1.13 - 6.00,14.85,14.479978790138349,15.232012508313582,Recorded discrete maximum only; grid and sweep mismatch excluded
+X5,0.00 - 1.19,5.5,5.349853587393658,5.655229414395785,Recorded discrete maximum only; grid and sweep mismatch excluded
+X5,1.19 - 2.71,12.5,12.185133032540715,12.825126972559152,Recorded discrete maximum only; grid and sweep mismatch excluded
+X5,2.71 - 6.00,15.4,15.017051696964856,15.795346024696743,Recorded discrete maximum only; grid and sweep mismatch excluded

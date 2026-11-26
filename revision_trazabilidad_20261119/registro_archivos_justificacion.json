@@ -1,0 +1,911 @@
+[
+  {
+    "ID": "F01",
+    "Asunto": "Campaña original",
+    "Observaciones": "M1; M3; M5",
+    "Ruta_relativa_proyecto": "validacion_experimental/campana_175_revision/datos/1_Campana_175_Corridas.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/campana_175_revision/datos/1_Campana_175_Corridas.csv",
+    "SHA256": "17c0c88359884c29fdc54aa8f327a7456aa54a32094e5718ee1a9f5bdc3f2849",
+    "Alcance": "175 corridas; cocientes energéticos, identificadores, perfiles y repeticiones."
+  },
+  {
+    "ID": "F02",
+    "Asunto": "Estadística suministrada",
+    "Observaciones": "M3; M5",
+    "Ruta_relativa_proyecto": "validacion_experimental/campana_175_revision/datos/2_Tabla_Estadistica.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/campana_175_revision/datos/2_Tabla_Estadistica.csv",
+    "SHA256": "11fbb8c9a6e4d470ad9a98bcfb27ff26ada8d6c17ac8133ab6e6c3def2fd74b4",
+    "Alcance": "35 grupos; medias, SD, IC95 y referencia expandida conservada."
+  },
+  {
+    "ID": "F03",
+    "Asunto": "Trazas originales",
+    "Observaciones": "M1; M3; M5; M6",
+    "Ruta_relativa_proyecto": "validacion_experimental/campana_175_revision/datos/3_Trazas_X1_X3_5002_Muestras.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/campana_175_revision/datos/3_Trazas_X1_X3_5002_Muestras.csv",
+    "SHA256": "48cd5569ba9bf3793f17ed317cf3751f7f991b1a630ea50939f5bfa61bd463b1",
+    "Alcance": "5002 filas, cuatro controles en X1/X3, ocho corridas de repetición 3; métricas derivadas rectificadas separadas."
+  },
+  {
+    "ID": "F03",
+    "Asunto": "Trazas originales",
+    "Observaciones": "M1; M3; M5; M6",
+    "Ruta_relativa_proyecto": "validacion_experimental/campana_175_revision/correspondencia_trazas.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/campana_175_revision/correspondencia_trazas.csv",
+    "SHA256": "35d5ac810738c9cc4f92ac72ebaf746e19479817209608e5392c367e2eedd4a7",
+    "Alcance": "5002 filas, cuatro controles en X1/X3, ocho corridas de repetición 3; métricas derivadas rectificadas separadas."
+  },
+  {
+    "ID": "F03",
+    "Asunto": "Trazas originales",
+    "Observaciones": "M1; M3; M5; M6",
+    "Ruta_relativa_proyecto": "validacion_experimental/campana_175_revision/metricas_recuperacion_rectificadas.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/campana_175_revision/metricas_recuperacion_rectificadas.csv",
+    "SHA256": "f6306d50192256e0570f5c00867974a7705094bb2060704d537d306bbae39c6a",
+    "Alcance": "5002 filas, cuatro controles en X1/X3, ocho corridas de repetición 3; métricas derivadas rectificadas separadas."
+  },
+  {
+    "ID": "F04",
+    "Asunto": "Barridos I–V",
+    "Observaciones": "M3; M5; M6",
+    "Ruta_relativa_proyecto": "validacion_experimental/campana_175_revision/datos/4_Curvas_IV_1500_Puntos.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/campana_175_revision/datos/4_Curvas_IV_1500_Puntos.csv",
+    "SHA256": "fbfc1fbef67af5b97c09de3e293af47829ea47dd46679c40a6c10dc0d8f08f65",
+    "Alcance": "1500 puntos; 15 curvas de 100 puntos de la repetición 3."
+  },
+  {
+    "ID": "F05",
+    "Asunto": "Contrastación Fluke",
+    "Observaciones": "M5; C5",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_5/5_Registros_Contrastacion_Fluke87V_vs_INA226.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/5_Registros_Contrastacion_Fluke87V_vs_INA226.csv",
+    "SHA256": "755b6b39accb3480e060933d2a302422904db769797946c916ab4294319bc1de",
+    "Alcance": "Cuatro pares de lecturas; comprobación funcional de rango, no calibración certificada."
+  },
+  {
+    "ID": "F05",
+    "Asunto": "Contrastación Fluke",
+    "Observaciones": "M5; C5",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_5/contrastacion_fluke_recalculada.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/contrastacion_fluke_recalculada.csv",
+    "SHA256": "5263ae25f810222f6dac34e49cb41dd0becc5903fe0cd77d754382dd1c37dfb0",
+    "Alcance": "Cuatro pares de lecturas; comprobación funcional de rango, no calibración certificada."
+  },
+  {
+    "ID": "F06",
+    "Asunto": "Caracterización del shunt",
+    "Observaciones": "M5; C5",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_5/6_Caracterizacion_Termica_Shunt_R010.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/6_Caracterizacion_Termica_Shunt_R010.csv",
+    "SHA256": "462e2d38dd0820a6078678e4cf513d8643b5d8dd86150b1ab242bf35e74171bd",
+    "Alcance": "Cinco condiciones registradas y envolvente empírica en el dominio documentado."
+  },
+  {
+    "ID": "F06",
+    "Asunto": "Caracterización del shunt",
+    "Observaciones": "M5; C5",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_5/caracterizacion_shunt_verificada.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/caracterizacion_shunt_verificada.csv",
+    "SHA256": "efb146f25448fce0bd644bbacda596b0ced23ea119a84a8c1a09a917914d2194",
+    "Alcance": "Cinco condiciones registradas y envolvente empírica en el dominio documentado."
+  },
+  {
+    "ID": "F07",
+    "Asunto": "Asignación GMPP por bloque",
+    "Observaciones": "M5; M6; C5",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_5/7_Registro_Procedimiento_Barridos_GMPP_por_Bloque.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/7_Registro_Procedimiento_Barridos_GMPP_por_Bloque.csv",
+    "SHA256": "98abef58a73f058ef096636675b12152001ecf21bec296acbacef799aece0a85",
+    "Alcance": "25 bloques y 175 asignaciones; referencia compartida por los siete controles de cada bloque."
+  },
+  {
+    "ID": "F07",
+    "Asunto": "Asignación GMPP por bloque",
+    "Observaciones": "M5; M6; C5",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_5/asignacion_25_bloques_verificada.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/asignacion_25_bloques_verificada.csv",
+    "SHA256": "708e88cb7eef67a5eb56594592a05e56bc535ba0eaff4e364eaf2419e2cf2fba",
+    "Alcance": "25 bloques y 175 asignaciones; referencia compartida por los siete controles de cada bloque."
+  },
+  {
+    "ID": "F08",
+    "Asunto": "Modelos ejecutables",
+    "Observaciones": "M4; M7",
+    "Ruta_relativa_proyecto": "simulacion/modelos/MPPT_50W_Unificado.slx",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/modelos/MPPT_50W_Unificado.slx",
+    "SHA256": "6896a867f7f5d21dd32057c8b6facd566c9a05261815bfaa18c0e15a1aea38c7",
+    "Alcance": "Modelos numéricos de control y planta conmutada; parámetros del estudio numérico."
+  },
+  {
+    "ID": "F08",
+    "Asunto": "Modelos ejecutables",
+    "Observaciones": "M4; M7",
+    "Ruta_relativa_proyecto": "simulacion/modelos/MPPT_50W_Extendido.slx",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/modelos/MPPT_50W_Extendido.slx",
+    "SHA256": "8dc61972fef3cea2d8b720487f8b36bbab32adc9cec633425e2cc94ade704ee9",
+    "Alcance": "Modelos numéricos de control y planta conmutada; parámetros del estudio numérico."
+  },
+  {
+    "ID": "F08",
+    "Asunto": "Modelos ejecutables",
+    "Observaciones": "M4; M7",
+    "Ruta_relativa_proyecto": "simulacion/modelos/MPPT_50W_Combinacion_Mejorada.slx",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/modelos/MPPT_50W_Combinacion_Mejorada.slx",
+    "SHA256": "4f2b6e2c2dc8aaa54f0a500548163c81cd66b86a693a62a99d75d7efb17e1b3f",
+    "Alcance": "Modelos numéricos de control y planta conmutada; parámetros del estudio numérico."
+  },
+  {
+    "ID": "F09",
+    "Asunto": "Banco numérico y resumen",
+    "Observaciones": "M1; M2; M4",
+    "Ruta_relativa_proyecto": "simulacion_unificada/manifiesto_final.json",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion_unificada/manifiesto_final.json",
+    "SHA256": "13b153de7601148bbaced0e860fc65d39838e8f401b9685663a094b002988a2d",
+    "Alcance": "El manifiesto y los resúmenes identifican los MAT archivados y sus huellas."
+  },
+  {
+    "ID": "F09",
+    "Asunto": "Banco numérico y resumen",
+    "Observaciones": "M1; M2; M4",
+    "Ruta_relativa_proyecto": "simulacion_unificada/metricas.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion_unificada/metricas.csv",
+    "SHA256": "a789b3ca8017008c023ee483b4ed1ca1b60d87172e29e4e7852d91ba68b3776f",
+    "Alcance": "El manifiesto y los resúmenes identifican los MAT archivados y sus huellas."
+  },
+  {
+    "ID": "F09",
+    "Asunto": "Banco numérico y resumen",
+    "Observaciones": "M1; M2; M4",
+    "Ruta_relativa_proyecto": "simulacion_unificada/mejora_control/resultados_completos.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion_unificada/mejora_control/resultados_completos.csv",
+    "SHA256": "9e6498c865401b329c960eccdd1758093fc15a3f7200a100d16ceeddffd521cd",
+    "Alcance": "El manifiesto y los resúmenes identifican los MAT archivados y sus huellas."
+  },
+  {
+    "ID": "F10",
+    "Asunto": "Ajuste y comparación controlada",
+    "Observaciones": "M1; M2",
+    "Ruta_relativa_proyecto": "simulacion_unificada/revision_docente/protocolo.json",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion_unificada/revision_docente/protocolo.json",
+    "SHA256": "d0ebee36bf3bdf37c87c3abdce1ab0c8147b9a44205be873320c1381ac591fa1",
+    "Alcance": "Presupuesto escalar común y separación del retorno final desarrollado después."
+  },
+  {
+    "ID": "F10",
+    "Asunto": "Ajuste y comparación controlada",
+    "Observaciones": "M1; M2",
+    "Ruta_relativa_proyecto": "simulacion_unificada/revision_docente/seleccion_congelada.json",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion_unificada/revision_docente/seleccion_congelada.json",
+    "SHA256": "04f8079ebf553a9a7c9aa8c39bf8dd58f982ece6780bc7463af7d56bfecb386e",
+    "Alcance": "Presupuesto escalar común y separación del retorno final desarrollado después."
+  },
+  {
+    "ID": "F10",
+    "Asunto": "Ajuste y comparación controlada",
+    "Observaciones": "M1; M2",
+    "Ruta_relativa_proyecto": "simulacion_unificada/revision_mayor2/comparacion_principal.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion_unificada/revision_mayor2/comparacion_principal.csv",
+    "SHA256": "caed15e88c693b7967ae5dfd1b82487c3c060cd1e308a392cf23458c345970d6",
+    "Alcance": "Presupuesto escalar común y separación del retorno final desarrollado después."
+  },
+  {
+    "ID": "F10",
+    "Asunto": "Ajuste y comparación controlada",
+    "Observaciones": "M1; M2",
+    "Ruta_relativa_proyecto": "simulacion_unificada/revision_mayor2/comparacion_controlada.json",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion_unificada/revision_mayor2/comparacion_controlada.json",
+    "SHA256": "8930c7083b6611febe5b04743ba62f9ba4b535cc8302b384d6428b5ec713ae05",
+    "Alcance": "Presupuesto escalar común y separación del retorno final desarrollado después."
+  },
+  {
+    "ID": "F10",
+    "Asunto": "Ajuste y comparación controlada",
+    "Observaciones": "M1; M2",
+    "Ruta_relativa_proyecto": "simulacion_unificada/revision_mayor2/evolucion_retorno.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion_unificada/revision_mayor2/evolucion_retorno.csv",
+    "SHA256": "c072898c41f27906e5dbbef385bb90ba81c859a4de4804278d0eb55434bc9e5e",
+    "Alcance": "Presupuesto escalar común y separación del retorno final desarrollado después."
+  },
+  {
+    "ID": "F11",
+    "Asunto": "Reintegración MAT",
+    "Observaciones": "M1; M2; M4",
+    "Ruta_relativa_proyecto": "revision_trazabilidad_20261119/verificar_integrales_mat.m",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/revision_trazabilidad_20261119/verificar_integrales_mat.m",
+    "SHA256": "1452751d1d453bf54fec139439f98f590cba01af7ed2685048cb66c41eff4bca",
+    "Alcance": "208 trazas reintegradas con el mismo vector temporal; dos MAT auxiliares se identifican aparte."
+  },
+  {
+    "ID": "F11",
+    "Asunto": "Reintegración MAT",
+    "Observaciones": "M1; M2; M4",
+    "Ruta_relativa_proyecto": "revision_trazabilidad_20261119/integrales_MAT_recalculadas.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/revision_trazabilidad_20261119/integrales_MAT_recalculadas.csv",
+    "SHA256": "a82b65c0b98a67de746937f2c2a6e3ecd96c5a2f71ee8e32c51cae6959a27740",
+    "Alcance": "208 trazas reintegradas con el mismo vector temporal; dos MAT auxiliares se identifican aparte."
+  },
+  {
+    "ID": "F11",
+    "Asunto": "Reintegración MAT",
+    "Observaciones": "M1; M2; M4",
+    "Ruta_relativa_proyecto": "revision_trazabilidad_20261119/verificacion_integrales_MAT.json",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/revision_trazabilidad_20261119/verificacion_integrales_MAT.json",
+    "SHA256": "c861cc121251f87742ec5aa5fd21e6198ca88138b71ce70ab2d6ef27a8d75e54",
+    "Alcance": "208 trazas reintegradas con el mismo vector temporal; dos MAT auxiliares se identifican aparte."
+  },
+  {
+    "ID": "F12",
+    "Asunto": "Conciliación de cifras",
+    "Observaciones": "M1; M2; M3; M5; M6",
+    "Ruta_relativa_proyecto": "revision_trazabilidad_20261119/verificar_cifras_publicadas.py",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/revision_trazabilidad_20261119/verificar_cifras_publicadas.py",
+    "SHA256": "36088f2ee928a36da49c77cd6b149158fed35da0a88d214f36c559a165931526",
+    "Alcance": "Celdas, registros y fórmulas cotejados con sus tolerancias explícitas de cálculo y redondeo."
+  },
+  {
+    "ID": "F12",
+    "Asunto": "Conciliación de cifras",
+    "Observaciones": "M1; M2; M3; M5; M6",
+    "Ruta_relativa_proyecto": "revision_trazabilidad_20261119/conciliacion_cifras_publicadas.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/revision_trazabilidad_20261119/conciliacion_cifras_publicadas.csv",
+    "SHA256": "be420c1e4212e126b2126c4c3edf1d3c39f258ecef0d4855e308ce2e26a2f35b",
+    "Alcance": "Celdas, registros y fórmulas cotejados con sus tolerancias explícitas de cálculo y redondeo."
+  },
+  {
+    "ID": "F12",
+    "Asunto": "Conciliación de cifras",
+    "Observaciones": "M1; M2; M3; M5; M6",
+    "Ruta_relativa_proyecto": "revision_trazabilidad_20261119/resumen_conciliacion_por_fuente.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/revision_trazabilidad_20261119/resumen_conciliacion_por_fuente.csv",
+    "SHA256": "c60d3169a8dfcfc78dbc223015f48341fee3ce349906728b1c95e1e164230d32",
+    "Alcance": "Celdas, registros y fórmulas cotejados con sus tolerancias explícitas de cálculo y redondeo."
+  },
+  {
+    "ID": "F12",
+    "Asunto": "Conciliación de cifras",
+    "Observaciones": "M1; M2; M3; M5; M6",
+    "Ruta_relativa_proyecto": "revision_trazabilidad_20261119/verificacion_cifras_publicadas.json",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/revision_trazabilidad_20261119/verificacion_cifras_publicadas.json",
+    "SHA256": "24321c8ae48e76c1c9c00093e5e1ac961cae4191d25dc310aef6db9cdd427e84",
+    "Alcance": "Celdas, registros y fórmulas cotejados con sus tolerancias explícitas de cálculo y redondeo."
+  },
+  {
+    "ID": "F13",
+    "Asunto": "Análisis experimental",
+    "Observaciones": "M3; M5",
+    "Ruta_relativa_proyecto": "validacion_experimental/campana_175_revision/analizar_campana.py",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/campana_175_revision/analizar_campana.py",
+    "SHA256": "d710dcce1e24baf0a2c7ef96e270a28f90157ca8740d5bf6630041fbc8d0fef4",
+    "Alcance": "Medias y contrastes de la campaña; E1 conserva una causa no establecida y X5 el coste de sondeo."
+  },
+  {
+    "ID": "F13",
+    "Asunto": "Análisis experimental",
+    "Observaciones": "M3; M5",
+    "Ruta_relativa_proyecto": "validacion_experimental/campana_175_revision/comparar_ablacion_campana.py",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/campana_175_revision/comparar_ablacion_campana.py",
+    "SHA256": "887e1907f7114478949c8bebece488d0d4e91c47434d3fd47c5767bf67a75d3d",
+    "Alcance": "Medias y contrastes de la campaña; E1 conserva una causa no establecida y X5 el coste de sondeo."
+  },
+  {
+    "ID": "F13",
+    "Asunto": "Análisis experimental",
+    "Observaciones": "M3; M5",
+    "Ruta_relativa_proyecto": "validacion_experimental/campana_175_revision/estadisticas_recalculadas.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/campana_175_revision/estadisticas_recalculadas.csv",
+    "SHA256": "74d336286cffd83c5cc914694c60c862d3c0b14e49221c29177c165ec30c2603",
+    "Alcance": "Medias y contrastes de la campaña; E1 conserva una causa no establecida y X5 el coste de sondeo."
+  },
+  {
+    "ID": "F13",
+    "Asunto": "Análisis experimental",
+    "Observaciones": "M3; M5",
+    "Ruta_relativa_proyecto": "validacion_experimental/campana_175_revision/comparacion_simulacion_experimentacion.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/campana_175_revision/comparacion_simulacion_experimentacion.csv",
+    "SHA256": "02892468dc39e2d39a0b4051f71a380608c1086fb44c305bf047d4215cc5d859",
+    "Alcance": "Medias y contrastes de la campaña; E1 conserva una causa no establecida y X5 el coste de sondeo."
+  },
+  {
+    "ID": "F13",
+    "Asunto": "Análisis experimental",
+    "Observaciones": "M3; M5",
+    "Ruta_relativa_proyecto": "validacion_experimental/campana_175_revision/contrastes_descriptivos.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/campana_175_revision/contrastes_descriptivos.csv",
+    "SHA256": "5ad98addd95dd30ee98263ab50eba41653ad1394a4ef395a165ed2a4d05e789d",
+    "Alcance": "Medias y contrastes de la campaña; E1 conserva una causa no establecida y X5 el coste de sondeo."
+  },
+  {
+    "ID": "F14",
+    "Asunto": "Diferencias por bloque",
+    "Observaciones": "M3; M5",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_5/contrastes_pareados_5_bloques.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/contrastes_pareados_5_bloques.csv",
+    "SHA256": "d81066ae6049c693e0859c07b0f8da0af56821215e2a5397390460d9f6d5d691",
+    "Alcance": "20 contrastes exploratorios de cinco diferencias emparejadas por perfil."
+  },
+  {
+    "ID": "F14",
+    "Asunto": "Diferencias por bloque",
+    "Observaciones": "M3; M5",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_5/integrar_registros_cierre.py",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/integrar_registros_cierre.py",
+    "SHA256": "406e4d844cfe024de6352cfe05ec700d5cab6dbe526b57a4530b7db762b26af1",
+    "Alcance": "20 contrastes exploratorios de cinco diferencias emparejadas por perfil."
+  },
+  {
+    "ID": "F15",
+    "Asunto": "Presupuesto y covarianzas",
+    "Observaciones": "M5; M6",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_5/presupuesto_conservador.py",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/presupuesto_conservador.py",
+    "SHA256": "b96793206595e13f8c24dac0419e2de8e75a4fc3133febe3c965c0a2907b66b2",
+    "Alcance": "Presupuesto físico, escenarios y referencia adoptada del 0,3 % diferenciados."
+  },
+  {
+    "ID": "F15",
+    "Asunto": "Presupuesto y covarianzas",
+    "Observaciones": "M5; M6",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_5/presupuesto_actualizado_8_trazas.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/presupuesto_actualizado_8_trazas.csv",
+    "SHA256": "ef6b64cdae6d8f5a6b2d75608d892f34e7818e66f18f0587f486cda49538d88c",
+    "Alcance": "Presupuesto físico, escenarios y referencia adoptada del 0,3 % diferenciados."
+  },
+  {
+    "ID": "F15",
+    "Asunto": "Presupuesto y covarianzas",
+    "Observaciones": "M5; M6",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_5/presupuesto_actualizado_diferencias.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/presupuesto_actualizado_diferencias.csv",
+    "SHA256": "368aa4a339a094a6e51c0bf0e973143479f60a6f6feb457ddab6e6c0688bdf9a",
+    "Alcance": "Presupuesto físico, escenarios y referencia adoptada del 0,3 % diferenciados."
+  },
+  {
+    "ID": "F15",
+    "Asunto": "Presupuesto y covarianzas",
+    "Observaciones": "M5; M6",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_5/cierre_bloques_verificacion.json",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/cierre_bloques_verificacion.json",
+    "SHA256": "00153b099ba1680a0f757d9e12e07696adb2e792860bc7b7e8f82fd37a17c560",
+    "Alcance": "Presupuesto físico, escenarios y referencia adoptada del 0,3 % diferenciados."
+  },
+  {
+    "ID": "F15",
+    "Asunto": "Presupuesto y covarianzas",
+    "Observaciones": "M5; M6",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_5/convencion_referencia_k2.json",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/convencion_referencia_k2.json",
+    "SHA256": "087e5d43f6b2a83d2ce93c79b78e8e21179a7b1d9db965420ba09701bca24e42",
+    "Alcance": "Presupuesto físico, escenarios y referencia adoptada del 0,3 % diferenciados."
+  },
+  {
+    "ID": "F16",
+    "Asunto": "Máximos de referencia",
+    "Observaciones": "M5; M6",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_6/referencias_GMPP_15_ventanas.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/referencias_GMPP_15_ventanas.csv",
+    "SHA256": "0e86a985c3901c6d0e11d64c6f4b42d7ee56fc590bc21acecbce59faf3d7d300",
+    "Alcance": "15 máximos discretos, cobertura declarada y alcance de los barridos conservados."
+  },
+  {
+    "ID": "F16",
+    "Asunto": "Máximos de referencia",
+    "Observaciones": "M5; M6",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_6/verificacion_referencia_GMPP.json",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/verificacion_referencia_GMPP.json",
+    "SHA256": "8db99a29c6b44ed321a854f285c08f0bda47d8af5fe6ab7f3100c7b61c24b268",
+    "Alcance": "15 máximos discretos, cobertura declarada y alcance de los barridos conservados."
+  },
+  {
+    "ID": "F17",
+    "Asunto": "Sensibilidad GMPP",
+    "Observaciones": "M6",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_6/analizar_referencia_gmpp.py",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/analizar_referencia_gmpp.py",
+    "SHA256": "bd59e7ff526ad3df586e6391b7c597a047990afed2b2febef8253ec31c8a4c0c",
+    "Alcance": "Sensibilidad de eficiencias y contrastes; excesos simulados sobre 100 % conservados."
+  },
+  {
+    "ID": "F17",
+    "Asunto": "Sensibilidad GMPP",
+    "Observaciones": "M6",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_6/sensibilidad_eta_E_35_grupos.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/sensibilidad_eta_E_35_grupos.csv",
+    "SHA256": "fbd0208ea9fbcc02620580fe7a6729a235951a164887208eb6605c0bebb8b0d0",
+    "Alcance": "Sensibilidad de eficiencias y contrastes; excesos simulados sobre 100 % conservados."
+  },
+  {
+    "ID": "F17",
+    "Asunto": "Sensibilidad GMPP",
+    "Observaciones": "M6",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_6/sensibilidad_diferencias_20_contrastes.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/sensibilidad_diferencias_20_contrastes.csv",
+    "SHA256": "79c3e5c150468cf6a1719e22ea09509469af98ad1eddcf10577801bf1403e03d",
+    "Alcance": "Sensibilidad de eficiencias y contrastes; excesos simulados sobre 100 % conservados."
+  },
+  {
+    "ID": "F17",
+    "Asunto": "Sensibilidad GMPP",
+    "Observaciones": "M6",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_6/sensibilidad_instantanea_8_trazas.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/sensibilidad_instantanea_8_trazas.csv",
+    "SHA256": "fa441c63de8080a31cc500fd61021a0c599ad58ddf95abccf50ccd8151d40f93",
+    "Alcance": "Sensibilidad de eficiencias y contrastes; excesos simulados sobre 100 % conservados."
+  },
+  {
+    "ID": "F17",
+    "Asunto": "Sensibilidad GMPP",
+    "Observaciones": "M6",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_6/excesos_simulados_publicados.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/excesos_simulados_publicados.csv",
+    "SHA256": "32cb1efd8a86b83479ae3971ce791f894999819aeee4ec2c1c4de8efa2e8ec88",
+    "Alcance": "Sensibilidad de eficiencias y contrastes; excesos simulados sobre 100 % conservados."
+  },
+  {
+    "ID": "F18",
+    "Asunto": "Diagramas y estados",
+    "Observaciones": "M4; M8",
+    "Ruta_relativa_proyecto": "docs/diagramas/Diagramas_MPPT.pdf",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/diagramas/Diagramas_MPPT.pdf",
+    "SHA256": "bd5a95aba696cf3d8da7b38c629053a048e9d327a186afcc4d328312feda7025",
+    "Alcance": "Ocho diagramas; relación con funciones, estados y configuraciones de ablación."
+  },
+  {
+    "ID": "F18",
+    "Asunto": "Diagramas y estados",
+    "Observaciones": "M4; M8",
+    "Ruta_relativa_proyecto": "docs/diagramas/Correspondencia_diagramas_codigo.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/diagramas/Correspondencia_diagramas_codigo.csv",
+    "SHA256": "2634ef396e4dbb6ffcf418ce544536a7062af55c5172c66d8a480b75b786a275",
+    "Alcance": "Ocho diagramas; relación con funciones, estados y configuraciones de ablación."
+  },
+  {
+    "ID": "F18",
+    "Asunto": "Diagramas y estados",
+    "Observaciones": "M4; M8",
+    "Ruta_relativa_proyecto": "docs/diagramas/Correspondencia_estados_firmware.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/diagramas/Correspondencia_estados_firmware.csv",
+    "SHA256": "ce6dbefdbd34d15f763aeab431f1a531df7eaf2d2d0a1982ab231757fc10313e",
+    "Alcance": "Ocho diagramas; relación con funciones, estados y configuraciones de ablación."
+  },
+  {
+    "ID": "F18",
+    "Asunto": "Diagramas y estados",
+    "Observaciones": "M4; M8",
+    "Ruta_relativa_proyecto": "docs/diagramas/Configuraciones_ablacion.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/diagramas/Configuraciones_ablacion.csv",
+    "SHA256": "8217c2d42ac1d28216214c4f16b1e8cb299865bbcf44e96e88bac5d4516c71d1",
+    "Alcance": "Ocho diagramas; relación con funciones, estados y configuraciones de ablación."
+  },
+  {
+    "ID": "F19",
+    "Asunto": "Firmware y configuración",
+    "Observaciones": "M4; M7; M8; C5",
+    "Ruta_relativa_proyecto": "firmware/MPPT_ESP32-S3_7_algoritmos/CMakeLists.txt",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/firmware/MPPT_ESP32-S3_7_algoritmos/CMakeLists.txt",
+    "SHA256": "c789f63a97edc9af3975a9f65145275dda4b20ce1cd5970ed6e4d90cd9ecac0e",
+    "Alcance": "Siete modos físicos; adquisición, temporización y mapeo del duty a MCPWM."
+  },
+  {
+    "ID": "F19",
+    "Asunto": "Firmware y configuración",
+    "Observaciones": "M4; M7; M8; C5",
+    "Ruta_relativa_proyecto": "firmware/MPPT_ESP32-S3_7_algoritmos/main/CMakeLists.txt",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/firmware/MPPT_ESP32-S3_7_algoritmos/main/CMakeLists.txt",
+    "SHA256": "428752a4f91c6db407d2263ec1a2d492ece380621de5197a29f55510c29f0d89",
+    "Alcance": "Siete modos físicos; adquisición, temporización y mapeo del duty a MCPWM."
+  },
+  {
+    "ID": "F19",
+    "Asunto": "Firmware y configuración",
+    "Observaciones": "M4; M7; M8; C5",
+    "Ruta_relativa_proyecto": "firmware/MPPT_ESP32-S3_7_algoritmos/main/mppt_config.h",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/firmware/MPPT_ESP32-S3_7_algoritmos/main/mppt_config.h",
+    "SHA256": "a1ec4ce830bba7d15f630601d223900c651a9ce9f89c9b0154bda32dfca6ef7b",
+    "Alcance": "Siete modos físicos; adquisición, temporización y mapeo del duty a MCPWM."
+  },
+  {
+    "ID": "F19",
+    "Asunto": "Firmware y configuración",
+    "Observaciones": "M4; M7; M8; C5",
+    "Ruta_relativa_proyecto": "firmware/MPPT_ESP32-S3_7_algoritmos/main/acquisition_worker.c",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/firmware/MPPT_ESP32-S3_7_algoritmos/main/acquisition_worker.c",
+    "SHA256": "9e12ce1a6350e30899f11c23cc457efbbc5ac1ceda5b5051a62c7834be96c5ad",
+    "Alcance": "Siete modos físicos; adquisición, temporización y mapeo del duty a MCPWM."
+  },
+  {
+    "ID": "F19",
+    "Asunto": "Firmware y configuración",
+    "Observaciones": "M4; M7; M8; C5",
+    "Ruta_relativa_proyecto": "firmware/MPPT_ESP32-S3_7_algoritmos/main/mosfet_pwm.c",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/firmware/MPPT_ESP32-S3_7_algoritmos/main/mosfet_pwm.c",
+    "SHA256": "7dcd0a1101d934b6cd2719509266dbedeeb2cd379a2e830d829137c6857914bc",
+    "Alcance": "Siete modos físicos; adquisición, temporización y mapeo del duty a MCPWM."
+  },
+  {
+    "ID": "F20",
+    "Asunto": "Pruebas de lógica archivadas",
+    "Observaciones": "M8",
+    "Ruta_relativa_proyecto": "reproducibilidad/pruebas/verificar_algoritmos.m",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/reproducibilidad/pruebas/verificar_algoritmos.m",
+    "SHA256": "f14de46f46b2750bbedfe414fc4cab9c1c86845ffd00abd8f50455f1d84e1c51",
+    "Alcance": "434098 actualizaciones de lógica. La compilación host se distingue de ESP-IDF para la placa."
+  },
+  {
+    "ID": "F20",
+    "Asunto": "Pruebas de lógica archivadas",
+    "Observaciones": "M8",
+    "Ruta_relativa_proyecto": "reproducibilidad/pruebas/verificar_firmware.py",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/reproducibilidad/pruebas/verificar_firmware.py",
+    "SHA256": "8bc66ff098e0a7320a9d47fe7465abcefc74913bdb0bd81fe487f0a5d568a9bb",
+    "Alcance": "434098 actualizaciones de lógica. La compilación host se distingue de ESP-IDF para la placa."
+  },
+  {
+    "ID": "F20",
+    "Asunto": "Pruebas de lógica archivadas",
+    "Observaciones": "M8",
+    "Ruta_relativa_proyecto": "reproducibilidad/evidencias/prueba_paquete_firmware.json",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/reproducibilidad/evidencias/prueba_paquete_firmware.json",
+    "SHA256": "e92aaf96513c151f74743aaf43448a40d0b619635e8e57323b0d58158889850c",
+    "Alcance": "434098 actualizaciones de lógica. La compilación host se distingue de ESP-IDF para la placa."
+  },
+  {
+    "ID": "F20",
+    "Asunto": "Pruebas de lógica archivadas",
+    "Observaciones": "M8",
+    "Ruta_relativa_proyecto": "reproducibilidad/evidencias/prueba_paquete_matlab.json",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/reproducibilidad/evidencias/prueba_paquete_matlab.json",
+    "SHA256": "6f5b1b6b5b3a4719aff61e1925070535cc0581ab0cb32749917fc27afe32a44c",
+    "Alcance": "434098 actualizaciones de lógica. La compilación host se distingue de ESP-IDF para la placa."
+  },
+  {
+    "ID": "F20",
+    "Asunto": "Pruebas de lógica archivadas",
+    "Observaciones": "M8",
+    "Ruta_relativa_proyecto": "reproducibilidad/evidencias/compilacion_paquete_host.log",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/reproducibilidad/evidencias/compilacion_paquete_host.log",
+    "SHA256": "4859d58746b7563c43174291b33ba6de324a5825e724cf881daf8483fad7e2f6",
+    "Alcance": "434098 actualizaciones de lógica. La compilación host se distingue de ESP-IDF para la placa."
+  },
+  {
+    "ID": "F20",
+    "Asunto": "Verificación de correspondencias",
+    "Observaciones": "M8",
+    "Ruta_relativa_proyecto": "revision_trazabilidad_20261119/verificar_correspondencias.py",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/revision_trazabilidad_20261119/verificar_correspondencias.py",
+    "SHA256": "7a5c6c3cea85d269d93d82530ead552c7cf2517088bdad3a9b45ad5db8c351e8",
+    "Alcance": "85 archivos de firmware cotejados con el manifiesto congelado y 169 localizadores de funciones y líneas comprobados."
+  },
+  {
+    "ID": "F20",
+    "Asunto": "Verificación de correspondencias",
+    "Observaciones": "M8",
+    "Ruta_relativa_proyecto": "revision_trazabilidad_20261119/correspondencias_comprobadas.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/revision_trazabilidad_20261119/correspondencias_comprobadas.csv",
+    "SHA256": "4d1285fe42b7623ff96ec3c3e4f6047fd30c1965ef17e1ccebbb3534096a4ca9",
+    "Alcance": "85 archivos de firmware cotejados con el manifiesto congelado y 169 localizadores de funciones y líneas comprobados."
+  },
+  {
+    "ID": "F20",
+    "Asunto": "Verificación de correspondencias",
+    "Observaciones": "M8",
+    "Ruta_relativa_proyecto": "revision_trazabilidad_20261119/verificacion_correspondencias_firmware.json",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/revision_trazabilidad_20261119/verificacion_correspondencias_firmware.json",
+    "SHA256": "a84f9f5fcb9769d13bead2e84115939ad11da81beabdc0a805b28e0f2c44b6c9",
+    "Alcance": "85 archivos de firmware cotejados con el manifiesto congelado y 169 localizadores de funciones y líneas comprobados."
+  },
+  {
+    "ID": "F21",
+    "Asunto": "Comprobación Simulink",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "revision_trazabilidad_20261119/verificar_modelos_simulink.m",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/revision_trazabilidad_20261119/verificar_modelos_simulink.m",
+    "SHA256": "e32f8df81f28f100884d7331ccac1a3fabb55423d276f68f4316df6188655095",
+    "Alcance": "Siete preparaciones y una ejecución separada de 40 ms; no modifica las tablas del estudio."
+  },
+  {
+    "ID": "F21",
+    "Asunto": "Comprobación Simulink",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "revision_trazabilidad_20261119/verificacion_modelos_Simulink.json",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/revision_trazabilidad_20261119/verificacion_modelos_Simulink.json",
+    "SHA256": "baa89799790d6e9df5c61140f441df39f99a854fab141fe08c6faf58970bcfc6",
+    "Alcance": "Siete preparaciones y una ejecución separada de 40 ms; no modifica las tablas del estudio."
+  },
+  {
+    "ID": "F21",
+    "Asunto": "Comprobación Simulink",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "revision_trazabilidad_20261119/prueba_ejecucion_simulink_40ms.mat",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/revision_trazabilidad_20261119/prueba_ejecucion_simulink_40ms.mat",
+    "SHA256": "daaae51025ce3d5723693a0a2f87abb6077ad4a0d889ce5285b886d7b0c56658",
+    "Alcance": "Siete preparaciones y una ejecución separada de 40 ms; no modifica las tablas del estudio."
+  },
+  {
+    "ID": "F21",
+    "Asunto": "Comprobación Simulink",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "revision_trazabilidad_20261119/comprobacion_Simulink.log",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/revision_trazabilidad_20261119/comprobacion_Simulink.log",
+    "SHA256": "0b64350338ebc1bbd710e8a85f3dd8caa7385f242cc1f6b0105116b4643b7d4b",
+    "Alcance": "Siete preparaciones y una ejecución separada de 40 ms; no modifica las tablas del estudio."
+  },
+  {
+    "ID": "F22",
+    "Asunto": "Fabricación PCB_MMPT_DC-DC_BOOST",
+    "Observaciones": "M4; M7; C5",
+    "Ruta_relativa_proyecto": "hardware_recibido/PCB_MMPT_DC-DC_BOOST/BOM_MPPT_ESP32-S3_2026-11-19.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/hardware_recibido/PCB_MMPT_DC-DC_BOOST/BOM_MPPT_ESP32-S3_2026-11-19.csv",
+    "SHA256": "4bfd73e46830ae1284fdeb2e35dc1cf311d5638f395e45703b7e4ec45580c662",
+    "Alcance": "BOM, Gerber/taladros, JSON editables y netlists descargados de la carpeta pública identificada; sin atribuir validación de fabricación o calibración."
+  },
+  {
+    "ID": "F22",
+    "Asunto": "Fabricación PCB_MMPT_DC-DC_BOOST",
+    "Observaciones": "M4; M7; C5",
+    "Ruta_relativa_proyecto": "hardware_recibido/PCB_MMPT_DC-DC_BOOST/Gerber_MPPT_ESP32-S3_PCB_MPPT_ESP32-S3_2026-11-19.zip",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/hardware_recibido/PCB_MMPT_DC-DC_BOOST/Gerber_MPPT_ESP32-S3_PCB_MPPT_ESP32-S3_2026-11-19.zip",
+    "SHA256": "777f32561cda74a00c14e233bbc1aabe944bc909a88855410f6e5bff3e1b4ef9",
+    "Alcance": "BOM, Gerber/taladros, JSON editables y netlists descargados de la carpeta pública identificada; sin atribuir validación de fabricación o calibración."
+  },
+  {
+    "ID": "F22",
+    "Asunto": "Fabricación PCB_MMPT_DC-DC_BOOST",
+    "Observaciones": "M4; M7; C5",
+    "Ruta_relativa_proyecto": "hardware_recibido/PCB_MMPT_DC-DC_BOOST/PCB_PCB_MPPT_ESP32-S3_2026-11-19.json",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/hardware_recibido/PCB_MMPT_DC-DC_BOOST/PCB_PCB_MPPT_ESP32-S3_2026-11-19.json",
+    "SHA256": "46ecb4bf185c76a246c8bfaec5f04e690c0fd83ab401747b8b87f692f03ceeae",
+    "Alcance": "BOM, Gerber/taladros, JSON editables y netlists descargados de la carpeta pública identificada; sin atribuir validación de fabricación o calibración."
+  },
+  {
+    "ID": "F22",
+    "Asunto": "Fabricación PCB_MMPT_DC-DC_BOOST",
+    "Observaciones": "M4; M7; C5",
+    "Ruta_relativa_proyecto": "hardware_recibido/PCB_MMPT_DC-DC_BOOST/SCH_MPPT_ESP32-S3_2026-11-19.json",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/hardware_recibido/PCB_MMPT_DC-DC_BOOST/SCH_MPPT_ESP32-S3_2026-11-19.json",
+    "SHA256": "b34b8d15a53674d2f4a5213a555785698c04f819a4669bc83bf7715479315669",
+    "Alcance": "BOM, Gerber/taladros, JSON editables y netlists descargados de la carpeta pública identificada; sin atribuir validación de fabricación o calibración."
+  },
+  {
+    "ID": "F22",
+    "Asunto": "Fabricación PCB_MMPT_DC-DC_BOOST",
+    "Observaciones": "M4; M7; C5",
+    "Ruta_relativa_proyecto": "hardware_recibido/PCB_MMPT_DC-DC_BOOST/Sheet_1_2026-11-19_1.net",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/hardware_recibido/PCB_MMPT_DC-DC_BOOST/Sheet_1_2026-11-19_1.net",
+    "SHA256": "b5daf68225db028a005552a8ed00d1251024be16ddf47db685e846ddcf2ec867",
+    "Alcance": "BOM, Gerber/taladros, JSON editables y netlists descargados de la carpeta pública identificada; sin atribuir validación de fabricación o calibración."
+  },
+  {
+    "ID": "F22",
+    "Asunto": "Fabricación PCB_MMPT_DC-DC_BOOST",
+    "Observaciones": "M4; M7; C5",
+    "Ruta_relativa_proyecto": "hardware_recibido/PCB_MMPT_DC-DC_BOOST/Sheet_1_2026-11-19_2.net",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/hardware_recibido/PCB_MMPT_DC-DC_BOOST/Sheet_1_2026-11-19_2.net",
+    "SHA256": "b5daf68225db028a005552a8ed00d1251024be16ddf47db685e846ddcf2ec867",
+    "Alcance": "BOM, Gerber/taladros, JSON editables y netlists descargados de la carpeta pública identificada; sin atribuir validación de fabricación o calibración."
+  },
+  {
+    "ID": "F22",
+    "Asunto": "Fabricación PCB_MMPT_DC-DC_BOOST",
+    "Observaciones": "M4; M7; C5",
+    "Ruta_relativa_proyecto": "hardware_recibido/PCB_MMPT_DC-DC_BOOST/Sheet_1_2026-11-19.net",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/hardware_recibido/PCB_MMPT_DC-DC_BOOST/Sheet_1_2026-11-19.net",
+    "SHA256": "eb5d0318aa04c27514923327247043eadcce0cf5947fa73fa7593053036cfd93",
+    "Alcance": "BOM, Gerber/taladros, JSON editables y netlists descargados de la carpeta pública identificada; sin atribuir validación de fabricación o calibración."
+  },
+  {
+    "ID": "F23",
+    "Asunto": "Fabricación PCB_SENSORES",
+    "Observaciones": "M4; M7; C5",
+    "Ruta_relativa_proyecto": "hardware_recibido/PCB_SENSORES/BOM_ADQUISICIoN-DE-DATOS-PANEL_2026-11-19.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/hardware_recibido/PCB_SENSORES/BOM_ADQUISICIoN-DE-DATOS-PANEL_2026-11-19.csv",
+    "SHA256": "72d761d823b0bc153b4127a45d258cfbfcaaa17969185c938dc36f9f7539fa94",
+    "Alcance": "BOM, Gerber/taladros, JSON editables y netlists descargados de la carpeta pública identificada; sin atribuir validación de fabricación o calibración."
+  },
+  {
+    "ID": "F23",
+    "Asunto": "Fabricación PCB_SENSORES",
+    "Observaciones": "M4; M7; C5",
+    "Ruta_relativa_proyecto": "hardware_recibido/PCB_SENSORES/Gerber_ADQUISICIoN-DE-DATOS-PANEL_PCB_ADQUISICIoN-DE-DATOS-PANEL_2026-11-19.zip",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/hardware_recibido/PCB_SENSORES/Gerber_ADQUISICIoN-DE-DATOS-PANEL_PCB_ADQUISICIoN-DE-DATOS-PANEL_2026-11-19.zip",
+    "SHA256": "ac62c602b53b4c71437a5e8ba1d31590fc44c61d1f506151d8e677cd9b4dc6a8",
+    "Alcance": "BOM, Gerber/taladros, JSON editables y netlists descargados de la carpeta pública identificada; sin atribuir validación de fabricación o calibración."
+  },
+  {
+    "ID": "F23",
+    "Asunto": "Fabricación PCB_SENSORES",
+    "Observaciones": "M4; M7; C5",
+    "Ruta_relativa_proyecto": "hardware_recibido/PCB_SENSORES/PCB_PCB_ADQUISICIoN-DE-DATOS-PANEL_2026-11-19.json",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/hardware_recibido/PCB_SENSORES/PCB_PCB_ADQUISICIoN-DE-DATOS-PANEL_2026-11-19.json",
+    "SHA256": "d82d0b2223280eb395aecb3e55e84f2f44855f38a0d3bd3630e91582681148fe",
+    "Alcance": "BOM, Gerber/taladros, JSON editables y netlists descargados de la carpeta pública identificada; sin atribuir validación de fabricación o calibración."
+  },
+  {
+    "ID": "F23",
+    "Asunto": "Fabricación PCB_SENSORES",
+    "Observaciones": "M4; M7; C5",
+    "Ruta_relativa_proyecto": "hardware_recibido/PCB_SENSORES/SCH_ADQUISICIoN-DE-DATOS-PANEL_2026-11-19.json",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/hardware_recibido/PCB_SENSORES/SCH_ADQUISICIoN-DE-DATOS-PANEL_2026-11-19.json",
+    "SHA256": "bee243a3654aac9d001bae6538e43c52dd8dce30dc07ca2c8763c55ee9e9f97f",
+    "Alcance": "BOM, Gerber/taladros, JSON editables y netlists descargados de la carpeta pública identificada; sin atribuir validación de fabricación o calibración."
+  },
+  {
+    "ID": "F23",
+    "Asunto": "Fabricación PCB_SENSORES",
+    "Observaciones": "M4; M7; C5",
+    "Ruta_relativa_proyecto": "hardware_recibido/PCB_SENSORES/Sheet_1_2026-11-19_1.net",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/hardware_recibido/PCB_SENSORES/Sheet_1_2026-11-19_1.net",
+    "SHA256": "02c4a8dd92a74838050360c9f08c0dcb751337354bdb0a312b9ddb44b90579b6",
+    "Alcance": "BOM, Gerber/taladros, JSON editables y netlists descargados de la carpeta pública identificada; sin atribuir validación de fabricación o calibración."
+  },
+  {
+    "ID": "F23",
+    "Asunto": "Fabricación PCB_SENSORES",
+    "Observaciones": "M4; M7; C5",
+    "Ruta_relativa_proyecto": "hardware_recibido/PCB_SENSORES/Sheet_1_2026-11-19_2.net",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/hardware_recibido/PCB_SENSORES/Sheet_1_2026-11-19_2.net",
+    "SHA256": "02c4a8dd92a74838050360c9f08c0dcb751337354bdb0a312b9ddb44b90579b6",
+    "Alcance": "BOM, Gerber/taladros, JSON editables y netlists descargados de la carpeta pública identificada; sin atribuir validación de fabricación o calibración."
+  },
+  {
+    "ID": "F23",
+    "Asunto": "Fabricación PCB_SENSORES",
+    "Observaciones": "M4; M7; C5",
+    "Ruta_relativa_proyecto": "hardware_recibido/PCB_SENSORES/Sheet_1_2026-11-19.net",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/hardware_recibido/PCB_SENSORES/Sheet_1_2026-11-19.net",
+    "SHA256": "781e58a9de0937335cb9cca5cf46249e49f139a5b04aee34a5f74bc276bf7dbd",
+    "Alcance": "BOM, Gerber/taladros, JSON editables y netlists descargados de la carpeta pública identificada; sin atribuir validación de fabricación o calibración."
+  },
+  {
+    "ID": "F24",
+    "Asunto": "Antecedente histórico",
+    "Observaciones": "M1; M3",
+    "Ruta_relativa_proyecto": "validacion_experimental/campana_175_revision/tabla_antecedente_base.tex",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/campana_175_revision/tabla_antecedente_base.tex",
+    "SHA256": "758c5726080958c1ff679607fa9bffd4fb42d6b20b2ba70fe316b21fc98edb01",
+    "Alcance": "Resumen de energías y eficiencias de la campaña previa, separado de las 175 corridas actuales; comprobación aritmética del resumen impreso."
+  },
+  {
+    "ID": "F24",
+    "Asunto": "Antecedente histórico",
+    "Observaciones": "M1; M3",
+    "Ruta_relativa_proyecto": "revision_trazabilidad_20261119/antecedente_historico_conciliado.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/revision_trazabilidad_20261119/antecedente_historico_conciliado.csv",
+    "SHA256": "c769519c54f2ce99b37fea3e3bb76e47fb08378f13d8bda6b141d44e7230becd",
+    "Alcance": "Resumen de energías y eficiencias de la campaña previa, separado de las 175 corridas actuales; comprobación aritmética del resumen impreso."
+  },
+  {
+    "ID": "F25",
+    "Asunto": "Configuración C5",
+    "Observaciones": "M4; M5; C5",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_4/c5/tabla_C5_configuracion_contrastacion.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_4/c5/tabla_C5_configuracion_contrastacion.csv",
+    "SHA256": "054b1c65e1d2496df247047a395fc2490ddb33fe41839e9b39c5d78a009ea750",
+    "Alcance": "Fuentes de la tabla consolidada; no documentados fechas, serie y certificado individual del Fluke."
+  },
+  {
+    "ID": "F25",
+    "Asunto": "Configuración C5",
+    "Observaciones": "M4; M5; C5",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_4/c5/generar_tabla_c5.py",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_4/c5/generar_tabla_c5.py",
+    "SHA256": "0d19fee2cb45e266c871892d18b396206560ca8be6dfaef22c78e7009012028e",
+    "Alcance": "Fuentes de la tabla consolidada; no documentados fechas, serie y certificado individual del Fluke."
+  },
+  {
+    "ID": "F25",
+    "Asunto": "Configuración C5",
+    "Observaciones": "M4; M5; C5",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_4/c5/verificacion_tabla_C5.json",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_4/c5/verificacion_tabla_C5.json",
+    "SHA256": "895b852b97839c180a1fe64325d36bbf80f76bd538a329ef860b4ab3fea400d9",
+    "Alcance": "Fuentes de la tabla consolidada; no documentados fechas, serie y certificado individual del Fluke."
+  },
+  {
+    "ID": "F08",
+    "Asunto": "Planta conmutada",
+    "Observaciones": "M4; M7",
+    "Ruta_relativa_proyecto": "figuras/modelo_simulink/Simulink_PV_Boost_plant.pdf",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/figuras/modelo_simulink/Simulink_PV_Boost_plant.pdf",
+    "SHA256": "53a7e9289976f42406f9bc688a326f12773c85ac6749a2c79d2ecc61a54ff0d3",
+    "Alcance": "Vista vectorial del modelo numérico; no constituye una medición física."
+  },
+  {
+    "ID": "F08",
+    "Asunto": "Lazo común con un controlador por ejecución",
+    "Observaciones": "M4; M7",
+    "Ruta_relativa_proyecto": "figuras/modelo_simulink/Simulink_MPPT_comparison_bench.pdf",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/figuras/modelo_simulink/Simulink_MPPT_comparison_bench.pdf",
+    "SHA256": "c561b6c7598376a4ecfb3393fe46c8c5125bef32f0318ea628a17dcd5607d8cf",
+    "Alcance": "Vista vectorial del modelo numérico; no constituye una medición física."
+  },
+  {
+    "ID": "F08",
+    "Asunto": "Tres grupos que representan un panel",
+    "Observaciones": "M4; M7",
+    "Ruta_relativa_proyecto": "figuras/modelo_simulink/Simulink_PV_array.pdf",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/figuras/modelo_simulink/Simulink_PV_array.pdf",
+    "SHA256": "4b023f958dfbeb68d80d85280d89554e3f16f824d00e3b7059522268aefc93da",
+    "Alcance": "Vista vectorial del modelo numérico; no constituye una medición física."
+  },
+  {
+    "ID": "F26",
+    "Asunto": "Bitácora de ejecución y vínculo con firmware",
+    "Observaciones": "M3; M4; M8",
+    "Ruta_relativa_proyecto": "datos/8_Bitacora_Ejecucion_Firmware_175_Corridas-v2.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/datos/8_Bitacora_Ejecucion_Firmware_175_Corridas-v2.csv",
+    "SHA256": "3b5f65241f57d9f859fd43df8509667c9332dbe62043d0583f8408ecf7017579",
+    "Alcance": "175 ensayos, 25 bloques y fuentes/configuraciones conservadas; IDs de catálogo diferenciados del protocolo; no añade trazas ni WCET."
+  },
+  {
+    "ID": "F26",
+    "Asunto": "Bitácora de ejecución y vínculo con firmware",
+    "Observaciones": "M3; M4; M8",
+    "Ruta_relativa_proyecto": "validacion_experimental/bitacora_ejecucion/procedencia_bitacora.json",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/bitacora_ejecucion/procedencia_bitacora.json",
+    "SHA256": "1341c96990018bb4f925829db2cc5b401474db0a512e57fa65dc9d6afebc3f14",
+    "Alcance": "175 ensayos, 25 bloques y fuentes/configuraciones conservadas; IDs de catálogo diferenciados del protocolo; no añade trazas ni WCET."
+  },
+  {
+    "ID": "F26",
+    "Asunto": "Bitácora de ejecución y vínculo con firmware",
+    "Observaciones": "M3; M4; M8",
+    "Ruta_relativa_proyecto": "validacion_experimental/bitacora_ejecucion/verificar_bitacora.py",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/bitacora_ejecucion/verificar_bitacora.py",
+    "SHA256": "2d916488c64029036d3e17fab533555a1e97f52edbea442afa452c04c5a3d7cc",
+    "Alcance": "175 ensayos, 25 bloques y fuentes/configuraciones conservadas; IDs de catálogo diferenciados del protocolo; no añade trazas ni WCET."
+  },
+  {
+    "ID": "F26",
+    "Asunto": "Bitácora de ejecución y vínculo con firmware",
+    "Observaciones": "M3; M4; M8",
+    "Ruta_relativa_proyecto": "validacion_experimental/bitacora_ejecucion/verificacion_bitacora.json",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/bitacora_ejecucion/verificacion_bitacora.json",
+    "SHA256": "58c920a8033380cf1a34b93e5540945d79908353e017d2326ee3ad914e66cd51",
+    "Alcance": "175 ensayos, 25 bloques y fuentes/configuraciones conservadas; IDs de catálogo diferenciados del protocolo; no añade trazas ni WCET."
+  },
+  {
+    "ID": "F26",
+    "Asunto": "Bitácora de ejecución y vínculo con firmware",
+    "Observaciones": "M3; M4; M8",
+    "Ruta_relativa_proyecto": "validacion_experimental/bitacora_ejecucion/comprobaciones_bitacora.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/bitacora_ejecucion/comprobaciones_bitacora.csv",
+    "SHA256": "0e8d2ddc3aa1c60db7a23d2e3a4cad6725a3664ba3b39c1c573b553d3e6ee879",
+    "Alcance": "175 ensayos, 25 bloques y fuentes/configuraciones conservadas; IDs de catálogo diferenciados del protocolo; no añade trazas ni WCET."
+  },
+  {
+    "ID": "F26",
+    "Asunto": "Bitácora de ejecución y vínculo con firmware",
+    "Observaciones": "M3; M4; M8",
+    "Ruta_relativa_proyecto": "validacion_experimental/bitacora_ejecucion/bloques_verificados.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/bitacora_ejecucion/bloques_verificados.csv",
+    "SHA256": "a92f54eac9b51712b833e008af68787c61637472b3d801184d01c30e8a88be74",
+    "Alcance": "175 ensayos, 25 bloques y fuentes/configuraciones conservadas; IDs de catálogo diferenciados del protocolo; no añade trazas ni WCET."
+  },
+  {
+    "ID": "F26",
+    "Asunto": "Bitácora de ejecución y vínculo con firmware",
+    "Observaciones": "M3; M4; M8",
+    "Ruta_relativa_proyecto": "validacion_experimental/bitacora_ejecucion/correspondencia_ids_firmware.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/bitacora_ejecucion/correspondencia_ids_firmware.csv",
+    "SHA256": "61ae384e7a7ff3ffa2781e3e697be704145782d7975fda6027f9b7bf4ac66d46",
+    "Alcance": "175 ensayos, 25 bloques y fuentes/configuraciones conservadas; IDs de catálogo diferenciados del protocolo; no añade trazas ni WCET."
+  },
+  {
+    "ID": "F26",
+    "Asunto": "Bitácora de ejecución y vínculo con firmware",
+    "Observaciones": "M3; M4; M8",
+    "Ruta_relativa_proyecto": "validacion_experimental/bitacora_ejecucion/referencia_git_verificada.json",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/bitacora_ejecucion/referencia_git_verificada.json",
+    "SHA256": "d7ed925c18fad0a26f59a94852b1041a2ebb954930159f90c1545d4c4a3b5a76",
+    "Alcance": "175 ensayos, 25 bloques y fuentes/configuraciones conservadas; IDs de catálogo diferenciados del protocolo; no añade trazas ni WCET."
+  },
+  {
+    "ID": "F26",
+    "Asunto": "Bitácora de ejecución y vínculo con firmware",
+    "Observaciones": "M3; M4; M8",
+    "Ruta_relativa_proyecto": "validacion_experimental/bitacora_ejecucion/INFORME_BITACORA_M3_M4_M8.txt",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/bitacora_ejecucion/INFORME_BITACORA_M3_M4_M8.txt",
+    "SHA256": "c842921fd58613da8ef3c4ff2e4916ccb7ad068a6134b67dbd2b190afe4583be",
+    "Alcance": "175 ensayos, 25 bloques y fuentes/configuraciones conservadas; IDs de catálogo diferenciados del protocolo; no añade trazas ni WCET."
+  }
+]

@@ -1,0 +1,722 @@
+{
+  "passed": true,
+  "repository": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida",
+  "checks": [
+    {
+      "group": "simulation",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\simulacion\\algoritmos\\adaptive_meng_mppt.m",
+      "status": "PASS"
+    },
+    {
+      "group": "simulation",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\simulacion\\algoritmos\\adaptive_meng_without_probing_mppt.m",
+      "status": "PASS"
+    },
+    {
+      "group": "simulation",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\simulacion\\algoritmos\\adaptive_meng_with_probing_mppt.m",
+      "status": "PASS"
+    },
+    {
+      "group": "simulation",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\simulacion\\algoritmos\\inc_mppt.m",
+      "status": "PASS"
+    },
+    {
+      "group": "simulation",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\simulacion\\algoritmos\\meng_vi_mppt.m",
+      "status": "PASS"
+    },
+    {
+      "group": "simulation",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\simulacion\\algoritmos\\po_mppt.m",
+      "status": "PASS"
+    },
+    {
+      "group": "simulation",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\simulacion\\algoritmos\\po_with_probing_mppt.m",
+      "status": "PASS"
+    },
+    {
+      "group": "simulation",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\simulacion\\modelos\\MPPT_50W_Combinacion_Mejorada.slx",
+      "status": "PASS"
+    },
+    {
+      "group": "simulation",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\simulacion\\modelos\\MPPT_50W_Extendido.slx",
+      "status": "PASS"
+    },
+    {
+      "group": "simulation",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\simulacion\\modelos\\MPPT_50W_Unificado.slx",
+      "status": "PASS"
+    },
+    {
+      "group": "simulation",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\simulacion\\nucleos_simulink\\mppt_combinacion_mejorada_50w.m",
+      "status": "PASS"
+    },
+    {
+      "group": "simulation",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\simulacion\\nucleos_simulink\\mppt_extendido_50w.m",
+      "status": "PASS"
+    },
+    {
+      "group": "simulation",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\simulacion\\nucleos_simulink\\mppt_unificado_50w.m",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\CMakeLists.txt",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\dependencies.lock",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\sdkconfig",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\sdkconfig.defaults",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\main\\acquisition_gate.c",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\main\\acquisition_gate.h",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\main\\acquisition_pipeline.c",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\main\\acquisition_pipeline.h",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\main\\acquisition_worker.c",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\main\\acquisition_worker.h",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\main\\CMakeLists.txt",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\main\\environment_sensors.c",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\main\\environment_sensors.h",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\main\\environment_state.c",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\main\\environment_state.h",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\main\\idf_component.yml",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\main\\ina226_bus.c",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\main\\ina226_bus.h",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\main\\load_trial.c",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\main\\load_trial.h",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\main\\load_trial_worker.c",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\main\\load_trial_worker.h",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\main\\main.c",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\main\\mosfet_pwm.c",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\main\\mosfet_pwm.h",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\main\\mppt_config.h",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\main\\mppt_control.c",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\main\\mppt_control.h",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\main\\mppt_hot.lf",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\main\\mppt_loads.c",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\main\\mppt_loads.h",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\main\\quiet_window.c",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\main\\serial_link.c",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\main\\serial_link.h",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\CMakeLists.txt",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\generated\\minOrMax.c",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\generated\\minOrMax.h",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\generated\\mod.c",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\generated\\mod.h",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\generated\\mppt_combinacion_mejorada_50w.c",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\generated\\mppt_combinacion_mejorada_50w.h",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\generated\\mppt_extendido_50w.c",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\generated\\mppt_extendido_50w.h",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\generated\\mppt_reference.c",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\generated\\mppt_reference.h",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\generated\\mppt_reference_data.h",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\generated\\mppt_reference_initialize.c",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\generated\\mppt_reference_initialize.h",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\generated\\mppt_reference_terminate.c",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\generated\\mppt_reference_terminate.h",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\generated\\mppt_reference_types.h",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\generated\\mppt_unificado_50w.c",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\generated\\mppt_unificado_50w.h",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\generated\\rtGetInf.c",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\generated\\rtGetInf.h",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\generated\\rtGetNaN.c",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\generated\\rtGetNaN.h",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\generated\\rtwtypes.h",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\generated\\rt_nonfinite.c",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\generated\\rt_nonfinite.h",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\include\\adaptive_meng_mppt.h",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\include\\adaptive_meng_without_probing_mppt.h",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\include\\adaptive_meng_with_probing_mppt.h",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\include\\additional_mppt.h",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\include\\ina226_port.h",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\include\\inc_mppt.h",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\include\\meng_vi_mppt.h",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\include\\model_output.h",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\include\\mppt.h",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\include\\mppt_parameters.h",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\include\\po_mppt.h",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\include\\po_with_probing_mppt.h",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\include\\pwm_mapping.h",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\src\\adaptive_meng_mppt.c",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\src\\adaptive_meng_without_probing_mppt.c",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\src\\adaptive_meng_with_probing_mppt.c",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\src\\ina226_port.c",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\src\\inc_mppt.c",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\src\\local_article.c",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\src\\meng_vi_mppt.c",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\src\\model_output.c",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\src\\mppt.c",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\src\\po_mppt.c",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\src\\po_with_probing_mppt.c",
+      "status": "PASS"
+    },
+    {
+      "group": "firmware",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\firmware\\MPPT_ESP32-S3_7_algoritmos\\components\\mppt\\src\\pwm_mapping.c",
+      "status": "PASS"
+    },
+    {
+      "group": "experimental_data",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\datos\\1_Campana_175_Corridas.csv",
+      "status": "NOT_AVAILABLE"
+    },
+    {
+      "group": "experimental_data",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\datos\\2_Tabla_Estadistica.csv",
+      "status": "NOT_AVAILABLE"
+    },
+    {
+      "group": "experimental_data",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\datos\\3_Trazas_X1_X3_5002_Muestras.csv",
+      "status": "PASS"
+    },
+    {
+      "group": "experimental_data",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_reproducibilidad\\prueba_ruta_corregida\\datos\\4_Curvas_IV_1500_Puntos.csv",
+      "status": "NOT_AVAILABLE"
+    },
+    {
+      "group": "reproducibility",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\PARA_GITHUB_REPRODUCIBILIDAD\\.gitignore",
+      "status": "PASS"
+    },
+    {
+      "group": "reproducibility",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\PARA_GITHUB_REPRODUCIBILIDAD\\apoyo\\asignar_perfil.m",
+      "status": "PASS"
+    },
+    {
+      "group": "reproducibility",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\PARA_GITHUB_REPRODUCIBILIDAD\\apoyo\\cargar_perfil.m",
+      "status": "PASS"
+    },
+    {
+      "group": "reproducibility",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\PARA_GITHUB_REPRODUCIBILIDAD\\apoyo\\fijar_configuracion.m",
+      "status": "PASS"
+    },
+    {
+      "group": "reproducibility",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\PARA_GITHUB_REPRODUCIBILIDAD\\apoyo\\fuentes\\muestras_equivalencia.mat",
+      "status": "PASS"
+    },
+    {
+      "group": "reproducibility",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\PARA_GITHUB_REPRODUCIBILIDAD\\apoyo\\fuentes\\perfiles_50w.mat",
+      "status": "PASS"
+    },
+    {
+      "group": "reproducibility",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\PARA_GITHUB_REPRODUCIBILIDAD\\apoyo\\fuentes\\perfiles_reservados.json",
+      "status": "PASS"
+    },
+    {
+      "group": "reproducibility",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\PARA_GITHUB_REPRODUCIBILIDAD\\apoyo\\fuentes\\referencia_psc.m",
+      "status": "PASS"
+    },
+    {
+      "group": "reproducibility",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\PARA_GITHUB_REPRODUCIBILIDAD\\apoyo\\preparar_configuracion_variable.m",
+      "status": "PASS"
+    },
+    {
+      "group": "reproducibility",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\PARA_GITHUB_REPRODUCIBILIDAD\\configuracion\\FIRMWARE_SHA256.json",
+      "status": "PASS"
+    },
+    {
+      "group": "reproducibility",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\PARA_GITHUB_REPRODUCIBILIDAD\\configuracion\\INDICE_ALGORITMOS.csv",
+      "status": "PASS"
+    },
+    {
+      "group": "reproducibility",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\PARA_GITHUB_REPRODUCIBILIDAD\\configuracion\\PARAMETROS_CONTROLADORES.json",
+      "status": "PASS"
+    },
+    {
+      "group": "reproducibility",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\PARA_GITHUB_REPRODUCIBILIDAD\\evidencias\\comparacion_firmware_archivada.json",
+      "status": "PASS"
+    },
+    {
+      "group": "reproducibility",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\PARA_GITHUB_REPRODUCIBILIDAD\\evidencias\\compilacion_paquete_host.log",
+      "status": "PASS"
+    },
+    {
+      "group": "reproducibility",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\PARA_GITHUB_REPRODUCIBILIDAD\\evidencias\\CORRECCION_RUTA_FIRMWARE.txt",
+      "status": "PASS"
+    },
+    {
+      "group": "reproducibility",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\PARA_GITHUB_REPRODUCIBILIDAD\\evidencias\\ejecucion_paquete_matlab.log",
+      "status": "PASS"
+    },
+    {
+      "group": "reproducibility",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\PARA_GITHUB_REPRODUCIBILIDAD\\evidencias\\equivalencia_firmware_archivada.json",
+      "status": "PASS"
+    },
+    {
+      "group": "reproducibility",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\PARA_GITHUB_REPRODUCIBILIDAD\\evidencias\\equivalencia_matlab_archivada.json",
+      "status": "PASS"
+    },
+    {
+      "group": "reproducibility",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\PARA_GITHUB_REPRODUCIBILIDAD\\evidencias\\preparacion_modelos_matlab.log",
+      "status": "PASS"
+    },
+    {
+      "group": "reproducibility",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\PARA_GITHUB_REPRODUCIBILIDAD\\evidencias\\preparacion_modelos_verificada.json",
+      "status": "PASS"
+    },
+    {
+      "group": "reproducibility",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\PARA_GITHUB_REPRODUCIBILIDAD\\evidencias\\prueba_paquete_firmware.json",
+      "status": "PASS"
+    },
+    {
+      "group": "reproducibility",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\PARA_GITHUB_REPRODUCIBILIDAD\\evidencias\\prueba_paquete_matlab.json",
+      "status": "PASS"
+    },
+    {
+      "group": "reproducibility",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\PARA_GITHUB_REPRODUCIBILIDAD\\evidencias\\RESUMEN_VERIFICACION.txt",
+      "status": "PASS"
+    },
+    {
+      "group": "reproducibility",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\PARA_GITHUB_REPRODUCIBILIDAD\\pruebas\\comprobar_integridad.py",
+      "status": "PASS"
+    },
+    {
+      "group": "reproducibility",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\PARA_GITHUB_REPRODUCIBILIDAD\\pruebas\\host_wrapper.c",
+      "status": "PASS"
+    },
+    {
+      "group": "reproducibility",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\PARA_GITHUB_REPRODUCIBILIDAD\\pruebas\\verificar_algoritmos.m",
+      "status": "PASS"
+    },
+    {
+      "group": "reproducibility",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\PARA_GITHUB_REPRODUCIBILIDAD\\pruebas\\verificar_firmware.py",
+      "status": "PASS"
+    },
+    {
+      "group": "reproducibility",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\PARA_GITHUB_REPRODUCIBILIDAD\\README.txt",
+      "status": "PASS"
+    },
+    {
+      "group": "reproducibility",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\PARA_GITHUB_REPRODUCIBILIDAD\\referencias\\cierre_final.json",
+      "status": "PASS"
+    },
+    {
+      "group": "reproducibility",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\PARA_GITHUB_REPRODUCIBILIDAD\\referencias\\comparacion_principal.csv",
+      "status": "PASS"
+    },
+    {
+      "group": "reproducibility",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\PARA_GITHUB_REPRODUCIBILIDAD\\referencias\\evolucion_retorno.csv",
+      "status": "PASS"
+    },
+    {
+      "group": "reproducibility",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\PARA_GITHUB_REPRODUCIBILIDAD\\referencias\\perfil_R9.json",
+      "status": "PASS"
+    },
+    {
+      "group": "reproducibility",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\PARA_GITHUB_REPRODUCIBILIDAD\\referencias\\protocolo_ganancias.json",
+      "status": "PASS"
+    },
+    {
+      "group": "reproducibility",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\PARA_GITHUB_REPRODUCIBILIDAD\\referencias\\protocolo_paso_POINC.json",
+      "status": "PASS"
+    },
+    {
+      "group": "reproducibility",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\PARA_GITHUB_REPRODUCIBILIDAD\\referencias\\resultados_ablacion_archivados.json",
+      "status": "PASS"
+    },
+    {
+      "group": "reproducibility",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\PARA_GITHUB_REPRODUCIBILIDAD\\referencias\\resultados_R9_archivados.json",
+      "status": "PASS"
+    },
+    {
+      "group": "reproducibility",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\PARA_GITHUB_REPRODUCIBILIDAD\\referencias\\resultados_simulacion_final_archivados.json",
+      "status": "PASS"
+    },
+    {
+      "group": "reproducibility",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\PARA_GITHUB_REPRODUCIBILIDAD\\referencias\\seleccion_ganancias.json",
+      "status": "PASS"
+    },
+    {
+      "group": "reproducibility",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\PARA_GITHUB_REPRODUCIBILIDAD\\referencias\\seleccion_paso_POINC.json",
+      "status": "PASS"
+    },
+    {
+      "group": "reproducibility",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\PARA_GITHUB_REPRODUCIBILIDAD\\scripts\\ejecutar_caso.m",
+      "status": "PASS"
+    },
+    {
+      "group": "reproducibility",
+      "path": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\PARA_GITHUB_REPRODUCIBILIDAD\\scripts\\preparar_simulacion.m",
+      "status": "PASS"
+    }
+  ],
+  "scope": "File identity only; not physical validation or numerical reproduction."
+}

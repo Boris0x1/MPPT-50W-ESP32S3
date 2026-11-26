@@ -1,0 +1,58 @@
+{
+  "nombre": "R8",
+  "duracion_s": 8,
+  "eventos_s": [
+    0,
+    1.3,
+    3.7,
+    6.9,
+    8
+  ],
+  "G": [
+    [
+      0,
+      900,
+      900,
+      900
+    ],
+    [
+      1.3,
+      450,
+      300,
+      750
+    ],
+    [
+      3.7,
+      200,
+      550,
+      250
+    ],
+    [
+      6.9,
+      600,
+      600,
+      950
+    ],
+    [
+      8,
+      600,
+      600,
+      950
+    ]
+  ],
+  "R": [
+    [
+      0,
+      20
+    ],
+    [
+      8,
+      20
+    ]
+  ],
+  "semilla": 11648047674075942712,
+  "cierre_sha256": "811fbc2b4cbe1d5c8c01cc8a594a9e668409cd221003db81904bf9480dab51b8",
+  "fecha_utc": "2026-11-13T06:40:18.598670+00:00",
+  "regla": "Un inicio uniforme sorteado entre 500/700/900 y tres patrones de tres grupos independientes de 200 a 1000 W/m2 en pasos de 50. Un solo sorteo, sin seleccion por resultados.",
+  "alcance": "Un perfil nuevo tras el cierre. No demuestra superioridad universal."
+}

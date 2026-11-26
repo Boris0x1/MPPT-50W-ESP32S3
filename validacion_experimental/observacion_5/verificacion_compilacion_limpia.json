@@ -1,0 +1,31 @@
+{
+  "rebuilt_without_old_cache": true,
+  "checks": [
+    {
+      "document": "main",
+      "pages": 19,
+      "content_identical": true
+    },
+    {
+      "document": "Respuestas_observaciones",
+      "pages": 7,
+      "content_identical": true
+    },
+    {
+      "document": "Suplemento_Campana_175",
+      "pages": 8,
+      "content_identical": true
+    },
+    {
+      "document": "Suplemento_Incertidumbre",
+      "pages": 12,
+      "content_identical": true
+    },
+    {
+      "document": "Suplemento_Presupuesto_Conservador",
+      "pages": 3,
+      "content_identical": true
+    }
+  ],
+  "removed_delivery_folder_not_required": true
+}

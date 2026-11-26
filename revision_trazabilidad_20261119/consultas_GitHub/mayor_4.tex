@@ -1,0 +1,54 @@
+\Needspace{6\baselineskip}\label{consulta:M4}\par\textbf{Cómo llegar a los archivos en GitHub y qué comprobar.}\par\nopagebreak
+\begin{enumerate}\setlength{\itemsep}{4pt}\setlength{\parsep}{3pt}
+\item Abra el repositorio \url{https://github.com/Boris0x1/MPPT-50W-ESP32S3}. Para descargar todos los archivos, pulse \textit{Code} y luego \textit{Download ZIP}; descomprima el archivo conservando sus carpetas. Para descargar un archivo individual, ábralo y pulse \textit{Download raw file}. Los pasos siguientes parten de la raíz del repositorio.
+\item Entre en \href{https://github.com/Boris0x1/MPPT-50W-ESP32S3/tree/main/reproducibilidad/indices}{\nolinkurl{reproducibilidad/indices}}.
+\item Descargue de esa carpeta los siguientes archivos y revíselos según se indica:
+\begin{itemize}\setlength{\itemsep}{2pt}\setlength{\parsep}{2pt}
+\item \path{Inventario_SHA256.csv}: Enumera todos los archivos de la entrega, su tamaño y su huella digital.
+\item \path{MATRIZ_REQUISITOS_Y_EVIDENCIAS.csv}: Relaciona los 39 requisitos del dictamen con sus evidencias y alcance.
+\item \path{INDICE_ARCHIVOS_JUSTIFICACION.csv}: Identifica los archivos concretos de consulta y incluye las rutas relativas al repositorio y los enlaces de consulta de cada archivo.
+\item \path{GUIA_DE_CONSULTA_POR_OBSERVACION.txt}: Explica la organización y orienta la consulta por observación.
+\end{itemize}
+\item Regrese a la raíz del repositorio.
+\item Descargue de esa carpeta los siguientes archivos y revíselos según se indica:
+\begin{itemize}\setlength{\itemsep}{2pt}\setlength{\parsep}{2pt}
+\item \path{LEEME.txt}: Explica las dependencias, los materiales vigentes y el procedimiento de compilación.
+\item \path{compilar.ps1}: Reconstruye los documentos LaTeX a partir del proyecto completo.
+\end{itemize}
+\item Descargue el repositorio completo mediante \textit{Code} $\rightarrow$ \textit{Download ZIP} para conservar juntos los modelos, datos y dependencias.
+\item Regrese a la raíz del repositorio.
+\item Abra la carpeta \path{validacion_experimental}.
+\item Abra la carpeta \path{observacion_4}.
+\item Abra la carpeta \path{c5}.
+\item Descargue de esa carpeta los siguientes archivos y revíselos según se indica:
+\begin{itemize}\setlength{\itemsep}{2pt}\setlength{\parsep}{2pt}
+\item \path{verificacion_repositorio.json}: Registra la revisión pública consultada, los archivos comprobados y su coincidencia con las versiones locales.
+\end{itemize}
+\item Regrese a la raíz del repositorio y entre en \href{https://github.com/Boris0x1/MPPT-50W-ESP32S3/tree/main/hardware_recibido}{\nolinkurl{hardware_recibido}}.
+\item En esta carpeta, abra \path{PCB_MMPT_DC-DC_BOOST} y \path{PCB_SENSORES}. Cada una reúne la BOM, el ZIP Gerber, los diseños JSON y las netlists de su placa.
+\item Regrese a la raíz del repositorio para consultar los suplementos.
+\item Descargue de esa carpeta los siguientes archivos y revíselos según se indica:
+\begin{itemize}\setlength{\itemsep}{2pt}\setlength{\parsep}{2pt}
+\item \path{Suplemento_R9.pdf}: Contiene la comprobación numérica adicional R9.
+\item \path{Suplemento_Campana_175.pdf}: Contiene la campaña ampliada y su verificación.
+\item \path{Suplemento_Incertidumbre.pdf}: Desarrolla el tratamiento estadístico y metrológico.
+\item \path{Suplemento_Presupuesto_Conservador.pdf}: Presenta los escenarios conservadores y sus condiciones de aplicación.
+\end{itemize}
+\item Regrese a la raíz del repositorio.
+\item Descargue de esa carpeta los siguientes archivos y revíselos según se indica:
+\begin{itemize}\setlength{\itemsep}{2pt}\setlength{\parsep}{2pt}
+\item \path{main.pdf}: Abra el manuscrito y contraste las secciones, ecuaciones, tablas o figuras indicadas en la ubicación de esta respuesta.
+\end{itemize}
+% INICIO BITACORA F26
+\item Regrese a la raíz del repositorio.
+\item Abra la carpeta \path{datos}.
+\item Descargue \path{8_Bitacora_Ejecucion_Firmware_175_Corridas-v2.csv}. Vincula cada ensayo con bloque, algoritmo, fuentes, configuración y referencia Git.
+\item Regrese a la raíz del repositorio. Abra \path{validacion_experimental} y, dentro, \path{bitacora_ejecucion}.
+\item Descargue los siguientes archivos para reproducir y comprobar el vínculo documental:
+\begin{itemize}\setlength{\itemsep}{2pt}
+\item \path{procedencia_bitacora.json}: Registra la procedencia declarada y el SHA-256 del original.
+\item \path{verificar_bitacora.py}: Reproduce el cruce sin modificar los CSV originales.
+\item \path{verificacion_bitacora.json}: Resume las 824 comprobaciones y conserva las huellas de entrada.
+\end{itemize}
+% FIN BITACORA F26
+\end{enumerate}\label{finconsulta:M4}

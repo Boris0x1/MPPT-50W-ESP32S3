@@ -1,0 +1,932 @@
+[
+  {
+    "path": "compilar.ps1",
+    "bytes": 2588,
+    "crc32": "1da3960e"
+  },
+  {
+    "path": "elsarticle-num.bst",
+    "bytes": 29462,
+    "crc32": "21d9675c"
+  },
+  {
+    "path": "elsarticle.cls",
+    "bytes": 45216,
+    "crc32": "ce306ca7"
+  },
+  {
+    "path": "figuras/2D_PCB_MPPT_ESP32-S3_2026-11-14.png",
+    "bytes": 322944,
+    "crc32": "08cddd27"
+  },
+  {
+    "path": "figuras/3D_PCB_MPPT_ESP32-S3_2026-11-14.png",
+    "bytes": 852998,
+    "crc32": "972635ec"
+  },
+  {
+    "path": "figuras/Implementacion_Completa.jpeg",
+    "bytes": 2515527,
+    "crc32": "db3f17cc"
+  },
+  {
+    "path": "figuras/Modulo_fotovoltaico.jpeg",
+    "bytes": 334675,
+    "crc32": "b2d075d4"
+  },
+  {
+    "path": "figuras/Placa_Implementada.jpeg",
+    "bytes": 171213,
+    "crc32": "b7687ca2"
+  },
+  {
+    "path": "figuras/SCH_MPPT_ESP32-S3_2026-11-14.pdf",
+    "bytes": 364078,
+    "crc32": "53a67e15"
+  },
+  {
+    "path": "LEEME.txt",
+    "bytes": 3886,
+    "crc32": "fc433473"
+  },
+  {
+    "path": "main.pdf",
+    "bytes": 6201571,
+    "crc32": "dde66539"
+  },
+  {
+    "path": "main.tex",
+    "bytes": 3538,
+    "crc32": "0cf5d00b"
+  },
+  {
+    "path": "referencias.bib",
+    "bytes": 4410,
+    "crc32": "29807a55"
+  },
+  {
+    "path": "referencias_vi.bib",
+    "bytes": 3558,
+    "crc32": "3231d848"
+  },
+  {
+    "path": "Respuestas_observaciones.pdf",
+    "bytes": 220736,
+    "crc32": "150bb9c4"
+  },
+  {
+    "path": "Respuestas_observaciones.tex",
+    "bytes": 12785,
+    "crc32": "71ad0c04"
+  },
+  {
+    "path": "secciones/01_introduccion.tex",
+    "bytes": 5505,
+    "crc32": "a1ec4acc"
+  },
+  {
+    "path": "secciones/02_modelado_metodologia.tex",
+    "bytes": 12770,
+    "crc32": "e12aa0b1"
+  },
+  {
+    "path": "secciones/03_configuracion_validacion.tex",
+    "bytes": 9611,
+    "crc32": "98da5cf1"
+  },
+  {
+    "path": "secciones/04_resultados.tex",
+    "bytes": 7432,
+    "crc32": "59d95495"
+  },
+  {
+    "path": "secciones/04l_validacion_experimental.tex",
+    "bytes": 10026,
+    "crc32": "7b16059e"
+  },
+  {
+    "path": "secciones/04m_incertidumbre_experimental.tex",
+    "bytes": 6228,
+    "crc32": "0aa5a292"
+  },
+  {
+    "path": "secciones/05_discusion.tex",
+    "bytes": 3757,
+    "crc32": "5b23fcf2"
+  },
+  {
+    "path": "secciones/06_conclusiones.tex",
+    "bytes": 2544,
+    "crc32": "e3f3f81a"
+  },
+  {
+    "path": "secciones/07_anexos_placa.tex",
+    "bytes": 2363,
+    "crc32": "768f8eaa"
+  },
+  {
+    "path": "simulacion_unificada/actualizar_arquitectura_s3.py",
+    "bytes": 2219,
+    "crc32": "3037c0f1"
+  },
+  {
+    "path": "simulacion_unificada/figuras/arquitectura_unificada.pdf",
+    "bytes": 2948,
+    "crc32": "ea0da8d6"
+  },
+  {
+    "path": "simulacion_unificada/mejora_control/ablacion_manuscrito.tex",
+    "bytes": 1282,
+    "crc32": "42e1363a"
+  },
+  {
+    "path": "simulacion_unificada/mejora_control/figuras/comparacion_extensiones.pdf",
+    "bytes": 465665,
+    "crc32": "bc28a568"
+  },
+  {
+    "path": "simulacion_unificada/mejora_control/figuras/rango_extensiones_E1.pdf",
+    "bytes": 750574,
+    "crc32": "8e4a22a2"
+  },
+  {
+    "path": "simulacion_unificada/mejora_control/graficar_mejora.m",
+    "bytes": 4285,
+    "crc32": "2bb8711d"
+  },
+  {
+    "path": "simulacion_unificada/mejora_control/reservado_manuscrito.tex",
+    "bytes": 368,
+    "crc32": "56f7754d"
+  },
+  {
+    "path": "simulacion_unificada/mejora_control/resultados_manuscrito.tex",
+    "bytes": 1615,
+    "crc32": "044c6b47"
+  },
+  {
+    "path": "simulacion_unificada/mejora_control/sensibilidad_manuscrito.tex",
+    "bytes": 716,
+    "crc32": "ff552d03"
+  },
+  {
+    "path": "simulacion_unificada/mejora_control/tabla_ablacion.tex",
+    "bytes": 2067,
+    "crc32": "dba80ace"
+  },
+  {
+    "path": "simulacion_unificada/mejora_control/tabla_comparativa.tex",
+    "bytes": 2473,
+    "crc32": "6a33af8a"
+  },
+  {
+    "path": "simulacion_unificada/revision_docente/tabla_barrido.tex",
+    "bytes": 429,
+    "crc32": "d6127865"
+  },
+  {
+    "path": "simulacion_unificada/tabla_ablacion.tex",
+    "bytes": 1727,
+    "crc32": "220f29ec"
+  },
+  {
+    "path": "simulacion_unificada/tabla_energia.tex",
+    "bytes": 1153,
+    "crc32": "04373ebc"
+  },
+  {
+    "path": "simulacion_unificada/tabla_recuperacion.tex",
+    "bytes": 790,
+    "crc32": "ee9a626b"
+  },
+  {
+    "path": "simulacion_unificada/tabla_sensibilidad.tex",
+    "bytes": 388,
+    "crc32": "6d029df8"
+  },
+  {
+    "path": "Suplemento_Campana_175.pdf",
+    "bytes": 1329102,
+    "crc32": "f93833e4"
+  },
+  {
+    "path": "Suplemento_Campana_175.tex",
+    "bytes": 15141,
+    "crc32": "e4dee2e9"
+  },
+  {
+    "path": "Suplemento_Incertidumbre.pdf",
+    "bytes": 436259,
+    "crc32": "9dab4d5a"
+  },
+  {
+    "path": "Suplemento_Incertidumbre.tex",
+    "bytes": 16872,
+    "crc32": "c4e5faa7"
+  },
+  {
+    "path": "Suplemento_Presupuesto_Conservador.pdf",
+    "bytes": 284083,
+    "crc32": "26e53bc6"
+  },
+  {
+    "path": "Suplemento_Presupuesto_Conservador.tex",
+    "bytes": 8183,
+    "crc32": "1d6df46c"
+  },
+  {
+    "path": "Suplemento_R9.pdf",
+    "bytes": 312981,
+    "crc32": "1db3d97f"
+  },
+  {
+    "path": "Suplemento_R9.tex",
+    "bytes": 6506,
+    "crc32": "3e70ddfe"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/ablacion_MAT_verificada.json",
+    "bytes": 2500,
+    "crc32": "36ad4666"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/actualizar_localizadores.py",
+    "bytes": 3171,
+    "crc32": "7ed9b684"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/analizar_campana.py",
+    "bytes": 13058,
+    "crc32": "2f8c7442"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/archivos_modificados.txt",
+    "bytes": 558,
+    "crc32": "e596aff9"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/auditoria.json",
+    "bytes": 29168,
+    "crc32": "f8cb4cfc"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/auditoria_procedencia_20261114.json",
+    "bytes": 8065,
+    "crc32": "74721e98"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/auditoria_recuperacion.json",
+    "bytes": 5021,
+    "crc32": "a722f6cc"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/baseline_revision_3_20261114_v2.json",
+    "bytes": 2615,
+    "crc32": "60fb7925"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/comparacion_simulacion_experimentacion.csv",
+    "bytes": 925,
+    "crc32": "326d10d8"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/comparacion_simulacion_experimentacion.json",
+    "bytes": 8154,
+    "crc32": "014cc22b"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/comparar_ablacion_campana.py",
+    "bytes": 12359,
+    "crc32": "5ee6dcda"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/compilacion_verificada.json",
+    "bytes": 1521,
+    "crc32": "cb6c2f5a"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/compilar_revision.py",
+    "bytes": 2184,
+    "crc32": "6648b792"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/contrastes.json",
+    "bytes": 4794,
+    "crc32": "23c0ba23"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/contrastes_descriptivos.csv",
+    "bytes": 2024,
+    "crc32": "d0e21499"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/correspondencia_trazas.csv",
+    "bytes": 1145,
+    "crc32": "92b31ade"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/datos/1_Campana_175_Corridas.csv",
+    "bytes": 38622,
+    "crc32": "abc2fd3e"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/datos/2_Tabla_Estadistica.csv",
+    "bytes": 12052,
+    "crc32": "1c4bffd2"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/datos/3_Trazas_X1_X3_5002_Muestras.csv",
+    "bytes": 1851573,
+    "crc32": "5f152eb8"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/datos/4_Curvas_IV_1500_Puntos.csv",
+    "bytes": 262982,
+    "crc32": "b785d40f"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/datos_figuras.json",
+    "bytes": 2181112,
+    "crc32": "d0c76fc6"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/declaracion_autor.json",
+    "bytes": 909,
+    "crc32": "cfad7839"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/estadisticas_recalculadas.csv",
+    "bytes": 8263,
+    "crc32": "d4c95eb5"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/figuras/campaign_current_states.pdf",
+    "bytes": 334914,
+    "crc32": "63f5af3a"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/figuras/campaign_efficiency_35_groups.pdf",
+    "bytes": 49058,
+    "crc32": "a59b149b"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/figuras/campaign_IV_PV_all_windows.pdf",
+    "bytes": 155396,
+    "crc32": "edc30542"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/figuras/campaign_IV_PV_selected.pdf",
+    "bytes": 66526,
+    "crc32": "0dddd030"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/figuras/campaign_probing_contrast.pdf",
+    "bytes": 48257,
+    "crc32": "7b925ddb"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/figuras/campaign_time_X1_X3.pdf",
+    "bytes": 501398,
+    "crc32": "fca27109"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/fuentes.json",
+    "bytes": 881,
+    "crc32": "3eaf3fef"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/generar_figuras_campana.m",
+    "bytes": 8555,
+    "crc32": "2c6f0181"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/invariantes_redaccion_20261114.json",
+    "bytes": 2168,
+    "crc32": "f9a56182"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/LEEME_CAMPANA_175.txt",
+    "bytes": 3514,
+    "crc32": "dbfd3d4c"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/localizadores_respuesta_3.tex",
+    "bytes": 871,
+    "crc32": "bc167100"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/localizadores_verificados.json",
+    "bytes": 362,
+    "crc32": "d003f7d5"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/metricas_recuperacion_rectificadas.csv",
+    "bytes": 1367,
+    "crc32": "0478d636"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/preparar_correspondencia.py",
+    "bytes": 4145,
+    "crc32": "b1324cdc"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/preparar_documentos.py",
+    "bytes": 18291,
+    "crc32": "770f17a7"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/renderizar_revision.py",
+    "bytes": 1098,
+    "crc32": "9cd1ef9b"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/respuestas_1_y_2_conservadas.json",
+    "bytes": 247,
+    "crc32": "97694a72"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/respuestas_1_y_2_huellas.json",
+    "bytes": 167,
+    "crc32": "ccd7db04"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/revision_actual_descargas_20261114.json",
+    "bytes": 1954,
+    "crc32": "15888b13"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/tabla_35_grupos.tex",
+    "bytes": 1260,
+    "crc32": "efc81d48"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/tabla_antecedente_base.tex",
+    "bytes": 605,
+    "crc32": "6ca16e57"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/tabla_contrastes.tex",
+    "bytes": 555,
+    "crc32": "b7225b76"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/tabla_correspondencia.tex",
+    "bytes": 1361,
+    "crc32": "20145472"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/tabla_correspondencia_s2.tex",
+    "bytes": 1348,
+    "crc32": "c7cd3a9c"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/tabla_intervalos_diferencias.tex",
+    "bytes": 381,
+    "crc32": "ac8e958d"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/tabla_recuperacion.tex",
+    "bytes": 502,
+    "crc32": "cbbcdb3e"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/verificacion_entrega.json",
+    "bytes": 5235,
+    "crc32": "f8ea3c46"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/verificar_ablacion_archivada.m",
+    "bytes": 1733,
+    "crc32": "7f2834f8"
+  },
+  {
+    "path": "validacion_experimental/campana_175_revision/verificar_entrega.py",
+    "bytes": 9147,
+    "crc32": "17fc1bea"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/5_Registros_Contrastacion_Fluke87V_vs_INA226.csv",
+    "bytes": 433,
+    "crc32": "be0ad293"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/6_Calculo_Propagacion_Incertidumbre_GUM_X1_X3.csv",
+    "bytes": 1534,
+    "crc32": "ed059bb0"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/6_Caracterizacion_Termica_Shunt_R010.csv",
+    "bytes": 614,
+    "crc32": "acf78f81"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/7_Registro_Procedimiento_Barridos_GMPP_por_Bloque.csv",
+    "bytes": 4108,
+    "crc32": "ce1b0c66"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/aclaracion_metrologica_20261115.json",
+    "bytes": 1569,
+    "crc32": "540b66bc"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/aclarar_cobertura_correlacion.py",
+    "bytes": 7722,
+    "crc32": "a8ec03d9"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/adoptar_referencia_k2.py",
+    "bytes": 3580,
+    "crc32": "fced9975"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/analizar_contrastacion_fluke.py",
+    "bytes": 7057,
+    "crc32": "5461eed3"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/asignacion_25_bloques_verificada.csv",
+    "bytes": 3772,
+    "crc32": "983e3295"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/AUDITORIA_ESTADISTICA_INCERTIDUMBRE_20261115.txt",
+    "bytes": 1369,
+    "crc32": "d4850711"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/auditoria_integral.py",
+    "bytes": 15629,
+    "crc32": "f79d778f"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/auditoria_integral_resultados.json",
+    "bytes": 7368,
+    "crc32": "4131b85b"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/busqueda_coeficiente_20261115.json",
+    "bytes": 25036,
+    "crc32": "67d361d1"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/caracterizacion_shunt_verificada.csv",
+    "bytes": 875,
+    "crc32": "3f7dd048"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/cierre_bloques.tex",
+    "bytes": 10673,
+    "crc32": "e28d2307"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/cierre_bloques_verificacion.json",
+    "bytes": 8674,
+    "crc32": "0f0befa6"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/cierre_revision_integral.json",
+    "bytes": 403,
+    "crc32": "071eca41"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/clasificacion_y_origen.tex",
+    "bytes": 5187,
+    "crc32": "fc758b65"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/contenido_pdf_antes_limpieza.json",
+    "bytes": 710,
+    "crc32": "ecb62f39"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/contrastacion_fluke.tex",
+    "bytes": 4399,
+    "crc32": "bed07261"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/contrastacion_fluke_recalculada.csv",
+    "bytes": 2618,
+    "crc32": "6449fd69"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/contrastacion_fluke_verificacion.json",
+    "bytes": 1341,
+    "crc32": "69d2ca17"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/contrastes_pareados_5_bloques.csv",
+    "bytes": 3553,
+    "crc32": "e2a89db2"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/contrastes_y_correlacion.csv",
+    "bytes": 4995,
+    "crc32": "b20b5a66"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/convencion_referencia_k2.json",
+    "bytes": 1682,
+    "crc32": "1afc2e2c"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/convencion_referencia_k2.tex",
+    "bytes": 3304,
+    "crc32": "05d986c9"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/correlacion_compartida.tex",
+    "bytes": 3410,
+    "crc32": "42dc06ce"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/DICTAMEN_FINAL_OBSERVACION_5.txt",
+    "bytes": 2658,
+    "crc32": "f5e4d396"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/DICTAMEN_METROLOGICO_20261115.txt",
+    "bytes": 2083,
+    "crc32": "60028899"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/DICTAMEN_PROPAGACION_GUM_X1_X3.txt",
+    "bytes": 3056,
+    "crc32": "34ba4623"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/energia_referencia_k2.csv",
+    "bytes": 390,
+    "crc32": "d08bc9d6"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/envolventes_condicionales_175.csv",
+    "bytes": 93868,
+    "crc32": "db518b7d"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/envolventes_condicionales_35_grupos.csv",
+    "bytes": 7131,
+    "crc32": "1a1e7bc2"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/FICHA_CIERRE_FISICO.txt",
+    "bytes": 1362,
+    "crc32": "40eb4bba"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/filas_energia.tex",
+    "bytes": 265,
+    "crc32": "61a3aab0"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/filas_energia_referencia_k2.tex",
+    "bytes": 265,
+    "crc32": "0721db34"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/finalizar_revision.py",
+    "bytes": 13763,
+    "crc32": "eee61589"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/fuentes_cierre_bloques.json",
+    "bytes": 684,
+    "crc32": "2b2a5608"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/integrar_registros_cierre.py",
+    "bytes": 23163,
+    "crc32": "f24748b3"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/integridad_revision_integral.json",
+    "bytes": 46643,
+    "crc32": "7fa716c1"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/interpretaciones_cobertura.csv",
+    "bytes": 856,
+    "crc32": "514cc419"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/LEEME.txt",
+    "bytes": 5322,
+    "crc32": "988abaeb"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/limpiar_proyecto.ps1",
+    "bytes": 5046,
+    "crc32": "cfd96aef"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/localizadores_respuesta_5.tex",
+    "bytes": 3045,
+    "crc32": "74c0291f"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/maximos_IV_envolventes.csv",
+    "bytes": 1945,
+    "crc32": "0a3d090a"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/presupuesto.tex",
+    "bytes": 2833,
+    "crc32": "5333bee9"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/presupuesto_actualizado_8_trazas.csv",
+    "bytes": 4588,
+    "crc32": "a95e6139"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/presupuesto_actualizado_diferencias.csv",
+    "bytes": 784,
+    "crc32": "80d2d7b6"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/presupuesto_conservador.json",
+    "bytes": 2421,
+    "crc32": "70cb37a8"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/presupuesto_conservador.py",
+    "bytes": 7292,
+    "crc32": "b84a1210"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/propagacion_gum_diferencias.csv",
+    "bytes": 899,
+    "crc32": "ebdfcc82"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/propagacion_gum_trazas_recalculada.csv",
+    "bytes": 3746,
+    "crc32": "6624c938"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/propagacion_gum_verificacion.json",
+    "bytes": 16626,
+    "crc32": "e725b244"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/propagacion_trazas.tex",
+    "bytes": 7709,
+    "crc32": "80ec8e5b"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/propagar_gum_trazas.py",
+    "bytes": 17075,
+    "crc32": "76cb77f0"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/referencias_y_sensibilidad_5_perfiles.csv",
+    "bytes": 489,
+    "crc32": "639c5830"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/respuesta_5.tex",
+    "bytes": 7695,
+    "crc32": "1f4314cd"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/sensibilidad_correlacion_energia.csv",
+    "bytes": 384,
+    "crc32": "3895f2f6"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/sensibilidad_malla_GMPP.csv",
+    "bytes": 3202,
+    "crc32": "f00b4a07"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/sensibilidad_rho_energia.csv",
+    "bytes": 1197,
+    "crc32": "00a5a036"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/tabla_A_35_grupos.csv",
+    "bytes": 9318,
+    "crc32": "49f52ea0"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/tabla_A_35_grupos.tex",
+    "bytes": 2603,
+    "crc32": "c2586774"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/tabla_bloques_cierre.tex",
+    "bytes": 1812,
+    "crc32": "c9e8f4da"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/tabla_C_15_referencias.csv",
+    "bytes": 2230,
+    "crc32": "fbe9a617"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/tabla_C_15_referencias.tex",
+    "bytes": 1552,
+    "crc32": "8abc2704"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/tabla_cobertura.tex",
+    "bytes": 1071,
+    "crc32": "d2d9284c"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/tabla_contrastes.tex",
+    "bytes": 1884,
+    "crc32": "32e28200"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/tabla_delta_actual.tex",
+    "bytes": 636,
+    "crc32": "300d0f53"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/tabla_envolventes.tex",
+    "bytes": 2793,
+    "crc32": "b31afac3"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/tabla_fluke_lecturas.tex",
+    "bytes": 686,
+    "crc32": "2bb65128"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/tabla_fluke_limites.tex",
+    "bytes": 862,
+    "crc32": "b247e3ed"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/tabla_gum_diferencias.tex",
+    "bytes": 717,
+    "crc32": "6d4b34c4"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/tabla_gum_trazas.tex",
+    "bytes": 1050,
+    "crc32": "927a374d"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/tabla_malla_cierre.tex",
+    "bytes": 803,
+    "crc32": "cb022991"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/tabla_pareados_cierre.tex",
+    "bytes": 1579,
+    "crc32": "3828095d"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/tabla_presupuesto_actual.tex",
+    "bytes": 1157,
+    "crc32": "276d0747"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/tabla_rho_energia.tex",
+    "bytes": 724,
+    "crc32": "3c701c50"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/tabla_termica_cierre.tex",
+    "bytes": 692,
+    "crc32": "ec943a7b"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/verificacion.json",
+    "bytes": 2142,
+    "crc32": "359f0dc2"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/verificacion_compilacion_limpia.json",
+    "bytes": 672,
+    "crc32": "f488f284"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/verificacion_final.json",
+    "bytes": 46634,
+    "crc32": "17774b98"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/verificar_incertidumbre.py",
+    "bytes": 12185,
+    "crc32": "b7ee60a5"
+  },
+  {
+    "path": "LIMPIEZA_PROYECTO_20261115.txt",
+    "bytes": 1752,
+    "crc32": "bcbb2399"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/revision_final_calidad.json",
+    "bytes": 2294,
+    "crc32": "83f59a78"
+  },
+  {
+    "path": "validacion_experimental/observacion_5/limpieza_registro.json",
+    "bytes": 2325,
+    "crc32": "2e9d65d3"
+  }
+]

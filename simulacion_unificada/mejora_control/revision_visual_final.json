@@ -1,0 +1,53 @@
+{
+  "aprobada": true,
+  "errores_maquetacion": 0,
+  "fecha_utc": "2026-11-13T18:09:29.852727+00:00",
+  "metodo": "Render y revision visual de las 13 paginas del articulo y las tres de respuestas. Suplemento R9 conserva hash y revision anteriores. Referencias de las respuestas 1 y 3 verificadas.",
+  "tabla_9_pagina": 8,
+  "PDF": {
+    "main.pdf": {
+      "paginas": 13,
+      "sha256": "90462062da5e86ddb970be812664b5eb1a4afc1d6f1431e909c224fec69f8298",
+      "paginas_revisadas": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    "Suplemento_R9.pdf": {
+      "paginas": 2,
+      "sha256": "e9ef33e73672c125e2b5584ff68562187c32e39ee7dd91e13067fc8e59aaa89d",
+      "paginas_revisadas": [
+        1,
+        2
+      ]
+    },
+    "Respuestas_observaciones.pdf": {
+      "paginas": 3,
+      "sha256": "7cfd6324c9fd02a8a7d3e9a5659c3ab16b3511f41168114fd77ae21fe7c3e019",
+      "paginas_revisadas": [
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "archivos_de_datos_y_control_sin_cambios": 244,
+  "R9": "comprobacion adicional, con detalle integro en suplemento S1",
+  "observaciones_mayores_en_respuestas": [
+    1,
+    2,
+    3
+  ],
+  "observacion_mayor_2": "Corregida en la comparacion principal de ajuste escalar; final como desarrollo diferenciado."
+}

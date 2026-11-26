@@ -1,0 +1,36 @@
+graph 1 9.7551 15.032
+node start 2.073 14.662 4.1459 0.74011 "Start / reset with first V, I" filled oval #334A56 #DDEEF0
+node init 2.073 13.345 3.3327 1.09 "Initialize once\nD=0.4; started=false\nVprev=V; Pprev=Pprev2=V I" rounded,filled box #334A56 #F2F7F8
+node read 2.073 11.993 4.0017 0.80667 "Read V, I, t\nP=V I; ΔP=P−Pprev; ΔV=V−Vprev" rounded,filled box #334A56 #F2F7F8
+node valid 2.073 10.554 4.0625 1.2667 "t ≥ 0.020 s\nand valid sample?" filled diamond #334A56 #FFF5DE
+node keep 0.58686 8.9318 1.1475 0.52333 "Keep D" rounded,filled box #334A56 #F2F7F8
+node first 3.573 8.9318 4.0866 0.73333 "First perturbation?" filled diamond #334A56 #FFF5DE
+node seed 2.8924 6.6118 1.6266 0.80667 "s=−1\nstarted=true" rounded,filled box #334A56 #F2F7F8
+node apply 6.1563 2.614 3.6475 0.52333 "D ← clamp(D+s h, 0, 716/1024)" rounded,filled box #334A56 #F2F7F8
+node history 6.1563 1.5462 4.5198 0.80667 "Update histories\nPprev2 ← Pprev; Pprev ← P; Vprev ← V" rounded,filled box #334A56 #F2F7F8
+node out 6.1563 0.37005 4.833 0.74011 "Return D; next call after 2 ms" filled oval #334A56 #DDEEF0
+node dp 5.3785 7.5762 2.1352 0.73333 "ΔP ≠ 0?" filled diamond #334A56 #FFF5DE
+node sign 5.3785 5.6473 4.4199 0.73333 "(ΔP > 0) = (ΔV > 0)?" filled diamond #334A56 #FFF5DE
+node down 4.2119 3.6818 1.8824 0.80667 "s=−1\nDecrease duty" rounded,filled box #334A56 #F2F7F8
+node up 6.4202 3.6818 1.7775 0.80667 "s=+1\nIncrease duty" rounded,filled box #334A56 #F2F7F8
+node zero 7.948 4.6829 1.3575 0.80667 "s=0\nHold duty" rounded,filled box #334A56 #F2F7F8
+edge start init 4 2.073 14.289 2.073 14.205 2.073 14.113 2.073 14.02 solid #526B77
+edge init read 4 2.073 12.792 2.073 12.705 2.073 12.614 2.073 12.527 solid #526B77
+edge read valid 4 2.073 11.583 2.073 11.5 2.073 11.41 2.073 11.318 solid #526B77
+edge valid keep 4 1.6231 10.057 1.3928 9.8104 1.1179 9.5154 0.90907 9.2914 No 1.4096 9.6095 solid #526B77
+edge valid first 4 2.5271 10.057 2.7429 9.828 2.9976 9.5573 3.2016 9.3404 Yes 3.2125 9.6095 solid #526B77
+edge keep history 10 0.69353 8.6646 1.1557 7.5673 2.9619 3.2784 2.9619 3.2784 2.9619 3.2784 4.1424 2.3523 4.1424 2.3523 4.1424 2.3523 4.5703 2.184 5.0316 2.0025 solid #526B77
+edge first seed 4 3.4711 8.5747 3.3587 8.1962 3.1766 7.5828 3.0467 7.1453 Yes 3.5684 8.254 solid #526B77
+edge first dp 4 3.9648 8.6298 4.2542 8.4169 4.6482 8.1272 4.9467 7.9076 No 4.7081 8.254 solid #526B77
+edge seed apply 7 2.9155 6.2041 2.967 5.3248 3.0869 3.2784 3.0869 3.2784 3.0869 3.2784 3.9969 3.0856 4.826 2.9098 solid #526B77
+edge apply history 4 6.1563 2.3484 6.1563 2.2673 6.1563 2.1744 6.1563 2.0814 solid #526B77
+edge history out 4 6.1563 1.1371 6.1563 1.0517 6.1563 0.96037 6.1563 0.87185 solid #526B77
+edge out read 19 7.2072 0.71021 7.8697 0.9159 8.6008 1.1429 8.6008 1.1429 8.6008 1.1429 8.8091 4.2795 8.8091 4.2795 8.8091 4.2795 8.8091 5.0862 8.8091 5.0862 8.8091 5.0862 7.7952 7.0151 7.7952 7.0151 7.7952 7.0151 4.2952 11.187 4.2952 11.187 4.2952 11.187 3.815 11.359 3.3011 11.542 "Next update" 9.2309 5.6473 solid #526B77
+edge dp sign 4 5.3785 7.2047 5.3785 6.9047 5.3785 6.4734 5.3785 6.1429 Yes 5.5461 6.6118 solid #526B77
+edge dp zero 7 5.7435 7.3272 6.4156 6.894 7.7813 6.014 7.7813 6.014 7.7813 6.014 7.8354 5.5867 7.8819 5.2188 No 7.5864 6.6118 solid #526B77
+edge sign down 4 5.1806 5.3047 4.9988 5.0027 4.7265 4.5504 4.5168 4.2022 Yes 5.2013 4.6829 solid #526B77
+edge sign up 4 5.5552 5.3047 5.7169 5.004 5.9586 4.5543 6.1455 4.2067 No 6.2075 4.6829 solid #526B77
+edge down apply 4 4.9525 3.2717 5.1571 3.1623 5.3761 3.0452 5.5706 2.9412 solid #526B77
+edge up apply 4 6.3204 3.2747 6.2981 3.1866 6.2744 3.0933 6.2522 3.0058 solid #526B77
+edge zero apply 7 7.8179 4.2742 7.6824 3.8631 7.4896 3.2784 7.4896 3.2784 7.4896 3.2784 7.1372 3.1065 6.7947 2.9394 solid #526B77
+stop

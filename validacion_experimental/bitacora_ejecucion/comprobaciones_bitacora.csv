@@ -1,0 +1,825 @@
+﻿comprobacion,resultado,detalle
+175 corridas únicas,VERIFICADO,Un registro de bitácora por identificador de campaña.
+Mismos identificadores,VERIFICADO,La unión no pierde ni añade corridas.
+EXP-2026-001 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-002 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-003 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-004 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-005 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-006 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-007 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-008 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-009 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-010 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-011 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-012 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-013 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-014 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-015 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-016 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-017 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-018 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-019 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-020 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-021 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-022 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-023 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-024 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-025 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-026 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-027 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-028 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-029 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-030 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-031 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-032 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-033 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-034 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-035 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-036 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-037 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-038 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-039 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-040 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-041 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-042 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-043 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-044 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-045 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-046 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-047 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-048 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-049 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-050 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-051 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-052 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-053 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-054 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-055 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-056 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-057 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-058 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-059 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-060 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-061 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-062 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-063 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-064 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-065 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-066 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-067 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-068 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-069 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-070 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-071 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-072 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-073 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-074 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-075 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-076 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-077 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-078 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-079 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-080 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-081 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-082 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-083 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-084 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-085 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-086 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-087 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-088 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-089 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-090 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-091 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-092 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-093 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-094 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-095 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-096 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-097 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-098 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-099 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-100 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-101 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-102 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-103 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-104 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-105 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-106 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-107 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-108 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-109 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-110 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-111 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-112 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-113 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-114 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-115 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-116 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-117 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-118 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-119 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-120 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-121 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-122 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-123 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-124 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-125 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-126 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-127 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-128 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-129 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-130 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-131 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-132 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-133 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-134 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-135 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-136 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-137 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-138 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-139 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-140 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-141 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-142 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-143 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-144 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-145 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-146 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-147 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-148 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-149 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-150 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-151 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-152 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-153 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-154 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-155 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-156 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-157 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-158 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-159 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-160 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-161 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-162 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-163 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-164 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-165 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-166 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-167 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-168 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-169 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-170 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-171 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-172 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-173 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-174 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+EXP-2026-175 / campaña,VERIFICADO,Coincidencia literal de 11 campos con CSV1.
+35 grupos con cinco repeticiones,VERIFICADO,Siete algoritmos por cinco perfiles.
+25 bloques,VERIFICADO,Cada bloque contiene siete algoritmos distintos.
+BLK-E1-R1 / composición,VERIFICADO,Se conserva el orden documentado; su distribución no prueba por sí sola el generador aleatorio.
+BLK-E1-R1 / energía GMPP,VERIFICADO,"Referencia compartida por los siete ensayos, conforme al registro 7."
+BLK-E1-R1 / barridos,VERIFICADO,Temperaturas pre/post y deriva coinciden con el registro 7.
+BLK-E1-R1 / rango térmico,VERIFICADO,Extremos de temperatura de las siete corridas.
+EXP-2026-003 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-003 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-010 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-010 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-074 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-074 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-115 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-115 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-144 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-144 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-164 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-164 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-173 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-173 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+BLK-E1-R1 / secuencia,VERIFICADO,Sin solapamientos de corridas dentro del bloque.
+BLK-E1-R2 / composición,VERIFICADO,Se conserva el orden documentado; su distribución no prueba por sí sola el generador aleatorio.
+BLK-E1-R2 / energía GMPP,VERIFICADO,"Referencia compartida por los siete ensayos, conforme al registro 7."
+BLK-E1-R2 / barridos,VERIFICADO,Temperaturas pre/post y deriva coinciden con el registro 7.
+BLK-E1-R2 / rango térmico,VERIFICADO,Extremos de temperatura de las siete corridas.
+EXP-2026-021 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-021 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-036 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-036 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-042 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-042 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-101 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-101 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-126 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-126 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-140 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-140 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-161 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-161 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+BLK-E1-R2 / secuencia,VERIFICADO,Sin solapamientos de corridas dentro del bloque.
+BLK-E1-R3 / composición,VERIFICADO,Se conserva el orden documentado; su distribución no prueba por sí sola el generador aleatorio.
+BLK-E1-R3 / energía GMPP,VERIFICADO,"Referencia compartida por los siete ensayos, conforme al registro 7."
+BLK-E1-R3 / barridos,VERIFICADO,Temperaturas pre/post y deriva coinciden con el registro 7.
+BLK-E1-R3 / rango térmico,VERIFICADO,Extremos de temperatura de las siete corridas.
+EXP-2026-056 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-056 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-071 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-071 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-097 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-097 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-099 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-099 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-123 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-123 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-125 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-125 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-137 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-137 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+BLK-E1-R3 / secuencia,VERIFICADO,Sin solapamientos de corridas dentro del bloque.
+BLK-E1-R4 / composición,VERIFICADO,Se conserva el orden documentado; su distribución no prueba por sí sola el generador aleatorio.
+BLK-E1-R4 / energía GMPP,VERIFICADO,"Referencia compartida por los siete ensayos, conforme al registro 7."
+BLK-E1-R4 / barridos,VERIFICADO,Temperaturas pre/post y deriva coinciden con el registro 7.
+BLK-E1-R4 / rango térmico,VERIFICADO,Extremos de temperatura de las siete corridas.
+EXP-2026-082 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-082 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-083 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-083 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-121 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-121 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-136 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-136 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-149 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-149 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-153 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-153 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-166 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-166 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+BLK-E1-R4 / secuencia,VERIFICADO,Sin solapamientos de corridas dentro del bloque.
+BLK-E1-R5 / composición,VERIFICADO,Se conserva el orden documentado; su distribución no prueba por sí sola el generador aleatorio.
+BLK-E1-R5 / energía GMPP,VERIFICADO,"Referencia compartida por los siete ensayos, conforme al registro 7."
+BLK-E1-R5 / barridos,VERIFICADO,Temperaturas pre/post y deriva coinciden con el registro 7.
+BLK-E1-R5 / rango térmico,VERIFICADO,Extremos de temperatura de las siete corridas.
+EXP-2026-011 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-011 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-039 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-039 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-079 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-079 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-081 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-081 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-107 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-107 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-114 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-114 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-175 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-175 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+BLK-E1-R5 / secuencia,VERIFICADO,Sin solapamientos de corridas dentro del bloque.
+BLK-U2-R1 / composición,VERIFICADO,Se conserva el orden documentado; su distribución no prueba por sí sola el generador aleatorio.
+BLK-U2-R1 / energía GMPP,VERIFICADO,"Referencia compartida por los siete ensayos, conforme al registro 7."
+BLK-U2-R1 / barridos,VERIFICADO,Temperaturas pre/post y deriva coinciden con el registro 7.
+BLK-U2-R1 / rango térmico,VERIFICADO,Extremos de temperatura de las siete corridas.
+EXP-2026-005 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-005 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-014 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-014 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-053 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-053 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-089 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-089 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-110 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-110 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-141 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-141 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-163 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-163 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+BLK-U2-R1 / secuencia,VERIFICADO,Sin solapamientos de corridas dentro del bloque.
+BLK-U2-R2 / composición,VERIFICADO,Se conserva el orden documentado; su distribución no prueba por sí sola el generador aleatorio.
+BLK-U2-R2 / energía GMPP,VERIFICADO,"Referencia compartida por los siete ensayos, conforme al registro 7."
+BLK-U2-R2 / barridos,VERIFICADO,Temperaturas pre/post y deriva coinciden con el registro 7.
+BLK-U2-R2 / rango térmico,VERIFICADO,Extremos de temperatura de las siete corridas.
+EXP-2026-025 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-025 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-037 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-037 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-038 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-038 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-070 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-070 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-078 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-078 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-124 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-124 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-138 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-138 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+BLK-U2-R2 / secuencia,VERIFICADO,Sin solapamientos de corridas dentro del bloque.
+BLK-U2-R3 / composición,VERIFICADO,Se conserva el orden documentado; su distribución no prueba por sí sola el generador aleatorio.
+BLK-U2-R3 / energía GMPP,VERIFICADO,"Referencia compartida por los siete ensayos, conforme al registro 7."
+BLK-U2-R3 / barridos,VERIFICADO,Temperaturas pre/post y deriva coinciden con el registro 7.
+BLK-U2-R3 / rango térmico,VERIFICADO,Extremos de temperatura de las siete corridas.
+EXP-2026-023 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-023 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-027 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-027 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-060 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-060 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-086 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-086 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-092 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-092 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-139 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-139 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-154 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-154 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+BLK-U2-R3 / secuencia,VERIFICADO,Sin solapamientos de corridas dentro del bloque.
+BLK-U2-R4 / composición,VERIFICADO,Se conserva el orden documentado; su distribución no prueba por sí sola el generador aleatorio.
+BLK-U2-R4 / energía GMPP,VERIFICADO,"Referencia compartida por los siete ensayos, conforme al registro 7."
+BLK-U2-R4 / barridos,VERIFICADO,Temperaturas pre/post y deriva coinciden con el registro 7.
+BLK-U2-R4 / rango térmico,VERIFICADO,Extremos de temperatura de las siete corridas.
+EXP-2026-001 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-001 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-016 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-016 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-049 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-049 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-054 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-054 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-059 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-059 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-073 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-073 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-075 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-075 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+BLK-U2-R4 / secuencia,VERIFICADO,Sin solapamientos de corridas dentro del bloque.
+BLK-U2-R5 / composición,VERIFICADO,Se conserva el orden documentado; su distribución no prueba por sí sola el generador aleatorio.
+BLK-U2-R5 / energía GMPP,VERIFICADO,"Referencia compartida por los siete ensayos, conforme al registro 7."
+BLK-U2-R5 / barridos,VERIFICADO,Temperaturas pre/post y deriva coinciden con el registro 7.
+BLK-U2-R5 / rango térmico,VERIFICADO,Extremos de temperatura de las siete corridas.
+EXP-2026-008 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-008 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-009 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-009 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-030 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-030 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-033 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-033 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-116 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-116 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-158 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-158 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-172 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-172 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+BLK-U2-R5 / secuencia,VERIFICADO,Sin solapamientos de corridas dentro del bloque.
+BLK-X1-R1 / composición,VERIFICADO,Se conserva el orden documentado; su distribución no prueba por sí sola el generador aleatorio.
+BLK-X1-R1 / energía GMPP,VERIFICADO,"Referencia compartida por los siete ensayos, conforme al registro 7."
+BLK-X1-R1 / barridos,VERIFICADO,Temperaturas pre/post y deriva coinciden con el registro 7.
+BLK-X1-R1 / rango térmico,VERIFICADO,Extremos de temperatura de las siete corridas.
+EXP-2026-045 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-045 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-048 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-048 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-057 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-057 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-066 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-066 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-100 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-100 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-122 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-122 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-160 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-160 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+BLK-X1-R1 / secuencia,VERIFICADO,Sin solapamientos de corridas dentro del bloque.
+BLK-X1-R2 / composición,VERIFICADO,Se conserva el orden documentado; su distribución no prueba por sí sola el generador aleatorio.
+BLK-X1-R2 / energía GMPP,VERIFICADO,"Referencia compartida por los siete ensayos, conforme al registro 7."
+BLK-X1-R2 / barridos,VERIFICADO,Temperaturas pre/post y deriva coinciden con el registro 7.
+BLK-X1-R2 / rango térmico,VERIFICADO,Extremos de temperatura de las siete corridas.
+EXP-2026-002 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-002 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-006 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-006 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-055 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-055 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-072 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-072 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-118 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-118 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-128 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-128 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-145 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-145 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+BLK-X1-R2 / secuencia,VERIFICADO,Sin solapamientos de corridas dentro del bloque.
+BLK-X1-R3 / composición,VERIFICADO,Se conserva el orden documentado; su distribución no prueba por sí sola el generador aleatorio.
+BLK-X1-R3 / energía GMPP,VERIFICADO,"Referencia compartida por los siete ensayos, conforme al registro 7."
+BLK-X1-R3 / barridos,VERIFICADO,Temperaturas pre/post y deriva coinciden con el registro 7.
+BLK-X1-R3 / rango térmico,VERIFICADO,Extremos de temperatura de las siete corridas.
+EXP-2026-017 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-017 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-024 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-024 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-032 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-032 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-046 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-046 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-047 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-047 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-146 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-146 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-150 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-150 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+BLK-X1-R3 / secuencia,VERIFICADO,Sin solapamientos de corridas dentro del bloque.
+BLK-X1-R4 / composición,VERIFICADO,Se conserva el orden documentado; su distribución no prueba por sí sola el generador aleatorio.
+BLK-X1-R4 / energía GMPP,VERIFICADO,"Referencia compartida por los siete ensayos, conforme al registro 7."
+BLK-X1-R4 / barridos,VERIFICADO,Temperaturas pre/post y deriva coinciden con el registro 7.
+BLK-X1-R4 / rango térmico,VERIFICADO,Extremos de temperatura de las siete corridas.
+EXP-2026-026 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-026 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-029 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-029 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-051 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-051 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-058 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-058 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-135 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-135 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-157 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-157 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-165 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-165 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+BLK-X1-R4 / secuencia,VERIFICADO,Sin solapamientos de corridas dentro del bloque.
+BLK-X1-R5 / composición,VERIFICADO,Se conserva el orden documentado; su distribución no prueba por sí sola el generador aleatorio.
+BLK-X1-R5 / energía GMPP,VERIFICADO,"Referencia compartida por los siete ensayos, conforme al registro 7."
+BLK-X1-R5 / barridos,VERIFICADO,Temperaturas pre/post y deriva coinciden con el registro 7.
+BLK-X1-R5 / rango térmico,VERIFICADO,Extremos de temperatura de las siete corridas.
+EXP-2026-063 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-063 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-093 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-093 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-106 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-106 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-119 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-119 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-132 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-132 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-133 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-133 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-143 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-143 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+BLK-X1-R5 / secuencia,VERIFICADO,Sin solapamientos de corridas dentro del bloque.
+BLK-X3-R1 / composición,VERIFICADO,Se conserva el orden documentado; su distribución no prueba por sí sola el generador aleatorio.
+BLK-X3-R1 / energía GMPP,VERIFICADO,"Referencia compartida por los siete ensayos, conforme al registro 7."
+BLK-X3-R1 / barridos,VERIFICADO,Temperaturas pre/post y deriva coinciden con el registro 7.
+BLK-X3-R1 / rango térmico,VERIFICADO,Extremos de temperatura de las siete corridas.
+EXP-2026-031 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-031 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-102 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-102 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-103 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-103 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-105 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-105 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-130 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-130 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-162 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-162 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-174 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-174 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+BLK-X3-R1 / secuencia,VERIFICADO,Sin solapamientos de corridas dentro del bloque.
+BLK-X3-R2 / composición,VERIFICADO,Se conserva el orden documentado; su distribución no prueba por sí sola el generador aleatorio.
+BLK-X3-R2 / energía GMPP,VERIFICADO,"Referencia compartida por los siete ensayos, conforme al registro 7."
+BLK-X3-R2 / barridos,VERIFICADO,Temperaturas pre/post y deriva coinciden con el registro 7.
+BLK-X3-R2 / rango térmico,VERIFICADO,Extremos de temperatura de las siete corridas.
+EXP-2026-018 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-018 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-019 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-019 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-040 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-040 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-052 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-052 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-111 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-111 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-112 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-112 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-148 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-148 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+BLK-X3-R2 / secuencia,VERIFICADO,Sin solapamientos de corridas dentro del bloque.
+BLK-X3-R3 / composición,VERIFICADO,Se conserva el orden documentado; su distribución no prueba por sí sola el generador aleatorio.
+BLK-X3-R3 / energía GMPP,VERIFICADO,"Referencia compartida por los siete ensayos, conforme al registro 7."
+BLK-X3-R3 / barridos,VERIFICADO,Temperaturas pre/post y deriva coinciden con el registro 7.
+BLK-X3-R3 / rango térmico,VERIFICADO,Extremos de temperatura de las siete corridas.
+EXP-2026-022 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-022 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-044 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-044 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-067 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-067 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-069 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-069 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-113 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-113 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-155 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-155 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-156 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-156 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+BLK-X3-R3 / secuencia,VERIFICADO,Sin solapamientos de corridas dentro del bloque.
+BLK-X3-R4 / composición,VERIFICADO,Se conserva el orden documentado; su distribución no prueba por sí sola el generador aleatorio.
+BLK-X3-R4 / energía GMPP,VERIFICADO,"Referencia compartida por los siete ensayos, conforme al registro 7."
+BLK-X3-R4 / barridos,VERIFICADO,Temperaturas pre/post y deriva coinciden con el registro 7.
+BLK-X3-R4 / rango térmico,VERIFICADO,Extremos de temperatura de las siete corridas.
+EXP-2026-065 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-065 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-094 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-094 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-104 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-104 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-109 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-109 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-129 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-129 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-170 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-170 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-171 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-171 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+BLK-X3-R4 / secuencia,VERIFICADO,Sin solapamientos de corridas dentro del bloque.
+BLK-X3-R5 / composición,VERIFICADO,Se conserva el orden documentado; su distribución no prueba por sí sola el generador aleatorio.
+BLK-X3-R5 / energía GMPP,VERIFICADO,"Referencia compartida por los siete ensayos, conforme al registro 7."
+BLK-X3-R5 / barridos,VERIFICADO,Temperaturas pre/post y deriva coinciden con el registro 7.
+BLK-X3-R5 / rango térmico,VERIFICADO,Extremos de temperatura de las siete corridas.
+EXP-2026-004 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-004 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-041 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-041 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-077 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-077 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-084 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-084 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-090 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-090 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-091 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-091 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-159 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-159 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+BLK-X3-R5 / secuencia,VERIFICADO,Sin solapamientos de corridas dentro del bloque.
+BLK-X5-R1 / composición,VERIFICADO,Se conserva el orden documentado; su distribución no prueba por sí sola el generador aleatorio.
+BLK-X5-R1 / energía GMPP,VERIFICADO,"Referencia compartida por los siete ensayos, conforme al registro 7."
+BLK-X5-R1 / barridos,VERIFICADO,Temperaturas pre/post y deriva coinciden con el registro 7.
+BLK-X5-R1 / rango térmico,VERIFICADO,Extremos de temperatura de las siete corridas.
+EXP-2026-013 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-013 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-034 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-034 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-080 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-080 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-096 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-096 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-108 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-108 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-142 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-142 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-167 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-167 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+BLK-X5-R1 / secuencia,VERIFICADO,Sin solapamientos de corridas dentro del bloque.
+BLK-X5-R2 / composición,VERIFICADO,Se conserva el orden documentado; su distribución no prueba por sí sola el generador aleatorio.
+BLK-X5-R2 / energía GMPP,VERIFICADO,"Referencia compartida por los siete ensayos, conforme al registro 7."
+BLK-X5-R2 / barridos,VERIFICADO,Temperaturas pre/post y deriva coinciden con el registro 7.
+BLK-X5-R2 / rango térmico,VERIFICADO,Extremos de temperatura de las siete corridas.
+EXP-2026-007 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-007 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-012 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-012 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-015 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-015 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-020 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-020 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-061 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-061 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-147 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-147 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-169 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-169 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+BLK-X5-R2 / secuencia,VERIFICADO,Sin solapamientos de corridas dentro del bloque.
+BLK-X5-R3 / composición,VERIFICADO,Se conserva el orden documentado; su distribución no prueba por sí sola el generador aleatorio.
+BLK-X5-R3 / energía GMPP,VERIFICADO,"Referencia compartida por los siete ensayos, conforme al registro 7."
+BLK-X5-R3 / barridos,VERIFICADO,Temperaturas pre/post y deriva coinciden con el registro 7.
+BLK-X5-R3 / rango térmico,VERIFICADO,Extremos de temperatura de las siete corridas.
+EXP-2026-076 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-076 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-088 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-088 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-117 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-117 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-120 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-120 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-131 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-131 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-151 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-151 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-168 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-168 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+BLK-X5-R3 / secuencia,VERIFICADO,Sin solapamientos de corridas dentro del bloque.
+BLK-X5-R4 / composición,VERIFICADO,Se conserva el orden documentado; su distribución no prueba por sí sola el generador aleatorio.
+BLK-X5-R4 / energía GMPP,VERIFICADO,"Referencia compartida por los siete ensayos, conforme al registro 7."
+BLK-X5-R4 / barridos,VERIFICADO,Temperaturas pre/post y deriva coinciden con el registro 7.
+BLK-X5-R4 / rango térmico,VERIFICADO,Extremos de temperatura de las siete corridas.
+EXP-2026-050 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-050 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-064 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-064 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-068 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-068 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-085 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-085 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-095 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-095 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-098 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-098 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-127 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-127 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+BLK-X5-R4 / secuencia,VERIFICADO,Sin solapamientos de corridas dentro del bloque.
+BLK-X5-R5 / composición,VERIFICADO,Se conserva el orden documentado; su distribución no prueba por sí sola el generador aleatorio.
+BLK-X5-R5 / energía GMPP,VERIFICADO,"Referencia compartida por los siete ensayos, conforme al registro 7."
+BLK-X5-R5 / barridos,VERIFICADO,Temperaturas pre/post y deriva coinciden con el registro 7.
+BLK-X5-R5 / rango térmico,VERIFICADO,Extremos de temperatura de las siete corridas.
+EXP-2026-028 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-028 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-035 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-035 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-043 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-043 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-062 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-062 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-087 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-087 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-134 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-134 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+EXP-2026-152 / tiempos,VERIFICADO,Hora UTC−05:00; duración coincidente con el perfil.
+EXP-2026-152 / muestras esperadas,VERIFICADO,Conteo programado con ambos extremos; no se interpreta como contador medido ni WCET.
+BLK-X5-R5 / secuencia,VERIFICADO,Sin solapamientos de corridas dentro del bloque.
+P&O / catálogo,VERIFICADO,Enumeración de bitácora aclarada por los autores; no corresponde al protocolo serie.
+P&O / despacho,VERIFICADO,main/mppt_control.c transforma mode−MODE_PO al índice interno.
+P&O / fuente,VERIFICADO,Archivo C existente y asociado por nombre de estrategia.
+P&O / MATLAB,VERIFICADO,Núcleo MATLAB conservado y coincidente con el manifiesto de parámetros.
+P&O / memoria-adaptación,VERIFICADO,cfg(12) y cfg(13) del manifiesto de configuración.
+P&O / ganancia-paso,VERIFICADO,Parámetro seleccionado conservado.
+INC / catálogo,VERIFICADO,Enumeración de bitácora aclarada por los autores; no corresponde al protocolo serie.
+INC / despacho,VERIFICADO,main/mppt_control.c transforma mode−MODE_PO al índice interno.
+INC / fuente,VERIFICADO,Archivo C existente y asociado por nombre de estrategia.
+INC / MATLAB,VERIFICADO,Núcleo MATLAB conservado y coincidente con el manifiesto de parámetros.
+INC / memoria-adaptación,VERIFICADO,cfg(12) y cfg(13) del manifiesto de configuración.
+INC / ganancia-paso,VERIFICADO,Parámetro seleccionado conservado.
+Meng V/I / catálogo,VERIFICADO,Enumeración de bitácora aclarada por los autores; no corresponde al protocolo serie.
+Meng V/I / despacho,VERIFICADO,main/mppt_control.c transforma mode−MODE_PO al índice interno.
+Meng V/I / fuente,VERIFICADO,Archivo C existente y asociado por nombre de estrategia.
+Meng V/I / MATLAB,VERIFICADO,Núcleo MATLAB conservado y coincidente con el manifiesto de parámetros.
+Meng V/I / memoria-adaptación,VERIFICADO,cfg(12) y cfg(13) del manifiesto de configuración.
+Meng V/I / ganancia-paso,VERIFICADO,Parámetro seleccionado conservado.
+Adaptive Meng / catálogo,VERIFICADO,Enumeración de bitácora aclarada por los autores; no corresponde al protocolo serie.
+Adaptive Meng / despacho,VERIFICADO,main/mppt_control.c transforma mode−MODE_PO al índice interno.
+Adaptive Meng / fuente,VERIFICADO,Archivo C existente y asociado por nombre de estrategia.
+Adaptive Meng / MATLAB,VERIFICADO,Núcleo MATLAB conservado y coincidente con el manifiesto de parámetros.
+Adaptive Meng / memoria-adaptación,VERIFICADO,cfg(12) y cfg(13) del manifiesto de configuración.
+Adaptive Meng / ganancia-paso,VERIFICADO,Parámetro seleccionado conservado.
+P&O with probing / catálogo,VERIFICADO,Enumeración de bitácora aclarada por los autores; no corresponde al protocolo serie.
+P&O with probing / despacho,VERIFICADO,main/mppt_control.c transforma mode−MODE_PO al índice interno.
+P&O with probing / fuente,VERIFICADO,Archivo C existente y asociado por nombre de estrategia.
+P&O with probing / MATLAB,VERIFICADO,Núcleo MATLAB conservado y coincidente con el manifiesto de parámetros.
+P&O with probing / memoria-adaptación,VERIFICADO,cfg(12) y cfg(13) del manifiesto de configuración.
+P&O with probing / ganancia-paso,VERIFICADO,Parámetro seleccionado conservado.
+P&O with probing / sondeo,VERIFICADO,La desactivación afecta al sondeo periódico.
+Adaptive Meng with probing / catálogo,VERIFICADO,Enumeración de bitácora aclarada por los autores; no corresponde al protocolo serie.
+Adaptive Meng with probing / despacho,VERIFICADO,main/mppt_control.c transforma mode−MODE_PO al índice interno.
+Adaptive Meng with probing / fuente,VERIFICADO,Archivo C existente y asociado por nombre de estrategia.
+Adaptive Meng with probing / MATLAB,VERIFICADO,Núcleo MATLAB conservado y coincidente con el manifiesto de parámetros.
+Adaptive Meng with probing / memoria-adaptación,VERIFICADO,cfg(12) y cfg(13) del manifiesto de configuración.
+Adaptive Meng with probing / ganancia-paso,VERIFICADO,Parámetro seleccionado conservado.
+Adaptive Meng with probing / sondeo,VERIFICADO,La desactivación afecta al sondeo periódico.
+Adaptive Meng without periodic probing / catálogo,VERIFICADO,Enumeración de bitácora aclarada por los autores; no corresponde al protocolo serie.
+Adaptive Meng without periodic probing / despacho,VERIFICADO,main/mppt_control.c transforma mode−MODE_PO al índice interno.
+Adaptive Meng without periodic probing / fuente,VERIFICADO,Archivo C existente y asociado por nombre de estrategia.
+Adaptive Meng without periodic probing / MATLAB,VERIFICADO,Núcleo MATLAB conservado y coincidente con el manifiesto de parámetros.
+Adaptive Meng without periodic probing / memoria-adaptación,VERIFICADO,cfg(12) y cfg(13) del manifiesto de configuración.
+Adaptive Meng without periodic probing / ganancia-paso,VERIFICADO,Parámetro seleccionado conservado.
+Adaptive Meng without periodic probing / sondeo,VERIFICADO,La desactivación afecta al sondeo periódico.
+Ablación / configuración,VERIFICADO,La única diferencia de configuración entre ambas variantes es cfg(10)=1/0.
+Adaptive Meng with probing / auditoría-retorno,VERIFICADO,Los campos de habilitación no se interpretan como todo el vector cfg: la auditoría y recuperación permanecen activas.
+Adaptive Meng without periodic probing / auditoría-retorno,VERIFICADO,Los campos de habilitación no se interpretan como todo el vector cfg: la auditoría y recuperación permanecen activas.
+Construcción / CMakeLists.txt,VERIFICADO,Archivo de construcción o configuración conservado; no se ejecuta una nueva compilación ESP-IDF.
+Construcción / main/mppt_config.h,VERIFICADO,Archivo de construcción o configuración conservado; no se ejecuta una nueva compilación ESP-IDF.
+Construcción / sdkconfig,VERIFICADO,Archivo de construcción o configuración conservado; no se ejecuta una nueva compilación ESP-IDF.
+Construcción / dependencies.lock,VERIFICADO,Archivo de construcción o configuración conservado; no se ejecuta una nueva compilación ESP-IDF.
+Construcción / referencias del registro,VERIFICADO,Las 175 filas remiten al mismo conjunto de cuatro archivos existente.
+Hardware / configuración,VERIFICADO,"I2C, shunt, reloj MCPWM y periodo MPPT programados coinciden con la configuración conservada."
+PWM / frecuencia nominal,VERIFICADO,Frecuencia calculada de los ticks configurados; no se presenta como medición de osciloscopio.
+Git / referencia común,VERIFICADO,Commit contrastado por API GitHub y por identidad de contenido de 85 archivos.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/CMakeLists.txt,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/CMakeLists.txt,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/minOrMax.c,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/minOrMax.h,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mod.c,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mod.h,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_combinacion_mejorada_50w.c,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_combinacion_mejorada_50w.h,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_extendido_50w.c,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_extendido_50w.h,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference.c,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference.h,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference_data.h,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference_initialize.c,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference_initialize.h,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference_terminate.c,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference_terminate.h,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference_types.h,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_unificado_50w.c,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_unificado_50w.h,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/rtGetInf.c,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/rtGetInf.h,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/rtGetNaN.c,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/rtGetNaN.h,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/rt_nonfinite.c,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/rt_nonfinite.h,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/rtwtypes.h,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/adaptive_meng_mppt.h,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/adaptive_meng_with_probing_mppt.h,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/adaptive_meng_without_probing_mppt.h,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/additional_mppt.h,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/ina226_port.h,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/inc_mppt.h,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/meng_vi_mppt.h,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/model_output.h,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/mppt.h,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/mppt_parameters.h,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/po_mppt.h,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/po_with_probing_mppt.h,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/pwm_mapping.h,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/adaptive_meng_mppt.c,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/adaptive_meng_with_probing_mppt.c,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/adaptive_meng_without_probing_mppt.c,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/ina226_port.c,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/inc_mppt.c,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/local_article.c,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/meng_vi_mppt.c,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/model_output.c,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/mppt.c,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/po_mppt.c,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/po_with_probing_mppt.c,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/pwm_mapping.c,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/dependencies.lock,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/main/CMakeLists.txt,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/main/acquisition_gate.c,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/main/acquisition_gate.h,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/main/acquisition_pipeline.c,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/main/acquisition_pipeline.h,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/main/acquisition_worker.c,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/main/acquisition_worker.h,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/main/environment_sensors.c,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/main/environment_sensors.h,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/main/environment_state.c,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/main/environment_state.h,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/main/idf_component.yml,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/main/ina226_bus.c,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/main/ina226_bus.h,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/main/load_trial.c,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/main/load_trial.h,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/main/load_trial_worker.c,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/main/load_trial_worker.h,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/main/main.c,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/main/mosfet_pwm.c,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/main/mosfet_pwm.h,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/main/mppt_config.h,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/main/mppt_control.c,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/main/mppt_control.h,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/main/mppt_hot.lf,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/main/mppt_loads.c,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/main/mppt_loads.h,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/main/quiet_window.c,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/main/serial_link.c,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/main/serial_link.h,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/sdkconfig,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / firmware/MPPT_ESP32-S3_7_algoritmos/sdkconfig.defaults,VERIFICADO,SHA-256 local y Git blob contrastados con el commit archivado.
+Git / cronología,VERIFICADO,El commit del 17/11/2026 es el depósito posterior de fuentes; no es una marca de grabación durante ensayos del 12–13/11.
+Trazas / ocho IDs,VERIFICADO,"Solo ocho ensayos de repetición 3, en X1 y X3; los otros 167 conservan únicamente el resumen."
+EXP-2026-022 / columna de traza,VERIFICADO,Columna y tamaño de serie existentes; no se reconstruyen señales ausentes.
+EXP-2026-022 / identificador en CSV3,VERIFICADO,La columna de potencia elegida pertenece al mismo identificador de corrida en todas las muestras.
+EXP-2026-022 / tau95,VERIFICADO,Coincidencia con la rectificación archivada; no se extrapola a ensayos sin traza.
+EXP-2026-024 / columna de traza,VERIFICADO,Columna y tamaño de serie existentes; no se reconstruyen señales ausentes.
+EXP-2026-024 / identificador en CSV3,VERIFICADO,La columna de potencia elegida pertenece al mismo identificador de corrida en todas las muestras.
+EXP-2026-024 / tau95,VERIFICADO,Coincidencia con la rectificación archivada; no se extrapola a ensayos sin traza.
+EXP-2026-032 / columna de traza,VERIFICADO,Columna y tamaño de serie existentes; no se reconstruyen señales ausentes.
+EXP-2026-032 / identificador en CSV3,VERIFICADO,La columna de potencia elegida pertenece al mismo identificador de corrida en todas las muestras.
+EXP-2026-032 / tau95,VERIFICADO,Coincidencia con la rectificación archivada; no se extrapola a ensayos sin traza.
+EXP-2026-044 / columna de traza,VERIFICADO,Columna y tamaño de serie existentes; no se reconstruyen señales ausentes.
+EXP-2026-044 / identificador en CSV3,VERIFICADO,La columna de potencia elegida pertenece al mismo identificador de corrida en todas las muestras.
+EXP-2026-044 / tau95,VERIFICADO,Coincidencia con la rectificación archivada; no se extrapola a ensayos sin traza.
+EXP-2026-046 / columna de traza,VERIFICADO,Columna y tamaño de serie existentes; no se reconstruyen señales ausentes.
+EXP-2026-046 / identificador en CSV3,VERIFICADO,La columna de potencia elegida pertenece al mismo identificador de corrida en todas las muestras.
+EXP-2026-046 / tau95,VERIFICADO,Coincidencia con la rectificación archivada; no se extrapola a ensayos sin traza.
+EXP-2026-047 / columna de traza,VERIFICADO,Columna y tamaño de serie existentes; no se reconstruyen señales ausentes.
+EXP-2026-047 / identificador en CSV3,VERIFICADO,La columna de potencia elegida pertenece al mismo identificador de corrida en todas las muestras.
+EXP-2026-047 / tau95,VERIFICADO,Coincidencia con la rectificación archivada; no se extrapola a ensayos sin traza.
+EXP-2026-155 / columna de traza,VERIFICADO,Columna y tamaño de serie existentes; no se reconstruyen señales ausentes.
+EXP-2026-155 / identificador en CSV3,VERIFICADO,La columna de potencia elegida pertenece al mismo identificador de corrida en todas las muestras.
+EXP-2026-155 / tau95,VERIFICADO,Coincidencia con la rectificación archivada; no se extrapola a ensayos sin traza.
+EXP-2026-156 / columna de traza,VERIFICADO,Columna y tamaño de serie existentes; no se reconstruyen señales ausentes.
+EXP-2026-156 / identificador en CSV3,VERIFICADO,La columna de potencia elegida pertenece al mismo identificador de corrida en todas las muestras.
+EXP-2026-156 / tau95,VERIFICADO,Coincidencia con la rectificación archivada; no se extrapola a ensayos sin traza.
+Curvas I–V,VERIFICADO,Se conservan las 15 curvas de 100 puntos de la repetición 3.
+F20 / equivalencia archivada,VERIFICADO,"La referencia de la bitácora es una prueba de lógica archivada, no una nueva medición física."
+Entradas originales intactas,VERIFICADO,La verificación solo escribe resultados derivados.

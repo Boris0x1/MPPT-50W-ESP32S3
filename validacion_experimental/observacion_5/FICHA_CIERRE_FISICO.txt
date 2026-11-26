@@ -1,0 +1,22 @@
+DOCUMENTO HISTÓRICO DE UNA ETAPA ANTERIOR
+El dictamen vigente incorpora los registros térmicos y de barridos posteriores.
+Consultar DICTAMEN_FINAL_OBSERVACION_5.txt y cierre_bloques_verificacion.json.
+
+INFORMACIÓN MÍNIMA PARA APLICAR EL PRESUPUESTO DE S4 AL MONTAJE
+
+1. Medida de corriente: lectura usada (voltaje de shunt o registro de corriente),
+   valor de conversión a amperios y resistencia usada al configurar esa conversión.
+   El ejemplo entregado al implementador utiliza 0.01 ohm y 0.00025 A por unidad,
+   pero el ejemplo no acredita por sí solo la configuración de la campaña.
+
+2. Shunt R010: referencia/fabricante o documento que permita acotar TCR y temperatura
+   de operación, o un límite de resistencia efectiva sustentado. La tolerancia
+   nominal de 1 % ya está registrada; no se pide volver a comunicar ese mismo dato.
+
+3. Referencia: cómo se asociaron las ventanas de barrido a cada corrida y si ambas
+   energías utilizaron la misma base de tiempo y escala de medida. No se exige un
+   coeficiente de correlación medido si se documenta una envolvente conservadora.
+
+Esta información permite decidir si las hipótesis de S4 se cumplen o qué términos
+se deben ampliar. No se solicita inventar calibraciones ni repetir por defecto
+las 175 corridas. Las estadísticas y los CSV originales se conservan.

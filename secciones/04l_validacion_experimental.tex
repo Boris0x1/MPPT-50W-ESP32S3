@@ -1,0 +1,72 @@
+\section{Validación experimental ampliada y alcance de la evidencia}\label{sec:validacion_experimental}
+\subsection{Campaña, ablación y procedimiento de integración}\label{sec:campana_fuentes}
+\input{secciones/04k_plataforma_esp32}
+El banco de ensayo utiliza tres zonas LED independientes, una por cada grupo de 11 celdas, con drivers atenuables programados: escalones comunes en E1, rampas en U2 y niveles distintos por zona en X1, X3 y X5. Las condiciones se caracterizan mediante barridos I--V, sin calibrar la iluminación en W/m$^2$; las irradiancias de la Tabla~\ref{tab:casos} corresponden al modelo numérico. En CN2 se conectan 20 $\Omega$ en serie con 10 $\Omega$ puenteados por MOSFET. El puente cerrado mantiene 20 $\Omega$ en los perfiles fijos; en X1 se abre en 1,67 s para obtener 30 $\Omega$ y se cierra en 3,17 s para volver a 20 $\Omega$. La descripción del procedimiento se incorpora en esta revisión y se distingue de una bitácora contemporánea. La temperatura se informa a partir de las lecturas conservadas, sin atribuirla a un efecto térmico de los LED medido por separado.
+
+La campaña experimental con ESP32-S3 comprende siete controladores, cinco perfiles (E1, U2, X1, X3 y X5) y cinco repeticiones por combinación, para un total de 175 corridas. Se comparan P\&O e INC ($h=0{,}004$), Meng V/I, Adaptive Meng, P\&O with probing, Adaptive Meng with probing y Adaptive Meng without periodic probing. El antecedente de P\&O/Meng with probing se conserva por separado. La auditoría de los CSV confirma los 175 identificadores únicos, las 35 celdas completas y las estadísticas energéticas dentro del redondeo.
+
+La ablación experimental se define retirando exclusivamente el sondeo periódico programado de Adaptive Meng with probing. El protocolo conserva el núcleo Adaptive Meng, $\kappa=0{,}024$, adaptación y contracción del paso, memoria y pausa acotada, retención de tensión, recuperación ante cambios, retorno acelerado, auditorías globales completas y límites de duty. Adaptive Meng mantiene $\kappa=0{,}032$. La contraparte numérica se comprueba en cuatro pares MAT archivados que comparten código final, planta y condiciones, con diferencia exclusiva en \texttt{cfg(10)} (1 frente a 0).
+
+Se calcula $\eta_E=100E_{PV}/E_{GMPP}$ por corrida, según la ecuación~\eqref{eq:eta}. En las trazas, ambas energías se integran por la regla trapezoidal sobre el mismo tiempo relativo. Hay 2001 muestras en X1 (0--\SI{4}{s}) y 3001 en X3 (0--\SI{6}{s}), separadas \SI{2}{ms}. Las ocho trazas corresponden a la repetición 3 de cuatro controles. Las estadísticas por grupo se calculan sobre las cinco repeticiones. Los originales, sus huellas SHA-256 y las tablas completas se identifican en el suplemento S2.
+
+La fuente de las cifras experimentales es \path{1_Campana_175_Corridas.csv}; \path{2_Tabla_Estadistica.csv} conserva el resumen suministrado, \path{3_Trazas_X1_X3_5002_Muestras.csv} las trazas disponibles y \path{4_Curvas_IV_1500_Puntos.csv} los barridos. Los cuatro originales se localizan en \path{validacion_experimental/campana_175_revision/datos/} dentro del proyecto entregado (F01--F04). Los procedimientos y las tablas derivadas de F12--F14 permiten contrastar las medias, las diferencias y las figuras con esos archivos. La Tabla~\ref{tab:archivos_verificacion} proporciona las rutas de consulta.
+
+\label{par:bitacora}La bitácora \path{8_Bitacora_Ejecucion_Firmware_175_Corridas-v2.csv} (F26), exportada de los registros conservados durante las mediciones, vincula los 175 ensayos con 25 bloques, su secuencia temporal, el algoritmo, las fuentes C, la configuración y la referencia Git. El cruce por identificador reproduce los campos de campaña y las referencias del registro GMPP por bloque. Sus códigos 1--7 son una enumeración de catálogo; la Tabla~\ref{tab:ids_bitacora} los relaciona con los identificadores serie del firmware. La bitácora conserva la distinción entre las ocho corridas con traza completa y las 167 documentadas mediante su resumen.
+
+\subsection{Comparadores y resultados energéticos}\label{sec:campana_eficiencia}
+El resultado experimental más consistente entre perfiles es la mayor eficiencia energética media observada de Adaptive Meng respecto a Meng V/I en los cinco escenarios, con diferencias de +2,441 puntos en E1, +0,838 en U2, +2,992 en X1, +3,291 en X3 y +0,117 en X5. Adaptive Meng with probing destaca frente a P\&O en X1 y X3, con \textbf{ganancias de 6,884 y 8,151 puntos porcentuales}, respectivamente.\par
+
+La Fig.~\ref{fig:campana_eficiencia} presenta la media de cinco cocientes energéticos para cada uno de los 35 grupos, con el intervalo $\bar\eta_E\pm 2{,}776445s/\sqrt5$, donde $s$ es la desviación estándar muestral y se utilizan cuatro grados de libertad. Estos intervalos describen la variabilidad entre repeticiones bajo independencia y normalidad aproximada. La incertidumbre instrumental y de referencia se evalúa por separado.
+
+\begin{figure*}[!t]\centering
+\includegraphics[width=.98\linewidth]{validacion_experimental/campana_175_revision/figuras/campaign_efficiency_35_groups.pdf}
+\caption{Eficiencias e intervalos de Student del 95\% calculados de cinco registros por controlador y perfil. Las barras se obtienen de las 175 filas originales. La incertidumbre instrumental se analiza en la sección~\ref{sec:incertidumbre_exp}.}\label{fig:campana_eficiencia}
+\end{figure*}
+
+\input{validacion_experimental/campana_175_revision/tabla_contrastes.tex}
+P\&O with probing dispone de 25 registros, con cinco repeticiones en cada uno de los cinco perfiles. En X1 alcanza 91,265\% y en X3, 91,201\%, frente a 92,641\% y 93,357\% de Adaptive Meng with probing, con diferencias de 1,376 y 2,156 puntos porcentuales. Adaptive Meng mejora al original en 2,992 y 3,291 puntos. La versión final supera a P\&O en 6,884 y 8,151 puntos, respectivamente. Estas diferencias corresponden a las medias de los perfiles ensayados.
+
+Adaptive Meng with probing y su variante sin sondeo reúnen 25 registros cada una. En X1, mantener sondeo se asocia a $+6{,}690$ puntos y \SI{6.605}{J}. En X3, la diferencia es de $+8{,}804$ puntos y \SI{7.537}{J}. En X5, la eficiencia es 98,142\% frente a 99,045\% sin sondeo, una diferencia de $-0{,}903$ puntos y \SI{-0.688}{J}. En este perfil, P\&O y Adaptive Meng también superan a Adaptive Meng with probing.
+
+\begin{figure*}[!t]\centering
+\includegraphics[width=.98\linewidth]{validacion_experimental/campana_175_revision/figuras/campaign_probing_contrast.pdf}
+\caption{Contraste de Adaptive Meng with probing y sin sondeo, con cinco registros por grupo e intervalos del 95\%. El sondeo aporta energía en X1/X3 y representa un coste en X5. La retirada afecta únicamente al sondeo programado. La recuperación y auditorías globales permanecen habilitadas.}\label{fig:campana_ablacion}
+\end{figure*}
+
+\subsection{Correspondencia con la simulación y caso E1}\label{sec:campana_correspondencia}
+La Tabla~\ref{tab:correspondencia_ablacion} compara la campaña con los resultados numéricos de la Tabla~\ref{tab:ablacion_extension}. En U2, el efecto numérico es despreciable y el experimental es $-0{,}034$ puntos. Su intervalo exploratorio de Welch del 95\%, $[-0{,}300;0{,}231]$, incluye cero. Establecer equivalencia requeriría un margen predefinido. X1/X3 conservan la ganancia energética y X5 conserva la pérdida. En X1, las diferencias son 1,394 puntos numéricos frente a 6,690 en la campaña, y en X3, 6,781 frente a 8,804. La correspondencia se observa en el sentido del efecto, con magnitudes diferentes.
+
+\input{validacion_experimental/campana_175_revision/tabla_correspondencia.tex}
+
+Los recuentos totales de exploraciones, final/sin sondeo, son 2/1 en X1, 4/0 en X3 y 3/0 en X5, con el mismo valor en las cinco repeticiones de cada grupo. Coinciden con los pares numéricos conservados. La exploración residual de X1 sin sondeo es coherente con la permanencia de las auditorías globales. El contador total no identifica por sí solo qué mecanismo produjo cada inicio.
+
+En E1, ambas variantes registran cero exploraciones, pero difieren en 0,739 puntos y 0,276 J. El IC exploratorio de Welch del 95\% de esa diferencia, $[0{,}273;1{,}205]$, excluye cero bajo independencia y normalidad aproximada. La causa de esta diferencia no está establecida y su atribución al sondeo inactivo carece de sustento. El análisis se conserva en S2. La Tabla~\ref{tab:ablacion_extension} carece de un par numérico E1 sin sondeo para contrastar este caso.
+
+\subsection{Trazas, recuperación y curvas eléctricas}\label{sec:campana_trazas}
+La Fig.~\ref{fig:campana_trazas} presenta todas las muestras de P\&O, Adaptive Meng, Adaptive Meng with probing y sin sondeo. No existen trazas de INC, Meng V/I o P\&O with probing ni muestras de duty. Las integrales reproducen las energías de las ocho corridas dentro de $10^{-7}$ J y $P=VI$ concuerda dentro de $2\times10^{-7}$ W.
+
+\begin{figure*}[!t]\centering
+\includegraphics[width=.98\linewidth]{validacion_experimental/campana_175_revision/figuras/campaign_time_X1_X3.pdf}
+\caption{Potencia y tensión X1/X3 de la repetición 3 de cuatro controladores, obtenidas de las 5002 filas originales. Se muestran corridas individuales con sus muestras registradas. La referencia GMPP se usa solo en evaluación y las líneas verticales marcan sus cambios. La alineación por tiempo relativo no acredita simultaneidad.}\label{fig:campana_trazas}
+\end{figure*}
+
+La mayor energía se distingue de la recuperación confirmada al 95\% del GMPP durante 50 ms. La revisión de las trazas rectifica las métricas de \texttt{EXP-2026-046} (X1) y \texttt{EXP-2026-044} (X3) a censuras $>0{,}740$ s y $>4{,}870$ s. S2 y \path{metricas_recuperacion_rectificadas.csv} documentan las ventanas, los umbrales y los valores rectificados, junto con los registros y las eficiencias originales. No se extrapolan estas censuras a repeticiones sin traza ni se afirma verificar todos los estados del supervisor.
+
+Los niveles GMPP registrados de X1 (44,55, 12,60 y 26,50 W) y X3 (11,75 y 14,85 W) coinciden con máximos de puntos existentes en sus ventanas I--V/P--V. La Fig.~\ref{fig:campana_iv} muestra tres ventanas sombreadas. S2 reúne las quince curvas de cien puntos y sus máximos discretos. La incertidumbre y el sesgo de referencia se examinan en las secciones siguientes.
+
+\begin{figure*}[!t]\centering
+\includegraphics[width=.98\linewidth]{validacion_experimental/campana_175_revision/figuras/campaign_IV_PV_selected.pdf}
+\caption{Curvas I--V/P--V experimentales de X1/X3. Los puntos son las filas originales y las líneas únicamente los unen. Las estrellas indican el GMPP muestreado y los cuadrados otros máximos locales, sin interpolar puntos adicionales.}\label{fig:campana_iv}
+\end{figure*}
+
+\subsection{Antecedente separado y límites de la ampliación}\label{sec:campana_antecedente}
+La Fig.~\ref{fig:placa_implementada} presenta la placa implementada del prototipo MPPT. El \ref{anexo:placa} reúne el esquemático y las vistas 2D y 3D de la placa ESP32-S3.
+\begin{figure}[!htbp]\centering
+\includegraphics[width=.94\linewidth]{Placa_Implementada.jpeg}
+\caption{Placa implementada del prototipo MPPT.}\label{fig:placa_implementada}
+\end{figure}
+
+La Tabla~\ref{tab:exp_energia} conserva el antecedente P\&O/Meng with probing, con referencias de 98,723 J y 85,600 J. Sus energías, repeticiones y versiones no se mezclan con la campaña ampliada ni se reutilizan para representar Adaptive Meng with probing.
+\input{validacion_experimental/campana_175_revision/tabla_antecedente_base.tex}
+
+La ampliación incorpora P\&O with probing y la ablación solicitada. La rectificación de $\tau_{95}$ distingue el beneficio energético de la recuperación confirmada, mientras E1 conserva una causa no establecida. S2 identifica los archivos de adquisición y los procedimientos de verificación. La recuperación de toda la campaña requiere su verificación específica. La evaluación de incertidumbre de sensores y referencia se desarrolla en la sección~\ref{sec:incertidumbre_exp} y S3 con los registros térmicos y de barridos por bloque.

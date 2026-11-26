@@ -1,0 +1,44 @@
+\Needspace{6\baselineskip}\label{consulta:M6}\par\textbf{Cómo llegar a los archivos en GitHub y qué comprobar.}\par\nopagebreak
+\begin{enumerate}\setlength{\itemsep}{4pt}\setlength{\parsep}{3pt}
+\item Abra el repositorio \url{https://github.com/Boris0x1/MPPT-50W-ESP32S3}. Para descargar todos los archivos, pulse \textit{Code} y luego \textit{Download ZIP}; descomprima el archivo conservando sus carpetas. Para descargar un archivo individual, ábralo y pulse \textit{Download raw file}. Los pasos siguientes parten de la raíz del repositorio.
+\item Regrese a la raíz del repositorio.
+\item Abra la carpeta \path{validacion_experimental}.
+\item Abra la carpeta \path{campana_175_revision}.
+\item Abra la carpeta \path{datos}.
+\item Descargue de esa carpeta los siguientes archivos y revíselos según se indica:
+\begin{itemize}\setlength{\itemsep}{2pt}\setlength{\parsep}{2pt}
+\item \path{4_Curvas_IV_1500_Puntos.csv}: Revise los cien puntos por curva y sus máximos de potencia muestreados.
+\item \path{3_Trazas_X1_X3_5002_Muestras.csv}: Revise las referencias de potencia y las muestras usadas para estudiar la eficiencia instantánea.
+\end{itemize}
+\item Regrese a la raíz del repositorio.
+\item Abra la carpeta \path{validacion_experimental}.
+\item Abra la carpeta \path{observacion_5}.
+\item Descargue de esa carpeta los siguientes archivos y revíselos según se indica:
+\begin{itemize}\setlength{\itemsep}{2pt}\setlength{\parsep}{2pt}
+\item \path{7_Registro_Procedimiento_Barridos_GMPP_por_Bloque.csv}: Compruebe cómo se asignan las referencias por perfil y bloque.
+\end{itemize}
+\item Regrese a la raíz del repositorio.
+\item Abra la carpeta \path{validacion_experimental}.
+\item Abra la carpeta \path{observacion_6}.
+\item Descargue de esa carpeta los siguientes archivos y revíselos según se indica:
+\begin{itemize}\setlength{\itemsep}{2pt}\setlength{\parsep}{2pt}
+\item \path{referencias_GMPP_15_ventanas.csv}: Reúne los quince máximos, sus incertidumbres y la cobertura documentada.
+\item \path{sensibilidad_eta_E_35_grupos.csv}: Muestra el efecto de variar la referencia sobre las medias energéticas.
+\item \path{sensibilidad_diferencias_20_contrastes.csv}: Muestra el efecto sobre las diferencias entre controladores, en puntos porcentuales.
+\item \path{sensibilidad_instantanea_8_trazas.csv}: Contiene el análisis del cociente instantáneo y de la eficiencia final de las trazas disponibles.
+\item \path{excesos_simulados_publicados.csv}: Conserva los dos valores simulados superiores al 100 \% y sus residuos de referencia.
+\item \path{analizar_referencia_gmpp.py}: Genera los resultados de referencia y sensibilidad a partir de las fuentes identificadas.
+\item \path{verificacion_referencia_GMPP.json}: Registra las entradas, sus huellas y las comprobaciones de identificación.
+\end{itemize}
+\item Regrese a la raíz del repositorio para consultar los suplementos.
+\item Descargue de esa carpeta los siguientes archivos y revíselos según se indica:
+\begin{itemize}\setlength{\itemsep}{2pt}\setlength{\parsep}{2pt}
+\item \path{Suplemento_Incertidumbre.pdf}: La sección 8 desarrolla la sensibilidad por ventanas y distingue la referencia adoptada del presupuesto instrumental.
+\end{itemize}
+\item Para ejecutar los scripts o modelos, utilice la descarga completa obtenida mediante \textit{Code} $\rightarrow$ \textit{Download ZIP}. Conserve todas las subcarpetas. Las instrucciones de ejecución están en \path{LEEME.txt}, en la raíz del repositorio.
+\item Regrese a la raíz del repositorio.
+\item Descargue de esa carpeta los siguientes archivos y revíselos según se indica:
+\begin{itemize}\setlength{\itemsep}{2pt}\setlength{\parsep}{2pt}
+\item \path{main.pdf}: Abra el manuscrito y contraste las secciones, ecuaciones, tablas o figuras indicadas en la ubicación de esta respuesta.
+\end{itemize}
+\end{enumerate}\label{finconsulta:M6}

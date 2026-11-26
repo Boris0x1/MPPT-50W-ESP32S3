@@ -1,0 +1,78 @@
+{
+  "date": "2026-11-15",
+  "status": "Verificación final completada",
+  "pdfs": [
+    {
+      "document": "main",
+      "pages": 19,
+      "sha256": "ae24a72c83132989c055a68dc7d2dbfb3993b576988d3b36770b6335c4e1b21f",
+      "visually_reviewed_pages": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        19
+      ],
+      "cross_references_resolved": true,
+      "overflow_warnings": false
+    },
+    {
+      "document": "Respuestas_observaciones",
+      "pages": 7,
+      "sha256": "d4600c1fc2d61ce1d665b8fd0287d0a9598da9ae74fb213da51f16bca0bb97d1",
+      "visually_reviewed_pages": [
+        5,
+        6,
+        7
+      ],
+      "cross_references_resolved": true,
+      "overflow_warnings": false
+    },
+    {
+      "document": "Suplemento_Campana_175",
+      "pages": 8,
+      "sha256": "a6468706a04b3269a0da0d309b30be84d3117c9a50e2bc636c6f42aba4e2e0c8",
+      "visually_reviewed_pages": [
+        1,
+        5
+      ],
+      "cross_references_resolved": true,
+      "overflow_warnings": false
+    },
+    {
+      "document": "Suplemento_Incertidumbre",
+      "pages": 15,
+      "sha256": "5b1e71ed041261492dea3638e43a9cd2eef61b278c0968980c60f82f4b425029",
+      "visually_reviewed_pages": [
+        1,
+        2,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "cross_references_resolved": true,
+      "overflow_warnings": false
+    },
+    {
+      "document": "Suplemento_Presupuesto_Conservador",
+      "pages": 3,
+      "sha256": "02abe7b5592eb4b0c5a19b3645965d9c800391645dab5d95f45880bd738de428",
+      "visually_reviewed_pages": [
+        3
+      ],
+      "cross_references_resolved": true,
+      "overflow_warnings": false
+    }
+  ],
+  "scope": "Revisión visual de las páginas afectadas y comprobación automática de los cinco PDF completos",
+  "raw_csv_integrity": true,
+  "protected_responses_1_2_3": true,
+  "controller_integrity": true,
+  "new_simulations": 0,
+  "observation_5_status": "Corregida mediante repetibilidad, evaluación Tipo B y propagación explícita de incertidumbre para el alcance experimental declarado",
+  "temporary_build_directory_removed": true,
+  "cleanup_record": "validacion_experimental/observacion_5/limpieza_registro.json"
+}

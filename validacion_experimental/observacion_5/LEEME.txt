@@ -1,0 +1,51 @@
+ESTADÍSTICA E INCERTIDUMBRE EXPERIMENTAL
+Versión vigente del 16 de noviembre de 2026
+
+La Observación mayor 5 se documenta mediante cinco repeticiones por grupo,
+medias, desviaciones estándar, IC95 y propagación de incertidumbre para el
+procedimiento experimental declarado. El dictamen vigente está en
+DICTAMEN_FINAL_OBSERVACION_5.txt. Los cálculos de etapas anteriores conservan
+sus fechas, hipótesis y resultados como antecedentes de la revisión.
+
+LECTURA RECOMENDADA
+1. main.pdf, sección de estadística e incertidumbre experimental.
+2. Suplemento_Campana_175.pdf (S2), tabla completa de los 35 grupos.
+3. Suplemento_Incertidumbre.pdf (S3), presupuesto y propagación con covarianzas.
+4. Suplemento_Presupuesto_Conservador.pdf (S4), envolventes adicionales.
+5. Respuestas_observaciones.pdf, respuesta y ubicaciones de la Observación 5.
+
+CONVENCIÓN DE REFERENCIA
+U_rel,ref = 0.003, k = 2; u_rel,ref = 0.0015.
+La convención revisada interpreta los valores conservados en los CSV.
+El presupuesto físico INA226–shunt se desarrolla con sus propias fuentes.
+
+- u_GMPP_W es la componente expandida de referencia bajo esta convención.
+- u_instrumental_k2_pp es la componente expandida de referencia de eficiencia
+  bajo independencia nominal entre energías.
+- En Incertidumbre_Combinada_W, la convención se aplica al término relativo
+  0.003*P. La cobertura del total depende de las escalas de los demás términos.
+
+La sensibilidad a correlación se expresa mediante
+U_eta,ref(rho_E) = 0.003*sqrt(2*(1-rho_E))*eta_media.
+La interpretación y sus condiciones se detallan en S3.
+
+CÁLCULOS REPRODUCIBLES
+- verificar_incertidumbre.py verifica estadísticas y relaciones de los CSV.
+- adoptar_referencia_k2.py documenta la convención de referencia revisada.
+- presupuesto_conservador.py genera las envolventes de S4.
+- analizar_contrastacion_fluke.py analiza los cuatro puntos de contraste.
+- propagar_gum_trazas.py reconstruye la propagación de las ocho trazas.
+- integrar_registros_cierre.py integra la caracterización térmica, los 25
+  bloques, las 175 asignaciones y los contrastes emparejados.
+- auditoria_integral.py comprueba estadísticas, relaciones y valores gráficos.
+
+cierre_bloques_verificacion.json conserva las fuentes y las hipótesis del
+presupuesto actualizado. Los CSV originales se mantienen en sus carpetas.
+La caracterización térmica y el procedimiento por bloques cuentan con sus
+registros adicionales. El archivo exploratorio de propagación conserva su
+nombre completo para distinguirlo del registro térmico.
+
+Los informes históricos permiten seguir las sucesivas versiones del análisis.
+Las páginas y tablas vigentes figuran en Respuestas_observaciones.pdf.
+La referencia GMPP y su sensibilidad específica se desarrollan en
+validacion_experimental/observacion_6/.

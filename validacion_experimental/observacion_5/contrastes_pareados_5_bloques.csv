@@ -1,0 +1,21 @@
+﻿profile,comparison,n_blocks,mean_difference_pp,SD_block_difference_pp,CI95_low_pp,CI95_high_pp,design
+E1,Meng+ / original,5,2.4409741714932287,0.22877689109385088,2.156910142201011,2.7250382007854466,Paired by documented profile/repetition block; exploratory unadjusted CI
+E1,Final / P\&O,5,3.25023927812414,0.4466911906288502,2.695598908405522,3.804879647842758,Paired by documented profile/repetition block; exploratory unadjusted CI
+E1,Final / sondeo previo,5,6.990998477565485,0.40225135534728945,6.4915374514020865,7.490459503728884,Paired by documented profile/repetition block; exploratory unadjusted CI
+E1,Final / sin sondeo,5,0.7387883128949674,0.3647796757791156,0.28585452220359786,1.1917221035863368,Paired by documented profile/repetition block; exploratory unadjusted CI
+U2,Meng+ / original,5,0.8380668724597625,0.17403931443972245,0.6219685214478946,1.0541652234716306,Paired by documented profile/repetition block; exploratory unadjusted CI
+U2,Final / P\&O,5,1.3624374053411983,0.40142202063500937,0.8640061342324985,1.860868676449898,Paired by documented profile/repetition block; exploratory unadjusted CI
+U2,Final / sondeo previo,5,1.2466558027668777,0.23921868311217329,0.9496265762487772,1.5436850292849782,Paired by documented profile/repetition block; exploratory unadjusted CI
+U2,Final / sin sondeo,5,-0.03442011089245307,0.2855678310195647,-0.38899940571458275,0.3201591839296766,Paired by documented profile/repetition block; exploratory unadjusted CI
+X1,Meng+ / original,5,2.9916664443243977,0.2708528529702907,2.6553582079804103,3.327974680668385,Paired by documented profile/repetition block; exploratory unadjusted CI
+X1,Final / P\&O,5,6.88375548564994,0.4835106670684015,6.283397697603619,7.48411327369626,Paired by documented profile/repetition block; exploratory unadjusted CI
+X1,Final / sondeo previo,5,1.375971560937986,0.5224463591306667,0.7272687258128024,2.0246743960631695,Paired by documented profile/repetition block; exploratory unadjusted CI
+X1,Final / sin sondeo,5,6.690392398483064,0.5816402546798094,5.968190634341076,7.412594162625052,Paired by documented profile/repetition block; exploratory unadjusted CI
+X3,Meng+ / original,5,3.290546133749688,0.416549046251977,2.7733321795324937,3.8077600879668827,Paired by documented profile/repetition block; exploratory unadjusted CI
+X3,Final / P\&O,5,8.150993104617644,0.230661684988411,7.864588794602517,8.437397414632771,Paired by documented profile/repetition block; exploratory unadjusted CI
+X3,Final / sondeo previo,5,2.1558193823972873,0.2696013081399952,1.8210651442112158,2.490573620583359,Paired by documented profile/repetition block; exploratory unadjusted CI
+X3,Final / sin sondeo,5,8.804222559171249,0.16119230654251518,8.604075875349983,9.004369242992516,Paired by documented profile/repetition block; exploratory unadjusted CI
+X5,Meng+ / original,5,0.11743980057871865,0.3400138912375351,-0.3047432070600991,0.5396228082175364,Paired by documented profile/repetition block; exploratory unadjusted CI
+X5,Final / P\&O,5,-0.4213846641997238,0.39317422813850816,-0.9095749483008628,0.06680561990141526,Paired by documented profile/repetition block; exploratory unadjusted CI
+X5,Final / sondeo previo,5,3.1757419134587352,0.3153098100847338,2.784233073996055,3.5672507529214155,Paired by documented profile/repetition block; exploratory unadjusted CI
+X5,Final / sin sondeo,5,-0.9032130487983518,0.3463646487255747,-1.3332815633713913,-0.47314453422531233,Paired by documented profile/repetition block; exploratory unadjusted CI

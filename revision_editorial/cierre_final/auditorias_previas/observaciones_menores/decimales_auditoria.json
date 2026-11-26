@@ -1,0 +1,55 @@
+{
+  "scope": "29 local TeX inputs of .build_campaign/main.fls",
+  "read_only": true,
+  "visible_decimal_points_requiring_change": [],
+  "math_decimal_comma_grouping": [
+    {
+      "file": "simulacion_unificada/tabla_recuperacion.tex",
+      "lines": [
+        5,
+        6,
+        7,
+        8,
+        10
+      ],
+      "values": [
+        ">0,740",
+        ">4,870"
+      ],
+      "occurrences": 9,
+      "recommended": "Use >0{,}740 and >4{,}870 within math mode."
+    },
+    {
+      "file": "simulacion_unificada/mejora_control/sensibilidad_manuscrito.tex",
+      "lines": [
+        1
+      ],
+      "values": [
+        "+0,007265",
+        "0,198413"
+      ],
+      "occurrences": 2,
+      "recommended": "Group the decimal comma as {,} without changing digits."
+    },
+    {
+      "file": "simulacion_unificada/mejora_control/ablacion_manuscrito.tex",
+      "lines": [
+        2
+      ],
+      "values": [
+        "+1,381",
+        "+5,807",
+        "-0,540"
+      ],
+      "occurrences": 3,
+      "recommended": "Group the decimal comma as {,} without changing digits."
+    }
+  ],
+  "total_math_decimal_grouping_occurrences": 14,
+  "not_errors": [
+    "Decimal points internal to SI/num input are rendered using the main comma setting.",
+    "Typography dimensions, references3.3/3.5 and S3.1/S3.2 are not numeric results.",
+    "Commas in min/max/clip, discrete sets and irradiance vectors separate arguments/components."
+  ],
+  "ambiguous_interval_remaining": []
+}

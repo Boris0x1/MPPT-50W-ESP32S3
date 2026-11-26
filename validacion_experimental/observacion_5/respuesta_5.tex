@@ -1,0 +1,45 @@
+\clearpage
+\pdfbookmark[0]{Observación mayor 5}{respuesta-M5}
+\section*{Observación mayor 5. Repetibilidad e incertidumbre}
+\textbf{Observación.} El evaluador señaló la ausencia de repeticiones, varianza o intervalos de confianza y de un presupuesto de incertidumbre para la adquisición y la referencia GMPP. Las diferencias de 7,014 y 5,837 puntos pertenecían a una versión anterior del manuscrito. La recomendación original fue
+\begin{quote}
+``Repeat each profile at least five times, report mean $\pm$ SD/CI, and propagate sensor/reference uncertainty.''
+\end{quote}
+
+\textbf{Respuesta.} Se incorporó una campaña de 175 corridas, con siete controladores, cinco perfiles y cinco repeticiones por combinación. Se verificaron los 175 identificadores, los 35 grupos completos y los cocientes energéticos de cada ensayo. La tabla del suplemento S2 presenta media, desviación estándar muestral e IC95 bilateral de Student, con cuatro grados de libertad. Las estadísticas coinciden con el archivo de campaña dentro de $1{,}482\,10^{-6}$ en sus unidades, de acuerdo con el redondeo a seis decimales. Las barras de las figuras corresponden a los IC calculados a partir de las cinco repeticiones.
+
+\textbf{Procedimiento experimental documentado.} El registro identifica 25 bloques de perfil y repetición. Cada bloque reúne siete controladores y una referencia energética común. El procedimiento documenta orden aleatorizado, barridos previos y comprobación posterior, con la misma cadena INA226--R010 y reloj del ESP32-S3. Las quince curvas completas de cien puntos corresponden a la repetición 3. El registro conserva las asignaciones agregadas de los otros veinte bloques. Los 25 valores de referencia coinciden exactamente con los denominadores de sus 175 corridas.
+
+La estructura de bloques permite añadir el contraste emparejado de cinco diferencias por perfil, conservando los contrastes de Welch anteriores. Los IC exploratorios por bloques se calculan con $\bar d\pm t_{0,975;4}s_d/\sqrt5$. Para Adaptive Meng with probing frente a P\&O resultan $[6{,}283;7{,}484]$ pp en X1 y $[7{,}865;8{,}437]$ pp en X3. Los intervalos se interpretan con los supuestos de independencia entre bloques y normalidad aproximada de sus diferencias.
+
+\textbf{Presupuesto instrumental y caracterización térmica.} Se describe la arquitectura ESP32-S3, INA226, shunt SMD R010 de $0{,}01\,\Omega\pm1\%$, MCPWM e IR2110. El duty se genera mediante PWM. La mención a un DAC del enunciado correspondía a la descripción anterior del montaje.
+
+Se utilizan los máximos publicados del INA226, incluidos ganancias de $\pm0{,}1\%$, offset de bus de $\pm7{,}5$ mV, offset de shunt de $\pm10\,\mu$V, ADC nativo de 16 bits y derivas del CI. Se explicitan sus pasos de 1,25 mV en bus y 2,5 $\mu$V en shunt; este último equivale a 0,25 mA con el shunt de $0{,}01\,\Omega$. La resolución digital se distingue de la exactitud instrumental y del PWM. Los límites rectangulares se convierten en incertidumbres estándar y se explicitan sus coeficientes de sensibilidad. La tolerancia del shunt produce $u_R=5{,}7735\,10^{-5}\,\Omega$. La caracterización adicional registra cambios máximos de resistencia de 0,015981\% en 6 s y 0,049940\% en 60 s. Se adopta una envolvente empírica redondeada de 0,051\% relativo y $u_{R,t,rel}=0{,}00051/\sqrt3$ para el dominio ensayado. La hoja de datos y el registro se usan según su alcance documentado, sin inferir un TCR del marcaje R010.
+
+\textbf{Incertidumbre de la referencia GMPP.} El registro de barridos documenta ciclos nominales de 200 ms por cien puntos y derivas pre/post de 0,04--0,13\%. La evaluación adopta la mayor deriva como envolvente Tipo B de condiciones y compara perturbaciones comunes y específicas de cada corrida. La transferencia de esa envolvente supone que las comprobaciones representan la evolución durante el bloque. Las temperaturas del panel se contrastan con las 175 filas, manteniendo su significado físico.
+
+El máximo de referencia se obtiene de puntos registrados. Se incorpora además una sensibilidad cuadrática local a la separación de muestras. El incremento del máximo local ajustado oscila entre 0,00138 y 0,30183\% según la ventana. Se conservan los máximos discretos en los resultados publicados y se documenta la sensibilidad del máximo continuo en el suplemento.
+
+\textbf{Propagación a potencia, energía y eficiencia.} Se presentan $P=VI$, la integración con pesos trapezoidales y la propagación
+\[
+u_\eta^2=\left(\frac{100}{B}\right)^2u_A^2+
+\left(\frac{100A}{B^2}\right)^2u_B^2-
+\frac{20000A}{B^3}\operatorname{Cov}(A,B),
+\qquad A=E_{PV},\quad B=E_{GMPP}.
+\]
+Los parámetros compartidos se mantienen en los vectores de contribuciones de ambas energías. Una ganancia multiplicativa idéntica y estable se cancela en el cociente. Offsets, cuantización, cambios térmicos y diferencias de condiciones conservan sus sensibilidades residuales. Para comparar controladores se verifica también $u_\Delta^2=u_f^2+u_p^2-2\operatorname{Cov}(\eta_f,\eta_p)$.
+
+En las dos parejas de trazas originales, las diferencias Adaptive Meng with probing menos P\&O son 6,623 y 7,777 pp. El presupuesto actualizado de CI estable, con desajustes de condiciones específicos de corrida, produce escalas diagonales $2u$ de aproximadamente 0,225 y 0,231 pp. Las cotas de la escala con correlaciones residuales arbitrarias son 0,570 y 0,606 pp. Se publica también la sensibilidad térmica a todo el rango de funcionamiento del CI. Las tablas identifican las contribuciones, distribuciones y escenarios que corresponden a cada escala.
+
+\textbf{Interpretación de las columnas conservadas.} La metodología revisada define $U_{rel,ref}=0{,}003$ con $k=2$ y $u_{rel,ref}=0{,}0015$ como convención de referencia. Su propagación nominal reproduce $U_{\eta,ref}=0{,}003\sqrt2\,\bar\eta$, dentro de $4{,}55\,10^{-7}$ pp en los 35 valores suministrados. Se documenta la sensibilidad a correlación y se evita duplicar esa componente al construir el presupuesto físico. La presentación distingue la desviación estándar, el IC95 y la escala expandida. Las huellas SHA-256 permiten comprobar la integridad de los CSV y sus etiquetas originales.
+
+\textbf{Resultados experimentales.} Las medias de Adaptive Meng with probing superan a las de P\&O en 6,884 pp en X1 y 8,151 pp en X3. La activación del sondeo aporta 6,690 y 8,804 pp frente a su retirada en esos perfiles, mientras en X5 introduce un coste de 0,903 pp. Adaptive Meng tiene mayor media que el original en los cinco perfiles. Se presentan todos los contrastes y sus IC, incluidos los de menor magnitud. La interpretación considera la variabilidad entre repeticiones y los escenarios metrológicos documentados.
+
+\textbf{Evidencias y ubicación.}
+\input{validacion_experimental/observacion_5/localizadores_respuesta_5}
+Los cuatro archivos de campaña se conservan en \path{validacion_experimental/campana_175_revision/datos/}. La carpeta \path{validacion_experimental/observacion_5/} conserva la contrastación Fluke, el cálculo exploratorio, el registro térmico y el de barridos, con sus nombres originales. El script \path{integrar_registros_cierre.py} genera las tablas y \path{cierre_bloques_verificacion.json}, que registra el enlace de los 25 bloques, los ocho presupuestos temporales y la comprobación de covarianzas. La auditoría independiente comprueba además los 20 IC de Welch, las 5002 muestras y los 1500 puntos I--V.
+
+\textbf{Estado. Observación mayor 5 --- Corregida mediante repetibilidad y evaluación explícita de incertidumbre.} Se incorporan las cinco repeticiones, las estadísticas solicitadas y la propagación de sensor y referencia para el procedimiento y el dominio experimental declarados. Las condiciones del modelo y los análisis de sensibilidad forman parte de la metodología.
+
+\input{revision_trazabilidad_20261119/evidencias_M5}
+

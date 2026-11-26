@@ -1,0 +1,46 @@
+PRUEBA_EXTENSION: siete referencias identicas, 2001 muestras; nuevas salidas finitas y acotadas.
+LISTO 1/24 U2_rampa Meng_ext Completo g=0.0080 eta=95.17761215 rango=0.00683479 W N=0 elapsed=98.7s
+LISTO 2/24 PSC_moderado Meng_ext Completo g=0.0080 eta=98.92937799 rango=0.00483768 W N=0 elapsed=1008.0s
+LISTO 3/24 X1_escalones_y_carga Meng_ext Completo g=0.0080 eta=87.32498338 rango=0.0110174 W N=0 elapsed=92.0s
+LISTO 4/24 U2_rampa Meng_ext Completo g=0.0160 eta=97.86698175 rango=0.0102747 W N=0 elapsed=71.4s
+LISTO 5/24 PSC_moderado Meng_ext Completo g=0.0160 eta=98.96689503 rango=0.00459553 W N=0 elapsed=50.2s
+LISTO 6/24 X1_escalones_y_carga Meng_ext Completo g=0.0160 eta=87.54151861 rango=0.00928307 W N=0 elapsed=98.2s
+REUTILIZADO 7/24 U2_rampa Meng_ext g=0.0240 eta=98.37873802
+LISTO 8/24 PSC_moderado Meng_ext Completo g=0.0240 eta=99.08022260 rango=0.00510778 W N=0 elapsed=49.9s
+REUTILIZADO 9/24 X1_escalones_y_carga Meng_ext g=0.0240 eta=87.72738360
+LISTO 10/24 U2_rampa Meng_ext Completo g=0.0320 eta=98.50737761 rango=0.038428 W N=0 elapsed=71.6s
+LISTO 11/24 PSC_moderado Meng_ext Completo g=0.0320 eta=99.18709014 rango=0.00719713 W N=0 elapsed=50.8s
+LISTO 12/24 X1_escalones_y_carga Meng_ext Completo g=0.0320 eta=87.72000271 rango=0.0213454 W N=0 elapsed=86.2s
+LISTO 13/24 U2_rampa Combinacion_ext Completo g=0.0080 eta=98.22093762 rango=0.000359146 W N=0 elapsed=68.1s
+LISTO 14/24 PSC_moderado Combinacion_ext Completo g=0.0080 eta=98.55395956 rango=0.00060173 W N=1 elapsed=48.6s
+LISTO 15/24 X1_escalones_y_carga Combinacion_ext Completo g=0.0080 eta=72.41299128 rango=0.00286923 W N=3 elapsed=88.7s
+LISTO 16/24 U2_rampa Combinacion_ext Completo g=0.0160 eta=98.08710544 rango=0.000307765 W N=0 elapsed=69.6s
+LISTO 17/24 PSC_moderado Combinacion_ext Completo g=0.0160 eta=98.62967494 rango=0.000688374 W N=1 elapsed=57.4s
+LISTO 18/24 X1_escalones_y_carga Combinacion_ext Completo g=0.0160 eta=87.75087808 rango=0.000730182 W N=2 elapsed=91.2s
+REUTILIZADO 19/24 U2_rampa Combinacion_ext g=0.0240 eta=98.66247135
+LISTO 20/24 PSC_moderado Combinacion_ext Completo g=0.0240 eta=98.64321420 rango=0.000487938 W N=1 elapsed=50.2s
+REUTILIZADO 21/24 X1_escalones_y_carga Combinacion_ext g=0.0240 eta=87.82600231
+LISTO 22/24 U2_rampa Combinacion_ext Completo g=0.0320 eta=98.68213344 rango=0.000212045 W N=0 elapsed=69.5s
+LISTO 23/24 PSC_moderado Combinacion_ext Completo g=0.0320 eta=98.82216935 rango=0.000601731 W N=1 elapsed=48.9s
+LISTO 24/24 X1_escalones_y_carga Combinacion_ext Completo g=0.0320 eta=72.76741439 rango=0.00267469 W N=3 elapsed=91.2s
+ETAPA_COMPLETA ajuste 24 casos
+LISTO 1/14 E1_escalones_articulo Meng_ext Completo g=0.0320 eta=96.29964741 rango=0.011036 W N=0 elapsed=40.2s
+LISTO 2/14 E2_rampa20_articulo Meng_ext Completo g=0.0320 eta=96.76621327 rango=0.0179868 W N=0 elapsed=29.4s
+LISTO 3/14 E3_rampa50_articulo Meng_ext Completo g=0.0320 eta=96.78444109 rango=0.0530578 W N=0 elapsed=29.2s
+LISTO 4/14 PSC_fuerte Meng_ext Completo g=0.0320 eta=99.11169032 rango=0.00607987 W N=0 elapsed=54.7s
+LISTO 5/14 PSC_dinamico Meng_ext Completo g=0.0320 eta=87.52169122 rango=0.0289194 W N=0 elapsed=69.0s
+LISTO 6/14 X3_lobulo_remoto Meng_ext Completo g=0.0320 eta=86.01353996 rango=0.00614249 W N=0 elapsed=146.0s
+LISTO 7/14 X5_lobulos_secundarios Meng_ext Completo g=0.0320 eta=99.73928256 rango=0.0102641 W N=0 elapsed=138.4s
+LISTO 8/14 E1_escalones_articulo Combinacion_ext Completo g=0.0240 eta=95.93276631 rango=0.00115548 W N=0 elapsed=26.3s
+LISTO 9/14 E2_rampa20_articulo Combinacion_ext Completo g=0.0240 eta=96.68244474 rango=0.0556456 W N=0 elapsed=26.5s
+LISTO 10/14 E3_rampa50_articulo Combinacion_ext Completo g=0.0240 eta=96.67507208 rango=0.0625997 W N=0 elapsed=26.8s
+LISTO 11/14 PSC_fuerte Combinacion_ext Completo g=0.0240 eta=98.25845691 rango=0.000776103 W N=1 elapsed=47.3s
+LISTO 12/14 PSC_dinamico Combinacion_ext Completo g=0.0240 eta=93.87259232 rango=0.000342185 W N=2 elapsed=68.9s
+LISTO 13/14 X3_lobulo_remoto Combinacion_ext Completo g=0.0240 eta=90.47274031 rango=0.000945302 W N=4 elapsed=138.2s
+LISTO 14/14 X5_lobulos_secundarios Combinacion_ext Completo g=0.0240 eta=98.58960180 rango=0.000845326 W N=3 elapsed=140.6s
+ETAPA_COMPLETA evaluacion 14 casos
+LISTO 1/20 U2_rampa Combinacion_ext Sin_memoria g=0.0240 eta=98.54340263 rango=0.000208606 W N=0 elapsed=77.2s
+LISTO 2/20 U2_rampa Combinacion_ext Paso_fijo g=0.0240 eta=97.91976738 rango=0.000269459 W N=0 elapsed=70.7s
+LISTO 3/20 U2_rampa Combinacion_ext Sin_sondeo g=0.0240 eta=98.66247135 rango=0.000338252 W N=0 elapsed=67.7s
+LISTO 4/20 U2_rampa Combinacion_ext Sin_memoria_adaptacion g=0.0240 eta=97.79753755 rango=0.00102411 W N=0 elapsed=72.8s
+LISTO 5/20 X1_escalones_y_carga Combinacion_ext Sin_memoria g=0.0240 eta=87.85682807 rango=0.00144988 W N=2 elapsed=86.6s

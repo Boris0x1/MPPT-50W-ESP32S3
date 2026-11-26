@@ -1,0 +1,46 @@
+{
+  "review_date": "2026-11-18",
+  "scope": [
+    "Observación mayor 4",
+    "Requisito C5"
+  ],
+  "protected_original_files_unchanged": 647,
+  "existing_numerical_tables_unchanged": 44,
+  "new_simulations": 0,
+  "new_experiments": 0,
+  "new_ESP_IDF_build": false,
+  "remote_write_performed": false,
+  "public_commit": "79ff909b13bace7604f7733f8a02c012274df6e1",
+  "public_files_verified": 153,
+  "local_files_matching_public_version": 102,
+  "M4_state": "Corregida mediante armonización y entrega verificable; adjuntar el paquete al evaluador",
+  "C5_state": "Atendido documentalmente; contraste funcional, sin calibración certificada",
+  "C5_missing_method_inputs": [],
+  "C5_unrecorded_fields": [
+    "Fechas de contraste y caracterización",
+    "Número de serie del Fluke",
+    "Certificado de calibración vigente del Fluke"
+  ],
+  "C5_calibration_certified": false,
+  "C5_table_number": "13",
+  "C5_manuscript_page": 12,
+  "availability_manuscript_page": 19,
+  "M4_response_page": 5,
+  "C5_response_page": 6,
+  "documents": {
+    "main": {
+      "pages": 34,
+      "sha256": "1f4f5c9a9607265b7e3b8616c2fcaa0154855b173939e4f35a431c9d285533ed",
+      "errors": 0,
+      "broken_references": 0
+    },
+    "Respuestas_observaciones": {
+      "pages": 19,
+      "sha256": "923fd2f4a45f460f22e976f1bb59b76160e3a83e8a3a7197735035da861f9216",
+      "errors": 0,
+      "broken_references": 0
+    }
+  },
+  "single_responses_pdf": true,
+  "visual_review": "Main pages and response pages inspected; C5 block kept together"
+}

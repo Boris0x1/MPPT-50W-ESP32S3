@@ -1,0 +1,12 @@
+FUENTES DE LA CORRECCIÓN EDITORIAL
+
+Aplique estas carpetas y archivos sobre el proyecto LaTeX vigente, manteniendo
+sus rutas. Este ZIP es una actualización de fuentes; requiere las clases,
+bibliografía, figuras y archivos no modificados del proyecto existente.
+No contiene ni modifica los CSV, los MAT, los modelos o los controladores.
+
+Compile main.tex y Respuestas_observaciones.tex con su editor LaTeX habitual.
+Las observaciones mayores, menores, recomendaciones y el cuadro de verificación
+se reúnen en Respuestas_observaciones.pdf. Las fuentes de las secciones
+editoriales se encuentran en revision_editorial/ y se incorporan al mismo PDF.
+RESUMEN_CAMBIOS.txt documenta el alcance y las páginas finales.

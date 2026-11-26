@@ -1,0 +1,68 @@
+{
+  "initial_workspace_bytes": 575597814,
+  "after_cleanup_bytes": 431001939,
+  "operations": [
+    {
+      "date": "2026-11-15",
+      "temporary_only": false,
+      "removed": [
+        {
+          "relative": ".build_campaign",
+          "absolute": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_campaign",
+          "bytes": 108346819,
+          "files": 266,
+          "directory": true
+        },
+        {
+          "relative": "ENTREGA_ESP32S3_MPPT",
+          "absolute": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\ENTREGA_ESP32S3_MPPT",
+          "bytes": 34596335,
+          "files": 87,
+          "directory": true
+        },
+        {
+          "relative": "Revision_Observacion_3_Campana_175.zip",
+          "absolute": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\Revision_Observacion_3_Campana_175.zip",
+          "bytes": 21141344,
+          "files": 1,
+          "directory": false
+        },
+        {
+          "relative": "validacion_experimental/campana_175_revision/antes_revision_20261114_v2.zip",
+          "absolute": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\validacion_experimental\\campana_175_revision\\antes_revision_20261114_v2.zip",
+          "bytes": 3585590,
+          "files": 1,
+          "directory": false
+        }
+      ]
+    },
+    {
+      "date": "2026-11-15",
+      "temporary_only": true,
+      "removed": [
+        {
+          "relative": ".build_campaign",
+          "absolute": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_campaign",
+          "bytes": 8970602,
+          "files": 48,
+          "directory": true
+        }
+      ]
+    },
+    {
+      "date": "2026-11-15",
+      "temporary_only": true,
+      "removed": [
+        {
+          "relative": ".build_campaign",
+          "absolute": "C:\\Users\\dbori\\OneDrive\\Documents\\Plantilla Latex\\01 Proyecto_De_Investigacion\\.build_campaign",
+          "bytes": 32586426,
+          "files": 122,
+          "directory": true
+        }
+      ]
+    }
+  ],
+  "delivery_archive_preserved": true,
+  "raw_results_preserved": true
+}

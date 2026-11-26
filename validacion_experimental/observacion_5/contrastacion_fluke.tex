@@ -1,0 +1,23 @@
+\clearpage
+\subsection{Contrastación estática frente a Fluke 87V}\label{sec:s3_fluke}
+Se incorpora \path{5_Registros_Contrastacion_Fluke87V_vs_INA226.csv}, con cuatro pares de tensión y corriente en puntos estables. Los rangos comunicados son 60 V DC y 10 A DC; para corriente se declara Hi-Res y resolución de 0,001 A. No se aplicó promediado, según la metodología comunicada. Se conservan las lecturas y las etiquetas del original, cuya huella SHA-256 se registra en \path{contrastacion_fluke_verificacion.json}. El máximo de las magnitudes de diferencia es 25 mV en tensión y 6,5 mA en corriente. Los campos originales llamados ``Error Absoluto'' contienen diferencias con signo; en la tabla se representan como $dV$ y $dI$, sin cambiar el CSV.
+\input{validacion_experimental/observacion_5/tabla_fluke_lecturas.tex}
+
+El manual oficial del Fluke 87V expresa la exactitud mediante porcentaje de lectura \emph{más dígitos}, bajo sus condiciones de aplicación. En 4\,$\frac12$ dígitos exige multiplicar por diez el número de cuentas de la especificación. Así, para el rango de corriente de 10 A declarado, 20 cuentas de 0,001 A mantienen un término absoluto de 0,020 A; Hi-Res no lo reduce a 0,002 A \cite{fluke87v_manual}. En tensión se conserva el término absoluto de 0,010 V del rango de 60 V declarado. Se evalúan los límites
+\begin{equation}
+B_{V,F}=0{,}0005|V_F|+0{,}010\;\mathrm V,\qquad
+B_{I,F}=0{,}002|I_F|+0{,}020\;\mathrm A.
+\label{eq:s3_fluke_limites}
+\end{equation}
+Son límites de exactitud, no incertidumbres expandidas con $k=2$. Su aplicación presupone las condiciones del manual: 18--28\,$^\circ$C, humedad relativa hasta 90\% y el periodo de especificación de un año tras calibración. El CSV no aporta una incertidumbre individual de calibración del multímetro ni registra todas esas condiciones. No se atribuye al instrumento una incertidumbre menor a partir del número de decimales.
+
+Como evaluación tipo B condicional, se pueden representar esos límites mediante distribuciones rectangulares: $u_{V,F}=B_{V,F}/\sqrt3$ y $u_{I,F}=B_{I,F}/\sqrt3$. No se añade otra contribución independiente de cuantización que duplique los dígitos ya incluidos. Para la potencia calculada $P_F=V_FI_F$, la tabla siguiente presenta $2u_{P,F}/P_F$ bajo correlación de entradas cero y uno; esta última es una cota de propagación para covarianza desconocida, sin certificar probabilidad del 95\%.
+
+La evaluación por intervalos usa $P_F^-=(V_F-B_{V,F})(I_F-B_{I,F})$ y $P_F^+=(V_F+B_{V,F})(I_F+B_{I,F})$. Para la salida registrada $P_{INA}$, la diferencia relativa frente al valor de referencia compatible con esos límites está entre $100(P_{INA}/P_F^+-1)$ y $100(P_{INA}/P_F^--1)$. No es un IC ni una nueva incertidumbre añadida a la columna original de la campaña.
+\input{validacion_experimental/observacion_5/tabla_fluke_limites.tex}
+
+En los puntos de 12 V y 18 V, las discrepancias observadas de potencia son $-0{,}042\%$ y $+0{,}110\%$, respectivamente. En 5,01 V la discrepancia de tensión es $-0{,}499\%$ y la de potencia es $-0{,}738\%$; en el punto etiquetado ``Voc'', con corriente no nula de 0,099 A, la discrepancia calculada de potencia es $-0{,}501\%$. La baja corriente aumenta la contribución relativa del término absoluto del multímetro. Los cuatro pares no sostienen una afirmación uniforme de error inferior al 0,3\%.
+
+También se contrastan los intervalos nominales del modelo INA226--shunt de S4, aplicados en cada punto, con los intervalos del Fluke. Los intervalos de tensión y corriente se solapan en los cuatro puntos bajo las condiciones nominales de esos modelos. Esto aporta \textbf{compatibilidad estática con límites conjuntos de especificación}, sin demostrar que el error de la placa sea cero, que su magnitud esté siempre cubierta por el 0,3\% o que cada especificación individual del fabricante permanezca inalterada. La comparación tampoco separa por sí sola las contribuciones de pistas, contactos, shunt e instrumento.
+
+Se incorporan por tanto los registros como evidencia estática cuantitativa y se conserva la referencia del 0,3\% como hipótesis metodológica revisada. No se aplican correcciones de ganancia u offset a las 175 corridas a partir de cuatro pares sin repeticiones del contraste. No se extiende esta comprobación a condiciones dinámicas, térmicas o ventanas de barrido no representadas.

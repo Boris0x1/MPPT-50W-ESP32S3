@@ -1,0 +1,67 @@
+{
+  "pdf": "main.pdf",
+  "sha256": "a8e228c55c075350e797711e94c507f2e7a811363e1b87d6365059a574b0a3af",
+  "paginas": 13,
+  "paginas_con_diferencias_visuales": [
+    5,
+    6
+  ],
+  "advertencias_latex": [],
+  "referencias_respuestas_1_y_3_vigentes": true,
+  "ubicaciones_verificadas": {
+    "4": [
+      "Métricas y ablación",
+      "(10)"
+    ],
+    "5": [
+      "Sensibilidad y selección",
+      "Selección y comprobación"
+    ],
+    "6": [
+      "versión previa de Combinación+"
+    ],
+    "7": [
+      "Tabla 8:"
+    ],
+    "8": [
+      "Tabla 9:",
+      "Comprobación adicional R9",
+      "validación de las extensiones de esta revisión es"
+    ],
+    "9": [
+      "trapezoidal"
+    ],
+    "11": [
+      "Tabla 12:",
+      "El contraste experimental cubre"
+    ],
+    "12": [
+      "6.",
+      "7.",
+      "extensiones requieren validación física propia"
+    ]
+  },
+  "carpeta_imagenes": "C:\\Users\\dbori\\.codex\\visualizations\\2026\\11\\10\\01a1c582-2706-7613-a37a-b737a08fe2bd\\revision_mayor2_20261113",
+  "revision_visual_final_pendiente": false,
+  "revision_visual_aprobada": true,
+  "fecha_revision_utc": "2026-11-13T17:20:40.515500+00:00",
+  "paginas_revisadas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "once_paginas_restantes_identicas_al_render_original": true,
+  "errores_maquetacion": 0,
+  "registro_historico": true,
+  "verificacion_vigente": "verificacion_pdf_controlada.json"
+}

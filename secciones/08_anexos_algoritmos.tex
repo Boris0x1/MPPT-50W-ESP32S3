@@ -1,0 +1,205 @@
+% Anexos de consulta; los PDF y los controladores originales permanecen intactos.
+\clearpage
+\section{Diagramas de flujo de los controladores y sus ablaciones}\label{anexo:diagramas}
+Los ocho diagramas siguientes cubren los comparadores, los núcleos locales,
+el supervisor y las configuraciones de ablación. Los conectores con una misma
+letra continúan el flujo y las flechas indican las decisiones dentro de una
+llamada o las transiciones entre llamadas. Los nombres internos de archivo se
+conservan para mantener la correspondencia con el código; sus rótulos emplean
+la nomenclatura del manuscrito. Los diagramas vectoriales y la correspondencia entre bloques y funciones
+se consultan en el repositorio. Las versiones editables y las rutas
+actualizadas se aportan también en el paquete complementario.
+\setcounter{figure}{0}
+\renewcommand{\thefigure}{B.\arabic{figure}}
+\renewcommand{\theHfigure}{B.\arabic{figure}}
+
+\begin{figure}[!ht]\centering
+\includegraphics[width=\linewidth,height=.81\textheight,keepaspectratio]{simulacion_unificada/diagramas_flujo/01_PO.pdf}
+\caption{P\&O con el paso seleccionado de 0,004. La dirección se expresa en la convención del convertidor Boost.}\label{fig:anexo_PO}
+\end{figure}
+\clearpage
+\begin{figure}[!ht]\centering
+\includegraphics[width=\linewidth,height=.89\textheight,keepaspectratio]{simulacion_unificada/diagramas_flujo/02_INC.pdf}
+\caption{INC: estimación incremental, bandas de decisión y actualización del duty con paso 0,004.}\label{fig:anexo_INC}
+\end{figure}
+\clearpage
+\begin{figure}[!ht]\centering
+\includegraphics[width=\linewidth,height=.89\textheight,keepaspectratio]{simulacion_unificada/diagramas_flujo/03_Meng_original.pdf}
+\caption{Fixed-step Meng y Meng V/I. Comparten la condición literal del incremento previo y se distinguen por la regla de paso.}\label{fig:anexo_Meng_original}
+\end{figure}
+\clearpage
+\begin{figure}[!ht]\centering
+\includegraphics[width=\linewidth,height=.89\textheight,keepaspectratio]{simulacion_unificada/diagramas_flujo/04_Meng_VI_plus.pdf}
+\caption{Adaptive Meng: pendiente normalizada, contracción del paso y memoria con pausa acotada. Adaptive Meng with probing utiliza este núcleo con su ganancia propia.}\label{fig:anexo_Adaptive_Meng}
+\end{figure}
+\clearpage
+\begin{figure}[!ht]\centering
+\includegraphics[width=\linewidth,height=.89\textheight,keepaspectratio]{simulacion_unificada/diagramas_flujo/05_Sondeo_previo.pdf}
+\caption{Supervisor de P\&O with probing: espera, refinamiento, retención, recuperación, exploración y confirmación. Los estados se ejecutan en llamadas sucesivas.}\label{fig:anexo_supervisor}
+\end{figure}
+\clearpage
+\begin{figure}[!ht]\centering
+\includegraphics[width=\linewidth,height=.89\textheight,keepaspectratio]{simulacion_unificada/diagramas_flujo/06_Combinacion_base.pdf}
+\caption{Meng with probing: integración base del supervisor con el núcleo local de memoria y adaptación normalizada.}\label{fig:anexo_Meng_probing}
+\end{figure}
+\clearpage
+\begin{figure}[!ht]\centering
+\includegraphics[width=\linewidth,height=.89\textheight,keepaspectratio]{simulacion_unificada/diagramas_flujo/07_Combinacion_plus.pdf}
+\caption{Adaptive Meng with probing: integración del núcleo mejorado, espera adaptativa y políticas de retorno convencional y final acelerado.}\label{fig:anexo_Adaptive_probing}
+\end{figure}
+\clearpage
+\begin{figure}[!ht]\centering
+\includegraphics[width=\linewidth,height=.89\textheight,keepaspectratio]{simulacion_unificada/diagramas_flujo/08_Ablaciones.pdf}
+\caption{Configuración previa de las ablaciones: selección de familia y mecanismos habilitados. Retirar el sondeo periódico conserva la recuperación y las auditorías globales.}\label{fig:anexo_config_ablacion}
+\end{figure}
+
+\clearpage
+\section{Pseudocódigos y correspondencia con las implementaciones}\label{anexo:pseudocodigos}
+Estos pseudocódigos condensan las decisiones de los diagramas anteriores.
+Las condiciones detalladas de estabilidad, región y confirmación se conservan
+en dichos diagramas y en los archivos MATLAB y C del repositorio. El código
+fuente constituye la referencia ejecutable; los resúmenes no sustituyen sus
+memorias, orden de actualización ni tratamiento de las lecturas inválidas.
+No se añade ninguna variable medida al control: las entradas son $V$, $I$ y
+el reloj local $t$, con $P=VI$ y periodo de \SI{2}{ms}.
+\setcounter{table}{0}
+\renewcommand{\thetable}{C.\arabic{table}}
+\renewcommand{\theHtable}{C.\arabic{table}}
+
+La relación verificable con la implementación se encuentra en \path{docs/diagramas/Correspondencia_diagramas_codigo.csv} y \path{docs/diagramas/Correspondencia_estados_firmware.csv} (F18). Los archivos de construcción y las configuraciones del ESP32-S3 se identifican en F19. F20 conserva las pruebas de lógica y su compilación en ordenador, con el alcance registrado en cada salida.
+
+\subsection{Comparadores y núcleo local mejorado}
+Se utiliza $\operatorname{clip}(x,a,b)=\min(b,\max(a,x))$,
+$D_{\min}=0$, $D_{\max}=716/1024$ y $D_0=0{,}4$.
+El símbolo $s$ indica la dirección del cambio de duty: $s=-1$ reduce el
+duty y $s=+1$ lo aumenta. La inicialización fija las historias con la primera
+medida y reinicia los indicadores. La perturbación inicial se habilita a los
+\SI{20}{ms}.
+
+\begin{table}[!ht]\centering\small
+\caption{Pseudocódigo de P\&O, INC, Fixed-step Meng y Meng V/I. Función \texttt{localArticle} de \texttt{mppt\_unificado\_50w.m}.}\label{tab:pseudo_clasicos}
+\begin{tabular}{@{}r@{\quad}p{\dimexpr\linewidth-1.2cm\relax}@{}}\toprule
+Línea & Operación por llamada\\\midrule
+1 & Leer $V,I,t$; calcular $P=VI$, $\Delta P=P-P_{-1}$, $\Delta P_{-1}=P_{-1}-P_{-2}$ y $\Delta V=V-V_{-1}$. Inicializar $s=0$.\\
+2 & Si $t\ge0{,}020$ s, $P$ es finita, $V\ge0{,}10$ V e $I\ge0{,}001$ A, ejecutar las líneas 3--7.\\
+3 & Si es la primera perturbación, fijar $s=-1$ y activar \texttt{started}; en las llamadas posteriores aplicar la rama correspondiente.\\
+4 & P\&O: si $\Delta P\ne0$, fijar $s=-1$ cuando $(\Delta P>0)=(\Delta V>0)$; en otro caso $s=+1$. Si $\Delta P=0$, conservar $s=0$.\\
+5 & INC: estimar $I_{-1}=P_{-1}/\max(V_{-1},0{,}1)$ y $\Delta I=I-I_{-1}$. Si $|\Delta V|>10^{-4}$ V, usar $g=I+V\Delta I/\Delta V$ y $\epsilon=0{,}002$ A; en otro caso, $g=\Delta I$ y $\epsilon=10^{-5}$ A. Fijar $s=-1$ si $g>\epsilon$, $s=+1$ si $g<-\epsilon$ y $s=0$ en la banda restante.\\
+6 & Meng: obtener la dirección de la línea 4 y anularla si $\Delta P_{-1}\le0$. Usar $h=0{,}002$ en Fixed-step Meng, o $h=\operatorname{clip}(0{,}002V/\max(I,0{,}001),0{,}002,0{,}05)$ en Meng V/I.\\
+7 & Actualizar $D\leftarrow\operatorname{clip}(D+sh,D_{\min},D_{\max})$. P\&O e INC usan el paso seleccionado $h=0{,}004$.\\
+8 & Actualizar $P_{-2}\leftarrow P_{-1}$, $P_{-1}\leftarrow P$ y $V_{-1}\leftarrow V$ en el orden original; devolver duty y diagnósticos.\\\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!ht]\centering\small
+\caption{Pseudocódigo de Adaptive Meng. Funciones \texttt{fastLocal}/\texttt{fastRule}; $R_n=18{,}25/2{,}74$ $\Omega$, $z$ es el factor de contracción y $r$ la pendiente normalizada.}\label{tab:pseudo_adaptativo}
+\begin{tabular}{@{}r@{\quad}p{\dimexpr\linewidth-1.2cm\relax}@{}}\toprule
+Línea & Operación local habilitada\\\midrule
+1 & Primera decisión: $s=-1$, $r=1$, $z=1$, dirección recordada $=-1$ y pausa desactivada. En decisiones posteriores continuar en la línea 2.\\
+2 & Si $|\Delta V|>0{,}0025$ V, calcular $q=\Delta P/\Delta V$, $s=-\operatorname{sign}(q)$ y $r=\min(1{,}5,|q|/\max(I,0{,}05))$. En otro caso usar la dirección recordada y $r=0{,}025$. Sustituir $s=0$ por la dirección recordada.\\
+3 & Si $|\Delta P|>\max(0{,}5,0{,}12P)$ W, fijar $z\leftarrow\max(z,0{,}5)$. Si cambia la dirección, $z\leftarrow\max(0{,}03,0{,}55z)$; si se mantiene, $z\leftarrow\min(1,1{,}12z)$.\\
+4 & Calcular $h=\operatorname{clip}\!\left(\kappa\sqrt{\operatorname{clip}((V/\max(I,0{,}001))/R_n,0{,}25,4)}\,\max(0{,}015,r)z,0{,}00015,0{,}040\right)$. Si se retira adaptación, usar $h=0{,}004$.\\
+5 & Si la memoria está habilitada, no es la primera decisión y $r<0{,}50$: terminar una pausa previa o, si no había pausa y $\Delta P\Delta P_{-1}\le0$, recordar $s$, fijar $s=0$ y activar pausa por esta llamada. Fuera de esta condición, desactivar pausa.\\
+6 & Si $s\ne0$, actualizar la dirección recordada y la última dirección no nula. Aplicar $D\leftarrow\operatorname{clip}(D+sh,D_{\min},D_{\max})$ y actualizar las historias. Adaptive Meng usa $\kappa=0{,}032$; el supervisor final llama a la misma regla con $\kappa=0{,}024$.\\\bottomrule
+\end{tabular}
+\end{table}
+
+\clearpage
+\subsection{Supervisor, integración base y retorno final}
+El supervisor selecciona un único estado activo por llamada. Las entradas
+válidas actualizan el filtro de tensión ($\alpha_V=0{,}30$) y los filtros
+rápidos de potencia y corriente ($\alpha_{P,I}=0{,}20$). Las condiciones
+exactas y las salidas de cada estado están en las
+Figs.~\ref{fig:anexo_supervisor}--\ref{fig:anexo_Adaptive_probing}.
+La Tabla~\ref{tab:pseudo_supervisor} mantiene la prioridad de recuperación
+ante cambios respecto de las exploraciones programadas.
+
+\begin{table}[!ht]\centering\small
+\caption{Pseudocódigo del supervisor y de la política de retorno. S0: espera; S1: exploración; S2: retorno/confirmación; S3: retención; S4: refinamiento; S5: recuperación local.}\label{tab:pseudo_supervisor}
+\begin{tabular}{@{}r@{\quad}p{\dimexpr\linewidth-1.2cm\relax}@{}}\toprule
+Línea & Operación según estado y familia\\\midrule
+1 & Inicializar $D=0{,}4$, estado S0, anclajes, historias, filtros y temporizadores. Si la lectura no es válida o el control está deshabilitado, devolver el duty sin avanzar el supervisor.\\
+2 & En S0, al alcanzar $t\ge0{,}020$ s, pasar a S4. En S4, añadir $V,P,D$ al anillo de 32 muestras y aplicar el núcleo local de la familia.\\
+3 & Tras al menos 120 ms de S4 en la familia base u 80 ms en la final, comprobar quietud. Si se acepta, fijar $V_{ref}$, los anclajes de potencia/corriente y el duty con la segunda mitad del anillo; pasar a S3.\\
+4 & En S3, aplicar el servo de tensión y el detector rápido/lento. Exigir cuatro confirmaciones de cambio. Si se cumplen, reiniciar el refinamiento y escoger S5 cuando las desviaciones de tensión/corriente tienen los signos opuestos y los umbrales de la Fig.~\ref{fig:anexo_supervisor}; en otro caso, escoger S4.\\
+5 & Solo si no se confirmó cambio y se cumplen las guardas de estabilidad, evaluar auditoría y sondeo. La auditoría completa tiene prioridad. Su periodo es 4 s en la familia base y 6 s en la final; una auditoría pendiente usa la separación mínima de 1,20 s.\\
+6 & Si vence el sondeo habilitado, usar el periodo nominal de 1 s en la familia base. En la final, usar $T_s=\texttt{cfg}(10)\min(3,1+\lfloor n_f/2\rfloor)$ s, con $n_f$ el contador acotado de sondeos fallidos. Guardar el incumbente e iniciar S1.\\
+7 & En S5, recuperar la referencia con el servo adelantado y retornar a S4 al cumplirse su condición de llegada o su límite temporal de 82 ms.\\
+8 & En S1, recorrer el trayecto de duty indicado por el tipo de exploración y puntuar candidatos asentados mediante $\min(P,P_{-1})$. La auditoría visita ambos extremos; el sondeo utiliza el trayecto corto o profundo habilitado y sus condiciones de terminación.\\
+9 & Al terminar S1, seleccionar el candidato solo si supera al incumbente en $m(P_{inc})=\max(0{,}08,0{,}012P_{inc})$ W. En otro caso restaurar el incumbente. Conservar la tensión y duty medidos del destino y pasar a S2.\\
+10 & En la aproximación de S2, aplicar $D\leftarrow D+\operatorname{clip}(D_{dest}-D,-\delta,\delta)$. La familia base usa $\delta=0{,}018$. La final usa $\delta=0{,}100$ \emph{solo} si está habilitado el retorno acelerado, se vuelve al incumbente medido y $D_{dest}>D$; en los demás casos usa $\delta=0{,}030$.\\
+11 & Al terminar la aproximación, aplicar el servo de tensión y exigir ocho muestras consecutivas asentadas; conservar el límite de 260 ms. Si el candidato no se confirma o su potencia media no supera el margen, restaurar el incumbente y repetir S2.\\
+12 & Si se confirma la restauración del incumbente dentro de su margen, actualizar anclajes y pasar a S3. En los demás casos completados, reiniciar S4. Actualizar $n_f$ solo según el resultado confirmado de un sondeo; una mejora confirmada lo reinicia.\\
+13 & Saturar el duty, actualizar historias/diagnósticos y devolver la consigna. Cada llamada posterior reanuda el estado persistente; no se repite toda la búsqueda dentro de una llamada de 2 ms.\\\bottomrule
+\end{tabular}
+\end{table}
+
+P\&O with probing usa P\&O local con $h=0{,}002$. Meng with probing
+sustituye únicamente ese núcleo de S4 por la integración base: dirección
+P\&O, memoria de $\Delta P$ con pausa de una llamada y
+$h=\operatorname{clip}(0{,}002(V/\max(I,0{,}001))/R_n,0{,}002,0{,}006)$.
+Su pausa se activa cuando el incremento local anterior no es positivo y se
+libera en la llamada siguiente, reutilizando la dirección recordada si hace
+falta. Adaptive Meng with probing emplea el núcleo de la
+Tabla~\ref{tab:pseudo_adaptativo}, junto con el supervisor final y su
+política de retorno. Estas tres familias no se intercambian al interpretar
+los resultados experimentales.
+
+\clearpage
+\subsection{Configuraciones de ablación y archivos de referencia}
+Los indicadores $M$, $A$, $S$ y $F$ activan memoria, adaptación, sondeo
+periódico y retorno acelerado, respectivamente. Se fijan antes del ensayo,
+con las memorias reiniciadas. El resto de los parámetros de la familia se
+mantiene. La Tabla~\ref{tab:pseudo_ablaciones} reproduce las configuraciones
+del diagrama de ablación y distingue las retiradas individuales de la
+retirada simultánea de memoria y adaptación.
+
+\begin{table}[!ht]\centering\small
+\caption{Configuraciones de ablación documentadas. El guion indica un mecanismo no aplicable a esa familia. $h_{A=0}$ es el paso al retirar adaptación.}\label{tab:pseudo_ablaciones}
+\begin{tabular}{@{}llccccc@{}}\toprule
+Familia & Variante & $M$ & $A$ & $S$ & $F$ & $h_{A=0}$\\\midrule
+Meng with probing & Completa & 1 & 1 & 1 & -- & 0,002\\
+& Sin memoria & 0 & 1 & 1 & -- & 0,002\\
+& Sin adaptación & 1 & 0 & 1 & -- & 0,002\\
+& Sin memoria ni adaptación & 0 & 0 & 1 & -- & 0,002\\
+& Sin sondeo periódico & 1 & 1 & 0 & -- & 0,002\\\midrule
+Adaptive Meng & Completa & 1 & 1 & -- & -- & 0,004\\
+& Sin memoria & 0 & 1 & -- & -- & 0,004\\
+& Sin adaptación & 1 & 0 & -- & -- & 0,004\\\midrule
+Adaptive Meng with probing & Final completa & 1 & 1 & 1 & 1 & 0,004\\
+& Sin memoria & 0 & 1 & 1 & 1 & 0,004\\
+& Sin adaptación & 1 & 0 & 1 & 1 & 0,004\\
+& Sin memoria ni adaptación & 0 & 0 & 1 & 1 & 0,004\\
+& Sin sondeo periódico & 1 & 1 & 0 & 1 & 0,004\\
+& Sin retorno acelerado & 1 & 1 & 1 & 0 & 0,004\\\bottomrule
+\end{tabular}
+\end{table}
+
+En los vectores de configuración ejecutables,
+$M=\texttt{cfg}(12)$, $A=\texttt{cfg}(13)$ y
+$S=\mathbb{1}[\texttt{cfg}(10)>0]$. En la familia final,
+$F=\mathbb{1}[\texttt{cfg}(1)=0]$.
+Desactivar $S$ no cambia la habilitación de exploración global
+($\texttt{cfg}(9)>0$): se conservan las auditorías completas y la
+recuperación ante cambios. En particular, la ablación experimental
+Adaptive Meng without periodic probing mantiene $M=A=F=1$ y fija
+$\texttt{cfg}(10)=0$. La variante sin retorno acelerado conserva el límite
+de aproximación de 0,030 de la versión convencional; no elimina el retorno.
+
+\begin{table}[!ht]\centering\small
+\caption{Correspondencia de los pseudocódigos con los núcleos originales. Las funciones individualizadas de los siete controles físicos conservan los nombres actuales en el repositorio.}\label{tab:pseudo_fuentes}
+\begin{tabular}{@{}p{.36\linewidth}p{.59\linewidth}@{}}\toprule
+Contenido & Archivo MATLAB de referencia\\\midrule
+Comparadores, Meng V/I, P\&O with probing y Meng with probing & \path{mppt_unificado_50w.m}: \texttt{localArticle} y supervisor.\\
+Adaptive Meng y primera integración mejorada & \path{mppt_extendido_50w.m}: \texttt{fastLocal}, \texttt{fastRule} y supervisor.\\
+Adaptive Meng with probing final y ablación sin sondeo & \path{mppt_combinacion_mejorada_50w.m}: núcleo mejorado, supervisor y retorno direccional.\\\bottomrule
+\end{tabular}
+\end{table}
+
+Los pasos y ganancias del artículo se conservan en los archivos de
+selección; el conjunto de diez perfiles se identifica como banco conocido
+de desarrollo. El pseudocódigo no convierte esa comparación en una
+validación independiente. El repositorio permite consultar el código
+completo, sus configuraciones y las pruebas de equivalencia sin incorporar
+cientos de líneas de fuente al cuerpo del artículo.
+\clearpage

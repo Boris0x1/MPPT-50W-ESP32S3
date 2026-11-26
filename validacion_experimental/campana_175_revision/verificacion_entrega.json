@@ -1,0 +1,190 @@
+{
+  "original_csvs_unchanged": true,
+  "response_1_and_2_unchanged": true,
+  "controller_source_unchanged": true,
+  "R9_unchanged": true,
+  "historical_csv_unchanged": true,
+  "new_simulations": 0,
+  "new_physical_experiments_performed_by_revision": 0,
+  "archived_numerical_ablation_pairs_checked": 4,
+  "new_figures": [
+    {
+      "file": "validacion_experimental\\campana_175_revision\\figuras\\campaign_current_states.pdf",
+      "sha256": "4e74d8f28ca48cb88d95d5a035c316d8baf20b4667cc7803f9cb755f9af18c2d",
+      "vector": true,
+      "png_size": [
+        1996,
+        1602
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "validacion_experimental\\campana_175_revision\\figuras\\campaign_efficiency_35_groups.pdf",
+      "sha256": "1a06d5e93bad437a29e9b439ccaa473eb23ab163f0389dcfa9f7d3fcfe974d6b",
+      "vector": true,
+      "png_size": [
+        1990,
+        1328
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "validacion_experimental\\campana_175_revision\\figuras\\campaign_IV_PV_all_windows.pdf",
+      "sha256": "54c83efcaeeb47eb88dfc4a3c561529cdd9eb5ad64e702f2b821be56166a8261",
+      "vector": true,
+      "png_size": [
+        1947,
+        1993
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "validacion_experimental\\campana_175_revision\\figuras\\campaign_IV_PV_selected.pdf",
+      "sha256": "ef8a713e1ed712210c23d47dd7508ff566de48062f650d0fa8b8b17d40e75f19",
+      "vector": true,
+      "png_size": [
+        1973,
+        985
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "validacion_experimental\\campana_175_revision\\figuras\\campaign_probing_contrast.pdf",
+      "sha256": "a5f8adc1cf8ad7d93db0923f29cb4c1dd678ac11ff17cc897bc03740457e0a11",
+      "vector": true,
+      "png_size": [
+        1982,
+        849
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "validacion_experimental\\campana_175_revision\\figuras\\campaign_time_X1_X3.pdf",
+      "sha256": "bfa682c1d1cdca7b00ad35aa0e671f1e392817872852caf3e3a337ed5e099c83",
+      "vector": true,
+      "png_size": [
+        1970,
+        1501
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ]
+    }
+  ],
+  "article_references": {
+    "eq:eta": {
+      "number": "10",
+      "page": 4
+    },
+    "sec:campana_fuentes": {
+      "number": "5.1",
+      "page": 8
+    },
+    "sec:campana_eficiencia": {
+      "number": "5.2",
+      "page": 9
+    },
+    "tab:campana_contrastes": {
+      "number": "12",
+      "page": 10
+    },
+    "fig:campana_eficiencia": {
+      "number": "4",
+      "page": 11
+    },
+    "fig:campana_ablacion": {
+      "number": "5",
+      "page": 11
+    },
+    "tab:correspondencia_ablacion": {
+      "number": "13",
+      "page": 12
+    },
+    "tab:exp_energia": {
+      "number": "14",
+      "page": 12
+    },
+    "fig:campana_trazas": {
+      "number": "6",
+      "page": 13
+    },
+    "fig:campana_iv": {
+      "number": "7",
+      "page": 14
+    }
+  },
+  "pdfs": [
+    {
+      "document": "main",
+      "pages": 17,
+      "bytes": 3328777,
+      "sha256": "840fc288f4d031662987082886fbc7efa679d1957ae1109006fbbb07c7c6015d",
+      "passes": 3,
+      "overfull_boxes": 0,
+      "undefined_references": 0
+    },
+    {
+      "document": "Respuestas_observaciones",
+      "pages": 4,
+      "bytes": 187683,
+      "sha256": "397fcbff3dbc8cc7c3d869a19c5602f2fcd6d5f401adba2f015d1219eb75a402",
+      "passes": 2,
+      "overfull_boxes": 0,
+      "undefined_references": 0
+    },
+    {
+      "document": "Suplemento_Campana_175",
+      "pages": 7,
+      "bytes": 1325628,
+      "sha256": "9a341988b9aea659b778fe6bfa4603df434ec92e07fcd53492fe92a178a32bd3",
+      "passes": 2,
+      "overfull_boxes": 0,
+      "undefined_references": 0
+    },
+    {
+      "document": "Informe_Verificacion_Campana_175",
+      "pages": 2,
+      "bytes": 137696,
+      "sha256": "a170aa3bde692bf2bdad085d927e8473c70ad9f8cff7bf3b5b23b8b521c69be6",
+      "passes": 2,
+      "overfull_boxes": 0,
+      "undefined_references": 0
+    }
+  ],
+  "modified_existing_sources": [
+    "main.tex",
+    "Respuestas_observaciones.tex",
+    "secciones/01_introduccion.tex",
+    "secciones/02_modelado_metodologia.tex",
+    "secciones/04l_validacion_experimental.tex",
+    "secciones/04_resultados.tex",
+    "secciones/05_discusion.tex",
+    "secciones/06_conclusiones.tex"
+  ],
+  "all_output_pages_visually_inspected": true,
+  "physical_provenance_verified": false,
+  "deployed_hardware_ablation_verified": false,
+  "observation_3_status": "Corregida mediante ampliacion de la validacion experimental; inventario actual diferenciado del registro historico.",
+  "figure_plot_data_and_styles_unchanged": true,
+  "figure_note_text_updated": true,
+  "recovery_derived_rows": 8,
+  "finite_recovery_values_rectified": 2,
+  "firmware_inspection_declared_by_authors": true,
+  "independent_firmware_audit_performed": false
+}

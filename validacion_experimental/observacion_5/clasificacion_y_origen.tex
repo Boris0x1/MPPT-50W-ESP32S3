@@ -1,0 +1,26 @@
+\subsection{Clasificación compatible y factor de cobertura}\label{sec:s3_clasificacion}
+Una incertidumbre estándar es una escala de desviación estándar; ``combinada'' describe la propagación de varias entradas y no una cobertura. Una incertidumbre estándar combinada puede expandirse mediante $U=k u_c$ \cite{jcgm100}. La operación raíz de suma de cuadrados no determina $k$. La clasificación que puede inferirse del procesamiento histórico se distingue de la convención adoptada explícitamente en la sección~\ref{sec:s3_convencion}. Respecto al archivo original:
+\begin{itemize}
+\item \path{u_GMPP_W}, designada $Q_G$: el coeficiente 0,003 puede representar una incertidumbre relativa estándar, una expansión con factor declarado o un límite. La igualdad numérica con el 0,3\% de la potencia no distingue esas opciones.
+\item \path{Incertidumbre_Combinada_W}, designada $Q_{IV}$: es una combinación cuadrática de escalas de potencia. Sería estándar combinada si sus entradas fueran estándar y el modelo de covarianzas fuera el indicado. Si todas las entradas fueran expandidas con un mismo factor y correspondieran a componentes no correlacionadas, la misma operación daría una expansión con ese factor. Con factores distintos deben convertirse primero a estándar. El nombre de la columna y la raíz no prueban ninguna de estas hipótesis.
+\item \path{u_instrumental_k2_pp}: se conserva como $Q_\eta=U_{rep}$, escala reportada en puntos porcentuales y etiquetada $k=2$. La etiqueta es un dato del archivo, no una deducción de la fórmula. Si dos entradas relativas estándar de 0,003 fueran independientes, $Q_\eta$ coincidiría con $u_\eta$, y llamarla expansión $k=2$ sería incoherente bajo esa hipótesis concreta. Esto no prueba que esa hipótesis sea la del procesamiento original.
+\end{itemize}
+
+Sea $a=0{,}003$ la escala relativa reportada y $k_0$ su divisor para obtener una entrada estándar igual en ambas energías: $s_A=s_B=a/k_0$. Se define $\rho_E$ para los errores de medición del modelo; no se estima con la correlación empírica entre energías de perfiles diferentes. En el modelo de primer orden, con $\rho_E=\operatorname{Corr}(A,B)$,
+\begin{equation}
+\frac{U_\eta}{\eta}=\frac{k_\eta a}{k_0}\sqrt{2(1-\rho_E)}.
+\label{eq:s3_cobertura_general}
+\end{equation}
+Para reproducir $Q_\eta/\eta=a\sqrt2$, la condición necesaria y suficiente dentro de ese modelo es
+\begin{equation}
+\left(\frac{k_\eta}{k_0}\right)^2(1-\rho_E)=1.
+\label{eq:s3_compatibilidad}
+\end{equation}
+Con salida $k_\eta=2$, son compatibles $(k_0,\rho_E)=(2,0)$ y $(1,0{,}75)$. La primera interpreta el 0,3\% de entrada como expansión $k_0=2$; la segunda lo interpreta como estándar con correlación parcial. Ninguna queda seleccionada por los números disponibles. La metodología revisada adopta explícitamente el caso $(2,0)$ como escenario nominal de referencia; esa elección no se atribuye al procesamiento histórico. Si el 0,3\% fuera un límite rectangular, $k_0=\sqrt3$ y la misma salida requeriría $\rho_E=0{,}25$; este divisor expresa una distribución, no un factor de cobertura atribuido al archivo.
+
+Este diagnóstico corresponde al término relativo de dos energías iguales en escala. No demuestra que se propagaran íntegramente los términos de resolución y offset de $Q_{IV}$ al integrar las energías. Tampoco convierte $k=2$ en probabilidad del 95\% sin información distributiva y grados de libertad. Las tablas~\ref{tab:s3_cobertura} y~\ref{tab:s3_rho_energia} presentan escenarios, sin reemplazar las columnas originales.
+
+\subsection{Origen documental del 0,3\%}\label{sec:s3_origen}
+Se revisaron las fuentes de código, documentos y configuraciones actuales del proyecto. El registro \path{busqueda_coeficiente_20261115.json} documenta el alcance, el número de archivos de texto examinados y las coincidencias. No se encontró una fuente que derive el 0,003 de una especificación instrumental, límite experimental, calibración o evaluación tipo A/B del montaje. Las fórmulas de la revisión anterior verifican su uso, pero no acreditan su origen. Las ganancias 0,003 del servo y del retorno pertenecen al control y no son evidencia metrológica.
+
+Históricamente, el 0,3\% es un parámetro reportado cuyo origen físico no está documentado. La versión revisada lo define explícitamente como referencia expandida adoptada con $k=2$, con el alcance de la sección~\ref{sec:s3_convencion}. No se atribuye automáticamente al INA226: sus especificaciones distinguen ganancias, offsets y pasos de lectura, y la tolerancia del shunt es externa \cite{viINA226}. No se recupera con ello si originalmente era un límite, una incertidumbre estándar o una expansión, ni qué efectos incluía. La definición revisada es una convención metodológica nueva, diferenciada de esa procedencia. Una constante agregada del 0,3\% no demuestra por sí sola la inclusión de una tolerancia de shunt cuya incertidumbre relativa estándar nominal es 0,577\%. A su vez, esa tolerancia puede cancelarse en el cociente si actúa como un factor común estable; no se suma de nuevo sin definir el modelo de fuentes compartidas.

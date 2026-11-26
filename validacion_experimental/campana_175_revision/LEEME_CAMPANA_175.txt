@@ -1,0 +1,32 @@
+REVISIÓN DE LA OBSERVACIÓN MAYOR 3 — 14/11/2026
+
+ESTADO
+Corregida mediante ampliación de la validación experimental, en el alcance de sus dos requisitos: incluir P&O with probing y al menos una ablación. No se extiende este cierre a las observaciones 4, 5, 6, 7 u 8.
+
+INVENTARIO ACTUAL
+Se localizaron los cuatro CSV originales en Descargas y las copias del proyecto, con sus huellas SHA-256 sin cambios. En la búsqueda actual de Descargas y sus subcarpetas no se encontraron los archivos alternativos citados en una revisión anterior. revision_actual_descargas_20261114.json documenta el inventario actual. El registro previo auditoria_procedencia_20261114.json se conserva como historial: no se presenta como un hallazgo actual ni alimenta los cálculos.
+
+RESULTADOS PRINCIPALES
+Adaptive Meng presenta mayor eficiencia energética media que Meng V/I en los cinco perfiles: +2,441 pp E1; +0,838 U2; +2,992 X1; +3,291 X3; +0,117 X5. Adaptive Meng with probing supera a P&O en 6,884 pp X1 y 8,151 pp X3. El contraste final menos sin sondeo es +6,690 pp X1, +8,804 pp X3 y -0,903 pp X5. Se conserva el resultado adverso.
+
+COBERTURA
+175 registros únicos: siete controladores x cinco perfiles x cinco repeticiones. P&O with probing tiene 25 registros; final y sin sondeo tienen 25 cada una. La ablación desactiva únicamente el sondeo periódico, conservando auditorías, recuperación y los demás parámetros. Cuatro pares MAT archivados verifican la contraparte numérica.
+
+RECUPERACIÓN RECTIFICADA
+Los originales no se modificaron. metricas_recuperacion_rectificadas.csv contiene las ocho trazas disponibles con valor original y rectificado. EXP-2026-046 pasa de 0,262 s a >0,740 s; EXP-2026-044, de 1,314 s a >4,870 s. Criterio: >=95% GMPP durante >=50 ms consecutivos. No se extrapola a repeticiones sin traza. Potencias, tensiones, energías y eficiencias permanecen intactas. La verificación de recuperación de toda la campaña y la incertidumbre instrumental siguen pendientes.
+
+E1
+Se conserva una diferencia de 0,739 pp con cero exploraciones en ambas variantes. Su IC exploratorio de Welch [0,273;1,205] pp no incluye cero bajo independencia y normalidad aproximada. La causa no está establecida y no se atribuye al sondeo inactivo.
+
+FIGURAS
+Los seis PDF vectoriales y PNG de 300 dpi conservan las mismas muestras, valores, ejes y estilos. Se actualizaron únicamente sus notas de texto. Las temporales muestran repetición 3 de cuatro controles, no medias de cinco. No hay duty ni trazas de INC, Meng V/I o P&O with probing. Todos los textos internos están en inglés. No se generaron mediciones ni simulaciones.
+
+REPRODUCCIÓN
+1. Python 3 + NumPy: analizar_campana.py verifica los cuatro originales y recalcula estadísticas.
+2. comparar_ablacion_campana.py verifica diferencias, los ocho MAT incluidos y la recuperación, sin simular.
+3. preparar_correspondencia.py regenera las tablas derivadas.
+4. Para las figuras: MATLAB, addpath('validacion_experimental/campana_175_revision'); generar_figuras_campana.
+5. compilar_revision.py compila el artículo, respuestas, S2 y dictamen. actualizar_localizadores.py obtiene páginas, tablas y figuras del artículo compilado antes de recompilar las respuestas.
+
+INTEGRIDAD
+invariantes_redaccion_20261114.json conserva huellas de los datos y resultados previas a esta edición. Los originales, resultados energéticos, algoritmos y respuestas 1 y 2 se mantienen sin cambios. No se afirma superioridad universal.

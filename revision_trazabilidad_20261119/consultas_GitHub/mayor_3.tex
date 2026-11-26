@@ -1,0 +1,49 @@
+\Needspace{6\baselineskip}\label{consulta:M3}\par\textbf{Cómo llegar a los archivos en GitHub y qué comprobar.}\par\nopagebreak
+\begin{enumerate}\setlength{\itemsep}{4pt}\setlength{\parsep}{3pt}
+\item Abra el repositorio \url{https://github.com/Boris0x1/MPPT-50W-ESP32S3}. Para descargar todos los archivos, pulse \textit{Code} y luego \textit{Download ZIP}; descomprima el archivo conservando sus carpetas. Para descargar un archivo individual, ábralo y pulse \textit{Download raw file}. Los pasos siguientes parten de la raíz del repositorio.
+\item Regrese a la raíz del repositorio.
+\item Abra la carpeta \path{validacion_experimental}.
+\item Abra la carpeta \path{campana_175_revision}.
+\item Abra la carpeta \path{datos}.
+\item Descargue de esa carpeta los siguientes archivos y revíselos según se indica:
+\begin{itemize}\setlength{\itemsep}{2pt}\setlength{\parsep}{2pt}
+\item \path{1_Campana_175_Corridas.csv}: Contiene los 175 ensayos. Permite identificar perfil, controlador y repetición, y comprobar las energías y la eficiencia de cada corrida.
+\item \path{2_Tabla_Estadistica.csv}: Contiene los 35 grupos de cinco repeticiones; permite contrastar medias, desviaciones e intervalos de confianza.
+\item \path{3_Trazas_X1_X3_5002_Muestras.csv}: Contiene las 5002 filas temporales disponibles de X1 y X3, con los identificadores de las ocho corridas representadas.
+\item \path{4_Curvas_IV_1500_Puntos.csv}: Contiene las quince curvas I–V de cien puntos; permite revisar los máximos de potencia muestreados por ventana.
+\end{itemize}
+\item Para revisar el procesamiento, vuelva a la carpeta \path{campana_175_revision}, que contiene la carpeta \path{datos} que acaba de abrir.
+\item Descargue de esa carpeta los siguientes archivos y revíselos según se indica:
+\begin{itemize}\setlength{\itemsep}{2pt}\setlength{\parsep}{2pt}
+\item \path{analizar_campana.py}: Recalcula las estadísticas y los contrastes a partir de los CSV originales.
+\item \path{comparar_ablacion_campana.py}: Compara la variante final y la variante sin sondeo, y relaciona sus tendencias con la simulación.
+\item \path{estadisticas_recalculadas.csv}: Permite contrastar las medias y la variabilidad de las cinco repeticiones de cada grupo.
+\item \path{comparacion_simulacion_experimentacion.csv}: Muestra las diferencias de ablación en U2, X1, X3 y X5, y conserva el caso E1 sin atribución causal.
+\item \path{correspondencia_trazas.csv}: Relaciona cada traza de X1/X3 con su identificador de ensayo y su repetición.
+\item \path{metricas_recuperacion_rectificadas.csv}: Identifica las recuperaciones censuradas, los umbrales y la rectificación de los valores derivados.
+\item \path{fuentes.json}: Conserva las huellas de los cuatro CSV originales para comprobar su identidad.
+\end{itemize}
+\item Regrese a la raíz del repositorio para consultar los suplementos.
+\item Descargue de esa carpeta los siguientes archivos y revíselos según se indica:
+\begin{itemize}\setlength{\itemsep}{2pt}\setlength{\parsep}{2pt}
+\item \path{Suplemento_Campana_175.pdf}: Reúne las estadísticas, figuras y verificaciones de la campaña ampliada.
+\end{itemize}
+\item Para ejecutar los scripts o modelos, utilice la descarga completa obtenida mediante \textit{Code} $\rightarrow$ \textit{Download ZIP}. Conserve todas las subcarpetas. Las instrucciones de ejecución están en \path{LEEME.txt}, en la raíz del repositorio.
+\item Regrese a la raíz del repositorio.
+\item Descargue de esa carpeta los siguientes archivos y revíselos según se indica:
+\begin{itemize}\setlength{\itemsep}{2pt}\setlength{\parsep}{2pt}
+\item \path{main.pdf}: Abra el manuscrito y contraste las secciones, ecuaciones, tablas o figuras indicadas en la ubicación de esta respuesta.
+\end{itemize}
+% INICIO BITACORA F26
+\item Regrese a la raíz del repositorio.
+\item Abra la carpeta \path{datos}.
+\item Descargue \path{8_Bitacora_Ejecucion_Firmware_175_Corridas-v2.csv}. Vincula cada ensayo con bloque, algoritmo, fuentes, configuración y referencia Git.
+\item Regrese a la raíz del repositorio. Abra \path{validacion_experimental} y, dentro, \path{bitacora_ejecucion}.
+\item Descargue los siguientes archivos para reproducir y comprobar el vínculo documental:
+\begin{itemize}\setlength{\itemsep}{2pt}
+\item \path{verificar_bitacora.py}: Reproduce el cruce sin modificar los CSV originales.
+\item \path{verificacion_bitacora.json}: Resume las 824 comprobaciones y conserva las huellas de entrada.
+\item \path{bloques_verificados.csv}: Contrasta los 25 bloques con el registro GMPP por bloque.
+\end{itemize}
+% FIN BITACORA F26
+\end{enumerate}\label{finconsulta:M3}

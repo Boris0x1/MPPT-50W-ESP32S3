@@ -1,0 +1,7 @@
+{Error using assert
+Assertion failed.
+
+Error in auditar_mayor2 (line 78)
+            if isfield(d,'G'), assert(isequal(double(d.G),double(p.G))); end
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 

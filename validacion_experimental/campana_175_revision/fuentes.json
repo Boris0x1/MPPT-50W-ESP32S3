@@ -1,0 +1,22 @@
+[
+  {
+    "fuente": "../../datos/1_Campana_175_Corridas.csv",
+    "copia": "datos/1_Campana_175_Corridas.csv",
+    "sha256": "17c0c88359884c29fdc54aa8f327a7456aa54a32094e5718ee1a9f5bdc3f2849"
+  },
+  {
+    "fuente": "../../datos/2_Tabla_Estadistica.csv",
+    "copia": "datos/2_Tabla_Estadistica.csv",
+    "sha256": "11fbb8c9a6e4d470ad9a98bcfb27ff26ada8d6c17ac8133ab6e6c3def2fd74b4"
+  },
+  {
+    "fuente": "../../datos/3_Trazas_X1_X3_5002_Muestras.csv",
+    "copia": "datos/3_Trazas_X1_X3_5002_Muestras.csv",
+    "sha256": "48cd5569ba9bf3793f17ed317cf3751f7f991b1a630ea50939f5bfa61bd463b1"
+  },
+  {
+    "fuente": "../../datos/4_Curvas_IV_1500_Puntos.csv",
+    "copia": "datos/4_Curvas_IV_1500_Puntos.csv",
+    "sha256": "fbfc1fbef67af5b97c09de3e293af47829ea47dd46679c40a6c10dc0d8f08f65"
+  }
+]

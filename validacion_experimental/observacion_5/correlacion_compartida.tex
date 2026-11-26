@@ -1,0 +1,31 @@
+\subsection{Ganancias compartidas, residuos y cotas}\label{sec:s3_correlacion}
+Si ambas energías se obtuvieran con una cadena común estable, un factor multiplicativo $m$ produciría $A=mA_0$ y $B=mB_0$. Su cancelación en $100A/B$ es exacta, aun cuando el valor de $m$ sea incierto. En primera aproximación, las ganancias de tensión y corriente y el factor de escala de un mismo shunt pueden actuar de ese modo. Debe mantenerse el mismo factor efectivo durante captura y barrido; compartir el modelo de instrumento no prueba estabilidad o identidad de calibración entre momentos.
+
+Para una fuente compartida $b$, la sensibilidad relativa del cociente es
+\begin{equation}
+d_b=\frac{1}{A}\frac{\partial A}{\partial b}-\frac{1}{B}\frac{\partial B}{\partial b}.
+\label{eq:s3_sensibilidad_comun}
+\end{equation}
+Un factor multiplicativo común tiene $d_b=0$. Para un offset de tensión común, las sensibilidades a las energías son $\int I_{PV}\,dt$ y la suma ponderada de corrientes de los puntos GMPP; al normalizarlas por A y B generalmente difieren. Deriva térmica, cambios de escala, ruido, discretización del máximo y variación durante el barrido pueden dejar contribuciones residuales. Por tanto, la cancelación de una ganancia no implica $\rho_E=1$ para la incertidumbre total.
+
+Si $\boldsymbol b$ reúne parámetros comunes y $\epsilon_A,\epsilon_B$ residuos sin solapamiento ni covarianza con esos parámetros, se obtiene
+\begin{equation}
+\frac{u_\eta^2}{\eta^2}=\boldsymbol d^\top\Sigma_b\boldsymbol d+
+\frac{u_{\epsilon_A}^2}{A^2}+\frac{u_{\epsilon_B}^2}{B^2}
+-\frac{2\operatorname{Cov}(\epsilon_A,\epsilon_B)}{AB}.
+\label{eq:s3_descomposicion}
+\end{equation}
+Si existieran covarianzas entre esos bloques, se conservarían también en el modelo completo; no se declaran cero por conveniencia. Así se evita contar una tolerancia compartida como dos fuentes independientes y, a la vez, borrar residuos que no se cancelan.
+
+Como comparación con la convención nominal revisada $(k_0=2,\rho_E=0)$, un ejemplo algebraico ilustra la no unicidad histórica: con contribución estándar común $c$ y residuo independiente $q$ de igual tamaño en las dos energías, $s_A^2=s_B^2=c^2+q^2$, $\rho_E=c^2/(c^2+q^2)$ y $u_\eta/\eta=\sqrt2 q$. La combinación $q=0{,}0015$ y $c=\sqrt{0{,}003^2-0{,}0015^2}$ reproduce $Q_\eta$ como expansión $k=2$ y da $\rho_E=0{,}75$. Es una demostración de compatibilidad, no una calibración ni una estimación de la correlación de la campaña.
+
+Sin seleccionar correlación exacta, Cauchy--Schwarz permite la cota de primer orden
+\begin{equation}
+|s_A-s_B|\le\frac{u_\eta}{\eta}\le s_A+s_B,
+\quad s_A=\frac{u_A}{A},\quad s_B=\frac{u_B}{B}.
+\label{eq:s3_cotas_rho}
+\end{equation}
+Una evaluación conservadora puede utilizar la cota superior si las incertidumbres marginales están sustentadas. No hace falta medir un $\rho_E$ exacto para formular esa evaluación; el dato que falta es la base metrológica de las entradas y de sus componentes comunes o residuales. Los escenarios de las dos tablas siguientes no se suman a la tabla S3.3: esta última usa la correlación entre eficiencias de controles distintos, mientras aquí $\rho_E$ corresponde al numerador y denominador de una misma eficiencia.
+
+\input{validacion_experimental/observacion_5/tabla_cobertura.tex}
+\input{validacion_experimental/observacion_5/tabla_rho_energia.tex}

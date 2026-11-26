@@ -1,0 +1,21 @@
+﻿profile,algorithm_A,algorithm_B,observed_difference_pp,common_reference_min_pp,common_reference_max_pp,separate_reference_min_pp,separate_reference_max_pp,covariance_case
+E1,Combinación+ final,P&O ajustado (h=0.004),3.250239278124141,3.2405177249492936,3.260019336132539,2.68307163594487,3.817465425136973,common reference is documented; separate bounds are sensitivity only
+E1,Combinación+ final,Sondeo previo,6.990998477565469,6.97008821292669,7.012034581309398,6.43508688112172,7.547035913114371,common reference is documented; separate bounds are sensitivity only
+E1,Combinación+ final,Combinación+ sin sondeo,0.7387883128949682,0.7365785771634779,0.7410113469357755,0.16406364674810447,1.3135262773511585,common reference is documented; separate bounds are sensitivity only
+E1,Meng V/I+,Meng V/I original,2.440974171493224,2.433673152037113,2.4483191288798634,1.872000430008029,3.0099918509089463,common reference is documented; separate bounds are sensitivity only
+U2,Combinación+ final,P&O ajustado (h=0.004),1.362437405341197,1.358362318386039,1.366537016390368,0.7746880400824381,1.9502112946939718,common reference is documented; separate bounds are sensitivity only
+U2,Combinación+ final,Sondeo previo,1.2466558027668668,1.2429270217017616,1.250407023838382,0.6585580475304482,1.8347759980096896,common reference is documented; separate bounds are sensitivity only
+U2,Combinación+ final,Combinación+ sin sondeo,-0.0344201108924409,-0.03452368193825567,-0.034317159414198314,-0.626372658246197,0.5575318168937287,common reference is documented; separate bounds are sensitivity only
+U2,Meng V/I+,Meng V/I original,0.8380668724597626,0.8355601918841103,0.8405886383748873,0.24991725268451148,1.426231577574498,common reference is documented; separate bounds are sensitivity only
+X1,Combinación+ final,P&O ajustado (h=0.004),6.883755485649942,6.863165987686882,6.904468892326923,6.348620134098468,7.4190147459153195,common reference is documented; separate bounds are sensitivity only
+X1,Combinación+ final,Sondeo previo,1.375971560937998,1.371855992959121,1.3801118966278818,0.8242631383994308,1.9277047511875622,common reference is documented; separate bounds are sensitivity only
+X1,Combinación+ final,Combinación+ sin sondeo,6.69039239848307,6.670381254718913,6.710523970394252,6.154675212165799,7.2262300129473545,common reference is documented; separate bounds are sensitivity only
+X1,Meng V/I+,Meng V/I original,2.9916664443244088,2.982718289456041,3.0006684496734293,2.4709729346627256,3.512413804466746,common reference is documented; separate bounds are sensitivity only
+X3,Combinación+ final,P&O ajustado (h=0.004),8.150993104617655,8.126613264823186,8.17551966360848,7.615371906702194,8.686761021729481,common reference is documented; separate bounds are sensitivity only
+X3,Combinación+ final,Sondeo previo,2.155819382397283,2.1493712685915085,2.1623063013011863,1.6021585443948965,2.709519025497798,common reference is documented; separate bounds are sensitivity only
+X3,Combinación+ final,Combinación+ sin sondeo,8.80422255917125,8.77788889249377,8.830714703281094,8.2705669463748,9.338036649400053,common reference is documented; separate bounds are sensitivity only
+X3,Meng V/I+,Meng V/I original,3.290546133749686,3.2807040216846324,3.3004474761782205,2.777864891523336,3.803286606339512,common reference is documented; separate bounds are sensitivity only
+X5,Combinación+ final,P&O ajustado (h=0.004),-0.42138466419973497,-0.4226526220659328,-0.42012429132575774,-1.0115072151070592,0.16873030171538517,common reference is documented; separate bounds are sensitivity only
+X5,Combinación+ final,Sondeo previo,3.1757419134587366,3.166243183907016,3.1852978068793747,2.596443213838242,3.755097776948162,common reference is documented; separate bounds are sensitivity only
+X5,Combinación+ final,Combinación+ sin sondeo,-0.9032130487983494,-0.9059308413223164,-0.9005115142555827,-1.4947854343634503,-0.31165692121443556,common reference is documented; separate bounds are sensitivity only
+X5,Meng V/I+,Meng V/I original,0.11743980057873671,0.11708853497381527,0.117793180119094,-0.4767414849994793,0.7116232000923759,common reference is documented; separate bounds are sensitivity only

@@ -1,0 +1,72 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[spanish,es-tabla,es-nodecimaldot]{babel}
+\usepackage[margin=2cm]{geometry}
+\usepackage{amsmath,booktabs,siunitx,microtype,xurl,hyperref}
+\hypersetup{hidelinks,pdftitle={Material suplementario S1: comprobación adicional R9}}
+\sisetup{output-decimal-marker={,}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\renewcommand{\thesection}{S\arabic{section}}
+\begin{document}
+\begin{center}
+{\Large\bfseries Material suplementario S1}\par
+{\large Comprobación adicional R9}\par
+Chambi Caceres Diego Boris y Falcon Chavez Alejandro\par
+13 de noviembre de 2026
+\end{center}
+El banco principal comprende diez perfiles de desarrollo. R9 constituye una comprobación adicional posterior al cierre de los códigos. Sus resultados, incluido el caso adverso de Adaptive Meng with probing, se presentan por separado de la media del banco principal.
+
+\section{Protocolo y condiciones comunes}
+R9 se generó una sola vez después del cierre definitivo de ambos códigos y se ejecutó sin reajuste posterior. La semilla archivada es \texttt{4846112526148593683}. Los planes previos H8 y R8 permanecen archivados sin ejecución. Las huellas de generación de R9 y cierre de códigos se identifican en la sección~S4.
+
+El modelo representa un panel de \SI{50.005}{W}, con 33 celdas en tres grupos con bypass, $V_m=\SI{18.25}{V}$, $I_m=\SI{2.74}{A}$, $V_{oc}=\SI{22.56}{V}$ e $I_{sc}=\SI{2.79}{A}$. El Boost utiliza $L=\SI{2.2}{mH}$ y $C_1=C_2=\SI{2}{mF}$, con carga de \SI{20}{\ohm} y temperatura fija de \SI{25}{\celsius}. La PWM es de \SI{75}{kHz}, con consigna de 10 bits, duty inicial 0,4 y búsqueda desde \SI{20}{ms}.
+
+\textbf{Tabla S1.} Irradiancia por grupo, retenida cada \SI{1}{ms}. Los tres cambios internos ocurren a 1,3, 3,7 y \SI{6.9}{s}.
+\begin{center}\small
+\begin{tabular}{lrrrr}\toprule
+Intervalo (s) & $G_1$ (W/m$^2$) & $G_2$ (W/m$^2$) & $G_3$ (W/m$^2$) & $R$ ($\Omega$)\\\midrule
+0,0--1,3 & 700 & 700 & 700 & 20\\
+1,3--3,7 & 500 & 550 & 600 & 20\\
+3,7--6,9 & 600 & 350 & 1000 & 20\\
+6,9--8,0 & 550 & 300 & 350 & 20\\
+\bottomrule\end{tabular}\end{center}
+
+Las cuatro estrategias comparten adquisición cada \SI{2}{ms}, paso eléctrico de \SI{2}{\micro\second}, promedio retenido de \SI{1}{ms} y registro de potencia promediada cada \SI{0.1}{ms}. P\&O e INC utilizan el paso seleccionado 0,004. Adaptive Meng y Adaptive Meng with probing emplean ganancias 0,032 y 0,024. El horizonte de ocho segundos incluye el vencimiento nominal de auditoría de seis segundos, sujeto a habilitación. Irradiancia, carga y GMPP no son entradas del controlador.
+
+\section{Resultados completos}
+La eficiencia $\eta_E=100E/E_{GMPP}$ integra todo el horizonte, incluidos arranque, exploración y retorno. La energía de referencia común es \SI{193.966302}{J}. $\eta_f$ usa la ventana $[7{,}82;7{,}99]$ s. El rango pico a pico se calcula sobre $P_{pv,raw}-P_{GMPP}$ en esa misma ventana de \SI{170}{ms}, sin promediar la potencia eléctrica. $N$ cuenta exploraciones iniciadas antes del fin y $N_a$ las auditorías completas.
+
+\textbf{Tabla S2.} Resultados de las cuatro configuraciones en R9.
+\input{simulacion_unificada/mejora_control/tabla_R9_suplementaria.tex}
+
+\clearpage
+\section{Interpretación y alcance}
+Adaptive Meng obtiene 96,209\% y supera al mejor de los dos clásicos seleccionados, P\&O con 95,767\%, en 0,442 puntos porcentuales. Adaptive Meng with probing obtiene 94,755\%, 1,012 puntos por debajo de P\&O y también por debajo de INC. El resultado delimita la ventaja de la combinación en este perfil.
+
+La eficiencia final de Adaptive Meng with probing es 75,214\%, pese a un rango de 0,092\,mW. Por tanto, la retención estable termina en una región inferior al GMPP. Se observaron dos exploraciones, incluida una auditoría completa. La contribución de cada mecanismo a la pérdida requiere una ablación específica de R9, que queda fuera de esta comprobación.
+
+R9 complementa el banco principal y no se utilizó para escoger ganancias ni corregir retrospectivamente el controlador. El alcance de esta comprobación se limita a un perfil adicional, sin estimación de generalización o significancia estadística. Las conclusiones del artículo distinguen la ventaja de Adaptive Meng en este caso y la mayor eficiencia media de Adaptive Meng with probing en los diez perfiles principales, con su limitación de recuperación en R9.
+
+\section{Trazabilidad y reproducción}
+Los archivos siguientes son relativos a \path{simulacion_unificada/mejora_control/}. Cada MAT conserva señales, configuración, panel, código exacto y referencia externa. El archivo \path{verificacion_final.json} documenta la integración independiente y las entradas comunes.
+
+\noindent\textbf{P\&O.} \path{datos_reservado/R9__PO__6fb54ca0.mat}\par
+{\footnotesize SHA-256: \path{af58e71bcc34864dce69cef4dd9d3dbb93c4bc1f00a8d24c6cd3a0172b35ff8b}}\par\smallskip
+\noindent\textbf{INC.} \path{datos_reservado/R9__INC__6fb54ca0.mat}\par
+{\footnotesize SHA-256: \path{f0aaab819bc85f803c0f4e5b897ebc467f5d0487f7f9a1a1d72899ddfe2a31b2}}\par\smallskip
+\noindent\textbf{Adaptive Meng.} \path{datos_reservado/R9__Meng_ext__6fb54ca0.mat}\par
+{\footnotesize SHA-256: \path{393172e9b7414d67994004d8b02cbb243c1c4ea019a081cbac818c956a8f2511}}\par\smallskip
+\noindent\textbf{Adaptive Meng with probing.} \path{datos_reservado/R9__Combinacion_ext__e8c045d3.mat}\par
+{\footnotesize SHA-256: \path{650a0e8ab85582ca738c493c8a6e5f018126bc61602239bbe100996fea8c9689}}\par\smallskip
+
+\textbf{Cierre de códigos.} \path{cierre_definitivo.json}\par
+{\footnotesize SHA-256: \path{b0c99b969102b82644c6f8a61297dcc058b1eefc484a355bf7df3bb7711448ba}}\par
+\textbf{Perfil y semilla.} \path{perfil_reservado_R9.json}\par
+{\footnotesize SHA-256: \path{a177f569df86f654bf4c2c554243a2804e8dd071f938035d23020a21e74446a9}}\par
+\textbf{Métricas sin redondear.} \path{reservado_final.json}\par
+{\footnotesize SHA-256: \path{7c8f250d105efafb26e6eea3e85071452e30e4664d172b6636d3f3137945678f}}\par
+
+La ejecución está en \path{ejecutar_reservado_final.m} y las instrucciones generales en \path{REPRODUCIR_MEJORAS.md}. Las tablas se reconstruyen a partir del perfil, la selección archivada y las métricas verificadas. Los resultados corresponden a la evaluación numérica de las extensiones.
+\end{document}

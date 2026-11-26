@@ -1,0 +1,28 @@
+VERIFICACIÓN DE LA ENTREGA PARA GITHUB
+26 de noviembre de 2026
+
+Repositorio: https://github.com/Boris0x1/MPPT-50W-ESP32S3
+
+Comprobación local del contenido y de las rutas que forman la entrega del repositorio.
+No se modifican los ensayos ni se atribuyen nuevas ejecuciones.
+
+CORRECTO: Originales locales intactos
+CORRECTO: Datos, modelos, lógica y resultados de la entrega conservados
+CORRECTO: Firmware coincide con la revisión histórica Git
+CORRECTO: Valores numéricos de los cuatro CSV frente a GitHub
+CORRECTO: Se conservan las 175 corridas
+CORRECTO: Guías de las 25 respuestas localizadas
+CORRECTO: Catálogo F01-F26 completo
+CORRECTO: Los 42 CSV de validación coinciden con sus SHA-256
+CORRECTO: PDF sin enlaces ni instrucciones de Google Drive
+CORRECTO: Destinos GitHub de los PDF existen en la entrega
+CORRECTO: Compilación limpia: main
+CORRECTO: Compilación limpia: Respuestas_observaciones
+CORRECTO: Compilación limpia: Suplemento_R9
+CORRECTO: Compilación limpia: Suplemento_Campana_175
+CORRECTO: Compilación limpia: Suplemento_Incertidumbre
+CORRECTO: Compilación limpia: Suplemento_Presupuesto_Conservador
+CORRECTO: Compilación limpia: Informe_Verificacion_Campana_175
+CORRECTO: Manifiesto previo de fuentes sigue siendo coherente
+
+Los índices de consulta se encuentran en reproducibilidad/indices/.

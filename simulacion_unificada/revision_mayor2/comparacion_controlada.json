@@ -1,0 +1,957 @@
+{
+  "correcta": true,
+  "criterio_version": "Codigo vinculado a la seleccion inicial archivada; no se elige por rendimiento.",
+  "controladores_principales": [
+    "PO",
+    "INC",
+    "Meng_ext",
+    "Combinacion_ext_previa"
+  ],
+  "presupuesto": [
+    {
+      "control": "PO",
+      "codigo": "03432af1d82c238e8e3f7e34e02c019ddaa3f725e8dc74ac545fb0db82335c5c",
+      "parametro": "paso",
+      "candidatos": [
+        0.001,
+        0.002,
+        0.004,
+        0.008
+      ],
+      "perfiles": [
+        "U2_rampa",
+        "PSC_moderado",
+        "X1_escalones_y_carga"
+      ],
+      "objetivo": "Media aritmetica de eta_E, igual peso por perfil",
+      "celdas_seleccion": 12,
+      "seleccion": 0.004,
+      "medias_candidatos": [
+        87.03304956489224,
+        89.14373475066627,
+        94.01969384268266,
+        93.91227547945174
+      ],
+      "seleccion_por_escenario": false
+    },
+    {
+      "control": "INC",
+      "codigo": "03432af1d82c238e8e3f7e34e02c019ddaa3f725e8dc74ac545fb0db82335c5c",
+      "parametro": "paso",
+      "candidatos": [
+        0.001,
+        0.002,
+        0.004,
+        0.008
+      ],
+      "perfiles": [
+        "U2_rampa",
+        "PSC_moderado",
+        "X1_escalones_y_carga"
+      ],
+      "objetivo": "Media aritmetica de eta_E, igual peso por perfil",
+      "celdas_seleccion": 12,
+      "seleccion": 0.004,
+      "medias_candidatos": [
+        86.75406637931128,
+        89.05359293699524,
+        94.02102564041884,
+        93.94928193162907
+      ],
+      "seleccion_por_escenario": false
+    },
+    {
+      "control": "Meng_ext",
+      "codigo": "6fb54ca0c6caa40a921162131cbf3ee5a48a5c19ce650d8a9c11e804e07dc257",
+      "parametro": "ganancia",
+      "candidatos": [
+        0.008,
+        0.016,
+        0.024,
+        0.032
+      ],
+      "perfiles": [
+        "U2_rampa",
+        "PSC_moderado",
+        "X1_escalones_y_carga"
+      ],
+      "objetivo": "Media aritmetica de eta_E, igual peso por perfil",
+      "celdas_seleccion": 12,
+      "seleccion": 0.032,
+      "medias_candidatos": [
+        93.81065783902204,
+        94.7917984618744,
+        95.0621147428745,
+        95.13815681805448
+      ],
+      "seleccion_por_escenario": false
+    },
+    {
+      "control": "Combinacion_ext",
+      "codigo": "6fb54ca0c6caa40a921162131cbf3ee5a48a5c19ce650d8a9c11e804e07dc257",
+      "parametro": "ganancia",
+      "candidatos": [
+        0.008,
+        0.016,
+        0.024,
+        0.032
+      ],
+      "perfiles": [
+        "U2_rampa",
+        "PSC_moderado",
+        "X1_escalones_y_carga"
+      ],
+      "objetivo": "Media aritmetica de eta_E, igual peso por perfil",
+      "celdas_seleccion": 12,
+      "seleccion": 0.024,
+      "medias_candidatos": [
+        89.72929615596634,
+        94.8225528201582,
+        95.04389595507325,
+        90.09057239338652
+      ],
+      "seleccion_por_escenario": false
+    }
+  ],
+  "celdas_seleccion": 48,
+  "celdas_posteriores": 28,
+  "MAT_principales_unicos": 76,
+  "perfiles_ajuste": [
+    "U2_rampa",
+    "PSC_moderado",
+    "X1_escalones_y_carga"
+  ],
+  "perfiles_posteriores": [
+    "E1_escalones_articulo",
+    "E2_rampa20_articulo",
+    "E3_rampa50_articulo",
+    "PSC_fuerte",
+    "PSC_dinamico",
+    "X3_lobulo_remoto",
+    "X5_lobulos_secundarios"
+  ],
+  "tabla": [
+    [
+      92.84674613858918,
+      92.9566650347278,
+      96.29964741207057,
+      95.93276631107382,
+      95.93276631066902,
+      87.55931034030147,
+      87.8696631454614,
+      93.73927996747643,
+      87.58859424537083,
+      88.49019566374557
+    ],
+    [
+      96.44564226412075,
+      96.42993345251824,
+      96.76621327022717,
+      96.68244473962187,
+      96.6824447398463,
+      96.40547380498302,
+      96.37995125577919,
+      95.50286297344446,
+      96.41725318319865,
+      96.32789552827218
+    ],
+    [
+      96.47770840877767,
+      96.46094551299491,
+      96.78444108736778,
+      96.67507207523127,
+      96.67507207498005,
+      96.43612332015381,
+      96.41441774718615,
+      95.61257219828141,
+      96.43566689542438,
+      96.35955104201695
+    ],
+    [
+      97.80880735673965,
+      97.76599347900607,
+      98.50737761025613,
+      98.66247135424015,
+      98.66247135424015,
+      96.60107124512957,
+      96.51574959692843,
+      97.10738704593125,
+      96.94552644084612,
+      96.83698999921732
+    ],
+    [
+      97.70604156624131,
+      97.62394892648955,
+      99.11169031954067,
+      98.25845690817629,
+      98.29342873051291,
+      96.58780167823043,
+      96.60830130253323,
+      98.50611840531123,
+      96.35123335661298,
+      96.08136649300364
+    ],
+    [
+      97.75799154928882,
+      97.84847802291569,
+      99.18709013667369,
+      98.64321419627414,
+      98.6201665437897,
+      97.01825010833845,
+      97.00942586953506,
+      98.56526665326899,
+      96.75534073736071,
+      96.55790093591361
+    ],
+    [
+      86.895267313041,
+      86.89588780771875,
+      87.52169122421081,
+      93.87259232445494,
+      93.87259232964885,
+      95.0013252652866,
+      95.05415627687591,
+      85.89583374424173,
+      93.31190380344961,
+      91.63909695961216
+    ],
+    [
+      86.49228262201947,
+      86.44860541933475,
+      87.72000270723362,
+      87.82600231470545,
+      87.82600231470545,
+      73.81188289853077,
+      73.63560334452222,
+      85.12154596839493,
+      91.68002764012154,
+      80.82749668544929
+    ],
+    [
+      85.56053910023732,
+      85.54531719888757,
+      86.01353995812421,
+      90.4727403138533,
+      90.44280900209958,
+      85.39545462216762,
+      85.39115273321534,
+      83.61450369626758,
+      91.32707075908955,
+      91.22900132127707
+    ],
+    [
+      98.79510917053432,
+      98.79487788176495,
+      99.7392825592637,
+      98.58960180128592,
+      98.80237387786309,
+      98.61015861154972,
+      98.6383744414844,
+      99.17083048337464,
+      94.83409243090173,
+      94.7891138016433
+    ]
+  ],
+  "medias10": [
+    93.67861354895895,
+    93.67706527363583,
+    94.76509762849683,
+    95.56153623389172,
+    95.58101272783551,
+    92.34268518946715,
+    92.35167957135214,
+    93.28362011359926,
+    94.1646709492376,
+    92.9138608430151
+  ],
+  "medias7": [
+    93.53243628022021,
+    93.52965368787169,
+    94.60521511868642,
+    95.78338206767106,
+    95.81449815223141,
+    93.71366394895324,
+    93.76514527179081,
+    93.14885735262821,
+    93.75225923914968,
+    93.55946011565298
+  ],
+  "comparacion_principal": [
+    {
+      "perfil": "E1",
+      "fase": "E",
+      "PO_h004": 92.84674613858918,
+      "INC_h004": 92.9566650347278,
+      "Meng_mas": 96.29964741207057,
+      "Combinacion_mas_previa": 95.93276631107382
+    },
+    {
+      "perfil": "E2",
+      "fase": "E",
+      "PO_h004": 96.44564226412075,
+      "INC_h004": 96.42993345251824,
+      "Meng_mas": 96.76621327022717,
+      "Combinacion_mas_previa": 96.68244473962187
+    },
+    {
+      "perfil": "E3",
+      "fase": "E",
+      "PO_h004": 96.47770840877767,
+      "INC_h004": 96.46094551299491,
+      "Meng_mas": 96.78444108736778,
+      "Combinacion_mas_previa": 96.67507207523127
+    },
+    {
+      "perfil": "U2",
+      "fase": "A",
+      "PO_h004": 97.80880735673965,
+      "INC_h004": 97.76599347900607,
+      "Meng_mas": 98.50737761025613,
+      "Combinacion_mas_previa": 98.66247135424015
+    },
+    {
+      "perfil": "PSC-F",
+      "fase": "E",
+      "PO_h004": 97.70604156624131,
+      "INC_h004": 97.62394892648955,
+      "Meng_mas": 99.11169031954067,
+      "Combinacion_mas_previa": 98.25845690817629
+    },
+    {
+      "perfil": "PSC-M",
+      "fase": "A",
+      "PO_h004": 97.75799154928882,
+      "INC_h004": 97.84847802291569,
+      "Meng_mas": 99.18709013667369,
+      "Combinacion_mas_previa": 98.64321419627414
+    },
+    {
+      "perfil": "PSC-D",
+      "fase": "E",
+      "PO_h004": 86.895267313041,
+      "INC_h004": 86.89588780771875,
+      "Meng_mas": 87.52169122421081,
+      "Combinacion_mas_previa": 93.87259232445494
+    },
+    {
+      "perfil": "X1",
+      "fase": "A",
+      "PO_h004": 86.49228262201947,
+      "INC_h004": 86.44860541933475,
+      "Meng_mas": 87.72000270723362,
+      "Combinacion_mas_previa": 87.82600231470545
+    },
+    {
+      "perfil": "X3",
+      "fase": "E",
+      "PO_h004": 85.56053910023732,
+      "INC_h004": 85.54531719888757,
+      "Meng_mas": 86.01353995812421,
+      "Combinacion_mas_previa": 90.4727403138533
+    },
+    {
+      "perfil": "X5",
+      "fase": "E",
+      "PO_h004": 98.79510917053432,
+      "INC_h004": 98.79487788176495,
+      "Meng_mas": 99.7392825592637,
+      "Combinacion_mas_previa": 98.58960180128592
+    }
+  ],
+  "evolucion": [
+    {
+      "perfil": "E1",
+      "fase": "E",
+      "previa": 95.93276631107382,
+      "final": 95.93276631066902,
+      "delta_retorno_pp": -4.047961965625291e-10
+    },
+    {
+      "perfil": "E2",
+      "fase": "E",
+      "previa": 96.68244473962187,
+      "final": 96.6824447398463,
+      "delta_retorno_pp": 2.2443202851718524e-10
+    },
+    {
+      "perfil": "E3",
+      "fase": "E",
+      "previa": 96.67507207523127,
+      "final": 96.67507207498005,
+      "delta_retorno_pp": -2.51219489655341e-10
+    },
+    {
+      "perfil": "U2",
+      "fase": "A",
+      "previa": 98.66247135424015,
+      "final": 98.66247135424015,
+      "delta_retorno_pp": 0.0
+    },
+    {
+      "perfil": "PSC-F",
+      "fase": "E",
+      "previa": 98.25845690817629,
+      "final": 98.29342873051291,
+      "delta_retorno_pp": 0.03497182233662954
+    },
+    {
+      "perfil": "PSC-M",
+      "fase": "A",
+      "previa": 98.64321419627414,
+      "final": 98.6201665437897,
+      "delta_retorno_pp": -0.02304765248445051
+    },
+    {
+      "perfil": "PSC-D",
+      "fase": "E",
+      "previa": 93.87259232445494,
+      "final": 93.87259232964885,
+      "delta_retorno_pp": 5.193911079004465e-09
+    },
+    {
+      "perfil": "X1",
+      "fase": "A",
+      "previa": 87.82600231470545,
+      "final": 87.82600231470545,
+      "delta_retorno_pp": 0.0
+    },
+    {
+      "perfil": "X3",
+      "fase": "E",
+      "previa": 90.4727403138533,
+      "final": 90.44280900209958,
+      "delta_retorno_pp": -0.029931311753713885
+    },
+    {
+      "perfil": "X5",
+      "fase": "E",
+      "previa": 98.58960180128592,
+      "final": 98.80237387786309,
+      "delta_retorno_pp": 0.212772076577167
+    }
+  ],
+  "evidencia": [
+    {
+      "archivo": "simulacion_unificada\\revision_docente\\datos\\U2_rampa__PO__h1000.mat",
+      "sha256": "0113ed386fdc5527db2f53fef612550685a27dce9bfa6965fdefd1f0009a134a",
+      "perfil": "U2_rampa",
+      "eta_E": 93.55160029285231
+    },
+    {
+      "archivo": "simulacion_unificada\\revision_docente\\datos\\PSC_moderado__PO__h1000.mat",
+      "sha256": "df1a8110579f79a3d17e2d44c4565c61b2603de592747b1c8bc9774eab261f9b",
+      "perfil": "PSC_moderado",
+      "eta_E": 94.36485105651772
+    },
+    {
+      "archivo": "simulacion_unificada\\revision_docente\\datos\\X1_escalones_y_carga__PO__h1000.mat",
+      "sha256": "3c36830873e3b69bcd166fcf275205d18628a56e97e0e13a6bc485278b846978",
+      "perfil": "X1_escalones_y_carga",
+      "eta_E": 73.18269734530668
+    },
+    {
+      "archivo": "simulacion_unificada\\datos\\final__U2_rampa__PO.mat",
+      "sha256": "1ec1c024b798989bebdb8bd3592514fdae0aa113510db112db2d5830c0d40c63",
+      "perfil": "U2_rampa",
+      "eta_E": 96.60107124512957
+    },
+    {
+      "archivo": "simulacion_unificada\\datos\\final__PSC_moderado__PO.mat",
+      "sha256": "7d3ccbb79a413ce35f8bb0ff27fc9afd9ce9463294b7eef181f4d8112d75f55f",
+      "perfil": "PSC_moderado",
+      "eta_E": 97.01825010833845
+    },
+    {
+      "archivo": "simulacion_unificada\\datos\\final__X1_escalones_y_carga__PO.mat",
+      "sha256": "85a19a3ed9ee90329de81fa4176540bf84b7f6310cbf40af5d6bb1fa0fbb94ba",
+      "perfil": "X1_escalones_y_carga",
+      "eta_E": 73.81188289853077
+    },
+    {
+      "archivo": "simulacion_unificada\\revision_docente\\datos\\U2_rampa__PO__h4000.mat",
+      "sha256": "ffef9c038abff8e5b9f95369e388e303a977b2f4430bf5795ccbec7a36e86cc6",
+      "perfil": "U2_rampa",
+      "eta_E": 97.80880735673965
+    },
+    {
+      "archivo": "simulacion_unificada\\revision_docente\\datos\\PSC_moderado__PO__h4000.mat",
+      "sha256": "221d3519a92b3edc1ef712c13fd72dc8169df2d52859302f070a1c1814904ec9",
+      "perfil": "PSC_moderado",
+      "eta_E": 97.75799154928882
+    },
+    {
+      "archivo": "simulacion_unificada\\revision_docente\\datos\\X1_escalones_y_carga__PO__h4000.mat",
+      "sha256": "02a8baa0a30c8dcc910463404be9d9bc077b5f79e2099ab83578f67642a94c5d",
+      "perfil": "X1_escalones_y_carga",
+      "eta_E": 86.49228262201947
+    },
+    {
+      "archivo": "simulacion_unificada\\revision_docente\\datos\\U2_rampa__PO__h8000.mat",
+      "sha256": "1264414a4e07de943d99b85f251a211a523a5acddc18f9aed1ed313cfdad19fc",
+      "perfil": "U2_rampa",
+      "eta_E": 97.99940641677956
+    },
+    {
+      "archivo": "simulacion_unificada\\revision_docente\\datos\\PSC_moderado__PO__h8000.mat",
+      "sha256": "8ef07fe721205bda3bb30f53d00cafc7c2439d20e0fac35b128502ff75cbd0af",
+      "perfil": "PSC_moderado",
+      "eta_E": 97.11302826099936
+    },
+    {
+      "archivo": "simulacion_unificada\\revision_docente\\datos\\X1_escalones_y_carga__PO__h8000.mat",
+      "sha256": "2a5aa96ff46e4f5172ab7b80aa386e0e480b4ba2814f2e1faf1a2084a9587935",
+      "perfil": "X1_escalones_y_carga",
+      "eta_E": 86.62439176057627
+    },
+    {
+      "archivo": "simulacion_unificada\\revision_docente\\datos\\U2_rampa__INC__h1000.mat",
+      "sha256": "bfedf9adace5e454137097c5bd6db0c10959011eb28b9eeb04cfbc3e77589a57",
+      "perfil": "U2_rampa",
+      "eta_E": 93.45035192722351
+    },
+    {
+      "archivo": "simulacion_unificada\\revision_docente\\datos\\PSC_moderado__INC__h1000.mat",
+      "sha256": "434adef2ed5030215875f2b48e3c02ac8acfb21c47acbe8a35509aca24a6f4ed",
+      "perfil": "PSC_moderado",
+      "eta_E": 93.93025388631247
+    },
+    {
+      "archivo": "simulacion_unificada\\revision_docente\\datos\\X1_escalones_y_carga__INC__h1000.mat",
+      "sha256": "015574cf35f45f5e62b3d0862f1a70236662ff6ece43f3b26f900dd36a134651",
+      "perfil": "X1_escalones_y_carga",
+      "eta_E": 72.8815933243979
+    },
+    {
+      "archivo": "simulacion_unificada\\datos\\final__U2_rampa__INC.mat",
+      "sha256": "2f068a0e4dd9ec5c2529ad36c78255f497f5c6979c702128bbe8be04c56d02e4",
+      "perfil": "U2_rampa",
+      "eta_E": 96.51574959692843
+    },
+    {
+      "archivo": "simulacion_unificada\\datos\\final__PSC_moderado__INC.mat",
+      "sha256": "c5d480076895e5110f2c13ea985281ab884a706eec781dca67876f9c3c9996a9",
+      "perfil": "PSC_moderado",
+      "eta_E": 97.00942586953506
+    },
+    {
+      "archivo": "simulacion_unificada\\datos\\final__X1_escalones_y_carga__INC.mat",
+      "sha256": "a6237330b3d7f4bc521121727fc0c6a0a5ac73713fc7c11bb8d3de61945eeb22",
+      "perfil": "X1_escalones_y_carga",
+      "eta_E": 73.63560334452222
+    },
+    {
+      "archivo": "simulacion_unificada\\revision_docente\\datos\\U2_rampa__INC__h4000.mat",
+      "sha256": "df4732c9d62ec63dc19c9ae704a0262c9bb6fc9941caf3a916e5ea2c79a1cf7c",
+      "perfil": "U2_rampa",
+      "eta_E": 97.76599347900607
+    },
+    {
+      "archivo": "simulacion_unificada\\revision_docente\\datos\\PSC_moderado__INC__h4000.mat",
+      "sha256": "caddee60fde28e9ae883cba6c2ffad0f0fb1f1bfcf00c912b6e71f8bd948b0d1",
+      "perfil": "PSC_moderado",
+      "eta_E": 97.84847802291569
+    },
+    {
+      "archivo": "simulacion_unificada\\revision_docente\\datos\\X1_escalones_y_carga__INC__h4000.mat",
+      "sha256": "30e8f217020a722e6ce0272b6acb09072bd2ba88ab01c6c0d58c045c9d19f9ce",
+      "perfil": "X1_escalones_y_carga",
+      "eta_E": 86.44860541933475
+    },
+    {
+      "archivo": "simulacion_unificada\\revision_docente\\datos\\U2_rampa__INC__h8000.mat",
+      "sha256": "48f36b7d924196bdd9ef92f9b62b03243d662590c79bc3b2944de20bdfc59a98",
+      "perfil": "U2_rampa",
+      "eta_E": 97.91737009576673
+    },
+    {
+      "archivo": "simulacion_unificada\\revision_docente\\datos\\PSC_moderado__INC__h8000.mat",
+      "sha256": "df0c0e9223f9f8372a598409c911e2f46e67a1d80f3d0ba2ce29cd3ca45c68e0",
+      "perfil": "PSC_moderado",
+      "eta_E": 97.19023541582581
+    },
+    {
+      "archivo": "simulacion_unificada\\revision_docente\\datos\\X1_escalones_y_carga__INC__h8000.mat",
+      "sha256": "9bec8d915bb1a4e16d572cd0e36958f0a7feb792f6cfca1b737196fd96db7093",
+      "perfil": "X1_escalones_y_carga",
+      "eta_E": 86.74024028329468
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\U2_rampa__Meng_ext__g08000__Completo__6fb54ca0.mat",
+      "sha256": "a0120db62d6e280d308d0a25f17ecda65c3f2c05bda0a97e49f2ae46dbe59d4f",
+      "perfil": "U2_rampa",
+      "eta_E": 95.17761215254951
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\PSC_moderado__Meng_ext__g08000__Completo__6fb54ca0.mat",
+      "sha256": "c8cc0309e85d55ef0d4b7c7c9e53e8125f840e8b27c55b7d971360fe568041dd",
+      "perfil": "PSC_moderado",
+      "eta_E": 98.92937798547236
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\X1_escalones_y_carga__Meng_ext__g08000__Completo__6fb54ca0.mat",
+      "sha256": "c64c6500a7059d6c6da9afa7b4755c125e5824de27570d45b5e88f6f35b74513",
+      "perfil": "X1_escalones_y_carga",
+      "eta_E": 87.32498337904428
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\U2_rampa__Meng_ext__g16000__Completo__6fb54ca0.mat",
+      "sha256": "e8bbd87ad59e88ae84d3aa1203a8898e4b0628feed2556eece746caeb3b28983",
+      "perfil": "U2_rampa",
+      "eta_E": 97.86698174916611
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\PSC_moderado__Meng_ext__g16000__Completo__6fb54ca0.mat",
+      "sha256": "53303aae3eb820542b2e8b040cbed36914dc247913e3a39e4fddde0182b8c483",
+      "perfil": "PSC_moderado",
+      "eta_E": 98.96689502621163
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\X1_escalones_y_carga__Meng_ext__g16000__Completo__6fb54ca0.mat",
+      "sha256": "1d884fd5d2661f335269ed485b386e906637ee50e832c5d510b8d858d3021a21",
+      "perfil": "X1_escalones_y_carga",
+      "eta_E": 87.54151861024539
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\U2_rampa__Meng_ext__g24000__Completo__6fb54ca0.mat",
+      "sha256": "5eb02f767500706f5357e8abd54bf412e427365daf60fb3fd559467e2deaea9a",
+      "perfil": "U2_rampa",
+      "eta_E": 98.37873802298246
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\PSC_moderado__Meng_ext__g24000__Completo__6fb54ca0.mat",
+      "sha256": "b5e10c555fac3c5793a5091dfb8cd0aa278c8a9db428d5f442e4461f16a260aa",
+      "perfil": "PSC_moderado",
+      "eta_E": 99.08022260145275
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\X1_escalones_y_carga__Meng_ext__g24000__Completo__6fb54ca0.mat",
+      "sha256": "250ea576ae73984e7c2725a2ada82e6653fd679f039b1291e02fdbbbf16fafc3",
+      "perfil": "X1_escalones_y_carga",
+      "eta_E": 87.72738360418828
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\U2_rampa__Meng_ext__g32000__Completo__6fb54ca0.mat",
+      "sha256": "f15ae3810494d9eb9397a8ce17d571623ed17b630eb6752a44c7c1b1729246ff",
+      "perfil": "U2_rampa",
+      "eta_E": 98.50737761025613
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\PSC_moderado__Meng_ext__g32000__Completo__6fb54ca0.mat",
+      "sha256": "ee236321a19dd082c08804eba1357ceaa76fdf404b4dda987d07cfda25205b9d",
+      "perfil": "PSC_moderado",
+      "eta_E": 99.18709013667369
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\X1_escalones_y_carga__Meng_ext__g32000__Completo__6fb54ca0.mat",
+      "sha256": "a76be0277ea3c061621cf405fc6e17308e29dae9e5dc884e121658b275226b02",
+      "perfil": "X1_escalones_y_carga",
+      "eta_E": 87.72000270723362
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\U2_rampa__Combinacion_ext__g08000__Completo__6fb54ca0.mat",
+      "sha256": "727c624daa9d577f7441c36b6f11edb6f99a38156627c6f37ae2cc32210d54c8",
+      "perfil": "U2_rampa",
+      "eta_E": 98.22093762331076
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\PSC_moderado__Combinacion_ext__g08000__Completo__6fb54ca0.mat",
+      "sha256": "e536fed119d2609c4db99fb981972075bf1865cf0d9768c9b780a790a6560449",
+      "perfil": "PSC_moderado",
+      "eta_E": 98.55395956404612
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\X1_escalones_y_carga__Combinacion_ext__g08000__Completo__6fb54ca0.mat",
+      "sha256": "dedf1484057cb5fcb0496451171e27400693b4f8d43fc1fbe4d3600621dc6f2a",
+      "perfil": "X1_escalones_y_carga",
+      "eta_E": 72.41299128054213
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\U2_rampa__Combinacion_ext__g16000__Completo__6fb54ca0.mat",
+      "sha256": "159547887bd2ae7deb970a092c7b00f77de61b7b05446e2e715222e4b26c7bc1",
+      "perfil": "U2_rampa",
+      "eta_E": 98.08710543637645
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\PSC_moderado__Combinacion_ext__g16000__Completo__6fb54ca0.mat",
+      "sha256": "0b483541c09b02c43cd0454517848c6daa923faca52a2c7c004721fefb1010fd",
+      "perfil": "PSC_moderado",
+      "eta_E": 98.62967494093245
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\X1_escalones_y_carga__Combinacion_ext__g16000__Completo__6fb54ca0.mat",
+      "sha256": "139111d39bc770d247eb68fc20b28773c076d0a591c30ccac38d0a96427ff0f1",
+      "perfil": "X1_escalones_y_carga",
+      "eta_E": 87.7508780831657
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\U2_rampa__Combinacion_ext__g24000__Completo__6fb54ca0.mat",
+      "sha256": "39f57c5b69720cad8a327b9b9bc5cb686e3aca630017960b4570181c8ccb160e",
+      "perfil": "U2_rampa",
+      "eta_E": 98.66247135424015
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\PSC_moderado__Combinacion_ext__g24000__Completo__6fb54ca0.mat",
+      "sha256": "345690c9d4c39b10a59ab593b78c514621fc11b3f3ab75c835e0aa0c77db4ed8",
+      "perfil": "PSC_moderado",
+      "eta_E": 98.64321419627414
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\X1_escalones_y_carga__Combinacion_ext__g24000__Completo__6fb54ca0.mat",
+      "sha256": "efc99381fece77325db58d326455ef4b561d6b3b1d2452afb1e46c80a3b5b8a2",
+      "perfil": "X1_escalones_y_carga",
+      "eta_E": 87.82600231470545
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\U2_rampa__Combinacion_ext__g32000__Completo__6fb54ca0.mat",
+      "sha256": "7e28486584ee8428a49a6531b6db2f303a6c1d86858638006a7b001993d92304",
+      "perfil": "U2_rampa",
+      "eta_E": 98.68213344165827
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\PSC_moderado__Combinacion_ext__g32000__Completo__6fb54ca0.mat",
+      "sha256": "bebe18b7e4f716b67b19273af2226caa20855a038869436ea505b5e42d857b6b",
+      "perfil": "PSC_moderado",
+      "eta_E": 98.82216934610169
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\X1_escalones_y_carga__Combinacion_ext__g32000__Completo__6fb54ca0.mat",
+      "sha256": "877fe9b225069eb9bf72c72d372a7c8d85ff747dbeb492e2b2a5aedb7793bdf1",
+      "perfil": "X1_escalones_y_carga",
+      "eta_E": 72.7674143923996
+    },
+    {
+      "archivo": "simulacion_unificada\\revision_docente\\datos\\E1_escalones_articulo__PO__h4000.mat",
+      "sha256": "ae516d1ddc1b3480a6be8322e2585f2c4746577e2da3ebdb6dcbc3e883a28ec3",
+      "perfil": "E1_escalones_articulo",
+      "eta_E": 92.84674613858918
+    },
+    {
+      "archivo": "simulacion_unificada\\revision_docente\\datos\\E2_rampa20_articulo__PO__h4000.mat",
+      "sha256": "dd0248c71770f1085f9c51c80d96c074a4057ee2ae0a523004cdfad0087838ba",
+      "perfil": "E2_rampa20_articulo",
+      "eta_E": 96.44564226412075
+    },
+    {
+      "archivo": "simulacion_unificada\\revision_docente\\datos\\E3_rampa50_articulo__PO__h4000.mat",
+      "sha256": "04ba8b3ee6e3559d1b71df2ef6c7fa1697a20492d811398d0ab7146c24e08a57",
+      "perfil": "E3_rampa50_articulo",
+      "eta_E": 96.47770840877767
+    },
+    {
+      "archivo": "simulacion_unificada\\revision_docente\\datos\\PSC_fuerte__PO__h4000.mat",
+      "sha256": "f9ceee04653e947c0e71318778fc2dfbac156ac59acf1bb2ae6713ee0c4faa5e",
+      "perfil": "PSC_fuerte",
+      "eta_E": 97.70604156624131
+    },
+    {
+      "archivo": "simulacion_unificada\\revision_docente\\datos\\PSC_dinamico__PO__h4000.mat",
+      "sha256": "e3b60560591507f539aa43d3d58b94a98f919813727a32804ec10d9e62e01374",
+      "perfil": "PSC_dinamico",
+      "eta_E": 86.895267313041
+    },
+    {
+      "archivo": "simulacion_unificada\\revision_docente\\datos\\X3_lobulo_remoto__PO__h4000.mat",
+      "sha256": "e7e8c84eb142db805b24aff7f3e02317a0e4660ce0a201b5b9e3d7cd5e42d346",
+      "perfil": "X3_lobulo_remoto",
+      "eta_E": 85.56053910023732
+    },
+    {
+      "archivo": "simulacion_unificada\\revision_docente\\datos\\X5_lobulos_secundarios__PO__h4000.mat",
+      "sha256": "89d97b29c74c7c5154af95d0171c6fe2d5af6333e880fc19699f4a4fd2c5423d",
+      "perfil": "X5_lobulos_secundarios",
+      "eta_E": 98.79510917053432
+    },
+    {
+      "archivo": "simulacion_unificada\\revision_docente\\datos\\E1_escalones_articulo__INC__h4000.mat",
+      "sha256": "b734f79118b86c27d20260678c54b53d2e0597a25c58e86754c9123356a3ba50",
+      "perfil": "E1_escalones_articulo",
+      "eta_E": 92.9566650347278
+    },
+    {
+      "archivo": "simulacion_unificada\\revision_docente\\datos\\E2_rampa20_articulo__INC__h4000.mat",
+      "sha256": "0f0888ff1e36e1a5cd02ecec9638461f70cd2bcc9a024bd250b78a6c72437803",
+      "perfil": "E2_rampa20_articulo",
+      "eta_E": 96.42993345251824
+    },
+    {
+      "archivo": "simulacion_unificada\\revision_docente\\datos\\E3_rampa50_articulo__INC__h4000.mat",
+      "sha256": "a1f43d08f37963828808a1d83b3320eb0850a1cae3caa3989630bc93ad7786e2",
+      "perfil": "E3_rampa50_articulo",
+      "eta_E": 96.46094551299491
+    },
+    {
+      "archivo": "simulacion_unificada\\revision_docente\\datos\\PSC_fuerte__INC__h4000.mat",
+      "sha256": "3b009b4f838a9a75e7b41cf5135b824b0570966ef24c3b456787ed9014724c44",
+      "perfil": "PSC_fuerte",
+      "eta_E": 97.62394892648955
+    },
+    {
+      "archivo": "simulacion_unificada\\revision_docente\\datos\\PSC_dinamico__INC__h4000.mat",
+      "sha256": "88b942f7bb6160b178784b3c78c2308d6618079a9477b32b06ca9e7c48e984df",
+      "perfil": "PSC_dinamico",
+      "eta_E": 86.89588780771875
+    },
+    {
+      "archivo": "simulacion_unificada\\revision_docente\\datos\\X3_lobulo_remoto__INC__h4000.mat",
+      "sha256": "ce49d26fcc5fc3bca3c4d79c7ee97f972d170c7d12a1f9a50658e37d1c748106",
+      "perfil": "X3_lobulo_remoto",
+      "eta_E": 85.54531719888757
+    },
+    {
+      "archivo": "simulacion_unificada\\revision_docente\\datos\\X5_lobulos_secundarios__INC__h4000.mat",
+      "sha256": "5e38b65e92be20d745f0ae1ab55ae9ad9ba103cd4bf0f41ff743c049c55fa089",
+      "perfil": "X5_lobulos_secundarios",
+      "eta_E": 98.79487788176495
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\E1_escalones_articulo__Meng_ext__g32000__Completo__6fb54ca0.mat",
+      "sha256": "a6357d15566456cf3f624737a06a36d66599d28d6f5d025c8920914c4975e110",
+      "perfil": "E1_escalones_articulo",
+      "eta_E": 96.29964741207057
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\E2_rampa20_articulo__Meng_ext__g32000__Completo__6fb54ca0.mat",
+      "sha256": "62b7633a7f3df7263f8493cb323de49ead70bec80d3528807af6563d06134157",
+      "perfil": "E2_rampa20_articulo",
+      "eta_E": 96.76621327022717
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\E3_rampa50_articulo__Meng_ext__g32000__Completo__6fb54ca0.mat",
+      "sha256": "06c1490a91cab5838663d106d774df9d87413a62c37c51ffefd591e217096da7",
+      "perfil": "E3_rampa50_articulo",
+      "eta_E": 96.78444108736778
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\PSC_fuerte__Meng_ext__g32000__Completo__6fb54ca0.mat",
+      "sha256": "027323bb5c5d66b9c6691b015b6412a2f6dad5df59eb83276a5f14aa16ac968e",
+      "perfil": "PSC_fuerte",
+      "eta_E": 99.11169031954067
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\PSC_dinamico__Meng_ext__g32000__Completo__6fb54ca0.mat",
+      "sha256": "5e1e446c6b7ca2840023048af0827e725f2407c5b5608c7de57497c3146ee440",
+      "perfil": "PSC_dinamico",
+      "eta_E": 87.52169122421081
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\X3_lobulo_remoto__Meng_ext__g32000__Completo__6fb54ca0.mat",
+      "sha256": "9c2ee47f5c417a053e23b3bad4b6eeeb8cef6dc630e05719c98fa4bd3f1cebbc",
+      "perfil": "X3_lobulo_remoto",
+      "eta_E": 86.01353995812421
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\X5_lobulos_secundarios__Meng_ext__g32000__Completo__6fb54ca0.mat",
+      "sha256": "3afc4e58e36db3110044f3092308ad84d7e17bd223f1d6c31abd03ccd6f57a93",
+      "perfil": "X5_lobulos_secundarios",
+      "eta_E": 99.7392825592637
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\E1_escalones_articulo__Combinacion_ext__g24000__Completo__6fb54ca0.mat",
+      "sha256": "a4c440e99f4c0e14bc7ded219e14083738e261414cb421b37a7743cbe8b73281",
+      "perfil": "E1_escalones_articulo",
+      "eta_E": 95.93276631107382
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\E2_rampa20_articulo__Combinacion_ext__g24000__Completo__6fb54ca0.mat",
+      "sha256": "60b3d8105fa0757ff5768ad0ea4c3075b4333ed315ec94f78bc702e2562173b2",
+      "perfil": "E2_rampa20_articulo",
+      "eta_E": 96.68244473962187
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\E3_rampa50_articulo__Combinacion_ext__g24000__Completo__6fb54ca0.mat",
+      "sha256": "101f14b75590fba4270281cd21cf5a7505ca8c518e4fedc72f6981e2a54eb176",
+      "perfil": "E3_rampa50_articulo",
+      "eta_E": 96.67507207523127
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\PSC_fuerte__Combinacion_ext__g24000__Completo__6fb54ca0.mat",
+      "sha256": "67b20e0bc4c26f4fe1a5e103037d8500034570e30ab14779043442e3e22f718a",
+      "perfil": "PSC_fuerte",
+      "eta_E": 98.25845690817629
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\PSC_dinamico__Combinacion_ext__g24000__Completo__6fb54ca0.mat",
+      "sha256": "b3c09fbdf76eb8c7bf7052dc760473e789379adb5939394856d278dd2e1439e0",
+      "perfil": "PSC_dinamico",
+      "eta_E": 93.87259232445494
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\X3_lobulo_remoto__Combinacion_ext__g24000__Completo__6fb54ca0.mat",
+      "sha256": "30d3d123478fed3b2b9f5151e6b8d20efb51c994547c4d5c4aaf635ca3fe4ade",
+      "perfil": "X3_lobulo_remoto",
+      "eta_E": 90.4727403138533
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos\\X5_lobulos_secundarios__Combinacion_ext__g24000__Completo__6fb54ca0.mat",
+      "sha256": "76b52bb70688ae1c189be67e8547e3a8a3b73429ff2d33616e58abf61bd70f68",
+      "perfil": "X5_lobulos_secundarios",
+      "eta_E": 98.58960180128592
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\E1_escalones_articulo__Completo__e8c045d3.mat",
+      "sha256": "0d6e4e78bcde5dd032cb6044fcea4233e2bd9dc22bfe3de42dcdb9ffae8905d6",
+      "perfil": "E1_escalones_articulo",
+      "eta_E": 95.93276631066902
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\E2_rampa20_articulo__Completo__e8c045d3.mat",
+      "sha256": "86197613663072ef74b4bdcfcb9e0eaff129e3a4aa702f981dcf1895b893956b",
+      "perfil": "E2_rampa20_articulo",
+      "eta_E": 96.6824447398463
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\E3_rampa50_articulo__Completo__e8c045d3.mat",
+      "sha256": "5a0e41ce8133a365a390c6b1297c87f50be75e824c6494fa94522695437752bd",
+      "perfil": "E3_rampa50_articulo",
+      "eta_E": 96.67507207498005
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\U2_rampa__Completo__e8c045d3.mat",
+      "sha256": "a025f5c105d639f7ec27b8906fb859bd6d751ff29c166bd4060962967d634237",
+      "perfil": "U2_rampa",
+      "eta_E": 98.66247135424015
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\PSC_fuerte__Completo__e8c045d3.mat",
+      "sha256": "0feb0e179397a1e25ba78e5c1eb2220e9825f0ef9c8323526d8dfa4911a04afb",
+      "perfil": "PSC_fuerte",
+      "eta_E": 98.29342873051291
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\PSC_moderado__Completo__e8c045d3.mat",
+      "sha256": "ba6a2037210b9ad6d4bbb6f459bbb8c72a6073fc6be6bcda55b2bcd9fedf80b4",
+      "perfil": "PSC_moderado",
+      "eta_E": 98.6201665437897
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\PSC_dinamico__Completo__e8c045d3.mat",
+      "sha256": "ff6cd76ff20e95d931fbbdffdd92b6ac94f4e8d8baae668f447278af528089fb",
+      "perfil": "PSC_dinamico",
+      "eta_E": 93.87259232964885
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\X1_escalones_y_carga__Completo__e8c045d3.mat",
+      "sha256": "97cf188d81956cb606d1c6a5bfa657ca7d4bfa12b91e5ed085cd59381936b36c",
+      "perfil": "X1_escalones_y_carga",
+      "eta_E": 87.82600231470545
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\X3_lobulo_remoto__Completo__e8c045d3.mat",
+      "sha256": "7b019de60a923836546c4f7b11f2fecd431e29b0a458c1fa22ada075315b3291",
+      "perfil": "X3_lobulo_remoto",
+      "eta_E": 90.44280900209958
+    },
+    {
+      "archivo": "simulacion_unificada\\mejora_control\\datos_retorno\\X5_lobulos_secundarios__Completo__e8c045d3.mat",
+      "sha256": "114448b2f220974a871f5c29991bc36506aee65ff36a475d9758a479c909224f",
+      "perfil": "X5_lobulos_secundarios",
+      "eta_E": 98.80237387786309
+    }
+  ],
+  "recomendacion_literal": "Add a baseline step sweep or a fair tuning protocol and report comparative results under equivalent tuning budgets.",
+  "documento_observaciones_sha256": "f9139dfef227df7ca9d3da5f3c58324a59321b05c1ccdff1a8eac9c11ceae15c",
+  "presupuesto_equivalente_combinacion_final": false,
+  "equivalencia_afirmada": "Solo ajuste escalar explicito de los cuatro controles de la comparacion principal.",
+  "perfiles_independientes_del_desarrollo": false,
+  "nuevas_simulaciones": 0
+}

@@ -1,0 +1,45 @@
+DOCUMENTO HISTÓRICO DE UNA ETAPA ANTERIOR
+El dictamen vigente incorpora los registros térmicos y de barridos posteriores.
+Consultar DICTAMEN_FINAL_OBSERVACION_5.txt y cierre_bloques_verificacion.json.
+
+DICTAMEN SOBRE EL ARCHIVO 6 Y LA PROPAGACIÓN CON COVARIANZAS
+15 de noviembre de 2026
+
+Se conserva íntegro el CSV exploratorio suministrado desde Descargas. El script
+propagar_gum_trazas.py es una reconstrucción nueva, no el script externo original.
+Sus ocho filas se vinculan a identificadores de corrida y se recalculan desde las
+5002 muestras y los máximos discretos originales de las curvas I-V. No se vuelve
+a calcular la estadística de los 175 ensayos.
+
+1. Verificado: energías, integrales y sensibilidades de las ocho filas coinciden
+   con el redondeo a seis decimales. Los Jacobianos analíticos se contrastan con
+   diferencias finitas y con las identidades matriciales de covarianza.
+2. Corregido: el máximo de offset de bus de TI SBOS547C es +/-7,5 mV, no 2,5 mV.
+   Offset y cuantización se tratan por separado; las escalas exploratorias del
+   archivo 6 se conservan pero no se reutilizan como especificaciones máximas.
+3. Excluido del presupuesto físico: TCR supuesto de 100 ppm/C, varianza de
+   resistencia parásita y referencia relativa estándar adoptada de 0,15%.
+   La sensibilidad a Rpar se comprueba solamente como magnitud algebraica.
+4. Temperatura: el intervalo 23,79-26,27 C pertenece a Temp_panel_C. No se usa
+   como temperatura del CI o del shunt. No se sostiene el límite de +/-5 C.
+5. Propagación nueva: se distinguen parámetros compartidos estables, escenario
+   diagonal de cuantización, cotas para correlaciones arbitrarias del mismo
+   subconjunto y cotas de fuentes documentadas sin acreditar cancelación.
+   Los máximos de deriva del CI se usan en un escenario de su dominio nominal
+   publicado, no como mediciones de temperatura de los componentes.
+6. Las estimaciones externas de 0,114 y 0,117 pp no se declaran verificadas.
+   El archivo 6 no proporciona su suma final ni la matriz de covarianzas.
+7. Las nuevas escalas 2u son de primer orden para conjuntos parciales. No son
+   IC95 ni incertidumbres físicas totales. Los errores no cuantificados no se
+   consideran nulos. Los resultados completos constan en los CSV y el JSON.
+
+ALCANCE DEL CIERRE
+La parte matemática de propagación de las contribuciones documentadas queda
+resuelta y reproducible. La Observación mayor 5 sigue parcialmente corregida
+respecto al presupuesto físico total: faltan cotas sustentadas para variación
+térmica efectiva del shunt, conexiones, referencia continua/barrido y tiempo,
+y las condiciones residuales de adquisición indicadas en el suplemento.
+No se exige que el 0,3% adoptado cubra esas fuentes ni una calibración nueva
+por el mero hecho de emplear una evaluación Tipo B. Se necesitan entradas
+aplicables o cotas justificadas; no se inventan valores para completar la suma.
+La Observación 6 y las respuestas 1, 2 y 3 conservan su estado y contenido.

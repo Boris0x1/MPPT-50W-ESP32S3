@@ -1,0 +1,162 @@
+[
+  {
+    "profile": "E1",
+    "comparison": "Final vs prior probing",
+    "algorithm_a": "Combinación+ final",
+    "algorithm_b": "Sondeo previo",
+    "delta_eta_pp": 6.990998477565469,
+    "delta_energy_J": 2.6076533999999967
+  },
+  {
+    "profile": "E1",
+    "comparison": "Probing ablation",
+    "algorithm_a": "Combinación+ final",
+    "algorithm_b": "Combinación+ sin sondeo",
+    "delta_eta_pp": 0.7387883128949682,
+    "delta_energy_J": 0.2755313999999913
+  },
+  {
+    "profile": "E1",
+    "comparison": "Meng extension",
+    "algorithm_a": "Meng V/I+",
+    "algorithm_b": "Meng V/I original",
+    "delta_eta_pp": 2.440974171493224,
+    "delta_energy_J": 0.9104728000000009
+  },
+  {
+    "profile": "E1",
+    "comparison": "Final vs tuned P&O",
+    "algorithm_a": "Combinación+ final",
+    "algorithm_b": "P&O ajustado (h=0.004)",
+    "delta_eta_pp": 3.250239278124141,
+    "delta_energy_J": 1.2123703999999975
+  },
+  {
+    "profile": "U2",
+    "comparison": "Final vs prior probing",
+    "algorithm_a": "Combinación+ final",
+    "algorithm_b": "Sondeo previo",
+    "delta_eta_pp": 1.2466558027668668,
+    "delta_energy_J": 1.2405296000000163
+  },
+  {
+    "profile": "U2",
+    "comparison": "Probing ablation",
+    "algorithm_a": "Combinación+ final",
+    "algorithm_b": "Combinación+ sin sondeo",
+    "delta_eta_pp": -0.0344201108924409,
+    "delta_energy_J": -0.034199999999998454
+  },
+  {
+    "profile": "U2",
+    "comparison": "Meng extension",
+    "algorithm_a": "Meng V/I+",
+    "algorithm_b": "Meng V/I original",
+    "delta_eta_pp": 0.8380668724597626,
+    "delta_energy_J": 0.833931800000002
+  },
+  {
+    "profile": "U2",
+    "comparison": "Final vs tuned P&O",
+    "algorithm_a": "Combinación+ final",
+    "algorithm_b": "P&O ajustado (h=0.004)",
+    "delta_eta_pp": 1.362437405341197,
+    "delta_energy_J": 1.3557964000000169
+  },
+  {
+    "profile": "X1",
+    "comparison": "Final vs prior probing",
+    "algorithm_a": "Combinación+ final",
+    "algorithm_b": "Sondeo previo",
+    "delta_eta_pp": 1.375971560937998,
+    "delta_energy_J": 1.358192599999981
+  },
+  {
+    "profile": "X1",
+    "comparison": "Probing ablation",
+    "algorithm_a": "Combinación+ final",
+    "algorithm_b": "Combinación+ sin sondeo",
+    "delta_eta_pp": 6.69039239848307,
+    "delta_energy_J": 6.60480179999999
+  },
+  {
+    "profile": "X1",
+    "comparison": "Meng extension",
+    "algorithm_a": "Meng V/I+",
+    "algorithm_b": "Meng V/I original",
+    "delta_eta_pp": 2.9916664443244088,
+    "delta_energy_J": 2.953489399999995
+  },
+  {
+    "profile": "X1",
+    "comparison": "Final vs tuned P&O",
+    "algorithm_a": "Combinación+ final",
+    "algorithm_b": "P&O ajustado (h=0.004)",
+    "delta_eta_pp": 6.883755485649942,
+    "delta_energy_J": 6.795902999999981
+  },
+  {
+    "profile": "X3",
+    "comparison": "Final vs prior probing",
+    "algorithm_a": "Combinación+ final",
+    "algorithm_b": "Sondeo previo",
+    "delta_eta_pp": 2.155819382397283,
+    "delta_energy_J": 1.8454112000000151
+  },
+  {
+    "profile": "X3",
+    "comparison": "Probing ablation",
+    "algorithm_a": "Combinación+ final",
+    "algorithm_b": "Combinación+ sin sondeo",
+    "delta_eta_pp": 8.80422255917125,
+    "delta_energy_J": 7.536514000000025
+  },
+  {
+    "profile": "X3",
+    "comparison": "Meng extension",
+    "algorithm_a": "Meng V/I+",
+    "algorithm_b": "Meng V/I original",
+    "delta_eta_pp": 3.290546133749686,
+    "delta_energy_J": 2.816703199999992
+  },
+  {
+    "profile": "X3",
+    "comparison": "Final vs tuned P&O",
+    "algorithm_a": "Combinación+ final",
+    "algorithm_b": "P&O ajustado (h=0.004)",
+    "delta_eta_pp": 8.150993104617655,
+    "delta_energy_J": 6.977263199999996
+  },
+  {
+    "profile": "X5",
+    "comparison": "Final vs prior probing",
+    "algorithm_a": "Combinación+ final",
+    "algorithm_b": "Sondeo previo",
+    "delta_eta_pp": 3.1757419134587366,
+    "delta_energy_J": 2.420149400000014
+  },
+  {
+    "profile": "X5",
+    "comparison": "Probing ablation",
+    "algorithm_a": "Combinación+ final",
+    "algorithm_b": "Combinación+ sin sondeo",
+    "delta_eta_pp": -0.9032130487983494,
+    "delta_energy_J": -0.6884318000000036
+  },
+  {
+    "profile": "X5",
+    "comparison": "Meng extension",
+    "algorithm_a": "Meng V/I+",
+    "algorithm_b": "Meng V/I original",
+    "delta_eta_pp": 0.11743980057873671,
+    "delta_energy_J": 0.08947320000000047
+  },
+  {
+    "profile": "X5",
+    "comparison": "Final vs tuned P&O",
+    "algorithm_a": "Combinación+ final",
+    "algorithm_b": "P&O ajustado (h=0.004)",
+    "delta_eta_pp": -0.42138466419973497,
+    "delta_energy_J": -0.32118780000000413
+  }
+]

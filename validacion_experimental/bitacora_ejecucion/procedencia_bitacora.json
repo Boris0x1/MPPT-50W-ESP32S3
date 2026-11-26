@@ -1,0 +1,13 @@
+{
+  "archivo": "datos/8_Bitacora_Ejecucion_Firmware_175_Corridas-v2.csv",
+  "nombre_recibido": "8_Bitacora_Ejecucion_Firmware_175_Corridas-v2.csv",
+  "ruta_recibida": "C:/Users/dbori/Downloads/8_Bitacora_Ejecucion_Firmware_175_Corridas-v2.csv",
+  "fecha_incorporacion": "2026-11-20",
+  "sha256": "3b5f65241f57d9f859fd43df8509667c9332dbe62043d0583f8408ecf7017579",
+  "procedencia_declarada": "El autor confirma que la bitácora procede de registros conservados durante las mediciones experimentales.",
+  "tratamiento": "Copia byte por byte. No se corrigen ni reemplazan campos del CSV recibido.",
+  "aclaracion_de_los_autores": "modo_firmware_id enumera el catálogo de la bitácora del 1 al 7; no representa los valores transmitidos al ESP32-S3.",
+  "correspondencia_derivada": "validacion_experimental/bitacora_ejecucion/correspondencia_ids_firmware.csv",
+  "referencia_git": "79ff909b13bace7604f7733f8a02c012274df6e1",
+  "alcance_git": "Depósito de las fuentes posterior a las mediciones; no se atribuye al registro una lectura automática del hash del binario grabado."
+}

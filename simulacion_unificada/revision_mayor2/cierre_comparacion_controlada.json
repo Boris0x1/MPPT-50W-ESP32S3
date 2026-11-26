@@ -1,0 +1,38 @@
+{
+  "fecha_utc": "2026-11-13T18:06:57.587905+00:00",
+  "estado": "Corregida",
+  "observacion_mayor": 2,
+  "criterio": "Alternativa de barrido y comparacion principal con presupuesto de ajuste escalar equivalente.",
+  "controles": [
+    "PO",
+    "INC",
+    "Meng V/I+",
+    "Combinacion+ previa al retorno acelerado"
+  ],
+  "celdas_seleccion_por_control": 12,
+  "celdas_seleccion_total": 48,
+  "celdas_posteriores": 28,
+  "MAT_principales": 76,
+  "codigo_previa_sha256": "6fb54ca0c6caa40a921162131cbf3ee5a48a5c19ce650d8a9c11e804e07dc257",
+  "codigo_final_sha256": "e8c045d339c498cdd2823339cbce255f5a7789cc9968a516ce493a9a0668215c",
+  "presupuesto_total_equivalente_final_afirmado": false,
+  "desarrollo_historico_completo_equivalente_afirmado": false,
+  "diez_de_diez_como_evidencia_independiente": false,
+  "perfiles_E_externos_ciegos": false,
+  "simulaciones_nuevas_en_esta_correccion": 0,
+  "respuestas_1_y_3_texto_identico": true,
+  "documento_datos": "comparacion_controlada.json",
+  "datos_sha256": "8930c7083b6611febe5b04743ba62f9ba4b535cc8302b384d6428b5ec713ae05",
+  "PDF": [
+    {
+      "archivo": "main.pdf",
+      "paginas": 13,
+      "sha256": "90462062da5e86ddb970be812664b5eb1a4afc1d6f1431e909c224fec69f8298"
+    },
+    {
+      "archivo": "Respuestas_observaciones.pdf",
+      "paginas": 3,
+      "sha256": "7cfd6324c9fd02a8a7d3e9a5659c3ab16b3511f41168114fd77ae21fe7c3e019"
+    }
+  ]
+}

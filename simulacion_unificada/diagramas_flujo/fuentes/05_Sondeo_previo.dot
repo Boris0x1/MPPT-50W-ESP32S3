@@ -1,0 +1,24 @@
+digraph controller {
+graph [rankdir=TB, bgcolor="transparent", pad="0.15", nodesep="0.38", ranksep="0.38", splines=polyline, outputorder=edgesfirst, charset="UTF-8"];
+node [shape=box, style="rounded,filled", color="#334A56", fillcolor="#F2F7F8", fontcolor="#152D38", fontname="Arial", fontsize=17, penwidth=1.25, margin="0.18,0.12"];
+edge [color="#526B77", fontcolor="#344F5A", fontname="Arial", fontsize=14, penwidth=1.2, arrowsize=0.75];
+reset [label="Start / reset\nD=0.4; state=S0; initialize histories and timers", id="reset", tooltip="mppt_unificado_50w",shape=oval,fillcolor="#DDEEF0",style=filled];
+s0 [label="S0 · WAIT\nKeep initial duty until t ≥ 0.020 s", id="s0", tooltip="mppt_unificado_50w",shape=box,fillcolor="#EAF3F3",style="rounded,filled"];
+s4 [label="S4 · LOCAL REFINEMENT\nP&O local update; fill 32-sample window\nTest quietWindow after 120 ms", id="s4", tooltip="quietWindow",shape=box,fillcolor="#EAF3F3",style="rounded,filled"];
+s3 [label="S3 · VOLTAGE HOLD\nVoltage servo; fast/slow change detector\nEvaluate audit and probing eligibility", id="s3", tooltip="voltageStep",shape=box,fillcolor="#EAF3F3",style="rounded,filled"];
+s5 [label="S5 · LOCAL RECOVERY\nVoltage-lead servo around retained Vref", id="s5", tooltip="voltageStep",shape=box,fillcolor="#EAF3F3",style="rounded,filled"];
+s1 [label="S1 · EXPLORATION\nScore separated, settled candidates\nFull audit: two ends; probe: one side", id="s1", tooltip="mppt_unificado_50w",shape=box,fillcolor="#EAF3F3",style="rounded,filled"];
+s2 [label="S2 · RETURN AND CONFIRM\nApproach selected target; then voltage servo\nConfirm 8 settled samples or wait up to 260 ms", id="s2", tooltip="mppt_unificado_50w",shape=box,fillcolor="#EAF3F3",style="rounded,filled"];
+reset -> s0;
+s0 -> s4 [label="t ≥ 20 ms"];
+s4 -> s3 [label="32 samples and quiet\nSet Vref, Dcenter and slow anchors"];
+s3 -> s5 [label="4 confirmed change samples\nOpposing V/I movement"];
+s3 -> s4 [label="4 confirmed change samples\nOther movement",constraint=false];
+s5 -> s4 [label="After 18 ms and |e|<0.30 V\nor after 82 ms",constraint=false];
+s3 -> s1 [label="Enabled, stable and\nfullDue or scoutDue"];
+s1 -> s1 [label="First audit end reached\nSwitch to second end",constraint=false];
+s1 -> s2 [label="Final end / shallow probe complete\nSelect candidate or previous reference"];
+s2 -> s2 [label="Candidate fails confirmation / margin\nRestore previous reference and restart",constraint=false];
+s2 -> s3 [label="Previous reference confirmed\nand power within margin",constraint=false];
+s2 -> s4 [label="Other completed return cases",constraint=false];
+}

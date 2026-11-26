@@ -1,0 +1,37 @@
+El prototipo utiliza una placa ESP32-S3-DevKitC-1, un módulo INA226 con shunt R010 de \SI{0.01}{\ohm} y un driver IR2110. El INA226 incorpora un convertidor analógico-digital (ADC) delta--sigma de \textbf{16 bits}, que digitaliza la tensión de bus y la caída en el shunt y entrega las lecturas mediante I\textsuperscript{2}C \cite{viINA226}. Los pasos nativos son \SI{1.25}{mV} en bus y \SI{2.5}{\micro V} en shunt; con $R=\SI{0.01}{\ohm}$, el segundo equivale a \SI{0.25}{mA}. El firmware calcula $I_{pv}=V_s/R$ y $P_{pv}=V_{pv}I_{pv}$. Esta resolución permite representar los incrementos de tensión y corriente empleados por el MPPT; la exactitud se evalúa mediante el presupuesto INA226--shunt, separado de la resolución del PWM. La configuración rápida \texttt{0x4003} selecciona una conversión por canal, sin promediado adicional, de \SI{140}{\micro s} nominales cada una. El par requiere \SI{280}{\micro s} nominales antes de la transferencia I\textsuperscript{2}C, dentro del periodo programado de \SI{2}{ms}. El firmware fija la tarea de adquisición al núcleo 0 y la tarea de control al núcleo 1. El periodo programado del MPPT es de \SI{2}{ms}; las transferencias de muestras se gestionan mediante colas y el PWM mediante el temporizador y comparador MCPWM \cite{viEspressifMCPWM}. El planificador supervisa los atrasos y detiene el PWM si se incumple el plazo de una actualización. Esta configuración identifica el periodo de ejecución solicitado; no se interpreta como una medición del tiempo de ejecución de peor caso de toda la campaña.
+
+La Tabla~\ref{tab:componentes_prototipo} identifica los componentes del esquemático del \ref{anexo:placa}. Sus valores corresponden al diseño físico documentado, incluidos \SI{220}{\micro H} en L1 y \SI{1000}{\micro F} en C1; se distinguen de los parámetros de la planta numérica de la Tabla~\ref{tab:planta}, que se conservan sin modificaciones. La consigna del núcleo se aplica mediante la etapa común y el mapeo a ticks nativos del MCPWM. La frecuencia solicitada es de \SI{75}{kHz}; el periodo configurado de 2133 ticks a \SI{160}{MHz} corresponde nominalmente a \SI{75011.72}{Hz}. La resolución física resulta de ese periodo y se distingue de la cuantización de consigna de 10 bits del modelo.
+
+\begin{table*}[!t]\centering\small
+\caption{Componentes del prototipo según el esquemático suministrado. Se agrupan los componentes de igual valor; las referencias U, Q, D, L, C, R y CN corresponden al \ref{anexo:placa}. Los valores son nominales del diseño, no mediciones de tolerancia o una lista de precios.}\label{tab:componentes_prototipo}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{1.65cm}>{\raggedright\arraybackslash}p{4.15cm}>{\raggedright\arraybackslash}p{4.05cm}>{\raggedright\arraybackslash}p{6.7cm}@{}}\toprule
+Ref. & Modelo o identificación & Valor o configuración & Función\\\midrule
+U2 & ESP32-S3-DevKitC-1-G & ESP32-S3, dos núcleos; MCPWM & Adquisición coordinada, ejecución del MPPT y generación del PWM.\\
+U1 & Módulo INA226 & ADC de 16 bits; I\textsuperscript{2}C, dirección 0x40 & Medida de tensión de bus y caída en el shunt.\\
+En U1 & Shunt SMD 2512, R010 & \SI{0.01}{\ohm}, tolerancia nominal $\pm1\%$ & Conversión de corriente en caída de tensión.\\
+U4 & IR2110 & Driver de compuerta; salida LO & Accionamiento del MOSFET a partir del PWM.\\
+Q1 & 2SK2698 & MOSFET de la etapa Boost & Conmutación de potencia.\\
+D1 & FMW-2206 & Rectificador del Boost & Transferencia de energía a la salida.\\
+L1 & Inductor & \SI{220}{\micro H} & Almacenamiento de energía del Boost.\\
+U3 & Módulo MP1584 & Salida indicada de \SI{7}{V} & Alimentación auxiliar conmutada.\\
+U5 & L4940V5 & Salida de \SI{5}{V} & Regulación de la alimentación auxiliar.\\
+D2 & 1N4148 & Diodo de señal & Rama de accionamiento de compuerta.\\
+R3 & Resistencia & \SI{1}{k\ohm} & Polarización de compuerta a masa.\\
+R5 & Resistencia & \SI{10}{\ohm} & Limitación de corriente de compuerta.\\
+R1, R2, R4 & Puentes resistivos & \SI{0}{\ohm} & Conexiones del diseño.\\
+C1, C9 & Condensadores & \SI{1000}{\micro F} cada uno & Filtrado en las ramas indicadas.\\
+C2--C4 & Condensadores & \SI{33}{\micro F} cada uno & Filtrado de salida del Boost.\\
+C5 & Condensador & \SI{10}{\micro F} & Filtrado de salida del Boost.\\
+C6, C7, C10, C12 & Condensadores & \SI{100}{nF} cada uno & Desacoplo y filtrado.\\
+C8 & Condensador & \SI{470}{\micro F} & Desacoplo de alimentación del driver.\\
+C11 & Condensador & \SI{22}{\micro F} & Filtrado de la alimentación de \SI{5}{V}.\\
+CN1--2, CN11--12 & DB127V & Dos posiciones & Terminales de entrada, salida y alimentación.\\
+CN3--10 & DG308 & Dos o tres posiciones, según referencia & Conexiones auxiliares y señales del prototipo.\\
+H3 & MTSW & Tres posiciones & Selección de conexión de alimentación.\\\bottomrule
+\end{tabular}
+\end{table*}
+
+La Tabla~\ref{tab:configuracion_calibracion} reúne la configuración experimental y las comprobaciones instrumentales, indicando la procedencia y el alcance de cada dato.
+\input{validacion_experimental/observacion_4/c5/tabla_C5}
+
+Los archivos editables y de fabricación se entregan en las carpetas \path{PCB_MMPT_DC-DC_BOOST} y \path{PCB_SENSORES}, identificadas mediante enlaces directos en la sección~\ref{sec:disponibilidad}. La primera contiene \path{BOM_MPPT_ESP32-S3_2026-11-19.csv}, el Gerber y las netlists de la placa principal; la segunda conserva la documentación de la placa auxiliar de adquisición. Los nombres completos y las huellas de sus catorce archivos se registran en F22--F23 y en \path{inventario_hardware.csv}. Estas fuentes documentan el diseño y las conexiones; las lecturas de caracterización instrumental se identifican por separado en F05--F07.

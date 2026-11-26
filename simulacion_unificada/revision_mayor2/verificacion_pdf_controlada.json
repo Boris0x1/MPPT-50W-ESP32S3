@@ -1,0 +1,65 @@
+{
+  "PDF": {
+    "main": {
+      "archivo": "main.pdf",
+      "paginas": 13,
+      "sha256": "90462062da5e86ddb970be812664b5eb1a4afc1d6f1431e909c224fec69f8298",
+      "imagenes": "C:\\Users\\dbori\\.codex\\visualizations\\2026\\11\\10\\01a1c582-2706-7613-a37a-b737a08fe2bd\\comparacion_controlada_20261113"
+    },
+    "respuestas": {
+      "archivo": "Respuestas_observaciones.pdf",
+      "paginas": 3,
+      "sha256": "7cfd6324c9fd02a8a7d3e9a5659c3ab16b3511f41168114fd77ae21fe7c3e019",
+      "imagenes": "C:\\Users\\dbori\\.codex\\visualizations\\2026\\11\\10\\01a1c582-2706-7613-a37a-b737a08fe2bd\\comparacion_controlada_20261113"
+    }
+  },
+  "ubicaciones": {
+    "1": [
+      "comparación principal",
+      "siete perfiles"
+    ],
+    "4": [
+      "Métricas y ablación",
+      "(10)"
+    ],
+    "5": [
+      "3.3.",
+      "3.5.",
+      "48 en total",
+      "28 celdas"
+    ],
+    "6": [
+      "4.5.",
+      "95,783",
+      "93,532"
+    ],
+    "7": [
+      "Tabla 8:"
+    ],
+    "8": [
+      "Tabla 9:",
+      "Media E",
+      "Media 10",
+      "Combinación+",
+      "Los registros físicos de la sección siguiente"
+    ],
+    "9": [
+      "trapezoidal",
+      "ecuación (10)"
+    ],
+    "11": [
+      "Tabla 12:",
+      "contraste experimental cubre"
+    ],
+    "12": [
+      "7. Conclusiones",
+      "extensiones requieren validación física propia"
+    ]
+  },
+  "fuentes_respuestas_1_y_3_identicas": true,
+  "referencias_previas_vigentes": true,
+  "revision_visual_pendiente": false,
+  "revision_visual_aprobada": true,
+  "fecha_utc": "2026-11-13T18:06:57.587905+00:00",
+  "errores_maquetacion": 0
+}

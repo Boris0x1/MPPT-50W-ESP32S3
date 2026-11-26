@@ -592,25 +592,25 @@
     {
       "group": "experimental_data",
       "path": "datos/1_Campana_175_Corridas.csv",
-      "sha256": "80ca5a9b0bfd8dd635b8fd0a4c9a9fa462b532b65d26c8d8124005078a75de8e",
+      "sha256": "17c0c88359884c29fdc54aa8f327a7456aa54a32094e5718ee1a9f5bdc3f2849",
       "required": false
     },
     {
       "group": "experimental_data",
       "path": "datos/2_Tabla_Estadistica.csv",
-      "sha256": "8ddfafa4cb69d0e789069b6b0d12efa06ec0d4e3e4873c766c161ab26c19984b",
+      "sha256": "11fbb8c9a6e4d470ad9a98bcfb27ff26ada8d6c17ac8133ab6e6c3def2fd74b4",
       "required": false
     },
     {
       "group": "experimental_data",
       "path": "datos/3_Trazas_X1_X3_5002_Muestras.csv",
-      "sha256": "3a3024792a51ce39e0f3c8c9724cfdb1568e9635f13f1669605f95ff3c9bded8",
+      "sha256": "48cd5569ba9bf3793f17ed317cf3751f7f991b1a630ea50939f5bfa61bd463b1",
       "required": false
     },
     {
       "group": "experimental_data",
       "path": "datos/4_Curvas_IV_1500_Puntos.csv",
-      "sha256": "f8fc4ae98b707f35d542ad5c1fdb8a0aaa754878e5b3fbb08bccbebfd5b6218c",
+      "sha256": "fbfc1fbef67af5b97c09de3e293af47829ea47dd46679c40a6c10dc0d8f08f65",
       "required": false
     },
     {
@@ -777,6 +777,12 @@
     },
     {
       "group": "reproducibility",
+      "path": "README.md",
+      "sha256": "bc7cf1911708e2ce817312f4d222072d975962faab56986322a666c3dd60ddc0",
+      "required": true
+    },
+    {
+      "group": "reproducibility",
       "path": "README.txt",
       "sha256": "bc7cf1911708e2ce817312f4d222072d975962faab56986322a666c3dd60ddc0",
       "required": true
@@ -858,6 +864,31 @@
       "path": "scripts/preparar_simulacion.m",
       "sha256": "8f733d0c5445100d7bc1779219f6e6adc404a3d746922c29c46f3661f48626ab",
       "required": true
+    },
+    {
+      "group": "instrumental_data",
+      "path": "datos/5_Registros_Contrastacion_Fluke87V_vs_INA226.csv",
+      "sha256": "10f5c942b691b299e4a88a2e047242a3785fa162134fb815b5ee9503b4477ca8",
+      "required": false
+    },
+    {
+      "group": "instrumental_data",
+      "path": "datos/6_Caracterizacion_Termica_Shunt_R010.csv",
+      "sha256": "462e2d38dd0820a6078678e4cf513d8643b5d8dd86150b1ab242bf35e74171bd",
+      "required": false
+    },
+    {
+      "group": "instrumental_data",
+      "path": "datos/7_Registro_Procedimiento_Barridos_GMPP_por_Bloque.csv",
+      "sha256": "98abef58a73f058ef096636675b12152001ecf21bec296acbacef799aece0a85",
+      "required": false
+    },
+    {
+      "group": "experimental_data",
+      "path": "datos/8_Bitacora_Ejecucion_Firmware_175_Corridas-v2.csv",
+      "sha256": "3b5f65241f57d9f859fd43df8509667c9332dbe62043d0583f8408ecf7017579",
+      "required": true
     }
-  ]
+  ],
+  "actualizacion_de_entrega": "2026-11-20"
 }

@@ -1,0 +1,1402 @@
+{
+  "commit": "79ff909b13bace7604f7733f8a02c012274df6e1",
+  "tree": {
+    "sha": "79ff909b13bace7604f7733f8a02c012274df6e1",
+    "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/trees/79ff909b13bace7604f7733f8a02c012274df6e1",
+    "tree": [
+      {
+        "path": "datos",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "5f1b04f44e7a875fc8959d04eef08efad46d84a9",
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/trees/5f1b04f44e7a875fc8959d04eef08efad46d84a9"
+      },
+      {
+        "path": "datos/1_Campana_175_Corridas.csv",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c750849cadcf1fced791908d61251b515acb907d",
+        "size": 38622,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/c750849cadcf1fced791908d61251b515acb907d"
+      },
+      {
+        "path": "datos/2_Tabla_Estadistica.csv",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b21ec5e91c282b5ee13cc7aa24edec9434756c0c",
+        "size": 12052,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/b21ec5e91c282b5ee13cc7aa24edec9434756c0c"
+      },
+      {
+        "path": "datos/3_Trazas_X1_X3_5002_Muestras.csv",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0bb105651f7eaccaa19b1139338750bb32dfc9c6",
+        "size": 1851573,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/0bb105651f7eaccaa19b1139338750bb32dfc9c6"
+      },
+      {
+        "path": "datos/4_Curvas_IV_1500_Puntos.csv",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d258fce6fb4b8cb20cacd8ad8afaf652f5d1576b",
+        "size": 262982,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/d258fce6fb4b8cb20cacd8ad8afaf652f5d1576b"
+      },
+      {
+        "path": "datos/README.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "fc9383dd324a9071606d347c76739ecb2582c755",
+        "size": 214,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/fc9383dd324a9071606d347c76739ecb2582c755"
+      },
+      {
+        "path": "docs",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "34fcdd98134c973e2d1e1284f9df4aeb2f86633a",
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/trees/34fcdd98134c973e2d1e1284f9df4aeb2f86633a"
+      },
+      {
+        "path": "docs/diagramas",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "9af96421bbeb2224d339a9f29c3f9195ce11997e",
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/trees/9af96421bbeb2224d339a9f29c3f9195ce11997e"
+      },
+      {
+        "path": "docs/diagramas/Configuraciones_ablacion.csv",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "92094bb87410c13e0c627f9e65294ce918ec2c8a",
+        "size": 774,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/92094bb87410c13e0c627f9e65294ce918ec2c8a"
+      },
+      {
+        "path": "docs/diagramas/Correspondencia_diagramas_codigo.csv",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9ff80ef36b53c69791f71199f8085dab65b497f8",
+        "size": 18310,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/9ff80ef36b53c69791f71199f8085dab65b497f8"
+      },
+      {
+        "path": "docs/diagramas/Diagramas_MPPT.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3768274ed0e9c52d750afe80bdf9f3e948860eca",
+        "size": 639701,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/3768274ed0e9c52d750afe80bdf9f3e948860eca"
+      },
+      {
+        "path": "docs/diagramas/README.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c8c9e9ad153fb12b816794b177ed38bde117f28b",
+        "size": 782,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/c8c9e9ad153fb12b816794b177ed38bde117f28b"
+      },
+      {
+        "path": "firmware",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "c5a67857f1df7801bd29e21acc11d215b61db9d1",
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/trees/c5a67857f1df7801bd29e21acc11d215b61db9d1"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "308bdb5be83bdfb857a370c2ccbb0c8b44e7126c",
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/trees/308bdb5be83bdfb857a370c2ccbb0c8b44e7126c"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/CMakeLists.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "45d2881613acd0cc0b1aae5ac855ce19bad68259",
+        "size": 249,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/45d2881613acd0cc0b1aae5ac855ce19bad68259"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "dd571cdcf2101095283c220655bab6edb4da82b6",
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/trees/dd571cdcf2101095283c220655bab6edb4da82b6"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "b9e93acccc7222417f160e7c30803cfc50c5b6ac",
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/trees/b9e93acccc7222417f160e7c30803cfc50c5b6ac"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/CMakeLists.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ca9a4ae3b67d6747beab844ada96648ed46d7520",
+        "size": 512,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/ca9a4ae3b67d6747beab844ada96648ed46d7520"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "b715586d28b58971151b54447957e503b7c38e29",
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/trees/b715586d28b58971151b54447957e503b7c38e29"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/minOrMax.c",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2bf1e7817fa10bd72ae16c654383f80bee9bd0cb",
+        "size": 1838,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/2bf1e7817fa10bd72ae16c654383f80bee9bd0cb"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/minOrMax.h",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f36334409fb9cd7c9905c4b998718acc2d683555",
+        "size": 718,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/f36334409fb9cd7c9905c4b998718acc2d683555"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mod.c",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "bcd56a50e789f914bff566ca8932700a73e5f4ed",
+        "size": 825,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/bcd56a50e789f914bff566ca8932700a73e5f4ed"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mod.h",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5d9eeaef051b5b588a2f0dcf714073c9369632e7",
+        "size": 647,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/5d9eeaef051b5b588a2f0dcf714073c9369632e7"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_combinacion_mejorada_50w.c",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a23bdb9fb454c9b7b7e5e484a9344462e3fe147b",
+        "size": 29299,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/a23bdb9fb454c9b7b7e5e484a9344462e3fe147b"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_combinacion_mejorada_50w.h",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "11d02701e2004982883193851afaa727ee2ea44b",
+        "size": 1109,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/11d02701e2004982883193851afaa727ee2ea44b"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_extendido_50w.c",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "94a610040c13d0ac99d1d6f6ed6ce710c6e91199",
+        "size": 1019,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/94a610040c13d0ac99d1d6f6ed6ce710c6e91199"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_extendido_50w.h",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "12cfbe34a29f70037b40a57ed420e604a171019c",
+        "size": 820,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/12cfbe34a29f70037b40a57ed420e604a171019c"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference.c",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a498e5edf0d01263692274bf697f92a229245304",
+        "size": 8618,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/a498e5edf0d01263692274bf697f92a229245304"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference.h",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7c80ec6ea78ec48577cea1bcc97ac33cb49b1efb",
+        "size": 916,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/7c80ec6ea78ec48577cea1bcc97ac33cb49b1efb"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference_data.h",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d80df0ce83e1759628d78c3c60fc39ae7e2d0e90",
+        "size": 578,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/d80df0ce83e1759628d78c3c60fc39ae7e2d0e90"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference_initialize.c",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "420768a0c3155ca9909b56b202ce1c1724f78ae4",
+        "size": 1000,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/420768a0c3155ca9909b56b202ce1c1724f78ae4"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference_initialize.h",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "22b569a0cb50a4e977e5b173983bc6b96ac8ae9e",
+        "size": 814,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/22b569a0cb50a4e977e5b173983bc6b96ac8ae9e"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference_terminate.c",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "eccf17fef6ebdcc2cf5a87d726f58ca1233a9464",
+        "size": 647,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/eccf17fef6ebdcc2cf5a87d726f58ca1233a9464"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference_terminate.h",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "938ca35ebbc01f70bce26c62fa569f0260148987",
+        "size": 751,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/938ca35ebbc01f70bce26c62fa569f0260148987"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference_types.h",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7d9e9feff95da16f1dc7a589b1ba07bfc428a06e",
+        "size": 2350,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/7d9e9feff95da16f1dc7a589b1ba07bfc428a06e"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_unificado_50w.c",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6eab56946c7d93e3fb3fcd75d0a72f321e8e9b4c",
+        "size": 2395,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/6eab56946c7d93e3fb3fcd75d0a72f321e8e9b4c"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_unificado_50w.h",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ca0abef35e6eddb089ed8622772e362fc9803ec2",
+        "size": 949,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/ca0abef35e6eddb089ed8622772e362fc9803ec2"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/rtGetInf.c",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a7a65f31e84b16225a0f3ca767c19db81a080e64",
+        "size": 2998,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/a7a65f31e84b16225a0f3ca767c19db81a080e64"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/rtGetInf.h",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8be5d616035bdc0ca60fd5d1991d92317d1a5579",
+        "size": 709,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/8be5d616035bdc0ca60fd5d1991d92317d1a5579"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/rtGetNaN.c",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "afc6b870b095561d66fcbca766a80aa3aa7df69a",
+        "size": 2201,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/afc6b870b095561d66fcbca766a80aa3aa7df69a"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/rtGetNaN.h",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "667fb04e92768b666ed02979a6e1a5a7d988aaf6",
+        "size": 634,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/667fb04e92768b666ed02979a6e1a5a7d988aaf6"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/rt_nonfinite.c",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7d6e964410075f5457ce8e4ce6e9852e4ef84ba9",
+        "size": 2127,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/7d6e964410075f5457ce8e4ce6e9852e4ef84ba9"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/rt_nonfinite.h",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ccdfe3e7f6d3162ce034f4c461a3f872dc932382",
+        "size": 1278,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/ccdfe3e7f6d3162ce034f4c461a3f872dc932382"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/rtwtypes.h",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d4456df73db83fa89afb0c7e31fcf86a6b964737",
+        "size": 4254,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/d4456df73db83fa89afb0c7e31fcf86a6b964737"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "e1cd2e97bf698dfb2329d4f4a81aa03700c8d902",
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/trees/e1cd2e97bf698dfb2329d4f4a81aa03700c8d902"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/adaptive_meng_mppt.h",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "fc876f4ed737b59244274e1e76039516f8107121",
+        "size": 470,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/fc876f4ed737b59244274e1e76039516f8107121"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/adaptive_meng_with_probing_mppt.h",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "03f3361e3189ae29050b138d9cccbdac5a98e2b0",
+        "size": 587,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/03f3361e3189ae29050b138d9cccbdac5a98e2b0"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/adaptive_meng_without_probing_mppt.h",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e09ce4407b5edc8b0a8e0f6d49a454ddc4dc51a1",
+        "size": 614,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/e09ce4407b5edc8b0a8e0f6d49a454ddc4dc51a1"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/additional_mppt.h",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3e7fed2036d339d4b144749411bb30f1313bb51e",
+        "size": 703,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/3e7fed2036d339d4b144749411bb30f1313bb51e"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/ina226_port.h",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5db0498d1024cb6f7ef67169b496e1aba285ae5d",
+        "size": 976,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/5db0498d1024cb6f7ef67169b496e1aba285ae5d"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/inc_mppt.h",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "bcfac57b779b25e317fec0986611807d77f6fb8b",
+        "size": 380,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/bcfac57b779b25e317fec0986611807d77f6fb8b"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/meng_vi_mppt.h",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d413a065de2d1d537904e688815e36df4ac47806",
+        "size": 416,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/d413a065de2d1d537904e688815e36df4ac47806"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/model_output.h",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c0ee427ee431c1e5bb2dac28688cc46e60c9f041",
+        "size": 475,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/c0ee427ee431c1e5bb2dac28688cc46e60c9f041"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/mppt.h",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e0be640ee6c107ff522fb90e6026ee5f36bd37fd",
+        "size": 2248,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/e0be640ee6c107ff522fb90e6026ee5f36bd37fd"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/mppt_parameters.h",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ef7283675f3163341c68a8a5de401b751f6c5f30",
+        "size": 667,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/ef7283675f3163341c68a8a5de401b751f6c5f30"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/po_mppt.h",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "520b62ef80385e1c4344f43ece5bca855011759e",
+        "size": 371,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/520b62ef80385e1c4344f43ece5bca855011759e"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/po_with_probing_mppt.h",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "07c6cb3ba1009457af38a416b0de30a35b147310",
+        "size": 488,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/07c6cb3ba1009457af38a416b0de30a35b147310"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/include/pwm_mapping.h",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1325aef985d26be7f7773ae3ca8e0824443f524f",
+        "size": 402,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/1325aef985d26be7f7773ae3ca8e0824443f524f"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "475bd776f5dab2ff22401c835ad7b8652328884e",
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/trees/475bd776f5dab2ff22401c835ad7b8652328884e"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/adaptive_meng_mppt.c",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "00ced38ab356725a3388c53812a5e47316e3b2a2",
+        "size": 310,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/00ced38ab356725a3388c53812a5e47316e3b2a2"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/adaptive_meng_with_probing_mppt.c",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "31bc110ab0901d085744c3e0153a748cd518530c",
+        "size": 414,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/31bc110ab0901d085744c3e0153a748cd518530c"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/adaptive_meng_without_probing_mppt.c",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7a612a395b12e104402e403b19e86ae5966f9109",
+        "size": 27973,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/7a612a395b12e104402e403b19e86ae5966f9109"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/ina226_port.c",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f998f97e5a565946819649ab88e06bb9c2c9753e",
+        "size": 1516,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/f998f97e5a565946819649ab88e06bb9c2c9753e"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/inc_mppt.c",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "56f8999e47cb2dd56eb18a76c6e92fa4a362dcf6",
+        "size": 230,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/56f8999e47cb2dd56eb18a76c6e92fa4a362dcf6"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/local_article.c",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d16e195be353a2e2f1fabded08aee7e0327530d3",
+        "size": 1603,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/d16e195be353a2e2f1fabded08aee7e0327530d3"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/meng_vi_mppt.c",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2089dac46d1d520b8baec5fbbdec01bd9b144521",
+        "size": 262,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/2089dac46d1d520b8baec5fbbdec01bd9b144521"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/model_output.c",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "19822c2dce0cb066deff604eced9de95da278bba",
+        "size": 673,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/19822c2dce0cb066deff604eced9de95da278bba"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/mppt.c",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "22d7c0d2e7963919e174f5b1b75a227de2467799",
+        "size": 2311,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/22d7c0d2e7963919e174f5b1b75a227de2467799"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/po_mppt.c",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a354ca162e709814480592c8e9107484eade81c7",
+        "size": 222,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/a354ca162e709814480592c8e9107484eade81c7"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/po_with_probing_mppt.c",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "84937f433fa6695f2c7308733316c188ead4481d",
+        "size": 9793,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/84937f433fa6695f2c7308733316c188ead4481d"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/pwm_mapping.c",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "94593ef7e19c47dab7105eb7c8e5811d9e600aa3",
+        "size": 947,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/94593ef7e19c47dab7105eb7c8e5811d9e600aa3"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/dependencies.lock",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f6ce8f16f85cd404388cda958c4ec3a76d8d3617",
+        "size": 1253,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/f6ce8f16f85cd404388cda958c4ec3a76d8d3617"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/main",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "a682803dd9935432081dcbc5029e82a3b73cd256",
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/trees/a682803dd9935432081dcbc5029e82a3b73cd256"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/CMakeLists.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0370a3f52f4309f69cef4e1cec40fe4b0f0e3413",
+        "size": 1007,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/0370a3f52f4309f69cef4e1cec40fe4b0f0e3413"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/acquisition_gate.c",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d7f58bdae309deeba1f41bf54e4a76c4dc047715",
+        "size": 512,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/d7f58bdae309deeba1f41bf54e4a76c4dc047715"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/acquisition_gate.h",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "49a2f4235704e2c769488ace7d99b77bf79e34c2",
+        "size": 418,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/49a2f4235704e2c769488ace7d99b77bf79e34c2"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/acquisition_pipeline.c",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f345a421ed1ba62b93a894ba683a1c7b9fae4a87",
+        "size": 1093,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/f345a421ed1ba62b93a894ba683a1c7b9fae4a87"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/acquisition_pipeline.h",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1e2804a3ab18232a234716926966fc05083c08d5",
+        "size": 830,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/1e2804a3ab18232a234716926966fc05083c08d5"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/acquisition_worker.c",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "73f700c080d41b7d73d0a6e8bfa095085318f358",
+        "size": 8950,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/73f700c080d41b7d73d0a6e8bfa095085318f358"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/acquisition_worker.h",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "56e41f697f6425d59792ec80cdf6e26234136f35",
+        "size": 690,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/56e41f697f6425d59792ec80cdf6e26234136f35"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/environment_sensors.c",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f0e38fc6aaceb85b8d34e9657aa1d3756d00340f",
+        "size": 9783,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/f0e38fc6aaceb85b8d34e9657aa1d3756d00340f"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/environment_sensors.h",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "01fc16d2e07464c71b0b5df1bcaf23db35b41ce2",
+        "size": 157,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/01fc16d2e07464c71b0b5df1bcaf23db35b41ce2"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/environment_state.c",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "861a3a517b4e11893a75c345742be131cd742820",
+        "size": 4434,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/861a3a517b4e11893a75c345742be131cd742820"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/environment_state.h",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ab04511ec1546b7321ba958940dbecb1feee6d59",
+        "size": 1401,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/ab04511ec1546b7321ba958940dbecb1feee6d59"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/idf_component.yml",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "917cc7f60d1373229d12cf76d6706dbbe5a62ed0",
+        "size": 105,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/917cc7f60d1373229d12cf76d6706dbbe5a62ed0"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/ina226_bus.c",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f05c6ce69bcbf211c17dd5e77214d5843a79227c",
+        "size": 2915,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/f05c6ce69bcbf211c17dd5e77214d5843a79227c"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/ina226_bus.h",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d830edbb78a17eea3be0dfb65f360db1e5c7c694",
+        "size": 363,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/d830edbb78a17eea3be0dfb65f360db1e5c7c694"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/load_trial.c",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e869c34dd49b4d2d25b9ecfdfe13e4e533c57c81",
+        "size": 2420,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/e869c34dd49b4d2d25b9ecfdfe13e4e533c57c81"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/load_trial.h",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1883a163d2f8ba78ac179519b67d3552203bfaad",
+        "size": 1073,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/1883a163d2f8ba78ac179519b67d3552203bfaad"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/load_trial_worker.c",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1756eb8cd57883fcc768f33e4b9dc531857f5545",
+        "size": 6119,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/1756eb8cd57883fcc768f33e4b9dc531857f5545"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/load_trial_worker.h",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e96332443464013daa917b6bc719f29318ce9291",
+        "size": 343,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/e96332443464013daa917b6bc719f29318ce9291"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/main.c",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a21e23552abae933f0e8e1535c07f43875b7efc3",
+        "size": 15734,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/a21e23552abae933f0e8e1535c07f43875b7efc3"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/mosfet_pwm.c",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3a00e8e93f28ea865c5a174c5de703a426e0f324",
+        "size": 4276,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/3a00e8e93f28ea865c5a174c5de703a426e0f324"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/mosfet_pwm.h",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5ed0171163e920c5199767fc47fc037c342c3e52",
+        "size": 293,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/5ed0171163e920c5199767fc47fc037c342c3e52"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/mppt_config.h",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "69fa1af2c7146350614735e859f559189c020d7f",
+        "size": 1735,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/69fa1af2c7146350614735e859f559189c020d7f"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/mppt_control.c",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "093749ea77e0739a1b81ff9db6e2cc5ca5df543a",
+        "size": 1958,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/093749ea77e0739a1b81ff9db6e2cc5ca5df543a"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/mppt_control.h",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "22a1cdfbce1e5c94e5e8af13d638a5348d5b2309",
+        "size": 1020,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/22a1cdfbce1e5c94e5e8af13d638a5348d5b2309"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/mppt_hot.lf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b63d4b56c20d21420ec604d04ba3620ed5e6c74d",
+        "size": 257,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/b63d4b56c20d21420ec604d04ba3620ed5e6c74d"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/mppt_loads.c",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b523700f730414589fcc120889c4dba479b20f48",
+        "size": 4220,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/b523700f730414589fcc120889c4dba479b20f48"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/mppt_loads.h",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c6da08dcb789183a9615f78861399b3e4e33f0d6",
+        "size": 564,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/c6da08dcb789183a9615f78861399b3e4e33f0d6"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/quiet_window.c",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "515e1494a192741c02302c7d08f63bef909204d5",
+        "size": 2436,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/515e1494a192741c02302c7d08f63bef909204d5"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/serial_link.c",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8ab3142217c618a03862eb7b206f231a71b46c88",
+        "size": 14808,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/8ab3142217c618a03862eb7b206f231a71b46c88"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/main/serial_link.h",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "24c38a516d7a3b258ba7b55388ee21b906f475ab",
+        "size": 1509,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/24c38a516d7a3b258ba7b55388ee21b906f475ab"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/sdkconfig",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f6631df4b6f38852311281562abe3e85410f9f21",
+        "size": 96850,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/f6631df4b6f38852311281562abe3e85410f9f21"
+      },
+      {
+        "path": "firmware/MPPT_ESP32-S3_7_algoritmos/sdkconfig.defaults",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c92c4a73dfe6c2d671178f9b935e88b348088da5",
+        "size": 261,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/c92c4a73dfe6c2d671178f9b935e88b348088da5"
+      },
+      {
+        "path": "hardware",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "2fe0cf47c5b83b5df5e548c5b657da3cb9dd752c",
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/trees/2fe0cf47c5b83b5df5e548c5b657da3cb9dd752c"
+      },
+      {
+        "path": "hardware/2D_PCB_MPPT_ESP32-S3_2026-11-14.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "04e7f881d3da427ca2cdef683ce21f80bfaa0f61",
+        "size": 322944,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/04e7f881d3da427ca2cdef683ce21f80bfaa0f61"
+      },
+      {
+        "path": "hardware/3D_PCB_MPPT_ESP32-S3_2026-11-14.png",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4f478161d4f55d2e0c44a9cdfb6fa30ca189c18b",
+        "size": 852998,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/4f478161d4f55d2e0c44a9cdfb6fa30ca189c18b"
+      },
+      {
+        "path": "hardware/README.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "fe2fd4db9808e60a201d036875171b75a667f5de",
+        "size": 201,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/fe2fd4db9808e60a201d036875171b75a667f5de"
+      },
+      {
+        "path": "hardware/SCH_MPPT_ESP32-S3_2026-11-14.pdf",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ebb93c4cde567197cfd5f4dd04eea79fe7600c18",
+        "size": 364078,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/ebb93c4cde567197cfd5f4dd04eea79fe7600c18"
+      },
+      {
+        "path": "reproducibilidad",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "e3e7a4c54c29bfcb507f8109b6668269321d3de2",
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/trees/e3e7a4c54c29bfcb507f8109b6668269321d3de2"
+      },
+      {
+        "path": "reproducibilidad/README.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ea8b1c56d7b06d0f5c6fce9104e09e45d3474740",
+        "size": 188,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/ea8b1c56d7b06d0f5c6fce9104e09e45d3474740"
+      },
+      {
+        "path": "reproducibilidad/apoyo",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "81ff56c88a380734c476caa12929ef5c2cd0e16b",
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/trees/81ff56c88a380734c476caa12929ef5c2cd0e16b"
+      },
+      {
+        "path": "reproducibilidad/apoyo/asignar_perfil.m",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "760ecebe6adb11d009e1edc8c1970861427927e6",
+        "size": 301,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/760ecebe6adb11d009e1edc8c1970861427927e6"
+      },
+      {
+        "path": "reproducibilidad/apoyo/cargar_perfil.m",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "89201e84941ac375fbca23a0bb04391e30397e51",
+        "size": 1700,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/89201e84941ac375fbca23a0bb04391e30397e51"
+      },
+      {
+        "path": "reproducibilidad/apoyo/fijar_configuracion.m",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "33b5aecc7557fd59f4c129630baaadc71bf33608",
+        "size": 180,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/33b5aecc7557fd59f4c129630baaadc71bf33608"
+      },
+      {
+        "path": "reproducibilidad/apoyo/fuentes",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "d1026322ecd2ae3672b25a9250622a706eaecccf",
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/trees/d1026322ecd2ae3672b25a9250622a706eaecccf"
+      },
+      {
+        "path": "reproducibilidad/apoyo/fuentes/muestras_equivalencia.mat",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "bb654f47d5a2b78ef90dca2f58044a3910ffe3c0",
+        "size": 13420,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/bb654f47d5a2b78ef90dca2f58044a3910ffe3c0"
+      },
+      {
+        "path": "reproducibilidad/apoyo/fuentes/perfiles_50w.mat",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "47ac1dc1b81bf44d9f957a81f21085978bf29026",
+        "size": 58980,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/47ac1dc1b81bf44d9f957a81f21085978bf29026"
+      },
+      {
+        "path": "reproducibilidad/apoyo/fuentes/perfiles_reservados.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5f5fbc0520d0d0c3a153c3b1af88cc27b5cda5fd",
+        "size": 790,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/5f5fbc0520d0d0c3a153c3b1af88cc27b5cda5fd"
+      },
+      {
+        "path": "reproducibilidad/apoyo/fuentes/referencia_psc.m",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7eddbfa5c0438318efeaefb0a13ba0285952fa61",
+        "size": 683,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/7eddbfa5c0438318efeaefb0a13ba0285952fa61"
+      },
+      {
+        "path": "reproducibilidad/apoyo/preparar_configuracion_variable.m",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b0cf09c169c080669d3011c0b0f9ea4515a860c9",
+        "size": 1394,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/b0cf09c169c080669d3011c0b0f9ea4515a860c9"
+      },
+      {
+        "path": "reproducibilidad/configuracion",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "b607503ee76bfaf4f739cbe90a9d92fe5f344606",
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/trees/b607503ee76bfaf4f739cbe90a9d92fe5f344606"
+      },
+      {
+        "path": "reproducibilidad/configuracion/FIRMWARE_SHA256.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "fd4d86bf0b9f2c85a2b5bf314a56fa46e6dcdb4f",
+        "size": 11935,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/fd4d86bf0b9f2c85a2b5bf314a56fa46e6dcdb4f"
+      },
+      {
+        "path": "reproducibilidad/configuracion/INDICE_ALGORITMOS.csv",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "68598c8e777aee7cfd455ebd04a6414067cbd787",
+        "size": 962,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/68598c8e777aee7cfd455ebd04a6414067cbd787"
+      },
+      {
+        "path": "reproducibilidad/configuracion/MANIFIESTO_ARCHIVOS.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f5d76fda8fd9f1b694c87391b983fe7c0de4b445",
+        "size": 32888,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/f5d76fda8fd9f1b694c87391b983fe7c0de4b445"
+      },
+      {
+        "path": "reproducibilidad/configuracion/PARAMETROS_CONTROLADORES.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ed827b8d2a7df973ff9aae20bae3e31d08e88313",
+        "size": 4556,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/ed827b8d2a7df973ff9aae20bae3e31d08e88313"
+      },
+      {
+        "path": "reproducibilidad/evidencias",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "aa3abcf7aa55bfc4e4d00ee62dfce9a80635b708",
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/trees/aa3abcf7aa55bfc4e4d00ee62dfce9a80635b708"
+      },
+      {
+        "path": "reproducibilidad/evidencias/CORRECCION_RUTA_FIRMWARE.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "dc271a56a1527cba73d14bae40b8939e621cf949",
+        "size": 468,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/dc271a56a1527cba73d14bae40b8939e621cf949"
+      },
+      {
+        "path": "reproducibilidad/evidencias/RESUMEN_VERIFICACION.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3c39b9d31d7fb684a797633bed1c43d2d101139c",
+        "size": 1246,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/3c39b9d31d7fb684a797633bed1c43d2d101139c"
+      },
+      {
+        "path": "reproducibilidad/evidencias/comparacion_firmware_archivada.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0ff92c5a0cefef03bda183c0e678ebb19be70c7d",
+        "size": 6099,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/0ff92c5a0cefef03bda183c0e678ebb19be70c7d"
+      },
+      {
+        "path": "reproducibilidad/evidencias/compilacion_paquete_host.log",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "fd43bfd120f7c412463b65d8862ea207943199e9",
+        "size": 5568,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/fd43bfd120f7c412463b65d8862ea207943199e9"
+      },
+      {
+        "path": "reproducibilidad/evidencias/ejecucion_paquete_matlab.log",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "22dfa19174a4041e20cbbd20ae04163ba8ce47bc",
+        "size": 413,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/22dfa19174a4041e20cbbd20ae04163ba8ce47bc"
+      },
+      {
+        "path": "reproducibilidad/evidencias/equivalencia_firmware_archivada.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8b2d22f7cdf40a635d226e23d379a590b94967fd",
+        "size": 11351,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/8b2d22f7cdf40a635d226e23d379a590b94967fd"
+      },
+      {
+        "path": "reproducibilidad/evidencias/equivalencia_matlab_archivada.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "69e56c0b74bd78a0346854ea7a1436769b7a10c7",
+        "size": 4485,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/69e56c0b74bd78a0346854ea7a1436769b7a10c7"
+      },
+      {
+        "path": "reproducibilidad/evidencias/preparacion_modelos_matlab.log",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "fd15a19ef482ad82487ae3e761e54189dc7ae2d2",
+        "size": 2598,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/fd15a19ef482ad82487ae3e761e54189dc7ae2d2"
+      },
+      {
+        "path": "reproducibilidad/evidencias/preparacion_modelos_verificada.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "699430d400e1665a33f30bfc349eaf3ff8c00ff3",
+        "size": 1150,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/699430d400e1665a33f30bfc349eaf3ff8c00ff3"
+      },
+      {
+        "path": "reproducibilidad/evidencias/prueba_paquete_firmware.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e05928c9e7d31471265f297524ea95fc587366cf",
+        "size": 15088,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/e05928c9e7d31471265f297524ea95fc587366cf"
+      },
+      {
+        "path": "reproducibilidad/evidencias/prueba_paquete_matlab.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "69e56c0b74bd78a0346854ea7a1436769b7a10c7",
+        "size": 4485,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/69e56c0b74bd78a0346854ea7a1436769b7a10c7"
+      },
+      {
+        "path": "reproducibilidad/pruebas",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "23dfee02d4cd11841f7aac9f34edb55a22f9db1c",
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/trees/23dfee02d4cd11841f7aac9f34edb55a22f9db1c"
+      },
+      {
+        "path": "reproducibilidad/pruebas/comprobar_integridad.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "921bde87d00135bca2e5733ee8befc72470efec5",
+        "size": 2119,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/921bde87d00135bca2e5733ee8befc72470efec5"
+      },
+      {
+        "path": "reproducibilidad/pruebas/host_wrapper.c",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b34052802664ce53ac388cdd3202d3a3d05d30a1",
+        "size": 2598,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/b34052802664ce53ac388cdd3202d3a3d05d30a1"
+      },
+      {
+        "path": "reproducibilidad/pruebas/verificar_algoritmos.m",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "12d6b40ffc5c6ba221152e7871991859313d1914",
+        "size": 5657,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/12d6b40ffc5c6ba221152e7871991859313d1914"
+      },
+      {
+        "path": "reproducibilidad/pruebas/verificar_firmware.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0f78a7eba8f42cf6a76b8963171053ff0566bee1",
+        "size": 8303,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/0f78a7eba8f42cf6a76b8963171053ff0566bee1"
+      },
+      {
+        "path": "reproducibilidad/referencias",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "457de8dfef3c63170dca50b8841bdf7135223584",
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/trees/457de8dfef3c63170dca50b8841bdf7135223584"
+      },
+      {
+        "path": "reproducibilidad/referencias/cierre_final.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c5889bcd760b5fb9b94f43b5a8ed92bd492a9baf",
+        "size": 792,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/c5889bcd760b5fb9b94f43b5a8ed92bd492a9baf"
+      },
+      {
+        "path": "reproducibilidad/referencias/comparacion_principal.csv",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6e4c9fcd02a5e15577d8fb607ab6216c8a8ebb48",
+        "size": 849,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/6e4c9fcd02a5e15577d8fb607ab6216c8a8ebb48"
+      },
+      {
+        "path": "reproducibilidad/referencias/evolucion_retorno.csv",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3bcc1fc625054177acfe4c7f7c38d32d5f2b1960",
+        "size": 651,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/3bcc1fc625054177acfe4c7f7c38d32d5f2b1960"
+      },
+      {
+        "path": "reproducibilidad/referencias/perfil_R9.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6e47de6cdec1b1ff91b1200ed6333b24420db520",
+        "size": 989,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/6e47de6cdec1b1ff91b1200ed6333b24420db520"
+      },
+      {
+        "path": "reproducibilidad/referencias/protocolo_ganancias.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "26858c6e1cfbe26d755faa2efa2a1d370e663d2d",
+        "size": 1820,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/26858c6e1cfbe26d755faa2efa2a1d370e663d2d"
+      },
+      {
+        "path": "reproducibilidad/referencias/protocolo_paso_POINC.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1b3fa74978048bb2cae750d3887e41691696dc3f",
+        "size": 1660,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/1b3fa74978048bb2cae750d3887e41691696dc3f"
+      },
+      {
+        "path": "reproducibilidad/referencias/resultados_R9_archivados.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ff91b9fadd0a4e92366f7084401d4fecc65739f3",
+        "size": 2079,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/ff91b9fadd0a4e92366f7084401d4fecc65739f3"
+      },
+      {
+        "path": "reproducibilidad/referencias/resultados_ablacion_archivados.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "68a025e8add33ed3964666c8e35dde5157e0a0ae",
+        "size": 5891,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/68a025e8add33ed3964666c8e35dde5157e0a0ae"
+      },
+      {
+        "path": "reproducibilidad/referencias/resultados_simulacion_final_archivados.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3f8e47cd8f7d327b42e5d9da94bf79e87a9da9fb",
+        "size": 5241,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/3f8e47cd8f7d327b42e5d9da94bf79e87a9da9fb"
+      },
+      {
+        "path": "reproducibilidad/referencias/seleccion_ganancias.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4714c3f6eb9c04bfb01d3b40ca1379a76a265a1d",
+        "size": 1194,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/4714c3f6eb9c04bfb01d3b40ca1379a76a265a1d"
+      },
+      {
+        "path": "reproducibilidad/referencias/seleccion_paso_POINC.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2bbf7d38b6856dda67c04dd856185bfefa627a05",
+        "size": 991,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/2bbf7d38b6856dda67c04dd856185bfefa627a05"
+      },
+      {
+        "path": "reproducibilidad/scripts",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "4b4f1cd1ff4a4dab5c42a9e5c3aba884d3d0a36b",
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/trees/4b4f1cd1ff4a4dab5c42a9e5c3aba884d3d0a36b"
+      },
+      {
+        "path": "reproducibilidad/scripts/ejecutar_caso.m",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "20bcd5b90aa8256593464b1d5c9e7852172696e2",
+        "size": 1339,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/20bcd5b90aa8256593464b1d5c9e7852172696e2"
+      },
+      {
+        "path": "reproducibilidad/scripts/preparar_simulacion.m",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1d2a8f974235de87000ec4189355bdf897d5eaf2",
+        "size": 3315,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/1d2a8f974235de87000ec4189355bdf897d5eaf2"
+      },
+      {
+        "path": "simulacion",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "435cc73ba3846ebfe39e2fa7c84928fd7095728c",
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/trees/435cc73ba3846ebfe39e2fa7c84928fd7095728c"
+      },
+      {
+        "path": "simulacion/README.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "00faf8df8571625553a1844e9f2878a021047c42",
+        "size": 184,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/00faf8df8571625553a1844e9f2878a021047c42"
+      },
+      {
+        "path": "simulacion/algoritmos",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "74bb27f189807e358d2f8c95e2c9f8a83956a7e8",
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/trees/74bb27f189807e358d2f8c95e2c9f8a83956a7e8"
+      },
+      {
+        "path": "simulacion/algoritmos/adaptive_meng_mppt.m",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "45ed040d2a1a2f8ee186158bd7124924a71cc0da",
+        "size": 16669,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/45ed040d2a1a2f8ee186158bd7124924a71cc0da"
+      },
+      {
+        "path": "simulacion/algoritmos/adaptive_meng_with_probing_mppt.m",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4e0b8591681d3c3cc395628dd0c820b8ce256c18",
+        "size": 16934,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/4e0b8591681d3c3cc395628dd0c820b8ce256c18"
+      },
+      {
+        "path": "simulacion/algoritmos/adaptive_meng_without_probing_mppt.m",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7c9ea020b6cd3ccc7bc77e449f569f4cd24418d3",
+        "size": 16949,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/7c9ea020b6cd3ccc7bc77e449f569f4cd24418d3"
+      },
+      {
+        "path": "simulacion/algoritmos/inc_mppt.m",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4182e54a011960490b38eb4998559187db5c68e8",
+        "size": 13173,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/4182e54a011960490b38eb4998559187db5c68e8"
+      },
+      {
+        "path": "simulacion/algoritmos/meng_vi_mppt.m",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0577c7f25ea28da454a22ceb4004ce89d1c5384d",
+        "size": 13166,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/0577c7f25ea28da454a22ceb4004ce89d1c5384d"
+      },
+      {
+        "path": "simulacion/algoritmos/po_mppt.m",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1a7f02c86887bafb67803e6f31386b965870b345",
+        "size": 13172,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/1a7f02c86887bafb67803e6f31386b965870b345"
+      },
+      {
+        "path": "simulacion/algoritmos/po_with_probing_mppt.m",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9bc2535fb8af8e1414427b400811f2790288c9d1",
+        "size": 13182,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/9bc2535fb8af8e1414427b400811f2790288c9d1"
+      },
+      {
+        "path": "simulacion/modelos",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "38ca8781b50d7ab274c9bddf96e3b3145fb149b5",
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/trees/38ca8781b50d7ab274c9bddf96e3b3145fb149b5"
+      },
+      {
+        "path": "simulacion/modelos/MPPT_50W_Combinacion_Mejorada.slx",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8e2b263a7f9c3fad6a0a5dc646f4d59aa2723929",
+        "size": 486976,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/8e2b263a7f9c3fad6a0a5dc646f4d59aa2723929"
+      },
+      {
+        "path": "simulacion/modelos/MPPT_50W_Extendido.slx",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3ac9a00d9180568114182c809895ba12227dace1",
+        "size": 486687,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/3ac9a00d9180568114182c809895ba12227dace1"
+      },
+      {
+        "path": "simulacion/modelos/MPPT_50W_Unificado.slx",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "320f6425183b259b7d9165261d606c2efbb4f734",
+        "size": 483755,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/320f6425183b259b7d9165261d606c2efbb4f734"
+      },
+      {
+        "path": "simulacion/nucleos_simulink",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "6cc510f97419a673f4643bd24d46f47421cc5d0a",
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/trees/6cc510f97419a673f4643bd24d46f47421cc5d0a"
+      },
+      {
+        "path": "simulacion/nucleos_simulink/mppt_combinacion_mejorada_50w.m",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1c2e75becdb572cf9bb02730ae58f07028bd0dba",
+        "size": 16541,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/1c2e75becdb572cf9bb02730ae58f07028bd0dba"
+      },
+      {
+        "path": "simulacion/nucleos_simulink/mppt_extendido_50w.m",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1785197889e44739b64669c30244484e437f0552",
+        "size": 16276,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/1785197889e44739b64669c30244484e437f0552"
+      },
+      {
+        "path": "simulacion/nucleos_simulink/mppt_unificado_50w.m",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "40762cbebcf8ce05ec4150716a3686aab4243cc3",
+        "size": 12798,
+        "url": "https://api.github.com/repos/Boris0x1/MPPT-50W-ESP32S3/git/blobs/40762cbebcf8ce05ec4150716a3686aab4243cc3"
+      }
+    ],
+    "truncated": false
+  }
+}

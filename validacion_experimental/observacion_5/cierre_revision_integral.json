@@ -1,0 +1,16 @@
+{
+  "initial_MiB": 548.9328517913818,
+  "final_MiB": 411.01432609558105,
+  "reduction_MiB": 137.91852569580078,
+  "reduction_percent": 25.124844549878713,
+  "protected_files_preserved": 308,
+  "original_CSVs_unchanged": 6,
+  "new_appendix_figures": [
+    "A.4",
+    "A.5"
+  ],
+  "appendix_page": 19,
+  "archive_bytes": 16133704,
+  "clean_build_verified": true,
+  "cache_removed": true
+}
