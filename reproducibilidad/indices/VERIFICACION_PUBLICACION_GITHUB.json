@@ -1,8 +1,8 @@
 {
-  "fecha_UTC": "2026-11-26T15:31:11.715020+00:00",
+  "fecha_UTC": "2026-11-30T17:34:09.697981+00:00",
   "repositorio": "https://github.com/Boris0x1/MPPT-50W-ESP32S3",
   "rama": "main",
-  "commit_verificado": "24a6fb6720e1af24f76dadd5a96f7a54e8e6ec49",
+  "commit_verificado": "9a68eaa649aea2753de5266cacff4be2cfe1d5f4",
   "archivos_en_arbol_remoto": 1073,
   "archivos_coincidentes_con_git_local": 1073,
   "discrepancias_arbol": 0,
@@ -12,7 +12,7 @@
   "descargas_publicas_SHA256": [
     {
       "ruta": "datos/8_Bitacora_Ejecucion_Firmware_175_Corridas-v2.csv",
-      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/24a6fb6720e1af24f76dadd5a96f7a54e8e6ec49/datos/8_Bitacora_Ejecucion_Firmware_175_Corridas-v2.csv",
+      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/9a68eaa649aea2753de5266cacff4be2cfe1d5f4/datos/8_Bitacora_Ejecucion_Firmware_175_Corridas-v2.csv",
       "http": 200,
       "bytes": 244756,
       "sha256": "3b5f65241f57d9f859fd43df8509667c9332dbe62043d0583f8408ecf7017579",
@@ -20,15 +20,15 @@
     },
     {
       "ruta": "docs/LEEME.txt",
-      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/24a6fb6720e1af24f76dadd5a96f7a54e8e6ec49/docs/LEEME.txt",
+      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/9a68eaa649aea2753de5266cacff4be2cfe1d5f4/docs/LEEME.txt",
       "http": 200,
-      "bytes": 6258,
-      "sha256": "b24fc1e950079ed749153252393b84ea99649e6475635efc2c43004cf8718fee",
+      "bytes": 6284,
+      "sha256": "af85fc6adf352e83d688b82a1b7af20955279f2e1075dcf77c65cb77f3315dc3",
       "coincide": true
     },
     {
       "ruta": "docs/README.md",
-      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/24a6fb6720e1af24f76dadd5a96f7a54e8e6ec49/docs/README.md",
+      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/9a68eaa649aea2753de5266cacff4be2cfe1d5f4/docs/README.md",
       "http": 200,
       "bytes": 1872,
       "sha256": "6fc6c0f4b8e3bfa81d7e75030c58cf26c1ab894d77fa64d718b0ab9b337d1d9b",
@@ -36,23 +36,23 @@
     },
     {
       "ruta": "docs/manuscrito/main.pdf",
-      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/24a6fb6720e1af24f76dadd5a96f7a54e8e6ec49/docs/manuscrito/main.pdf",
+      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/9a68eaa649aea2753de5266cacff4be2cfe1d5f4/docs/manuscrito/main.pdf",
       "http": 200,
-      "bytes": 6872687,
-      "sha256": "4603570eb4cd45a986e685a3fb2e02d24737dd2e52080fe0b638764fae7ea7ab",
+      "bytes": 6872941,
+      "sha256": "2cc4751944058d7536c1c1edf75e4036ff358ea5d8678b3d4bdea9443d7ca2bd",
       "coincide": true
     },
     {
       "ruta": "docs/respuestas/Respuestas_observaciones.pdf",
-      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/24a6fb6720e1af24f76dadd5a96f7a54e8e6ec49/docs/respuestas/Respuestas_observaciones.pdf",
+      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/9a68eaa649aea2753de5266cacff4be2cfe1d5f4/docs/respuestas/Respuestas_observaciones.pdf",
       "http": 200,
-      "bytes": 449799,
-      "sha256": "bc5773c3e2d3fae1e3119a7c5afaa447708dfa3d7774795232b47622e692784f",
+      "bytes": 453334,
+      "sha256": "95d9f34f2fe11fcb998f6b9f2e54352566d71d97dbd011bd0429ae69cfae6c11",
       "coincide": true
     },
     {
       "ruta": "docs/suplementos/Suplemento_Campana_175.pdf",
-      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/24a6fb6720e1af24f76dadd5a96f7a54e8e6ec49/docs/suplementos/Suplemento_Campana_175.pdf",
+      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/9a68eaa649aea2753de5266cacff4be2cfe1d5f4/docs/suplementos/Suplemento_Campana_175.pdf",
       "http": 200,
       "bytes": 1276087,
       "sha256": "8267eb48ba2519cbbe32e05893ac123e268e98503ccae978a4f9ae726a1d1f09",
@@ -60,7 +60,7 @@
     },
     {
       "ruta": "docs/suplementos/Suplemento_Incertidumbre.pdf",
-      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/24a6fb6720e1af24f76dadd5a96f7a54e8e6ec49/docs/suplementos/Suplemento_Incertidumbre.pdf",
+      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/9a68eaa649aea2753de5266cacff4be2cfe1d5f4/docs/suplementos/Suplemento_Incertidumbre.pdf",
       "http": 200,
       "bytes": 451927,
       "sha256": "63495d648809cead54a9e440a3d5ab70f7701fe310abcd3aac2e190ed8424d0b",
@@ -68,7 +68,7 @@
     },
     {
       "ruta": "docs/suplementos/Suplemento_Presupuesto_Conservador.pdf",
-      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/24a6fb6720e1af24f76dadd5a96f7a54e8e6ec49/docs/suplementos/Suplemento_Presupuesto_Conservador.pdf",
+      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/9a68eaa649aea2753de5266cacff4be2cfe1d5f4/docs/suplementos/Suplemento_Presupuesto_Conservador.pdf",
       "http": 200,
       "bytes": 283253,
       "sha256": "af26e6203885e92c5dd9611ae82680e2176812f03a5e69f506e577b979bb6ccf",
@@ -76,7 +76,7 @@
     },
     {
       "ruta": "docs/suplementos/Suplemento_R9.pdf",
-      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/24a6fb6720e1af24f76dadd5a96f7a54e8e6ec49/docs/suplementos/Suplemento_R9.pdf",
+      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/9a68eaa649aea2753de5266cacff4be2cfe1d5f4/docs/suplementos/Suplemento_R9.pdf",
       "http": 200,
       "bytes": 312996,
       "sha256": "78483312bc8b0e439a086f81751fd8a883d6486f703c1bdad057b0d7341d1841",
@@ -84,7 +84,7 @@
     },
     {
       "ruta": "docs/verificacion/Informe_Verificacion_Campana_175.pdf",
-      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/24a6fb6720e1af24f76dadd5a96f7a54e8e6ec49/docs/verificacion/Informe_Verificacion_Campana_175.pdf",
+      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/9a68eaa649aea2753de5266cacff4be2cfe1d5f4/docs/verificacion/Informe_Verificacion_Campana_175.pdf",
       "http": 200,
       "bytes": 136918,
       "sha256": "8d14bc319ef959a2e554e2080a0ded1aa9d23774095f8f6520be5c5b6a34e2a7",
@@ -92,7 +92,7 @@
     },
     {
       "ruta": "hardware_recibido/PCB_MMPT_DC-DC_BOOST/BOM_MPPT_ESP32-S3_2026-11-19.csv",
-      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/24a6fb6720e1af24f76dadd5a96f7a54e8e6ec49/hardware_recibido/PCB_MMPT_DC-DC_BOOST/BOM_MPPT_ESP32-S3_2026-11-19.csv",
+      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/9a68eaa649aea2753de5266cacff4be2cfe1d5f4/hardware_recibido/PCB_MMPT_DC-DC_BOOST/BOM_MPPT_ESP32-S3_2026-11-19.csv",
       "http": 200,
       "bytes": 5034,
       "sha256": "4bfd73e46830ae1284fdeb2e35dc1cf311d5638f395e45703b7e4ec45580c662",
@@ -100,7 +100,7 @@
     },
     {
       "ruta": "hardware_recibido/PCB_MMPT_DC-DC_BOOST/Gerber_MPPT_ESP32-S3_PCB_MPPT_ESP32-S3_2026-11-19.zip",
-      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/24a6fb6720e1af24f76dadd5a96f7a54e8e6ec49/hardware_recibido/PCB_MMPT_DC-DC_BOOST/Gerber_MPPT_ESP32-S3_PCB_MPPT_ESP32-S3_2026-11-19.zip",
+      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/9a68eaa649aea2753de5266cacff4be2cfe1d5f4/hardware_recibido/PCB_MMPT_DC-DC_BOOST/Gerber_MPPT_ESP32-S3_PCB_MPPT_ESP32-S3_2026-11-19.zip",
       "http": 200,
       "bytes": 117692,
       "sha256": "777f32561cda74a00c14e233bbc1aabe944bc909a88855410f6e5bff3e1b4ef9",
@@ -108,7 +108,7 @@
     },
     {
       "ruta": "hardware_recibido/PCB_MMPT_DC-DC_BOOST/PCB_PCB_MPPT_ESP32-S3_2026-11-19.json",
-      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/24a6fb6720e1af24f76dadd5a96f7a54e8e6ec49/hardware_recibido/PCB_MMPT_DC-DC_BOOST/PCB_PCB_MPPT_ESP32-S3_2026-11-19.json",
+      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/9a68eaa649aea2753de5266cacff4be2cfe1d5f4/hardware_recibido/PCB_MMPT_DC-DC_BOOST/PCB_PCB_MPPT_ESP32-S3_2026-11-19.json",
       "http": 200,
       "bytes": 673337,
       "sha256": "46ecb4bf185c76a246c8bfaec5f04e690c0fd83ab401747b8b87f692f03ceeae",
@@ -116,7 +116,7 @@
     },
     {
       "ruta": "hardware_recibido/PCB_MMPT_DC-DC_BOOST/SCH_MPPT_ESP32-S3_2026-11-19.json",
-      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/24a6fb6720e1af24f76dadd5a96f7a54e8e6ec49/hardware_recibido/PCB_MMPT_DC-DC_BOOST/SCH_MPPT_ESP32-S3_2026-11-19.json",
+      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/9a68eaa649aea2753de5266cacff4be2cfe1d5f4/hardware_recibido/PCB_MMPT_DC-DC_BOOST/SCH_MPPT_ESP32-S3_2026-11-19.json",
       "http": 200,
       "bytes": 347621,
       "sha256": "b34b8d15a53674d2f4a5213a555785698c04f819a4669bc83bf7715479315669",
@@ -124,7 +124,7 @@
     },
     {
       "ruta": "hardware_recibido/PCB_MMPT_DC-DC_BOOST/Sheet_1_2026-11-19.net",
-      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/24a6fb6720e1af24f76dadd5a96f7a54e8e6ec49/hardware_recibido/PCB_MMPT_DC-DC_BOOST/Sheet_1_2026-11-19.net",
+      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/9a68eaa649aea2753de5266cacff4be2cfe1d5f4/hardware_recibido/PCB_MMPT_DC-DC_BOOST/Sheet_1_2026-11-19.net",
       "http": 200,
       "bytes": 3452,
       "sha256": "eb5d0318aa04c27514923327247043eadcce0cf5947fa73fa7593053036cfd93",
@@ -132,7 +132,7 @@
     },
     {
       "ruta": "hardware_recibido/PCB_MMPT_DC-DC_BOOST/Sheet_1_2026-11-19_1.net",
-      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/24a6fb6720e1af24f76dadd5a96f7a54e8e6ec49/hardware_recibido/PCB_MMPT_DC-DC_BOOST/Sheet_1_2026-11-19_1.net",
+      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/9a68eaa649aea2753de5266cacff4be2cfe1d5f4/hardware_recibido/PCB_MMPT_DC-DC_BOOST/Sheet_1_2026-11-19_1.net",
       "http": 200,
       "bytes": 2618,
       "sha256": "b5daf68225db028a005552a8ed00d1251024be16ddf47db685e846ddcf2ec867",
@@ -140,7 +140,7 @@
     },
     {
       "ruta": "hardware_recibido/PCB_MMPT_DC-DC_BOOST/Sheet_1_2026-11-19_2.net",
-      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/24a6fb6720e1af24f76dadd5a96f7a54e8e6ec49/hardware_recibido/PCB_MMPT_DC-DC_BOOST/Sheet_1_2026-11-19_2.net",
+      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/9a68eaa649aea2753de5266cacff4be2cfe1d5f4/hardware_recibido/PCB_MMPT_DC-DC_BOOST/Sheet_1_2026-11-19_2.net",
       "http": 200,
       "bytes": 2618,
       "sha256": "b5daf68225db028a005552a8ed00d1251024be16ddf47db685e846ddcf2ec867",
@@ -148,7 +148,7 @@
     },
     {
       "ruta": "hardware_recibido/PCB_SENSORES/BOM_ADQUISICIoN-DE-DATOS-PANEL_2026-11-19.csv",
-      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/24a6fb6720e1af24f76dadd5a96f7a54e8e6ec49/hardware_recibido/PCB_SENSORES/BOM_ADQUISICIoN-DE-DATOS-PANEL_2026-11-19.csv",
+      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/9a68eaa649aea2753de5266cacff4be2cfe1d5f4/hardware_recibido/PCB_SENSORES/BOM_ADQUISICIoN-DE-DATOS-PANEL_2026-11-19.csv",
       "http": 200,
       "bytes": 1754,
       "sha256": "72d761d823b0bc153b4127a45d258cfbfcaaa17969185c938dc36f9f7539fa94",
@@ -156,7 +156,7 @@
     },
     {
       "ruta": "hardware_recibido/PCB_SENSORES/Gerber_ADQUISICIoN-DE-DATOS-PANEL_PCB_ADQUISICIoN-DE-DATOS-PANEL_2026-11-19.zip",
-      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/24a6fb6720e1af24f76dadd5a96f7a54e8e6ec49/hardware_recibido/PCB_SENSORES/Gerber_ADQUISICIoN-DE-DATOS-PANEL_PCB_ADQUISICIoN-DE-DATOS-PANEL_2026-11-19.zip",
+      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/9a68eaa649aea2753de5266cacff4be2cfe1d5f4/hardware_recibido/PCB_SENSORES/Gerber_ADQUISICIoN-DE-DATOS-PANEL_PCB_ADQUISICIoN-DE-DATOS-PANEL_2026-11-19.zip",
       "http": 200,
       "bytes": 75979,
       "sha256": "ac62c602b53b4c71437a5e8ba1d31590fc44c61d1f506151d8e677cd9b4dc6a8",
@@ -164,7 +164,7 @@
     },
     {
       "ruta": "hardware_recibido/PCB_SENSORES/PCB_PCB_ADQUISICIoN-DE-DATOS-PANEL_2026-11-19.json",
-      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/24a6fb6720e1af24f76dadd5a96f7a54e8e6ec49/hardware_recibido/PCB_SENSORES/PCB_PCB_ADQUISICIoN-DE-DATOS-PANEL_2026-11-19.json",
+      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/9a68eaa649aea2753de5266cacff4be2cfe1d5f4/hardware_recibido/PCB_SENSORES/PCB_PCB_ADQUISICIoN-DE-DATOS-PANEL_2026-11-19.json",
       "http": 200,
       "bytes": 274987,
       "sha256": "d82d0b2223280eb395aecb3e55e84f2f44855f38a0d3bd3630e91582681148fe",
@@ -172,7 +172,7 @@
     },
     {
       "ruta": "hardware_recibido/PCB_SENSORES/SCH_ADQUISICIoN-DE-DATOS-PANEL_2026-11-19.json",
-      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/24a6fb6720e1af24f76dadd5a96f7a54e8e6ec49/hardware_recibido/PCB_SENSORES/SCH_ADQUISICIoN-DE-DATOS-PANEL_2026-11-19.json",
+      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/9a68eaa649aea2753de5266cacff4be2cfe1d5f4/hardware_recibido/PCB_SENSORES/SCH_ADQUISICIoN-DE-DATOS-PANEL_2026-11-19.json",
       "http": 200,
       "bytes": 285285,
       "sha256": "bee243a3654aac9d001bae6538e43c52dd8dce30dc07ca2c8763c55ee9e9f97f",
@@ -180,7 +180,7 @@
     },
     {
       "ruta": "hardware_recibido/PCB_SENSORES/Sheet_1_2026-11-19.net",
-      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/24a6fb6720e1af24f76dadd5a96f7a54e8e6ec49/hardware_recibido/PCB_SENSORES/Sheet_1_2026-11-19.net",
+      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/9a68eaa649aea2753de5266cacff4be2cfe1d5f4/hardware_recibido/PCB_SENSORES/Sheet_1_2026-11-19.net",
       "http": 200,
       "bytes": 1233,
       "sha256": "781e58a9de0937335cb9cca5cf46249e49f139a5b04aee34a5f74bc276bf7dbd",
@@ -188,7 +188,7 @@
     },
     {
       "ruta": "hardware_recibido/PCB_SENSORES/Sheet_1_2026-11-19_1.net",
-      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/24a6fb6720e1af24f76dadd5a96f7a54e8e6ec49/hardware_recibido/PCB_SENSORES/Sheet_1_2026-11-19_1.net",
+      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/9a68eaa649aea2753de5266cacff4be2cfe1d5f4/hardware_recibido/PCB_SENSORES/Sheet_1_2026-11-19_1.net",
       "http": 200,
       "bytes": 875,
       "sha256": "02c4a8dd92a74838050360c9f08c0dcb751337354bdb0a312b9ddb44b90579b6",
@@ -196,7 +196,7 @@
     },
     {
       "ruta": "hardware_recibido/PCB_SENSORES/Sheet_1_2026-11-19_2.net",
-      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/24a6fb6720e1af24f76dadd5a96f7a54e8e6ec49/hardware_recibido/PCB_SENSORES/Sheet_1_2026-11-19_2.net",
+      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/9a68eaa649aea2753de5266cacff4be2cfe1d5f4/hardware_recibido/PCB_SENSORES/Sheet_1_2026-11-19_2.net",
       "http": 200,
       "bytes": 875,
       "sha256": "02c4a8dd92a74838050360c9f08c0dcb751337354bdb0a312b9ddb44b90579b6",
@@ -204,7 +204,7 @@
     },
     {
       "ruta": "reproducibilidad/compilar.ps1",
-      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/24a6fb6720e1af24f76dadd5a96f7a54e8e6ec49/reproducibilidad/compilar.ps1",
+      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/9a68eaa649aea2753de5266cacff4be2cfe1d5f4/reproducibilidad/compilar.ps1",
       "http": 200,
       "bytes": 1607,
       "sha256": "b7dbfeaa90ee335bd579bc5577b3e5f8002af6572c9132225b15eab5578c5166",
@@ -212,23 +212,23 @@
     },
     {
       "ruta": "reproducibilidad/indices/INDICE_ARCHIVOS_JUSTIFICACION.csv",
-      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/24a6fb6720e1af24f76dadd5a96f7a54e8e6ec49/reproducibilidad/indices/INDICE_ARCHIVOS_JUSTIFICACION.csv",
+      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/9a68eaa649aea2753de5266cacff4be2cfe1d5f4/reproducibilidad/indices/INDICE_ARCHIVOS_JUSTIFICACION.csv",
       "http": 200,
-      "bytes": 40164,
-      "sha256": "574852e7dba41c00aefd067a50b83341402f57a19d48210f5d87b3870a91990a",
+      "bytes": 40392,
+      "sha256": "d1dfcbf1572e4510b7b08f7d689fd5a9f3a448083660d144734b2cca0ebdfc08",
       "coincide": true
     },
     {
       "ruta": "reproducibilidad/indices/Inventario_SHA256.csv",
-      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/24a6fb6720e1af24f76dadd5a96f7a54e8e6ec49/reproducibilidad/indices/Inventario_SHA256.csv",
+      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/9a68eaa649aea2753de5266cacff4be2cfe1d5f4/reproducibilidad/indices/Inventario_SHA256.csv",
       "http": 200,
-      "bytes": 146373,
-      "sha256": "91f80508aa369c17daeaddfd321396b78792ebca1be100e4ee639839c6eeef54",
+      "bytes": 146374,
+      "sha256": "0f716ce7230eafcf97481992dfcd82b52ba09a980b8770a1fb44e9588d441977",
       "coincide": true
     },
     {
       "ruta": "validacion_experimental/campana_175_revision/datos/1_Campana_175_Corridas.csv",
-      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/24a6fb6720e1af24f76dadd5a96f7a54e8e6ec49/validacion_experimental/campana_175_revision/datos/1_Campana_175_Corridas.csv",
+      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/9a68eaa649aea2753de5266cacff4be2cfe1d5f4/validacion_experimental/campana_175_revision/datos/1_Campana_175_Corridas.csv",
       "http": 200,
       "bytes": 38622,
       "sha256": "17c0c88359884c29fdc54aa8f327a7456aa54a32094e5718ee1a9f5bdc3f2849",
@@ -236,7 +236,7 @@
     },
     {
       "ruta": "validacion_experimental/campana_175_revision/datos/2_Tabla_Estadistica.csv",
-      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/24a6fb6720e1af24f76dadd5a96f7a54e8e6ec49/validacion_experimental/campana_175_revision/datos/2_Tabla_Estadistica.csv",
+      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/9a68eaa649aea2753de5266cacff4be2cfe1d5f4/validacion_experimental/campana_175_revision/datos/2_Tabla_Estadistica.csv",
       "http": 200,
       "bytes": 12052,
       "sha256": "11fbb8c9a6e4d470ad9a98bcfb27ff26ada8d6c17ac8133ab6e6c3def2fd74b4",
@@ -244,7 +244,7 @@
     },
     {
       "ruta": "validacion_experimental/campana_175_revision/datos/3_Trazas_X1_X3_5002_Muestras.csv",
-      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/24a6fb6720e1af24f76dadd5a96f7a54e8e6ec49/validacion_experimental/campana_175_revision/datos/3_Trazas_X1_X3_5002_Muestras.csv",
+      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/9a68eaa649aea2753de5266cacff4be2cfe1d5f4/validacion_experimental/campana_175_revision/datos/3_Trazas_X1_X3_5002_Muestras.csv",
       "http": 200,
       "bytes": 1851573,
       "sha256": "48cd5569ba9bf3793f17ed317cf3751f7f991b1a630ea50939f5bfa61bd463b1",
@@ -252,7 +252,7 @@
     },
     {
       "ruta": "validacion_experimental/campana_175_revision/datos/4_Curvas_IV_1500_Puntos.csv",
-      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/24a6fb6720e1af24f76dadd5a96f7a54e8e6ec49/validacion_experimental/campana_175_revision/datos/4_Curvas_IV_1500_Puntos.csv",
+      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/9a68eaa649aea2753de5266cacff4be2cfe1d5f4/validacion_experimental/campana_175_revision/datos/4_Curvas_IV_1500_Puntos.csv",
       "http": 200,
       "bytes": 262982,
       "sha256": "fbfc1fbef67af5b97c09de3e293af47829ea47dd46679c40a6c10dc0d8f08f65",
@@ -260,7 +260,7 @@
     },
     {
       "ruta": "validacion_experimental/observacion_5/5_Registros_Contrastacion_Fluke87V_vs_INA226.csv",
-      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/24a6fb6720e1af24f76dadd5a96f7a54e8e6ec49/validacion_experimental/observacion_5/5_Registros_Contrastacion_Fluke87V_vs_INA226.csv",
+      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/9a68eaa649aea2753de5266cacff4be2cfe1d5f4/validacion_experimental/observacion_5/5_Registros_Contrastacion_Fluke87V_vs_INA226.csv",
       "http": 200,
       "bytes": 433,
       "sha256": "755b6b39accb3480e060933d2a302422904db769797946c916ab4294319bc1de",
@@ -268,7 +268,7 @@
     },
     {
       "ruta": "validacion_experimental/observacion_5/6_Caracterizacion_Termica_Shunt_R010.csv",
-      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/24a6fb6720e1af24f76dadd5a96f7a54e8e6ec49/validacion_experimental/observacion_5/6_Caracterizacion_Termica_Shunt_R010.csv",
+      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/9a68eaa649aea2753de5266cacff4be2cfe1d5f4/validacion_experimental/observacion_5/6_Caracterizacion_Termica_Shunt_R010.csv",
       "http": 200,
       "bytes": 614,
       "sha256": "462e2d38dd0820a6078678e4cf513d8643b5d8dd86150b1ab242bf35e74171bd",
@@ -276,7 +276,7 @@
     },
     {
       "ruta": "validacion_experimental/observacion_5/7_Registro_Procedimiento_Barridos_GMPP_por_Bloque.csv",
-      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/24a6fb6720e1af24f76dadd5a96f7a54e8e6ec49/validacion_experimental/observacion_5/7_Registro_Procedimiento_Barridos_GMPP_por_Bloque.csv",
+      "url_publica": "https://raw.githubusercontent.com/Boris0x1/MPPT-50W-ESP32S3/9a68eaa649aea2753de5266cacff4be2cfe1d5f4/validacion_experimental/observacion_5/7_Registro_Procedimiento_Barridos_GMPP_por_Bloque.csv",
       "http": 200,
       "bytes": 4108,
       "sha256": "98abef58a73f058ef096636675b12152001ecf21bec296acbacef799aece0a85",
