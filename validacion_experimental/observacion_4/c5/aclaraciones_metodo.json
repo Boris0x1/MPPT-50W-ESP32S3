@@ -3,10 +3,22 @@
   "tipo_fuente": "Descripción metodológica aportada durante la revisión; no es una bitácora contemporánea de adquisición",
   "illumination_tex": "Banco LED de tres zonas independientes, una por cada grupo de 11 celdas, con drivers atenuables programados: escalones comunes en E1, rampas en U2 y niveles distintos por zona en X1/X3/X5. Cada condición se caracteriza por barridos I--V; no se calibró la iluminación en W/m$^2$.",
   "load_tex": "En CN2, resistencia de 20 $\\Omega$ en serie con 10 $\\Omega$ puenteados por MOSFET. Puente cerrado: 20 $\\Omega$ en perfiles fijos; en X1 se abre en 1,67 s (30 $\\Omega$) y se cierra en 3,17 s (20 $\\Omega$).",
-  "calibration_traceability_tex": "Fechas de contraste y caracterización, número de serie y certificado de calibración vigente del Fluke: no documentados. El contraste se limita a una verificación funcional de rango.",
+  "calibration_traceability_tex": "Un resumen posterior reporta fechas y serie ausentes de los CSV de medición. El certificado original y el vínculo con el equipo utilizado siguen pendientes de verificación.",
   "calibration_dates_recorded": false,
   "fluke_serial_recorded": false,
   "fluke_calibration_certificate_available": false,
+  "calibration_summary_review": {
+    "review_date": "2026-11-30",
+    "file": "paquete_subsanacion_v4_9_Certificado_Calibracion_Fluke87V_y_Trazabilidad_C5.csv",
+    "sha256": "8a869abc308afe5997bb51521bd15c911e52e7b120d8cd2accabda315bafd14c",
+    "reported_voltage_points": 5,
+    "reported_current_points": 5,
+    "indication_errors_arithmetically_matching": 10,
+    "accreditation_code_as_reported": "LE-042",
+    "scope_directory": "https://www.inacal.gob.pe/acreditacion/categoria/lab-ensayo-alcances-empresa",
+    "code_directory_match": "Laboratorio Louis Pasteur S.R.Ltda. (ensayo)",
+    "finding": "Se cotejó la aritmética del resumen. Pendientes el certificado emitido, el alcance de calibración y el vínculo con la contrastación y la caracterización registradas."
+  },
   "radiometric_calibration_performed": false,
   "independent_LED_response_time_record_available": false,
   "independent_LED_thermal_effect_record_available": false

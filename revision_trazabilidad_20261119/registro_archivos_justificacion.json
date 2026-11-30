@@ -806,8 +806,8 @@
     "Observaciones": "M4; M5; C5",
     "Ruta_relativa_proyecto": "validacion_experimental/observacion_4/c5/tabla_C5_configuracion_contrastacion.csv",
     "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_4/c5/tabla_C5_configuracion_contrastacion.csv",
-    "SHA256": "054b1c65e1d2496df247047a395fc2490ddb33fe41839e9b39c5d78a009ea750",
-    "Alcance": "Fuentes de la tabla consolidada; no documentados fechas, serie y certificado individual del Fluke."
+    "SHA256": "b7d41ccae4069feef186fbecf1ba22553459b24f4f9cd4186cb7e7145b3695d7",
+    "Alcance": "Tabla consolidada de configuración y contraste. Distingue 75 ventanas registradas y 15 curvas completas."
   },
   {
     "ID": "F25",
@@ -815,8 +815,8 @@
     "Observaciones": "M4; M5; C5",
     "Ruta_relativa_proyecto": "validacion_experimental/observacion_4/c5/generar_tabla_c5.py",
     "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_4/c5/generar_tabla_c5.py",
-    "SHA256": "07fe7d8815aa57d8c082a9bd69db5cf64a1fb1b6de0f6118c6c66faa67025037",
-    "Alcance": "Fuentes de la tabla consolidada; no documentados fechas, serie y certificado individual del Fluke."
+    "SHA256": "ee882de11a9443b0a370fe8c8a7baf098c25c42f47386e4fd26c72aefc1b0dba",
+    "Alcance": "Generador de la tabla experimental a partir de sus fuentes."
   },
   {
     "ID": "F25",
@@ -824,8 +824,8 @@
     "Observaciones": "M4; M5; C5",
     "Ruta_relativa_proyecto": "validacion_experimental/observacion_4/c5/verificacion_tabla_C5.json",
     "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_4/c5/verificacion_tabla_C5.json",
-    "SHA256": "895b852b97839c180a1fe64325d36bbf80f76bd538a329ef860b4ab3fea400d9",
-    "Alcance": "Fuentes de la tabla consolidada; no documentados fechas, serie y certificado individual del Fluke."
+    "SHA256": "1469da0e53954988e1b9dc923e92e06ca57a7b87bc17917e0508cd3ae7341dc8",
+    "Alcance": "Recuentos y revisión del resumen posterior con trazabilidad del Fluke pendiente de verificación."
   },
   {
     "ID": "F08",

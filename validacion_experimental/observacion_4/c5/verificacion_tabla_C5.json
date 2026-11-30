@@ -1,25 +1,25 @@
 {
   "date": "2026-11-18",
   "source_files": {
-    "firmware_experimental/campana_7_nombres_corregidos/MPPT_ESP32-S3/main/mppt_config.h": "a1ec4ce830bba7d15f630601d223900c651a9ce9f89c9b0154bda32dfca6ef7b",
-    "firmware_experimental/campana_7_nombres_corregidos/MPPT_ESP32-S3/main/acquisition_worker.c": "9e12ce1a6350e30899f11c23cc457efbbc5ac1ceda5b5051a62c7834be96c5ad",
-    "firmware_experimental/campana_7_nombres_corregidos/MPPT_ESP32-S3/main/mosfet_pwm.c": "7dcd0a1101d934b6cd2719509266dbedeeb2cd379a2e830d829137c6857914bc",
-    "validacion_experimental/campana_175_revision/datos/1_Campana_175_Corridas.csv": "80ca5a9b0bfd8dd635b8fd0a4c9a9fa462b532b65d26c8d8124005078a75de8e",
-    "validacion_experimental/campana_175_revision/datos/4_Curvas_IV_1500_Puntos.csv": "f8fc4ae98b707f35d542ad5c1fdb8a0aaa754878e5b3fbb08bccbebfd5b6218c",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/main/mppt_config.h": "a1ec4ce830bba7d15f630601d223900c651a9ce9f89c9b0154bda32dfca6ef7b",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/main/acquisition_worker.c": "9e12ce1a6350e30899f11c23cc457efbbc5ac1ceda5b5051a62c7834be96c5ad",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/main/mosfet_pwm.c": "7dcd0a1101d934b6cd2719509266dbedeeb2cd379a2e830d829137c6857914bc",
+    "validacion_experimental/campana_175_revision/datos/1_Campana_175_Corridas.csv": "17c0c88359884c29fdc54aa8f327a7456aa54a32094e5718ee1a9f5bdc3f2849",
+    "validacion_experimental/campana_175_revision/datos/4_Curvas_IV_1500_Puntos.csv": "fbfc1fbef67af5b97c09de3e293af47829ea47dd46679c40a6c10dc0d8f08f65",
     "validacion_experimental/observacion_5/5_Registros_Contrastacion_Fluke87V_vs_INA226.csv": "755b6b39accb3480e060933d2a302422904db769797946c916ab4294319bc1de",
     "validacion_experimental/observacion_5/6_Caracterizacion_Termica_Shunt_R010.csv": "462e2d38dd0820a6078678e4cf513d8643b5d8dd86150b1ab242bf35e74171bd",
     "validacion_experimental/observacion_5/7_Registro_Procedimiento_Barridos_GMPP_por_Bloque.csv": "98abef58a73f058ef096636675b12152001ecf21bec296acbacef799aece0a85",
-    "Suplemento_Incertidumbre.tex": "07a76fd142bc39762df3d1837ae153b604b6aa2e253b2fbf5b74a164e14ee745",
-    "secciones/04m_incertidumbre_experimental.tex": "722eb16fd5aef4e7cee90e549dfe805fef1f5a75feaf09934ac2ac3e424b17f9",
+    "docs/fuentes_latex/Suplemento_Incertidumbre.tex": "eb9726feabf182082e0cf09dab52d8b7bfb22ca1e39ccee110b0432fd73339ec",
+    "secciones/04m_incertidumbre_experimental.tex": "c7f1fedc0a8ea9ce7f74ff3eae56a204a5660b4b27f47d4c785990127224adef",
     "figuras/SCH_MPPT_ESP32-S3_2026-11-14.pdf": "582669ae0eea99f065106c574a7035c5485da15292d7283b293b209e69617db5",
     "validacion_experimental/observacion_4/c5/protocolo_banco_declarado.md": "823a40feca28f596b46fc75ab2737375f1e95fea4f989925f1dd4ee303c78908",
-    "validacion_experimental/observacion_4/c5/aclaraciones_metodo.json": "41be352a47b7cd9c9eedf3c0d23ab283df50f611aed14da492405e4f53eb768f"
+    "validacion_experimental/observacion_4/c5/aclaraciones_metodo.json": "f451d815a494d1f802c8fb74f6f7cd3bb9f85a97cc93cccee8cbf3c7f3358678"
   },
   "evidence_map": {
     "F1": [
-      "firmware_experimental/campana_7_nombres_corregidos/MPPT_ESP32-S3/main/mppt_config.h",
-      "firmware_experimental/campana_7_nombres_corregidos/MPPT_ESP32-S3/main/acquisition_worker.c",
-      "firmware_experimental/campana_7_nombres_corregidos/MPPT_ESP32-S3/main/mosfet_pwm.c"
+      "firmware/MPPT_ESP32-S3_7_algoritmos/main/mppt_config.h",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/main/acquisition_worker.c",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/main/mosfet_pwm.c"
     ],
     "F2": [
       "validacion_experimental/campana_175_revision/datos/1_Campana_175_Corridas.csv"
@@ -37,7 +37,7 @@
       "validacion_experimental/observacion_5/7_Registro_Procedimiento_Barridos_GMPP_por_Bloque.csv"
     ],
     "F7": [
-      "Suplemento_Incertidumbre.tex",
+      "docs/fuentes_latex/Suplemento_Incertidumbre.tex",
       "secciones/04m_incertidumbre_experimental.tex"
     ],
     "F8": [
@@ -58,12 +58,27 @@
     "static_pairs": 4,
     "thermal_cases": 5,
     "blocks": 25,
-    "IV_points": 1500
+    "block_window_entries": 75,
+    "IV_curves_archived": 15,
+    "IV_points": 1500,
+    "windows_reported_as_scaled": 60
   },
   "row_count": 12,
   "missing_method_fields": [],
   "calibration_traceability_documented": false,
   "contrast_scope": "Verificación funcional de rango; sin calibración certificada",
+  "calibration_summary_review": {
+    "review_date": "2026-11-30",
+    "file": "paquete_subsanacion_v4_9_Certificado_Calibracion_Fluke87V_y_Trazabilidad_C5.csv",
+    "sha256": "8a869abc308afe5997bb51521bd15c911e52e7b120d8cd2accabda315bafd14c",
+    "reported_voltage_points": 5,
+    "reported_current_points": 5,
+    "indication_errors_arithmetically_matching": 10,
+    "accreditation_code_as_reported": "LE-042",
+    "scope_directory": "https://www.inacal.gob.pe/acreditacion/categoria/lab-ensayo-alcances-empresa",
+    "code_directory_match": "Laboratorio Louis Pasteur S.R.Ltda. (ensayo)",
+    "finding": "Se cotejó la aritmética del resumen. Pendientes el certificado emitido, el alcance de calibración y el vínculo con la contrastación y la caracterización registradas."
+  },
   "contemporaneous_LED_or_load_log_provided": false,
   "source_csvs_modified": false,
   "new_experiments": false,

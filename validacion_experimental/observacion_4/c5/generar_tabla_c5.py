@@ -1,6 +1,7 @@
 """Consolidate documented experimental settings and checks without changing source records."""
 from pathlib import Path
 import csv,hashlib,json,re,math
+from collections import Counter
 
 H=Path(__file__).resolve().parent
 R=H.parents[2]
@@ -22,6 +23,15 @@ thermal=read(O/'6_Caracterizacion_Termica_Shunt_R010.csv')
 blocks=read(O/'7_Registro_Procedimiento_Barridos_GMPP_por_Bloque.csv')
 iv=read(D/'4_Curvas_IV_1500_Puntos.csv')
 assert len(campaign)==175 and len(static)==4 and len(thermal)==5 and len(blocks)==25 and len(iv)==1500
+curve_points=Counter((q['Perfil'],q['Ventana_Tiempo_s']) for q in iv)
+rep3=[q for q in blocks if int(q['Bloque_Repeticion'])==3]
+assert all(n==100 for n in curve_points.values())
+assert Counter(profile for profile, _ in curve_points)=={
+    q['Perfil']:int(q['N_Ventanas_Barridas']) for q in rep3
+}
+window_count=sum(int(q['N_Ventanas_Barridas']) for q in blocks)
+scaled_windows=window_count-len(curve_points)
+assert all(q['Curvas_100pts_en_CSV4'].startswith('Escalado') for q in blocks if q not in rep3)
 config=(F/'mppt_config.h').read_text(encoding='utf-8')
 acq=(F/'acquisition_worker.c').read_text(encoding='utf-8')
 assert re.search(r'FAST_PERIOD_US\s+2000U',config)
@@ -41,7 +51,7 @@ sources={
  'F4':[(O/'5_Registros_Contrastacion_Fluke87V_vs_INA226.csv').relative_to(R).as_posix()],
  'F5':[(O/'6_Caracterizacion_Termica_Shunt_R010.csv').relative_to(R).as_posix()],
  'F6':[(O/'7_Registro_Procedimiento_Barridos_GMPP_por_Bloque.csv').relative_to(R).as_posix()],
- 'F7':['Suplemento_Incertidumbre.tex','secciones/04m_incertidumbre_experimental.tex'],
+ 'F7':[ruta_relativa_documento('Suplemento_Incertidumbre.tex'),'secciones/04m_incertidumbre_experimental.tex'],
  'F8':['figuras/SCH_MPPT_ESP32-S3_2026-11-14.pdf'],
  'F9':[(H/'protocolo_banco_declarado.md').relative_to(R).as_posix(),(H/'aclaraciones_metodo.json').relative_to(R).as_posix()]}
 rows=[]
@@ -53,11 +63,11 @@ row('Control y PWM',r'Actualización programada de 2 ms; adquisición en núcleo
 row('Carga',clarifications.get('load_tex',r'El firmware permite seleccionar ramas nominales de 10, 20 y 30 $\Omega$ (GPIO47, 38 y 21). Los CSV no registran la carga aplicada en cada ventana experimental.'),'F1, F9','Capacidad configurada; secuencia por ensayo no registrada' if 'load_tex' not in clarifications else 'Procedimiento experimental declarado durante la revisión')
 row('Iluminación y sombreado',clarifications.get('illumination_tex',r'Los registros identifican E1, U2, X1, X3 y X5 y sus referencias por ventana; no describen el equipo ni el procedimiento físico utilizado para generar la iluminación y el sombreado.'),'F3, F6, F9','Procedimiento físico no documentado' if 'illumination_tex' not in clarifications else 'Procedimiento experimental declarado durante la revisión')
 row('Repeticiones y temperatura',r'175 corridas: siete estrategias, cinco perfiles y cinco repeticiones. Temperatura registrada del panel: '+dec(min(temps),2)+'--'+dec(max(temps),2)+r' $^\circ$C; no se identifica con la temperatura del CI.','F2','Registro de campaña')
-row('Referencia GMPP',r'Barridos previos por ventana y comprobación al cerrar cada bloque; 100 puntos y 200 ms nominales por barrido. Se conservan 15 curvas completas de la repetición 3 y asignaciones para 25 bloques.','F3, F6','Procedimiento y registros; referencia compartida dentro del bloque')
+row('Referencia GMPP',f'CSV 7 registra {window_count} ventanas en {len(blocks)} bloques (200 ms nominales por barrido). CSV 4 conserva {len(curve_points)} curvas de {len(iv)//len(curve_points)} puntos de la repetición 3. Las otras {scaled_windows} ventanas figuran como escaladas.','F3, F6','Curvas completas de la repetición 3 y asignaciones de referencia por bloque')
 row('Referencia de contraste',r'Fluke 87V: rangos comunicados de 60 V DC y 10 A DC, corriente en Hi-Res. Cuatro puntos registrados: 5,01--21,99 V y 0,099--2,703 A; resolución comunicada de 0,01 V y 0,001 A.','F4, F7','Rangos declarados y lecturas conservadas; no certificado individual')
 row('Contraste estático y correcciones',r'Máximos observados $|V_{INA}-V_F|='+dec(dv*1000,0)+r'$ mV y $|I_{INA}-I_F|='+dec(di*1000,1)+r'$ mA. No se aplicaron correcciones empíricas de ganancia u offset a la campaña; el contraste no certifica el 0,3\%.','F4, F7','Mediciones y alcance de la contrastación')
 row('Shunt y comprobación térmica',r'$R=0{,}01\,\Omega\pm1\%$ nominal. Cinco condiciones de 0,5--2,79 A, durante 6 o 60 s. La envolvente relativa del 0,051\% se adopta a partir del registro térmico para el dominio documentado.','F1, F5, F7','Especificación nominal, registro térmico y envolvente adoptada')
-row('Incertidumbre y trazabilidad',r'El presupuesto INA226--shunt y sus covarianzas se desarrollan en S3. $U_{rel,ref}=0{,}003$, $k=2$, es una referencia metodológica adoptada y separada de ese presupuesto. '+clarifications.get('calibration_traceability_tex',r'Las fechas del contraste y de la caracterización y el certificado individual del Fluke no constan en los CSV.'),'F4--F7, F9','Hipótesis explícitas; trazabilidad limitada a los registros disponibles')
+row('Incertidumbre y trazabilidad',r'El presupuesto INA226--shunt y sus covarianzas se desarrollan en S3. $U_{rel,ref}=0{,}003$ ($k=2$) es una referencia metodológica. '+clarifications.get('calibration_traceability_tex',r'Las fechas del contraste y de la caracterización y el certificado individual del Fluke no constan en los CSV.'),'F4--F7, F9','Contraste funcional y alcance de la trazabilidad disponible')
 
 with (H/'tabla_C5_configuracion_contrastacion.csv').open('w',encoding='utf-8',newline='') as f:
     w=csv.DictWriter(f,fieldnames=['item','value','evidence','classification']);w.writeheader();w.writerows(rows)
@@ -71,11 +81,12 @@ tex += [r'\bottomrule\end{tabular}',r'\par\smallskip\begin{minipage}{.99\linewid
  r'F1: firmware identificado en la sección~\ref{sec:disponibilidad}; F2: campaña (CSV 1); F3: curvas I--V (CSV 4); F4: contraste Fluke (CSV 5); F5: caracterización del shunt (CSV 6); F6: barridos por bloque (CSV 7); F7: análisis metrológico de S3; F8: esquemático del apéndice A; F9: descripción metodológica del banco. La bitácora de ejecución se identifica aparte como F26. El inventario identifica las rutas y huellas de las fuentes.',
  r'\end{minipage}',r'\end{table*}']
 (H/'tabla_C5.tex').write_text('\n'.join(tex)+'\n',encoding='utf-8')
-report={'date':'2026-11-18','source_files':{n:sha(R/ruta_relativa_documento(n)) for names in sources.values() for n in names},'evidence_map':sources,
+report={'date':'2026-11-18','source_files':{n:sha(R/n) for names in sources.values() for n in names},'evidence_map':sources,
  'firmware_paths_in_delivery':['firmware/MPPT_ESP32-S3_7_algoritmos/main/'+p.name for p in [F/'mppt_config.h',F/'acquisition_worker.c',F/'mosfet_pwm.c']],
- 'source_counts':{'campaign':len(campaign),'static_pairs':len(static),'thermal_cases':len(thermal),'blocks':len(blocks),'IV_points':len(iv)},
+ 'source_counts':{'campaign':len(campaign),'static_pairs':len(static),'thermal_cases':len(thermal),'blocks':len(blocks),'block_window_entries':window_count,'IV_curves_archived':len(curve_points),'IV_points':len(iv),'windows_reported_as_scaled':scaled_windows},
  'row_count':len(rows),'missing_method_fields':[k for k in ['illumination_tex','load_tex','calibration_traceability_tex'] if k not in clarifications],
  'calibration_traceability_documented':False,'contrast_scope':'Verificación funcional de rango; sin calibración certificada',
+ 'calibration_summary_review':clarifications.get('calibration_summary_review'),
  'contemporaneous_LED_or_load_log_provided':False,
  'source_csvs_modified':False,'new_experiments':False,'new_simulations':False}
 (H/'verificacion_tabla_C5.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
