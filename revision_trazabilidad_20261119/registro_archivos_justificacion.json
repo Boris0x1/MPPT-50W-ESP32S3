@@ -600,7 +600,7 @@
     "Ruta_relativa_proyecto": "revision_trazabilidad_20261119/verificar_modelos_simulink.m",
     "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/revision_trazabilidad_20261119/verificar_modelos_simulink.m",
     "SHA256": "e32f8df81f28f100884d7331ccac1a3fabb55423d276f68f4316df6188655095",
-    "Alcance": "Siete preparaciones y una ejecución separada de 40 ms; no modifica las tablas del estudio."
+    "Alcance": "Siete configuraciones preparadas y una prueba funcional archivada de 40 ms; no emula los periféricos ni completa la simulación electrónica de M7."
   },
   {
     "ID": "F21",
@@ -609,7 +609,7 @@
     "Ruta_relativa_proyecto": "revision_trazabilidad_20261119/verificacion_modelos_Simulink.json",
     "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/revision_trazabilidad_20261119/verificacion_modelos_Simulink.json",
     "SHA256": "baa89799790d6e9df5c61140f441df39f99a854fab141fe08c6faf58970bcfc6",
-    "Alcance": "Siete preparaciones y una ejecución separada de 40 ms; no modifica las tablas del estudio."
+    "Alcance": "Siete configuraciones preparadas y una prueba funcional archivada de 40 ms; no emula los periféricos ni completa la simulación electrónica de M7."
   },
   {
     "ID": "F21",
@@ -618,7 +618,7 @@
     "Ruta_relativa_proyecto": "revision_trazabilidad_20261119/prueba_ejecucion_simulink_40ms.mat",
     "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/revision_trazabilidad_20261119/prueba_ejecucion_simulink_40ms.mat",
     "SHA256": "daaae51025ce3d5723693a0a2f87abb6077ad4a0d889ce5285b886d7b0c56658",
-    "Alcance": "Siete preparaciones y una ejecución separada de 40 ms; no modifica las tablas del estudio."
+    "Alcance": "Siete configuraciones preparadas y una prueba funcional archivada de 40 ms; no emula los periféricos ni completa la simulación electrónica de M7."
   },
   {
     "ID": "F21",
@@ -627,7 +627,7 @@
     "Ruta_relativa_proyecto": "revision_trazabilidad_20261119/comprobacion_Simulink.log",
     "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/revision_trazabilidad_20261119/comprobacion_Simulink.log",
     "SHA256": "0b64350338ebc1bbd710e8a85f3dd8caa7385f242cc1f6b0105116b4643b7d4b",
-    "Alcance": "Siete preparaciones y una ejecución separada de 40 ms; no modifica las tablas del estudio."
+    "Alcance": "Siete configuraciones preparadas y una prueba funcional archivada de 40 ms; no emula los periféricos ni completa la simulación electrónica de M7."
   },
   {
     "ID": "F22",
@@ -905,7 +905,7 @@
     "Observaciones": "M3; M4; M8",
     "Ruta_relativa_proyecto": "validacion_experimental/bitacora_ejecucion/INFORME_BITACORA_M3_M4_M8.txt",
     "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/bitacora_ejecucion/INFORME_BITACORA_M3_M4_M8.txt",
-    "SHA256": "c842921fd58613da8ef3c4ff2e4916ccb7ad068a6134b67dbd2b190afe4583be",
+    "SHA256": "e8c4a0863953b54402592b0768eee4998928430aa6ba03e86d1932f01f8b4cb9",
     "Alcance": "175 ensayos, 25 bloques y fuentes/configuraciones conservadas; IDs de catálogo diferenciados del protocolo; no añade trazas ni WCET."
   }
 ]

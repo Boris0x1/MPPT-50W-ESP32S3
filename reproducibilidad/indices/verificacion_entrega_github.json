@@ -1,21 +1,21 @@
 {
-  "fecha": "2026-11-26",
+  "fecha": "2026-11-30",
   "repositorio": "https://github.com/Boris0x1/MPPT-50W-ESP32S3",
-  "alcance": "Organización documental y actualización de las rutas de consulta; conserva las mediciones y resultados.",
+  "alcance": "Revisión de M7: documentación eléctrica aportada y simulación electrónica pendiente; conserva las mediciones y los resultados.",
   "documentos": {
     "main": {
       "ruta_pdf": "docs/manuscrito/main.pdf",
       "ruta_fuente": "docs/fuentes_latex/main.tex",
       "paginas": 38,
-      "bytes": 6872687,
-      "sha256": "4603570eb4cd45a986e685a3fb2e02d24737dd2e52080fe0b638764fae7ea7ab"
+      "bytes": 6872941,
+      "sha256": "2cc4751944058d7536c1c1edf75e4036ff358ea5d8678b3d4bdea9443d7ca2bd"
     },
     "Respuestas_observaciones": {
       "ruta_pdf": "docs/respuestas/Respuestas_observaciones.pdf",
       "ruta_fuente": "docs/fuentes_latex/Respuestas_observaciones.tex",
       "paginas": 38,
-      "bytes": 449799,
-      "sha256": "bc5773c3e2d3fae1e3119a7c5afaa447708dfa3d7774795232b47622e692784f"
+      "bytes": 453334,
+      "sha256": "95d9f34f2fe11fcb998f6b9f2e54352566d71d97dbd011bd0429ae69cfae6c11"
     },
     "Suplemento_R9": {
       "ruta_pdf": "docs/suplementos/Suplemento_R9.pdf",
@@ -184,14 +184,5 @@
   },
   "referencias_de_consulta": 194,
   "rutas_distintas": 128,
-  "archivos_catalogados": 101,
-  "publicacion_verificada": {
-    "fecha_UTC": "2026-11-26T15:31:11.715020+00:00",
-    "commit_verificado": "24a6fb6720e1af24f76dadd5a96f7a54e8e6ec49",
-    "archivos_en_arbol_remoto": 1073,
-    "referencias_de_consulta": 194,
-    "rutas_localizadas": 128,
-    "descargas_publicas_comprobadas": 34,
-    "registro": "reproducibilidad/indices/VERIFICACION_PUBLICACION_GITHUB.json"
-  }
+  "archivos_catalogados": 101
 }

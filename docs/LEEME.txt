@@ -93,8 +93,8 @@ configuración y fuentes; las trazas completas conservadas abarcan ocho corridas
 La revisión histórica 79ff909b13bace7604f7733f8a02c012274df6e1 corresponde al depósito
 del firmware. Sus fuentes no equivalen a una lectura del binario grabado en cada ensayo.
 
-La observación 7 incorpora la autorización del revisor para atender el requisito
-de simulación mediante MATLAB/Simulink. Se documentan siete modos preparados y una
-prueba funcional de 40 ms, distinta de la emulación de los periféricos del ESP32-S3.
-Las instrucciones y los resultados archivados especifican el alcance de cada prueba.
+La observación 7 está parcialmente atendida: la documentación eléctrica está disponible,
+pero la simulación electrónica ejecutable y sus resultados permanecen pendientes.
+Se conservan los siete modos preparados y la prueba funcional de 40 ms en MATLAB/Simulink
+como evidencia del lazo numérico, diferenciada de la emulación de las interfaces del ESP32-S3.
 La ficha técnica del panel no forma parte de esta entrega por indicación del autor.

@@ -40,16 +40,14 @@ M4: incorporado el original con su procedencia, SHA-256, rutas y verificación.
 Su cierre previo de publicación no se ha reabierto ni vuelto a auditar.
 M8: verificados algoritmos, fuentes, configuración, Git y correspondencia
 de catálogo/modos serie/índices internos; se cierra ese enlace documental.
-M7 conserva íntegramente su respuesta y la autorización MATLAB/Simulink.
+La bitácora documenta M3/M4/M8; no acredita una simulación electrónica para M7.
 
 ALCANCE CONSERVADO
 Hay ocho corridas con traza completa y 167 con resumen. Se conservan las
 limitaciones de WCET, calibración y adquisición ya declaradas. No se crean
 mediciones, binarios ni simulaciones, ni se alteran algoritmos o resultados.
 
-RUTA DE DRIVE DEL CSV
-Archivos_de_Reproducibilidad_y_Verificacion → 02_Proyecto_reproducible → datos
-En esa carpeta subir 8_Bitacora_Ejecucion_Firmware_175_Corridas-v2.csv.
-Las comprobaciones se publican en 02_Proyecto_reproducible →
-validacion_experimental → bitacora_ejecucion. Las respuestas M3/M4/M8
-incluyen instrucciones individuales para llegar a ambos lugares.
+RUTAS DE CONSULTA EN GITHUB
+datos/8_Bitacora_Ejecucion_Firmware_175_Corridas-v2.csv
+Las comprobaciones se consultan en validacion_experimental/bitacora_ejecucion/.
+Las respuestas M3/M4/M8 incluyen las instrucciones para localizar esos archivos.
