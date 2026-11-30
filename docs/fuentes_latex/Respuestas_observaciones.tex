@@ -69,6 +69,8 @@ trapezoidal sobre el mismo vector de tiempo relativo y que su cociente
 define \(\eta_E\) según la ecuación (10).
 La magnitud mide el aprovechamiento energético en el lado fotovoltaico.
 
+\textbf{Verificación de M1, A8.1 y R4.} En una copia limpia de la versión archivada se ejecutaron \path{verificar_integrales_mat.m} y, sobre sus salidas recién generadas, \path{verificar_cifras_publicadas.py}. Las 208 trazas reprodujeron sus energías y eficiencias archivadas. Las 9\,845 comprobaciones de 24 fuentes quedaron dentro de la tolerancia de cada comparación. El proceso abarcó las 175 corridas, 35 grupos, ocho trazas temporales, 1\,500 puntos I--V, 25 bloques y 20 intervalos pareados. La sección 3.4 del manuscrito (pág.~\PaginaReejecucionMAT) describe la reconstrucción a partir de los registros archivados.
+
 \textbf{Evidencias en el artículo.}
 \begin{itemize}
 \item La página 5, sección 3.2, «Métricas y ablación», presenta la
@@ -80,7 +82,7 @@ registros experimentales y remite a la ecuación (10).
 
 \textbf{Estado.} Corregida. La ecuación y sus definiciones distinguen
 explícitamente la energía capturada de la energía máxima de referencia,
-resolviendo el error de notación señalado por el evaluador.
+resolviendo el error de notación señalado por el evaluador. La reejecución documentada atiende el residual R4 de la auditoría V3.
 
 \input{revision_trazabilidad_20261119/evidencias_M1}
 

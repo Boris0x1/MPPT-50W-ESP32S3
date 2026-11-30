@@ -1,0 +1,52 @@
+{
+  "commit_insumos": "2621878212d3beda559f899e5776344102caea53",
+  "procedimiento": [
+    "Extraer la versión indicada desde Git en una carpeta limpia.",
+    "MATLAB -batch: ejecutar verificar_integrales_mat en revision_trazabilidad_20261119.",
+    "Python: ejecutar verificar_cifras_publicadas.py sobre las integrales recién generadas.",
+    "Cotejar por archivo/huella y por fuente/fila/magnitud con los resultados archivados."
+  ],
+  "matlab": "24.2.0.3361896 (R2024b) Update 10",
+  "python": "3.12.14",
+  "SHA256_reporte_V4_recibido": "2d3812df59879664db10ed48867051d6fa72cebad3395b1209787786efe6c885",
+  "archivos_MAT_enumerados": 210,
+  "trazas_MAT_reintegradas": 208,
+  "MAT_auxiliares": [
+    "simulacion_unificada/fuentes/muestras_equivalencia.mat",
+    "simulacion_unificada/fuentes/perfiles_50w.mat"
+  ],
+  "maximas_diferencias_frente_a_integrales_archivadas": {
+    "t_inicio_s": 0,
+    "t_fin_s": 0,
+    "E_PV_J": 0,
+    "E_GMPP_J": 0,
+    "eta_E_pct": 0,
+    "eta_f_pct": 0
+  },
+  "comprobaciones_conciliacion": 9845,
+  "fuentes_conciliadas": 24,
+  "maxima_razon_residuo_tolerancia": 0.9962845371399789,
+  "discrepancias_fuera_de_tolerancia": 0,
+  "corridas": 175,
+  "grupos": 35,
+  "trazas_experimentales": 8,
+  "muestras_temporales": 5002,
+  "puntos_IV": 1500,
+  "bloques_GMPP": 25,
+  "intervalos_pareados": 20,
+  "residuos_medidos": {
+    "cocientes_175_pp": 1.7397063771795729E-06,
+    "medias_y_SD_de_eta_exportada_pp": 4.365851158927292E-07,
+    "P_menos_VI_trazas_W": 1.0777241499226875E-07,
+    "integracion_8_trazas_J": 5.000089231543825E-10,
+    "P_menos_VI_curvas_W": 1.3654033566012913E-06,
+    "campos_pareados_pp": 1.2434497875801753E-14
+  },
+  "alcance": "Reejecución en una copia limpia de los scripts con trazas archivadas. La aprobación de los ocho controles del resumen V4 se coteja por recuentos y tolerancias. Los residuos del presente registro se atribuyen a la ejecución indicada y a las fórmulas utilizadas.",
+  "inicio_UTC": "2026-11-30T23:30:35Z",
+  "salidas_CSV_identicas_por_SHA256": {
+    "integrales_MAT_recalculadas.csv": "a82b65c0b98a67de746937f2c2a6e3ecd96c5a2f71ee8e32c51cae6959a27740",
+    "conciliacion_cifras_publicadas.csv": "be420c1e4212e126b2126c4c3edf1d3c39f258ecef0d4855e308ce2e26a2f35b",
+    "resumen_conciliacion_por_fuente.csv": "c60d3169a8dfcfc78dbc223015f48341fee3ce349906728b1c95e1e164230d32"
+  }
+}

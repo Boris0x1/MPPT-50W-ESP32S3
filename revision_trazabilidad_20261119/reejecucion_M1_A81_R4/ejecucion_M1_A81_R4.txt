@@ -1,0 +1,44 @@
+Reejecución de M1, A8.1 y R4 desde una copia limpia del repositorio.
+Las fechas de 2026-11-19 en las salidas JSON son campos fijos de los scripts archivados.
+Las dos advertencias de MATLAB corresponden a MAT auxiliares sin la variable data.
+
+MATLAB - verificar_integrales_mat
+MATLAB: 24.2.0.3361896 (R2024b) Update 10
+Source Git commit: 2621878212d3beda559f899e5776344102caea53
+Time UTC: 30-Nov-2026 23:30:35
+Reintegrated 25/210 MAT files.
+Reintegrated 50/210 MAT files.
+[Warning: Variable 'data' not found.]
+[> In verificar_integrales_mat (line 9)]
+[Warning: Variable 'data' not found.]
+[> In verificar_integrales_mat (line 9)]
+Reintegrated 100/210 MAT files.
+Reintegrated 125/210 MAT files.
+Reintegrated 150/210 MAT files.
+Reintegrated 175/210 MAT files.
+Reintegrated 200/210 MAT files.
+{"fecha_revision":"2026-11-19","matlab":"24.2.0.3361896 (R2024b) Update 10","MAT_enumerados":210,"trazas_reintegradas":208,"archivos_auxiliares":["simulacion_unificada/fuentes/muestras_equivalencia.mat","simulacion_unificada/fuentes/perfiles_50w.mat"],"fallos":[],"ecuacion":"eta_E = 100*trapz(t,P_PV)/trapz(t,P_GMPP)","convencion":"Numerator and denominator use the same archived time vector; final efficiency uses [tf-0.18,tf-0.01].","simulaciones_nuevas":0,"archivos_originales_modificados":false}
+
+
+Python - verificar_cifras_publicadas.py (ejecutado sobre las integrales recién generadas)
+{
+  "fecha_revision": "2026-11-19",
+  "trazas_MAT_reintegradas": 208,
+  "filas_de_resumen_numerico_cotejadas": 181,
+  "celdas_controladas_con_SHA": 86,
+  "corridas_originales": 175,
+  "grupos_de_cinco_repeticiones": 35,
+  "contrastes_pareados": 20,
+  "contrastes_Welch": 20,
+  "resumenes_historicos_conciliados_aritmeticamente": 4,
+  "muestras_temporales": 5002,
+  "curvas_IV": 15,
+  "puntos_IV": 1500,
+  "bloques_referencia": 25,
+  "comprobaciones_totales": 9845,
+  "CSV_originales_modificados": false,
+  "nuevas_mediciones": 0,
+  "criterio_redondeo_cocientes_CSV": "Energies and eta rounded to six decimals: compare using 100*(A±0.5e-6)/(B∓0.5e-6) and eta rounding ±0.5e-6; not an instrumental uncertainty.",
+  "antecedente_historico": "Published rounded energy summaries are retained separately; this run does not claim reintegration of unavailable historical acquisition traces."
+}
+Discrepancias: 0

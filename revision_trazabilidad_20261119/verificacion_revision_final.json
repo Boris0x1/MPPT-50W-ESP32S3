@@ -1,21 +1,21 @@
 {
   "fecha": "2026-11-30",
   "repositorio": "https://github.com/Boris0x1/MPPT-50W-ESP32S3",
-  "alcance": "Revisión de M7: documentación eléctrica aportada y simulación electrónica pendiente; conserva las mediciones y los resultados.",
+  "alcance": "Reejecución de la conciliación para M1, A8.1 y R4 a partir de los registros archivados.",
   "documentos": {
     "main": {
       "ruta_pdf": "docs/manuscrito/main.pdf",
       "ruta_fuente": "docs/fuentes_latex/main.tex",
       "paginas": 39,
-      "bytes": 7891988,
-      "sha256": "cdaa15804c12655a5752ec658026df340b18cc3504ce38e7049d702429db1a7f"
+      "bytes": 7891799,
+      "sha256": "c403a9ccd054631bc8ff7333ceaa6dc982cf35af553ec55fd4f0d3bfb367a3e5"
     },
     "Respuestas_observaciones": {
       "ruta_pdf": "docs/respuestas/Respuestas_observaciones.pdf",
       "ruta_fuente": "docs/fuentes_latex/Respuestas_observaciones.tex",
       "paginas": 38,
-      "bytes": 453777,
-      "sha256": "669cabd47a772f1db5aa821c6b20ed578e2ccbdc25168cde946a20c7fcd8f5a6"
+      "bytes": 455297,
+      "sha256": "a190009532f7404a52421bf28a0a732dd15c8d3d3cbfdf581c68dc381a235db7"
     },
     "Suplemento_R9": {
       "ruta_pdf": "docs/suplementos/Suplemento_R9.pdf",
@@ -182,7 +182,7 @@
     "A8.5": 36,
     "A8.6": 36
   },
-  "referencias_de_consulta": 197,
-  "rutas_distintas": 130,
-  "archivos_catalogados": 101
+  "referencias_de_consulta": 203,
+  "rutas_distintas": 133,
+  "archivos_catalogados": 104
 }

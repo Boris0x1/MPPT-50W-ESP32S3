@@ -62,7 +62,7 @@ for directory in [N,I]:
 info={}
 for stem in STEMS:
     p=pdf(stem);info[stem]=dict(ruta_pdf=p.relative_to(R).as_posix(),ruta_fuente=fuente(stem).relative_to(R).as_posix(),paginas=len(PdfReader(p).pages),bytes=p.stat().st_size,sha256=sha(p))
-state=dict(fecha='2026-11-30',repositorio=URL,alcance='Revisión de M7: documentación eléctrica aportada y simulación electrónica pendiente; conserva las mediciones y los resultados.',documentos=info,paginas_guias=ranges,paginas_respuestas=starts,referencias_de_consulta=len(refs),rutas_distintas=len(set(row['Ruta_relativa_repositorio'] for row in refs)),archivos_catalogados=len(index))
+state=dict(fecha='2026-11-30',repositorio=URL,alcance='Reejecución de la conciliación para M1, A8.1 y R4 a partir de los registros archivados.',documentos=info,paginas_guias=ranges,paginas_respuestas=starts,referencias_de_consulta=len(refs),rutas_distintas=len(set(row['Ruta_relativa_repositorio'] for row in refs)),archivos_catalogados=len(index))
 for path in [N/'consultas_respuestas_verificadas.json',N/'verificacion_revision_final.json',I/'verificacion_entrega_github.json']:
     path.write_text(json.dumps(state,ensure_ascii=False,indent=2),encoding='utf8')
 inventory=I/'Inventario_SHA256.csv'

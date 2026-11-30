@@ -33,6 +33,7 @@ def ul(items):return '\\begin{itemize}\n'+'\n'.join('\\item '+s for s in items)+
 def norm(s):return re.sub(r'[-\s\u00ad]+','',s).lower()
 pdf=PdfReader(B/'main.pdf')
 integral_page=next(i+1 for i,p in enumerate(pdf.pages) if 'hay2001muestras' in norm(p.extract_text()))
+reejecucion_page=next(i+1 for i,p in enumerate(pdf.pages) if 'lareintegraciónenunacopialimpiadelrepositorio' in norm(p.extract_text()))
 method_start=page('sec:campana_fuentes')
 method_range=f'{method_start}--{page("sec:campana_eficiencia")}'
 architecture_location = (
@@ -89,7 +90,8 @@ write('validacion_experimental/observacion_7/localizadores_respuesta_7.tex',ul([
 write('revision_trazabilidad_20261119/localizadores_generales.tex',
       '\\providecommand{\\TablaArchivos}{'+number('tab:archivos_verificacion')+'}\n'+
       '\\providecommand{\\PaginaInicioArchivos}{'+str(page('anexo:archivos'))+'}\n'+
-      '\\providecommand{\\PaginaFinArchivos}{'+str(page('fin:archivos'))+'}')
+      '\\providecommand{\\PaginaFinArchivos}{'+str(page('fin:archivos'))+'}\n'+
+      '\\providecommand{\\PaginaReejecucionMAT}{'+str(reejecucion_page)+'}')
 write('validacion_experimental/observacion_4/localizadores_respuesta_4.tex',ul([
     f'Tabla {number("tab:archivos_verificacion")}, páginas {page("tab:archivos_verificacion")}--{page("fin:archivos")}; Tabla {number("tab:ids_bitacora")}, página {page("tab:ids_bitacora")}: nueva evidencia F26 y relación de catálogo, protocolo serie e índice interno.',
     f'Manuscrito, sección {number("sec:trazabilidad_simulacion")}, página {page("sec:trazabilidad_simulacion")}, y sección {number("sec:disponibilidad")}, página {page("sec:disponibilidad")}: disponibilidad coherente del repositorio y de sus archivos de consulta.',
@@ -121,7 +123,7 @@ evidence={
  '3d':f'Secciones 4 y 5; Tabla {number("tab:evidencia")}, página {page("tab:evidencia")}; figuras {number("fig:campana_eficiencia")} y {number("fig:campana_ablacion")}, páginas {page("fig:campana_eficiencia")} y {page("fig:campana_ablacion")}.',
  '3e':f'Sección 7, '+(f'página {page("sec:conclusiones")}' if page('sec:conclusiones')==page('sec:disponibilidad') else f'páginas {page("sec:conclusiones")}--{page("sec:disponibilidad")}')+', párrafo final.',
  '3f':f'Resumen y sección 1, páginas 1--3; secciones 6 y 7, páginas {page("sec:discusion")}--{page("sec:disponibilidad")}.',
- 'A8.1':f'Sección 3.2; ecuación ({number("eq:eta")}), página {page("eq:eta")}; sección 5.1, página {integral_page}.',
+ 'A8.1':f'Ecuación ({number("eq:eta")}), página {page("eq:eta")}; reejecución en la sección {number("sec:trazabilidad_simulacion")}, página {reejecucion_page}; sección 5.1, página {integral_page}.',
  'A8.2':f'Ecuaciones ({number("eq:meng_paso")}) y ({number("eq:paso_integrado")}), páginas {page("eq:meng_paso")} y {page("eq:paso_integrado")}.',
  'A8.3':f'Tabla {number("tab:ablacion_integrada")}, página {page("tab:ablacion_integrada")}; Tabla {number("tab:ablacion_extension")}, página {page("tab:ablacion_extension")}.',
  'A8.4':f'Secciones 5.1--5.6; Figura {number("fig:campana_eficiencia")}, página {page("fig:campana_eficiencia")}; Figura {number("fig:campana_ablacion")}, página {page("fig:campana_ablacion")}; S2, tabla S2.1, página 2; S3.',

@@ -234,6 +234,15 @@
     "Alcance": "208 trazas reintegradas con el mismo vector temporal; dos MAT auxiliares se identifican aparte."
   },
   {
+    "ID": "F11",
+    "Asunto": "Reejecución de la conciliación",
+    "Observaciones": "M1; A8.1; R4",
+    "Ruta_relativa_proyecto": "revision_trazabilidad_20261119/reejecucion_M1_A81_R4/ejecucion_M1_A81_R4.txt",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/revision_trazabilidad_20261119/reejecucion_M1_A81_R4/ejecucion_M1_A81_R4.txt",
+    "SHA256": "5f2ca7d0b40c5959279eb4a9c8a2c9370c4635e22888abae76c0671d0d4e30f0",
+    "Alcance": "Registro de ejecución desde 208 MAT originales y de la conciliación posterior con Python."
+  },
+  {
     "ID": "F12",
     "Asunto": "Conciliación de cifras",
     "Observaciones": "M1; M2; M3; M5; M6",
@@ -268,6 +277,24 @@
     "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/revision_trazabilidad_20261119/verificacion_cifras_publicadas.json",
     "SHA256": "24321c8ae48e76c1c9c00093e5e1ac961cae4191d25dc310aef6db9cdd427e84",
     "Alcance": "Celdas, registros y fórmulas cotejados con sus tolerancias explícitas de cálculo y redondeo."
+  },
+  {
+    "ID": "F12",
+    "Asunto": "Reejecución de la conciliación",
+    "Observaciones": "M1; A8.1; R4",
+    "Ruta_relativa_proyecto": "revision_trazabilidad_20261119/reejecucion_M1_A81_R4/paquete_subsanacion_v4_reporte_ejecucion_conciliacion_M1_A81.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/revision_trazabilidad_20261119/reejecucion_M1_A81_R4/paquete_subsanacion_v4_reporte_ejecucion_conciliacion_M1_A81.csv",
+    "SHA256": "2d3812df59879664db10ed48867051d6fa72cebad3395b1209787786efe6c885",
+    "Alcance": "Reporte V4 recibido. Resume ocho controles y se conserva con sus bytes originales."
+  },
+  {
+    "ID": "F12",
+    "Asunto": "Reejecución de la conciliación",
+    "Observaciones": "M1; A8.1; R4",
+    "Ruta_relativa_proyecto": "revision_trazabilidad_20261119/reejecucion_M1_A81_R4/verificacion_reejecucion_M1_A81_R4.json",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/revision_trazabilidad_20261119/reejecucion_M1_A81_R4/verificacion_reejecucion_M1_A81_R4.json",
+    "SHA256": "00cc54df1c3860aaeccc6eba777f9010051c62de01872a3cd78595646720601a",
+    "Alcance": "Versión de entrada, 9 845 comprobaciones, residuos y alcance de la reejecución."
   },
   {
     "ID": "F13",

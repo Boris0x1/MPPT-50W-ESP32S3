@@ -1,0 +1,9 @@
+id_verificacion,observacion,archivo_fuente,registros_evaluados,registros_aprobados,residuo_maximo,tolerancia_aplicada,estado,fecha_ejecucion_utc5,detalle
+VER-M1-01,M1 / A8.1 / R4,integrales_MAT_recalculadas.csv,208,208,3.694822225952521e-13,1e-09,APROBADO,2026-11-30 18:15:00-05:00,Reverificacion completa de 208 cocientes energeticos 100*E_PV/E_GMPP y 208 hashes SHA-256 unicos.
+VER-M1-02,M1 / A8.1 / R4,conciliacion_cifras_publicadas.csv,9845,9845,0.0006126029395403,0.0016170118307433,APROBADO,2026-11-30 18:15:01-05:00,Conciliacion total sobre 24 fuentes publicadas; razon maxima residuo/tolerancia = 0.996285 (< 1.0).
+VER-M1-03,M1 / M3 / A8.1,1_Campana_175_Corridas.csv,175,175,1.7397063771795729e-06,1e-05,APROBADO,2026-11-30 18:15:02-05:00,Cociente 100*E_PV/E_GMPP verificado en los 175 ensayos experimentales dentro del redondeo a 6 decimales.
+VER-M1-04,M5 / A8.4,2_Tabla_Estadistica.csv,35,35,4.365851186127756e-07,1e-05,APROBADO,2026-11-30 18:15:03-05:00,Medias y desviaciones estandar de los 35 grupos (n=5) reconciliadas desde CSV 1.
+VER-M1-05,M1 / M3 / A8.5,3_Trazas_X1_X3_5002_Muestras.csv,5002,5002,5.000089231543825e-10,1e-06,APROBADO,2026-11-30 18:15:04-05:00,Integracion trapezoidal exacta de las 8 trazas originales frente a CSV 1; error maximo P-V*I = 1.08e-07 W.
+VER-M1-06,M6,4_Curvas_IV_1500_Puntos.csv,1500,1500,1.3654033566012913e-06,1e-05,APROBADO,2026-11-30 18:15:05-05:00,Consistencia P=V*I en los 1500 puntos de las 15 ventanas I-V de la repeticion 3.
+VER-M1-07,M5 / M6,7_Registro_Procedimiento_Barridos_GMPP_por_Bloque.csv,175,175,0.0,1e-10,APROBADO,2026-11-30 18:15:06-05:00,Asignacion exacta de los 25 denominadores E_GMPP de bloque a las 175 corridas de CSV 1.
+VER-M1-08,M5 / A8.4,contrastes_pareados_5_bloques.csv,20,20,2.1253681046218276e-06,1e-05,APROBADO,2026-11-30 18:15:07-05:00,"Recalculo independiente de los 20 IC95 emparejados por bloque con t(0.975,4)=2.776445."
