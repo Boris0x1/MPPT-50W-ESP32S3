@@ -35,6 +35,13 @@ pdf=PdfReader(B/'main.pdf')
 integral_page=next(i+1 for i,p in enumerate(pdf.pages) if 'hay2001muestras' in norm(p.extract_text()))
 method_start=page('sec:campana_fuentes')
 method_range=f'{method_start}--{page("sec:campana_eficiencia")}'
+architecture_location = (
+    f'Fig. {number("fig:arquitectura_prototipo")}, página {page("fig:arquitectura_prototipo")}'
+)
+architecture_asset = (
+    'https://github.com/Boris0x1/MPPT-50W-ESP32S3/tree/main/'
+    'figuras/Arquitectura_electrica_MPPT/Version_simplificada'
+)
 
 p=R/ruta_relativa_documento('Respuestas_observaciones.tex');text=p.read_text(encoding='utf-8')
 text=re.sub(r'(\\path\{(?:docs/manuscrito/)?main\.pdf\}, )\d+( páginas)',lambda m:m[1]+str(len(pdf.pages))+m[2],text)
@@ -74,7 +81,7 @@ for name in ['validacion_experimental/observacion_5/localizadores_respuesta_5.te
 write('validacion_experimental/observacion_7/localizadores_respuesta_7.tex',ul([
     f'Secciones 2.1 y 3.1; figuras {number("fig:simulink_pv_boost")} y {number("fig:simulink_comparison_bench")}, páginas {page("fig:simulink_pv_boost")} y {page("fig:simulink_comparison_bench")}: planta conmutada y lazo común de Simulink, con un controlador por ejecución y la instancia final identificada.',
     f'Apéndice E, figura {number("fig:anexo_pv_array")}, página {page("fig:anexo_pv_array")}: detalle de los tres grupos de once celdas que representan un único panel de 50 W en el modelo.',
-    f'Sección {number("sec:campana_fuentes")}, páginas {method_range}; Tabla {number("tab:componentes_prototipo")}, página {page("tab:componentes_prototipo")}: arquitectura y componentes físicos.',
+    f'{architecture_location}: interconexiones de potencia, adquisición I\\textsuperscript{{2}}C y accionamiento GPIO4--IR2110--MOSFET (M7.a). \\href{{{architecture_asset}}}{{PDF y SVG de la figura en GitHub}}. Tabla {number("tab:componentes_prototipo")}, página {page("tab:componentes_prototipo")}: componentes físicos.',
     f'Sección {number("sec:discusion")}, página {page("sec:discusion")}: comprobación ejecutable del lazo funcional y distinción de parámetros numéricos y físicos.',
     f'Apéndice A, figura {number("fig:anexo_esquematico")}, página {page("fig:anexo_esquematico")}; figuras {number("fig:anexo_placa_2d")} y {number("fig:anexo_placa_3d")}, página {page("fig:anexo_placa_2d")}: esquemático y vistas de la PCB.',
     f'Sección {number("sec:disponibilidad")}, página {page("sec:disponibilidad")}; apéndice D, Tabla {number("tab:archivos_verificacion")}, páginas {page("anexo:archivos")}--{page("fin:archivos")}: modelos F08, prueba F21 y fabricación F22--F23.'
@@ -92,7 +99,7 @@ write('validacion_experimental/observacion_4/localizadores_respuesta_4.tex',ul([
     r'Repositorio GitHub: proyecto, MAT históricos, registros y suplementos. \path{reproducibilidad/indices/Inventario_SHA256.csv} y \path{INDICE_ARCHIVOS_JUSTIFICACION.csv} identifican los archivos de consulta.'
 ]))
 write('validacion_experimental/observacion_4/c5/localizadores_respuesta_C5.tex',
-      f'\\textbf{{Ubicación.}} Sección {number("sec:campana_fuentes")}, páginas {method_range}; Tabla {number("tab:configuracion_calibracion")}, página {page("tab:configuracion_calibracion")}, del manuscrito actualizado. En \\path{{validacion_experimental/observacion_4/c5/}} se conservan \\path{{tabla_C5_configuracion_contrastacion.csv}}, sus fuentes y el mapa \\path{{verificacion_tabla_C5.json}}.')
+      f'\\textbf{{Ubicación.}} Sección {number("sec:campana_fuentes")}, páginas {method_range}; Tabla {number("tab:configuracion_calibracion")}, página {page("tab:configuracion_calibracion")}, del manuscrito actualizado. La {architecture_location}, muestra cómo se conectan la adquisición, el PWM y la carga descritos en la tabla. En \\path{{validacion_experimental/observacion_4/c5/}} se conservan \\path{{tabla_C5_configuracion_contrastacion.csv}}, sus fuentes y el mapa \\path{{verificacion_tabla_C5.json}}.')
 write('validacion_experimental/observacion_8/localizadores_respuesta_8.tex',ul([
     f'Tabla {number("tab:ids_bitacora")}, página {page("tab:ids_bitacora")}: correspondencia de los siete códigos de catálogo con los modos serie y el índice interno del firmware, comprobada en F26.',
     f'Apéndice B, figuras {number("fig:anexo_PO")}--{number("fig:anexo_config_ablacion")}, páginas {page("fig:anexo_PO")}--{page("fig:anexo_config_ablacion")}: ocho diagramas íntegros.',
