@@ -14,8 +14,8 @@
       "ruta_pdf": "docs/respuestas/Respuestas_observaciones.pdf",
       "ruta_fuente": "docs/fuentes_latex/Respuestas_observaciones.tex",
       "paginas": 38,
-      "bytes": 456280,
-      "sha256": "6311d76cbe00daa160919f885a57d7c39df2a62d13df36fa55c3e5389e559482"
+      "bytes": 458172,
+      "sha256": "03b006a822fce8b2791da5a83b8520ad13ce5aef476da3159d7ad87abdb8c597"
     },
     "Suplemento_R9": {
       "ruta_pdf": "docs/suplementos/Suplemento_R9.pdf",
