@@ -1,0 +1,44 @@
+    0.000000  INFO  [Boot] model: <ruta-local>/ESP32DevKitCv4.DLL (built Nov 29 2026 15:43:58)
+    0.000000  TRACE [Boot] engine started, firmware <ruta-local>/ESP32_mppt_po_promediado.merged.bin, log <ruta-local>/etree-esp32_ESP1.log
+    0.000000  INFO  [Pins] analog pins with a DSIM pin: IO26 IO27
+    0.000000  INFO  [Board] EN button: symbol 5 at x 317..483 y -1073..-877 - click it while the simulation runs
+    0.000000  INFO  [Board] BOOT button: symbol 6 at x -423..-257 y -1073..-877 - click it while the simulation runs
+    0.001000  INFO  [Pins] power pins (node: voltage to ground): 3V3=11:3.300V 5V=37:5.000V GND1=12:0.000V GND2=6:0.000V GND3=0:0.000V -> 3V3-GND1 = 3.300 V
+    0.001000  INFO  [Pins] analog pins with no SPICE node: none
+    0.250010  INFO  [Perf] 0.250 sim s in 37.21 s real (waiting for engine 23.17 s): 0 SPI bytes (0 virtual, avg 0 ns on the bus, 0 ns before it), 25002 slices (0 fast), 378796 SPICE steps, 429664 trunc
+    0.302285  UART0 ets Jul 29 2019 12:21:46
+    0.302459  UART0
+    0.307407  UART0 rst:0x1 (POWERON_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+    0.309664  UART0 configsip: 0, SPIWP:0xee
+    0.316000  UART0 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+    0.317997  UART0 mode:DIO, clock div:2
+    0.320254  UART0 load:0x3fff0030,len:4112
+    0.322598  UART0 load:0x40078000,len:15072
+    0.324594  UART0 load:0x40080400,len:4
+    0.326851  UART0 load:0x40080404,len:3332
+    0.328413  UART0 entry 0x400805ac
+    0.401360  TRACE [I2C] I2C0: SCL=- SDA=IO26
+    0.401360  TRACE [I2C] I2C0: SCL=IO27 SDA=IO26
+    0.408471  UART0 step,t_ms,V_pv_V,I_pv_A,P_pv_W,duty,algo
+    0.427623  UART0 9,17.997,16.78249,2.78576,46.75199,0.400000,PO
+    0.447712  UART0 19,37.998,16.69449,2.78580,46.50751,0.396000,PO
+    0.467687  UART0 29,57.998,16.49770,2.78600,45.96259,0.400000,PO
+    0.487704  UART0 39,77.998,16.67289,2.78580,46.44734,0.396000,PO
+    0.500019  INFO  [Perf] 0.250 sim s in 61.57 s real (waiting for engine 14.19 s): 0 SPI bytes (0 virtual, avg 0 ns on the bus, 0 ns before it), 26289 slices (2651 fast), 1452479 SPICE steps, 1975092 trunc
+    0.507712  UART0 49,97.997,16.89848,2.78560,47.07240,0.392000,PO
+    0.527823  UART0 59,117.998,17.13366,2.78520,47.72067,0.388000,PO
+    0.547823  UART0 69,137.998,17.36561,2.78420,48.34934,0.384000,PO
+    0.567815  UART0 79,157.998,17.59349,2.78172,48.94015,0.380000,PO
+    0.587819  UART0 89,177.998,17.80442,2.77644,49.43291,0.376000,PO
+    0.607819  UART0 99,197.998,18.03420,2.76388,49.84435,0.372000,PO
+    0.627909  UART0 109,217.998,18.18943,2.74856,49.99474,0.368000,PO
+    0.647904  UART0 119,237.997,18.31489,2.72980,49.99599,0.364000,PO
+    0.667903  UART0 129,257.998,18.42021,2.70824,49.88636,0.360000,PO
+    0.687906  UART0 139,277.998,18.31724,2.72872,49.98261,0.364000,PO
+    0.707906  UART0 149,297.998,18.19736,2.74724,49.99252,0.368000,PO
+    0.727909  UART0 159,317.998,18.05731,2.76220,49.87791,0.372000,PO
+    0.747902  UART0 169,337.998,18.19102,2.74844,49.99694,0.368000,PO
+    0.750020  INFO  [Perf] 0.250 sim s in 101.91 s real (waiting for engine 0.51 s): 0 SPI bytes (0 virtual, avg 0 ns on the bus, 0 ns before it), 22957 slices (0 fast), 3158251 SPICE steps, 4451106 trunc
+    0.767911  UART0 179,357.998,18.31408,2.72968,49.99158,0.364000,PO
+    0.787909  UART0 189,377.998,18.19896,2.74712,49.99471,0.368000,PO
+    0.807906  UART0 199,397.998,18.05731,2.76224,49.87863,0.372000,PO

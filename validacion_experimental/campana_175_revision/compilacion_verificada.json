@@ -2,8 +2,8 @@
   {
     "document": "main",
     "pages": 41,
-    "bytes": 7942010,
-    "sha256": "229c52a997b0705d7b1731bb09aee9201fb45a411a2364d6124166f7c6ac32bb",
+    "bytes": 7937645,
+    "sha256": "f585f53c581ddc0124043500d08a991214ab68380eb4782deff371c2fcda8a14",
     "passes": 3,
     "overfull_boxes": 0,
     "undefined_references": 0,
@@ -13,8 +13,8 @@
   {
     "document": "Respuestas_observaciones",
     "pages": 38,
-    "bytes": 480258,
-    "sha256": "d73c02643f6ed608cc2ef5de65a936672dd3ffdc65d701809d180109e8f1f39a",
+    "bytes": 480480,
+    "sha256": "6111a98506eb168d2e2694e9ffceb26f9a8440c5c5ba0234997db8bb0ab15ed6",
     "passes": 2,
     "overfull_boxes": 0,
     "undefined_references": 0,

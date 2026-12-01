@@ -950,7 +950,7 @@
     "Observaciones": "M7",
     "Ruta_relativa_proyecto": "simulacion/proteus/README.md",
     "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/README.md",
-    "SHA256": "47964b34b9a9c2bfd0a87c60202e7bcfe27e51624ef379bfa94b14c45cc724f3",
+    "SHA256": "a0ed2a17676ff120f67cba65b1312f60bc199bd733c758abd0f7e71cfbb9dfe4",
     "Alcance": "Identifica dependencias, configuración y alcance verificado por inspección."
   },
   {
@@ -968,7 +968,7 @@
     "Observaciones": "M7",
     "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/README.md",
     "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/README.md",
-    "SHA256": "1658aa2a16869aa09af15c43d016d9a300563ab5cf96b30a0415b0b51a508317",
+    "SHA256": "354d2fe1af16f9cedd2fed9eabfdfcca86dd2f7f802708a33377c426f134cfbd",
     "Alcance": "Dependencias, conexiones y procedimiento para repetir los ensayos."
   },
   {
@@ -977,8 +977,17 @@
     "Observaciones": "M7",
     "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/verificacion_proteus_M7.json",
     "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/verificacion_proteus_M7.json",
-    "SHA256": "d9eab2554ef1ccef3c3ce091d181b6c78553abe228f57d6da0cdf24db375f929",
+    "SHA256": "4fa30bd809efe0da7b9fb57d0208302bd0e41c1608f6344c79f710a56db93d74",
     "Alcance": "Configuración, estadísticas de telemetría y huellas SHA-256."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Ejecuciones auxiliares en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "figuras/modelo_proteus/Proteus_M7_Boost_IR2101.pdf",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/figuras/modelo_proteus/Proteus_M7_Boost_IR2101.pdf",
+    "SHA256": "20d792ddb1fdd00b3b036e7a49b4f6ca46048b4b467106ebb7b5c1df74d33b0a",
+    "Alcance": "Esquema ordenado exportado desde el proyecto Proteus con IR2101."
   },
   {
     "ID": "F27",
@@ -986,8 +995,8 @@
     "Observaciones": "M7",
     "Ruta_relativa_proyecto": "figuras/modelo_proteus/Proteus_M7_Telemetria.pdf",
     "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/figuras/modelo_proteus/Proteus_M7_Telemetria.pdf",
-    "SHA256": "71cf0f6612bb2ae7fd0b3d924d69e847581b8a71a96e80bbb824155b5275cfc9",
-    "Alcance": "Gráfica construida a partir de tramas UART de Proteus."
+    "SHA256": "4de4fbebbe60315bb40f74392ecc9e7e13e6d2dea14fad6c4eecfeb53f1a783d",
+    "Alcance": "Potencia y duty del lazo corregido y del diagnóstico inicial."
   },
   {
     "ID": "F27",
@@ -997,6 +1006,78 @@
     "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/figuras/modelo_proteus/Proteus_M7_Boost_Instrumentado.pdf",
     "SHA256": "e24a192c991f2e5af5cd29af41eb7a865413b84b897f1d55b96d1d2c757cf903",
     "Alcance": "Esquema exportado desde el proyecto Proteus ejecutado con E1."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Ejecuciones auxiliares en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/ir2101_corregido/Boost_ESP32_DevKitC.pdsprj",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/ir2101_corregido/Boost_ESP32_DevKitC.pdsprj",
+    "SHA256": "1d4266cfa8dc86ba8e721dacde806adc3b42c74d215edb7e07f81aa7237a29bf",
+    "Alcance": "Circuito editable ejecutado en Proteus 8.13."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Ejecuciones auxiliares en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/ir2101_corregido/Boost_ESP32_DevKitC_corrida.pdsprj",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/ir2101_corregido/Boost_ESP32_DevKitC_corrida.pdsprj",
+    "SHA256": "9e2d4dc920c3a59c75f3fce9c4b0348ccca84f3efe8f7f3c04fb7601870ef31b",
+    "Alcance": "Copia de la ejecución archivada antes de ordenar los tramos."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Ejecuciones auxiliares en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/ir2101_corregido/telemetria.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/ir2101_corregido/telemetria.csv",
+    "SHA256": "ac90190cece4fc433d60b661bba4602ed32d633e247539b0d1db6415107d3aaa",
+    "Alcance": "Tramas UART0 con tiempo, medidas del INA219AID y duty."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Ejecuciones auxiliares en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/ir2101_corregido/telemetria_ordenado.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/ir2101_corregido/telemetria_ordenado.csv",
+    "SHA256": "d7277edbd5e393287889a84d78c1e768d6dead10cc57fe043be459740973eff1",
+    "Alcance": "Tramas UART0 de la segunda ejecución, con cableado ordenado."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Ejecuciones auxiliares en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/ir2101_corregido/esp32model_ESP1.log",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/ir2101_corregido/esp32model_ESP1.log",
+    "SHA256": "ee761c7e1d037ab1303861d748fd8c95621cf631065eba97a23cf2535a5b26bf",
+    "Alcance": "Registro UART0 del modelo ESP32 durante la ejecución."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Ejecuciones auxiliares en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/ir2101_corregido/osciloscopio_LO.jpg",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/ir2101_corregido/osciloscopio_LO.jpg",
+    "SHA256": "73b37a4ab447e5f17faf79298ef946f672e6afb29ca9fa01c2d445a3278b69e8",
+    "Alcance": "PWM y nivel alto de LO del IR2101 en la corrida corregida."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Ejecuciones auxiliares en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/ir2101_corregido/osciloscopio_Vout.jpg",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/ir2101_corregido/osciloscopio_Vout.jpg",
+    "SHA256": "90ee94083e59d80484551f60dfe60bd7958c9f00076f5fbcabab7fd9ef792ce1",
+    "Alcance": "Señales LIN, LO, Vout y alimentación del montaje corregido."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Ejecuciones auxiliares en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/ir2101_corregido/netlist_verificada.json",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/ir2101_corregido/netlist_verificada.json",
+    "SHA256": "98975218fab0c0418ae9558d99888f3cfdc9b894c962d6003821d5ae0491ca04",
+    "Alcance": "Netlist inicial, de la corrida y del circuito ordenado, compiladas por Proteus."
   },
   {
     "ID": "F27",

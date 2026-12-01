@@ -18,10 +18,10 @@ def read_case(name):
 def plot(output, cases):
     width, height = 180 * mm, 108 * mm
     sheet = canvas.Canvas(str(output), pagesize=(width, height), invariant=1)
-    sheet.setTitle("Proteus Boost diagnostic runs")
+    sheet.setTitle("Proteus Boost with IR2101")
     sheet.setFillColor(colors.HexColor("#182432"))
     sheet.setFont("Helvetica-Bold", 13)
-    sheet.drawString(24, height - 22, "Proteus Boost diagnostic runs")
+    sheet.drawString(24, height - 22, "Proteus Boost with IR2101")
     left, right = 58, width - 24
     max_t = max(row["t_ms"] for _, _, rows in cases for row in rows)
     grid_step = 100 if max_t < 950 else 200
@@ -79,7 +79,7 @@ def plot(output, cases):
     sheet.setFillColor(colors.HexColor("#182432"))
     sheet.setFont("Helvetica", 8.5)
     sheet.drawCentredString((left + right) / 2, 29, "Time from control start (ms)")
-    positions = [28, 167, 327]
+    positions = [left, left + 184, left + 345]
     for index, (label, color, _) in enumerate(cases):
         x = positions[index]
         sheet.setFillColor(color)
@@ -95,10 +95,8 @@ if __name__ == "__main__":
     parser.add_argument("output", type=Path)
     args = parser.parse_args()
     cases = [
-        ("IR2101, 2 ms P&O", colors.HexColor("#6c7784"), read_case("ir2101")),
-        ("Ideal driver, 2 ms P&O", colors.HexColor("#b25524"), read_case("driver_ideal")),
+        ("IR2101, supply disconnected", colors.HexColor("#6c7784"), read_case("ir2101")),
     ]
-    if (ROOT / "driver_ideal_promediado" / "telemetria.csv").is_file():
-        cases.append(("Ideal driver, 20 ms P&O", colors.HexColor("#155a8a"),
-                      read_case("driver_ideal_promediado")))
+    cases.append(("IR2101, supply connected", colors.HexColor("#155a8a"),
+                  read_case("ir2101_corregido")))
     plot(args.output, cases)
