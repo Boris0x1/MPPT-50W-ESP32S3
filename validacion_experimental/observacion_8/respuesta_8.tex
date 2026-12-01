@@ -13,6 +13,9 @@ suministra los núcleos MATLAB de las variantes numéricas y el firmware de los 
 
 \textbf{Evidencias y ubicación exacta.}
 La bitácora F26 relaciona cada ensayo con el algoritmo y la fuente C del firmware. El campo \texttt{modo\_firmware\_id} conserva la enumeración de catálogo 1--7 y no es el valor transmitido al ESP32-S3. \path{correspondencia_ids_firmware.csv} y la Tabla D.2 del manuscrito documentan su relación con \path{main/mppt_control.h} y el índice interno de \path{components/mppt/include/mppt.h}. El cotejo identifica los siete algoritmos, los archivos de configuración y la versión de fuentes depositada en Git, manteniendo separadas las pruebas de lógica archivadas y los registros experimentales.
+
+\textbf{Alcance del registro temporal (R18).} En \path{datos/8_Bitacora_Ejecucion_Firmware_175_Corridas-v2.csv}, la etiqueta \texttt{Activa\_sin\_detencion\_PWM} describe el estado declarado de la corrida. El firmware (\path{main/main.c}) lleva el ciclo de trabajo a cero ante un fallo de plazo de control o adquisición. Sin mediciones del tiempo de ejecución en el peor caso durante la campaña, F26 no verifica el cumplimiento del plazo de 2 ms en cada ciclo.
+
 \input{validacion_experimental/observacion_8/localizadores_respuesta_8}
 
 \textbf{Estado. Corregida mediante documentación y archivos entregados.} Los diagramas completos, las variantes de ablación, el firmware, los archivos de construcción y configuración y las correspondencias entre estados y código están disponibles en el manuscrito, el repositorio y el paquete complementario adjunto. Las tablas y guías corregidas se identifican en este último, sin atribuirles una publicación remota posterior a la revisión comprobada. La simulación electrónica integral de la Observación 7 conserva su tratamiento separado.

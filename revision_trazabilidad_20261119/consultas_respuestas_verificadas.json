@@ -1,21 +1,21 @@
 {
-  "fecha": "2026-11-30",
+  "fecha": "2026-12-01",
   "repositorio": "https://github.com/Boris0x1/MPPT-50W-ESP32S3",
-  "alcance": "Configuración experimental C5: cotejo de ventanas y revisión documental de la contrastación con el Fluke 87V.",
+  "alcance": "C5 atendida en el alcance documental y condicional declarado. Referencia m2 y alcance temporal de F26 precisados.",
   "documentos": {
     "main": {
       "ruta_pdf": "docs/manuscrito/main.pdf",
       "ruta_fuente": "docs/fuentes_latex/main.tex",
       "paginas": 39,
-      "bytes": 7891694,
-      "sha256": "632556f65ad54d97fc9db011c6956a147ed65f3ba1f7ab5ce05a5ceb69eae3aa"
+      "bytes": 7891646,
+      "sha256": "328f50246da9e4160ab0159bdec7c4d332af10f8c9833fa65b4f70a5c4e44188"
     },
     "Respuestas_observaciones": {
       "ruta_pdf": "docs/respuestas/Respuestas_observaciones.pdf",
       "ruta_fuente": "docs/fuentes_latex/Respuestas_observaciones.tex",
       "paginas": 38,
-      "bytes": 455997,
-      "sha256": "6302c9d0f5d7f783cb2658a0a86b1fada785e197e12c4035bceff89e187b542a"
+      "bytes": 456280,
+      "sha256": "6311d76cbe00daa160919f885a57d7c39df2a62d13df36fa55c3e5389e559482"
     },
     "Suplemento_R9": {
       "ruta_pdf": "docs/suplementos/Suplemento_R9.pdf",
@@ -87,7 +87,7 @@
       "finconsulta": 22
     },
     "M8": {
-      "consulta": 23,
+      "consulta": 24,
       "finconsulta": 25
     },
     "m1": {

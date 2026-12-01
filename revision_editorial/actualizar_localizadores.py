@@ -114,7 +114,7 @@ write('validacion_experimental/observacion_8/localizadores_respuesta_8.tex',ul([
 entries=json.loads((R/'revision_editorial/verificacion.json').read_text(encoding='utf-8'))
 evidence={
  'M1':f'Sección 2.3; ecuación ({number("eq:meng_paso")}), página {page("eq:meng_paso")}.',
- 'M2':f'Sección 2.4; definición de $R_n$ y ecuación ({number("eq:paso_integrado")}), página {page("eq:paso_integrado")}.',
+ 'M2':f'Sección 2.4, página {page("eq:resistencia_nominal")}. La ecuación ({number("eq:resistencia_nominal")}) define $R_n$ y la ecuación ({number("eq:paso_integrado")}) lo utiliza.',
  'M3':f'Resumen, página 1; Tabla {number("tab:planta")}, página {page("tab:planta")}; Tabla {number("tab:remotos")}, página {page("tab:remotos")}; sección 4.5, páginas {page("sec:resultados_ajuste")}--{page("tab:pasos_evaluacion")}; sección 4.6, página {page("tab:ablacion_extension")}.',
  'M4':f'Figura {number("fig:extensiones")}, página {page("fig:extensiones")}; Tabla {number("tab:energia_final")}, página {page("tab:energia_final")}; Tabla {number("tab:pasos_evaluacion")}, página {page("tab:pasos_evaluacion")}.',
  'M5':f'Tabla {number("tab:planta")}, página {page("tab:planta")}; sección 5.1, páginas {method_range}; Tabla {number("tab:componentes_prototipo")}, página {page("tab:componentes_prototipo")}.',

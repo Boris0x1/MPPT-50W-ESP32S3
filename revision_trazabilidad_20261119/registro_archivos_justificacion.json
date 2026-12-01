@@ -806,7 +806,7 @@
     "Observaciones": "M4; M5; C5",
     "Ruta_relativa_proyecto": "validacion_experimental/observacion_4/c5/tabla_C5_configuracion_contrastacion.csv",
     "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_4/c5/tabla_C5_configuracion_contrastacion.csv",
-    "SHA256": "b7d41ccae4069feef186fbecf1ba22553459b24f4f9cd4186cb7e7145b3695d7",
+    "SHA256": "8f542e31ee89f084862d366483d7e865cbf36843aa9f645dfc4e58aebc850cf1",
     "Alcance": "Tabla consolidada de configuración y contraste. Distingue 75 ventanas registradas y 15 curvas completas."
   },
   {
@@ -815,7 +815,7 @@
     "Observaciones": "M4; M5; C5",
     "Ruta_relativa_proyecto": "validacion_experimental/observacion_4/c5/generar_tabla_c5.py",
     "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_4/c5/generar_tabla_c5.py",
-    "SHA256": "ee882de11a9443b0a370fe8c8a7baf098c25c42f47386e4fd26c72aefc1b0dba",
+    "SHA256": "77674d8850f8f1567111c18668089b9d7e853c5607af4b2562ce1f1d00dc57f7",
     "Alcance": "Generador de la tabla experimental a partir de sus fuentes."
   },
   {
@@ -824,8 +824,8 @@
     "Observaciones": "M4; M5; C5",
     "Ruta_relativa_proyecto": "validacion_experimental/observacion_4/c5/verificacion_tabla_C5.json",
     "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_4/c5/verificacion_tabla_C5.json",
-    "SHA256": "1469da0e53954988e1b9dc923e92e06ca57a7b87bc17917e0508cd3ae7341dc8",
-    "Alcance": "Recuentos y revisión del resumen posterior con trazabilidad del Fluke pendiente de verificación."
+    "SHA256": "734183d0c17e1c5cb37cedac217d2f54481cce7e1b3e138f916580a2a0d3ee19",
+    "Alcance": "Recuentos, fuentes y límites de la contrastación funcional y de la documentación metrológica."
   },
   {
     "ID": "F08",

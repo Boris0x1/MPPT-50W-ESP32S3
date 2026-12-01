@@ -13,7 +13,7 @@
     "secciones/04m_incertidumbre_experimental.tex": "c7f1fedc0a8ea9ce7f74ff3eae56a204a5660b4b27f47d4c785990127224adef",
     "figuras/SCH_MPPT_ESP32-S3_2026-11-14.pdf": "582669ae0eea99f065106c574a7035c5485da15292d7283b293b209e69617db5",
     "validacion_experimental/observacion_4/c5/protocolo_banco_declarado.md": "823a40feca28f596b46fc75ab2737375f1e95fea4f989925f1dd4ee303c78908",
-    "validacion_experimental/observacion_4/c5/aclaraciones_metodo.json": "f451d815a494d1f802c8fb74f6f7cd3bb9f85a97cc93cccee8cbf3c7f3358678"
+    "validacion_experimental/observacion_4/c5/aclaraciones_metodo.json": "cfdae2cac22095602929a1beb866903d6e8601ab64822f79e96ec9485ad926bc"
   },
   "evidence_map": {
     "F1": [
@@ -67,18 +67,6 @@
   "missing_method_fields": [],
   "calibration_traceability_documented": false,
   "contrast_scope": "Verificación funcional de rango; sin calibración certificada",
-  "calibration_summary_review": {
-    "review_date": "2026-11-30",
-    "file": "paquete_subsanacion_v4_9_Certificado_Calibracion_Fluke87V_y_Trazabilidad_C5.csv",
-    "sha256": "8a869abc308afe5997bb51521bd15c911e52e7b120d8cd2accabda315bafd14c",
-    "reported_voltage_points": 5,
-    "reported_current_points": 5,
-    "indication_errors_arithmetically_matching": 10,
-    "accreditation_code_as_reported": "LE-042",
-    "scope_directory": "https://www.inacal.gob.pe/acreditacion/categoria/lab-ensayo-alcances-empresa",
-    "code_directory_match": "Laboratorio Louis Pasteur S.R.Ltda. (ensayo)",
-    "finding": "Se cotejó la aritmética del resumen. Pendientes el certificado emitido, el alcance de calibración y el vínculo con la contrastación y la caracterización registradas."
-  },
   "contemporaneous_LED_or_load_log_provided": false,
   "source_csvs_modified": false,
   "new_experiments": false,

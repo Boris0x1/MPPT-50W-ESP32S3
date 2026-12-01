@@ -86,7 +86,6 @@ report={'date':'2026-11-18','source_files':{n:sha(R/n) for names in sources.valu
  'source_counts':{'campaign':len(campaign),'static_pairs':len(static),'thermal_cases':len(thermal),'blocks':len(blocks),'block_window_entries':window_count,'IV_curves_archived':len(curve_points),'IV_points':len(iv),'windows_reported_as_scaled':scaled_windows},
  'row_count':len(rows),'missing_method_fields':[k for k in ['illumination_tex','load_tex','calibration_traceability_tex'] if k not in clarifications],
  'calibration_traceability_documented':False,'contrast_scope':'Verificación funcional de rango; sin calibración certificada',
- 'calibration_summary_review':clarifications.get('calibration_summary_review'),
  'contemporaneous_LED_or_load_log_provided':False,
  'source_csvs_modified':False,'new_experiments':False,'new_simulations':False}
 (H/'verificacion_tabla_C5.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
