@@ -3,7 +3,22 @@
 \section*{Observación mayor 7. Documentación eléctrica y simulación electrónica del prototipo}
 \textbf{Observación.} El evaluador solicitó esquemático, BOM, netlist y documentación de interfaces, junto con una simulación electrónica ejecutable, inicialmente planteada en Proteus, CirKit Designer o un entorno equivalente.
 
-\textbf{Montaje auxiliar en Proteus (F27).} Se incorpora \path{simulacion/proteus/Boost_ESP32_DevKitC_Compartir.zip}, con el proyecto editable, el binario y las bibliotecas del panel. El montaje usa ESP32 DevKitC, INA219AID e IR2101. El binario configura PWM fijo de 75 kHz en GPIO18, mientras que la captura conecta LIN a GPIO13. Queda por verificar el accionamiento del Boost con la asignación coherente y las trazas de ejecución. El \path{simulacion/proteus/README.md} documenta la configuración y las dependencias.
+\textbf{Ejecución en Proteus (F27).} Se ejecutó el proyecto corregido en Proteus 8.13 SP0 (Build 31525), con ESP32 DevKitC V4 de Electronics Tree 1.1.2 y motor de emulación 1.1.0. El GPIO13 entrega el PWM de LEDC a LIN, con \(75~\mathrm{kHz}\) configurados y \(74{,}906~\mathrm{kHz}\) informados por el motor. El INA219AID entrega tensión y corriente mediante I\textsuperscript{2}C (GPIO27/SCL y GPIO26/SDA) y un shunt de \(0{,}05~\Omega\). La variante con IR2101, alimentado a 12 V, presentó pulsos en LIN y dejó LO sin conmutar. La telemetría registró \(21{,}204~\mathrm{V}\), \(1{,}036~\mathrm{A}\) y \(21{,}959~\mathrm{W}\), con consigna final de \(0{,}396\).
+
+\textbf{Prueba de aislamiento.} Al colocar un driver ideal en la ruta de compuerta, el Boost conmutó y la salida alcanzó \(23{,}88~\mathrm{V}\) en una captura puntual. Con P\&O a 2 ms se observó un máximo transitorio de \(49{,}52~\mathrm{W}\), seguido de una caída. Una variante con adquisición cada 2 ms, promedio de las últimas cinco lecturas y perturbación cada 20 ms mantuvo \(49{,}86~\mathrm{W}\) de media de 58 a 498 ms de tiempo de control, con duty entre \(0{,}400\) y \(0{,}424\). La salida fue de \(31{,}38~\mathrm{V}\) en una captura puntual y el cociente energético fue de 99,73\% frente al máximo del modelo a STC. El Apéndice F presenta las corridas y distingue el driver ideal, el IR2101 simulado y el IR2110 del prototipo. Los circuitos editables, fuentes, binarios, registros UART, CSV y huellas se consultan en \path{simulacion/proteus/ejecucion_M7/}.
+
+\begin{center}\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+Función & Prototipo ensayado & Montaje auxiliar en Proteus \\
+\midrule
+Control y PWM & ESP32-S3, MCPWM & ESP32 DevKitC emulado, LEDC \\
+Medición I\textsuperscript{2}C & INA226, shunt de \(0{,}01~\Omega\) & INA219AID, shunt de \(0{,}05~\Omega\) \\
+Etapa de compuerta & IR2110 y 2SK2698 & IR2101 o fuente E1, IRF540N \\
+Planta fotovoltaica & Panel físico de 50 W & ZY50M2C-36 (SPICE a STC fijas) \\
+\bottomrule
+\end{tabular}
+\end{center}
 
 \textbf{Modelos funcionales disponibles.} Se entregan \path{simulacion/modelos/MPPT_50W_Unificado.slx}, \path{MPPT_50W_Extendido.slx} y \path{MPPT_50W_Combinacion_Mejorada.slx}, los dos últimos en la misma carpeta, junto con sus núcleos MATLAB y perfiles (F08). \path{reproducibilidad/scripts/preparar_simulacion.m} prepara copias de trabajo con el código y la configuración de cada controlador; \path{ejecutar_caso.m} permite ejecutar y guardar una corrida numérica. La planta conmutada representa el panel, el Boost, la adquisición y la actuación de duty bajo los parámetros numéricos declarados.
 
@@ -14,7 +29,7 @@
 \textbf{Ubicación en el manuscrito.}
 \input{validacion_experimental/observacion_7/localizadores_respuesta_7}
 
-\textbf{Estado. Observación mayor 7 parcialmente atendida.} M7.a cuenta con la documentación eléctrica solicitada. F27 añade un proyecto auxiliar para M7.b, cuya consigna fija y lecturas ADC tienen un alcance distinto al del prototipo. Sigue pendiente la simulación electrónica ejecutable con ESP32-S3, INA226 por I\textsuperscript{2}C, control MPPT, MCPWM e IR2110. Para M7.c se documentaron la configuración y las dependencias del montaje auxiliar. El registro y los resultados reproducibles de la simulación integrada siguen pendientes.
+\textbf{Estado.} M7.a cuenta con la documentación eléctrica solicitada. M7.b incorpora un circuito auxiliar ejecutable y una prueba de lazo cerrado con driver ideal. M7.c cuenta con configuración, trazas y registros de las tres ejecuciones. La verificación integrada del driver real y de los periféricos ESP32-S3, INA226 y MCPWM sigue pendiente.
 
 \input{revision_trazabilidad_20261119/evidencias_M7}
 

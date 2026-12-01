@@ -1,12 +1,19 @@
 \clearpage
 \section{Montaje auxiliar del convertidor Boost en Proteus}\label{anexo:montaje_proteus}
 
-El proyecto de la Fig.~\ref{fig:anexo_proteus} se preparó en Proteus 8.13 con ESP32 DevKitC, INA219AID, IR2101, IRF540N y un panel representado por un modelo SPICE de diodo único a irradiancia fija. La carga es de \SI{20}{\ohm}. El binario enlazado configura PWM fijo de \SI{75}{kHz} con ciclo de trabajo nominal del \SI{50}{\percent} en GPIO18 y registra lecturas de los ADC GPIO34 y GPIO35. En la captura, la entrada LIN del IR2101 se conecta a GPIO13. El programa de prueba carece de adquisición I\textsuperscript{2}C y de lógica MPPT. La Tabla~\ref{tab:componentes_prototipo} identifica los componentes del prototipo físico. F27 reúne el proyecto, el binario, las bibliotecas del panel y las instrucciones del montaje auxiliar.
+Se ejecutó el Boost auxiliar en Proteus 8.13 SP0 con un ESP32 DevKitC emulado por QEMU, INA219AID por I\textsuperscript{2}C y el modelo SPICE ZY50M2C-36 del panel a STC fijas. La etapa utiliza IRF540N, diodo 6TQ045, un inductor de \SI{220}{\micro\henry} y carga de \SI{20}{\ohm}. Se corrigieron el GPIO13 del PWM, el cableado del IR2101 y las resistencias del bus. Se verificó recepción UART0 de las lecturas del INA219 y pulsos en LIN. En esta corrida, LO permaneció sin conmutación y la potencia fue de \SI{21.959}{\watt}.
+
+El Boost conmutó al sustituir el IR2101 por una fuente controlada ideal (Fig.~\ref{fig:anexo_proteus}). La actualización de P\&O cada \SI{2}{\milli\second} llevó la potencia transitoriamente a \SI{49.52}{\watt}, seguida de una caída. Con adquisición cada \SI{2}{\milli\second} y perturbación cada \SI{20}{\milli\second}, la potencia media fue de \SI{49.86}{\watt} entre \SI{58}{\milli\second} y \SI{498}{\milli\second} de tiempo de control. El cociente energético fue de \SI{99.73}{\percent} respecto del máximo de \SI{50.0067}{\watt} calculado para el modelo del panel. Se midieron \SI{31.38}{\volt} en una captura puntual de salida. En la corrida promediada, las medidas de tensión y corriente se leen en instantes sucesivos. Sus productos pueden superar ligeramente la referencia estática del modelo. La Fig.~\ref{fig:proteus_uart} muestra las muestras de potencia y duty de estas pruebas. F27 conserva los proyectos Proteus, su configuración, fuentes, binarios, capturas y registros. La simulación con ESP32 clásico, INA219AID, LEDC y driver ideal complementa el lazo numérico y las mediciones físicas. La evaluación integrada del ESP32-S3, INA226, MCPWM e IR2110 requiere evidencia adicional.
 
 \setcounter{figure}{0}
 \renewcommand{\thefigure}{F.\arabic{figure}}
 \renewcommand{\theHfigure}{F.\arabic{figure}}
 \begin{figure}[!ht]\centering
-\includegraphics[width=.87\linewidth,height=.74\textheight,keepaspectratio]{modelo_proteus/Proteus_Boost_ESP32_DevKitC.png}
-\caption{Esquemático del montaje auxiliar en Proteus. Se muestran el modelo fotovoltaico, el sensor INA219AID, el ESP32 DevKitC, el driver IR2101 y la etapa Boost con una carga de \SI{20}{\ohm}.}\label{fig:anexo_proteus}
+\includegraphics[width=.87\linewidth,height=.74\textheight,keepaspectratio]{modelo_proteus/Proteus_M7_Boost_Instrumentado.pdf}
+\caption{Montaje auxiliar ejecutado en Proteus con accionamiento ideal E1. R4 y R5 corresponden a los pull-ups de \SI{4.7}{\kilo\ohm}. Se muestran el osciloscopio y el terminal de telemetría.}\label{fig:anexo_proteus}
+\end{figure}
+
+\begin{figure}[!ht]\centering
+\includegraphics[width=.99\linewidth]{modelo_proteus/Proteus_M7_Telemetria.pdf}
+\caption{Potencia fotovoltaica y ciclo de trabajo registrado por UART0 en Proteus. La línea horizontal indica el máximo del modelo del panel a STC. Los marcadores corresponden a tramas archivadas.}\label{fig:proteus_uart}
 \end{figure}

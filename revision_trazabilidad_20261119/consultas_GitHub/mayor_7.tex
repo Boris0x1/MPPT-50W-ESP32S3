@@ -1,8 +1,8 @@
 \Needspace{6\baselineskip}\label{consulta:M7}\par\textbf{Cómo llegar a los archivos en GitHub y qué comprobar.}\par\nopagebreak
-\textit{Los archivos documentan el montaje auxiliar en Proteus, el diseño físico y la comprobación funcional en Simulink. La simulación electrónica integrada del prototipo y sus resultados permanecen pendientes.}\par
+\textit{Los archivos incluyen las ejecuciones auxiliares de Proteus, la documentación física y la comprobación funcional en Simulink.}\par
 \begin{enumerate}\setlength{\itemsep}{4pt}\setlength{\parsep}{3pt}
 \item Abra el repositorio \url{https://github.com/Boris0x1/MPPT-50W-ESP32S3}. Para descargar todos los archivos, pulse \textit{Code} y luego \textit{Download ZIP}; descomprima el archivo conservando sus carpetas. Para descargar un archivo individual, ábralo y pulse \textit{Download raw file}. Los pasos siguientes parten de la raíz del repositorio.
-\item Abra \href{https://github.com/Boris0x1/MPPT-50W-ESP32S3/tree/main/simulacion/proteus}{\nolinkurl{simulacion/proteus/}}. Descargue \path{Boost_ESP32_DevKitC_Compartir.zip} y consulte \path{README.md} para las dependencias, la configuración y los pasos de reproducción. La captura original está en \path{figuras/modelo_proteus/Proteus_Boost_ESP32_DevKitC.png}.
+\item Abra \href{https://github.com/Boris0x1/MPPT-50W-ESP32S3/tree/main/simulacion/proteus}{\nolinkurl{simulacion/proteus/}}. Entre en \path{ejecucion_M7/} y consulte \path{README.md}. Abra \path{ir2101/}, \path{driver_ideal/} o \path{driver_ideal_promediado/}, descargue el proyecto \path{Boost_ESP32_DevKitC.pdsprj}, el binario y los archivos del panel de la misma carpeta. Consulte \path{telemetria.csv}, \path{esp32model_ESP1.log} y \path{osciloscopio.jpg} de cada variante. Consulte parámetros y huellas en \path{verificacion_proteus_M7.json}.
 \item Regrese a la raíz del repositorio.
 \item Abra la carpeta \path{simulacion}.
 \item Abra la carpeta \path{modelos}.

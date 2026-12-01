@@ -280,6 +280,54 @@ M6
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/manuscrito/main.pdf
 
 M7
+- simulacion/proteus/ejecucion_M7/README.md
+  Dependencias, conexiones y procedimiento para repetir los ensayos.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/README.md
+- simulacion/proteus/ejecucion_M7/verificacion_proteus_M7.json
+  Configuración, estadísticas de telemetría y huellas SHA-256.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/verificacion_proteus_M7.json
+- figuras/modelo_proteus/Proteus_M7_Telemetria.pdf
+  Gráfica construida a partir de tramas UART de Proteus.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/figuras/modelo_proteus/Proteus_M7_Telemetria.pdf
+- figuras/modelo_proteus/Proteus_M7_Boost_Instrumentado.pdf
+  Esquema exportado desde el proyecto Proteus ejecutado con E1.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/figuras/modelo_proteus/Proteus_M7_Boost_Instrumentado.pdf
+- simulacion/proteus/ejecucion_M7/ir2101/Boost_ESP32_DevKitC.pdsprj
+  Circuito editable ejecutado en Proteus 8.13.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/ir2101/Boost_ESP32_DevKitC.pdsprj
+- simulacion/proteus/ejecucion_M7/ir2101/telemetria.csv
+  Tramas UART0 con tiempo, medidas del INA219AID y duty.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/ir2101/telemetria.csv
+- simulacion/proteus/ejecucion_M7/ir2101/esp32model_ESP1.log
+  Registro UART0 del modelo ESP32 durante la ejecución.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/ir2101/esp32model_ESP1.log
+- simulacion/proteus/ejecucion_M7/ir2101/osciloscopio.jpg
+  Captura de las señales eléctricas del circuito auxiliar.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/ir2101/osciloscopio.jpg
+- simulacion/proteus/ejecucion_M7/driver_ideal/Boost_ESP32_DevKitC.pdsprj
+  Circuito editable ejecutado en Proteus 8.13.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/driver_ideal/Boost_ESP32_DevKitC.pdsprj
+- simulacion/proteus/ejecucion_M7/driver_ideal/telemetria.csv
+  Tramas UART0 con tiempo, medidas del INA219AID y duty.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/driver_ideal/telemetria.csv
+- simulacion/proteus/ejecucion_M7/driver_ideal/esp32model_ESP1.log
+  Registro UART0 del modelo ESP32 durante la ejecución.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/driver_ideal/esp32model_ESP1.log
+- simulacion/proteus/ejecucion_M7/driver_ideal/osciloscopio.jpg
+  Captura de las señales eléctricas del circuito auxiliar.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/driver_ideal/osciloscopio.jpg
+- simulacion/proteus/ejecucion_M7/driver_ideal_promediado/Boost_ESP32_DevKitC.pdsprj
+  Circuito editable ejecutado en Proteus 8.13.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/driver_ideal_promediado/Boost_ESP32_DevKitC.pdsprj
+- simulacion/proteus/ejecucion_M7/driver_ideal_promediado/telemetria.csv
+  Tramas UART0 con tiempo, medidas del INA219AID y duty.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/driver_ideal_promediado/telemetria.csv
+- simulacion/proteus/ejecucion_M7/driver_ideal_promediado/esp32model_ESP1.log
+  Registro UART0 del modelo ESP32 durante la ejecución.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/driver_ideal_promediado/esp32model_ESP1.log
+- simulacion/proteus/ejecucion_M7/driver_ideal_promediado/osciloscopio.jpg
+  Captura de las señales eléctricas del circuito auxiliar.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/driver_ideal_promediado/osciloscopio.jpg
 - simulacion/proteus/Boost_ESP32_DevKitC_Compartir.zip
   Proyecto auxiliar de Proteus 8.13 con binario MicroPython y bibliotecas del panel.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/Boost_ESP32_DevKitC_Compartir.zip
@@ -287,7 +335,7 @@ M7
   Identifica dependencias, configuración y alcance verificado por inspección.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/README.md
 - figuras/modelo_proteus/Proteus_Boost_ESP32_DevKitC.png
-  Captura original del esquema auxiliar, reproducida en la figura F.1.
+  Captura del montaje de partida recibido antes de las correcciones.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/figuras/modelo_proteus/Proteus_Boost_ESP32_DevKitC.png
 - simulacion/modelos/MPPT_50W_Unificado.slx
   Modelo ejecutable de la planta y los controladores del banco de referencia.

@@ -1,0 +1,230 @@
+{
+  "fecha_ejecucion": "2026-12-01",
+  "proteus": "8.13 SP0 Build 31525 Professional",
+  "modelo_esp32_devkitc_v4": "Electronics Tree 1.1.2",
+  "motor_etree_esp32": "1.1.0",
+  "micro_python": "1.26.1 ESP32 clásico",
+  "pwm_configurado_hz": 75000,
+  "periodo_adquisicion_nominal_ms": 2,
+  "referencia_mpp_STC": {
+    "V": 18.250609027255496,
+    "A": 2.740000411865262,
+    "W": 50.00667625147193
+  },
+  "alcance": {
+    "ir2101": "LIN con PWM y LO sin conmutación en la captura. Cierre de lazo no demostrado.",
+    "driver_ideal": "La fuente E1 sustituye el IR2101; captura puntual Vout de 23.88 V en C.",
+    "driver_ideal_promediado": "Variante con E1 y perturbación cada diez muestras; V e I promediados sobre las últimas cinco muestras de cada ventana. Captura puntual Vout de 31.38 V en C."
+  },
+  "paso_interfaz_us": 10,
+  "configuracion": {
+    "controlador": "P&O, arranque 0.40, incremento 0.004, límite 716/1024",
+    "pwm": "LEDC GPIO13",
+    "ina219": "I2C 0x40, GPIO27 SCL y GPIO26 SDA, 400 kHz nominales, pull-ups 4.7 kΩ a 3.3 V, shunt 0.05 Ω",
+    "planta": "ZY50M2C-36 de un diodo a STC fijas, IRF540N, 6TQ045, 220 µH, 1000 µF / 110 µF, 20 Ω",
+    "uart": "UART0 a Virtual Terminal, 115200 8N1, una trama CSV por diez ciclos"
+  },
+  "casos": {
+    "ir2101": {
+      "complete_uart_frames": 25,
+      "window_frames": 22,
+      "window_t_ms": [
+        59.998,
+        479.998
+      ],
+      "window_statistics": {
+        "V_pv_V": {
+          "min": 21.20378,
+          "mean": 21.20378,
+          "max": 21.20378
+        },
+        "I_pv_A": {
+          "min": 1.0356,
+          "mean": 1.0356,
+          "max": 1.0356
+        },
+        "P_pv_W": {
+          "min": 21.95864,
+          "mean": 21.95864,
+          "max": 21.95864
+        },
+        "duty": {
+          "min": 0.396,
+          "mean": 0.396,
+          "max": 0.396
+        }
+      },
+      "eta_mppt_en_ventana_pct": 43.911416726788865,
+      "pico_telemetria": {
+        "t_proteus_s": "0.412075",
+        "step": "0",
+        "t_ms": "0.004",
+        "V_pv_V": "21.20378",
+        "I_pv_A": "1.03560",
+        "P_pv_W": "21.95864",
+        "duty": "0.400000",
+        "algo": "PO"
+      },
+      "periodo_perturbacion_nominal_ms": 2,
+      "intervalo_total_ms": [
+        0.004,
+        479.998
+      ],
+      "hash_registro_motor_original": "bfc9a7876ce018650fb4f0253c49a8591cab106c5cfa209e4d729d3e6e649581",
+      "hash_registro_uart_original": "39b0bc563759346ca11a9272707cf950f35599e2856260aef4287a65a82a5e89",
+      "frecuencia_pwm_reportada_hz": [
+        74906
+      ]
+    },
+    "driver_ideal": {
+      "complete_uart_frames": 25,
+      "window_frames": 22,
+      "window_t_ms": [
+        59.998,
+        479.998
+      ],
+      "window_statistics": {
+        "V_pv_V": {
+          "min": 19.28496,
+          "mean": 20.331152727272727,
+          "max": 21.08552
+        },
+        "I_pv_A": {
+          "min": 1.0876,
+          "mean": 1.6557818181818182,
+          "max": 2.4648
+        },
+        "P_pv_W": {
+          "min": 22.82479,
+          "mean": 33.442296363636366,
+          "max": 47.57862
+        },
+        "duty": {
+          "min": 0.036,
+          "mean": 0.18836363636363637,
+          "max": 0.364
+        }
+      },
+      "eta_mppt_en_ventana_pct": 66.70811371229563,
+      "pico_telemetria": {
+        "t_proteus_s": "0.449242",
+        "step": "20",
+        "t_ms": "39.998",
+        "V_pv_V": "18.74011",
+        "I_pv_A": "2.64220",
+        "P_pv_W": "49.51512",
+        "duty": "0.404000",
+        "algo": "PO"
+      },
+      "periodo_perturbacion_nominal_ms": 2,
+      "intervalo_total_ms": [
+        0.005,
+        479.998
+      ],
+      "hash_registro_motor_original": "e1fb52939942b6185d93b5137c6a2e4a7bebfdd1a3843e22223f438ea625a55a",
+      "hash_registro_uart_original": "fc2c8380e92c5afd0e014d76838de1e9c359087a84bc2648c6145fe085b3d47b",
+      "frecuencia_pwm_reportada_hz": [
+        74906
+      ]
+    },
+    "driver_ideal_promediado": {
+      "complete_uart_frames": 25,
+      "window_frames": 23,
+      "window_t_ms": [
+        57.998,
+        497.997
+      ],
+      "window_statistics": {
+        "V_pv_V": {
+          "min": 18.057,
+          "mean": 18.31176652173913,
+          "max": 18.62497
+        },
+        "I_pv_A": {
+          "min": 2.64332,
+          "mean": 2.7229634782608696,
+          "max": 2.75596
+        },
+        "P_pv_W": {
+          "min": 49.23174,
+          "mean": 49.858657826086954,
+          "max": 50.14309
+        },
+        "duty": {
+          "min": 0.4,
+          "mean": 0.4154782608695652,
+          "max": 0.424
+        }
+      },
+      "eta_mppt_en_ventana_pct": 99.73226676699286,
+      "pico_telemetria": {
+        "t_proteus_s": "0.747909",
+        "step": "169",
+        "t_ms": "337.998",
+        "V_pv_V": "18.38279",
+        "I_pv_A": "2.72772",
+        "P_pv_W": "50.14309",
+        "duty": "0.416000",
+        "algo": "PO"
+      },
+      "periodo_perturbacion_nominal_ms": 20,
+      "intervalo_total_ms": [
+        17.997,
+        497.997
+      ],
+      "hash_registro_motor_original": "65d7f4832bdbd36548085d5793deb30045b3ca7a4f9168d0fd6e7ce270f239d0",
+      "hash_registro_uart_original": "c5ae783e88260cf8bdfc03657fb3e46b2e25c4ceb0334eb9a94d025640941077",
+      "frecuencia_pwm_reportada_hz": [
+        74906
+      ]
+    }
+  },
+  "lecturas_osciloscopio": {
+    "driver_ideal": {
+      "canal": "C",
+      "Vout_V": 23.88,
+      "tipo": "lectura puntual"
+    },
+    "driver_ideal_promediado": {
+      "canal": "C",
+      "Vout_V": 31.38,
+      "tipo": "lectura puntual"
+    }
+  },
+  "biblioteca_y_motor": {
+    "library_zip_sha256": "92f4f77a5f53fe0984b30d06e32cadbb80b8c988af256ec1dbb2fd5670e187ec",
+    "engine_zip_sha256": "3933c9ab3a6ace08ecd34e029efc9b7362c032d86a0a2e76c4ee1693b68fc7d9"
+  },
+  "binario_base_zip_sha256": "9b6ff85cf5a2b781c038f358d2d5648092d554629fed7df37421ca0a15c5f968",
+  "sha256": {
+    "driver_ideal/Boost_ESP32_DevKitC.pdsprj": "b4695277bbab57035d9e407e3577653650a3dc2b6489d6e5433018dd9501314e",
+    "driver_ideal/ESP32_mppt_po.merged.bin": "9b7baf14a64ea7829d4edead4df629359148c6662343d255f0b95a5d0ca7c7be",
+    "driver_ideal/esp32model_ESP1.log": "5bcdf6028b6f420bf97f110f15ea1fcb32b4aec17af761b3078f9947b9b596c5",
+    "driver_ideal/etree-esp32_ESP1.log": "709f0df30356e798290410f02d90c48745a44962f4017b6d56d33b3dc5050463",
+    "driver_ideal/osciloscopio.jpg": "a642ffccc8590b78a3542b8251d7d3554ac28327b0c08b4377f84eeb3e56e13b",
+    "driver_ideal/PANEL_ZY50M2C.LIB": "1a7f373e52bed10eaddd260f968ec51c8395fc8fd4051cf0c8c1a8eadad75541",
+    "driver_ideal/telemetria.csv": "1d6fcbecbbfcb345dcfda66f7d1a9bf019015e2e77baa8e6dfd1df89437430e7",
+    "driver_ideal/ZY50M2C-36.lib": "e0725a568b15567a049249da615019629649e4f39aca53c5b421016ff8ad57bc",
+    "driver_ideal_promediado/Boost_ESP32_DevKitC.pdsprj": "ab26dc365fc55bf788d93c0155601dc364d6bbdd56b12be7dad1f0607468737a",
+    "driver_ideal_promediado/ESP32_mppt_po_promediado.merged.bin": "151901345ca5590a482b022e2532ad8995f7c87b2e57a6178cf81946b35013c5",
+    "driver_ideal_promediado/esp32model_ESP1.log": "2836637530994051597a054958112a780cd61f8b880d10199f602745b2c0640d",
+    "driver_ideal_promediado/etree-esp32_ESP1.log": "b8db7b85d6cfd366ee2551f5774fce0e05132371ae3cb65e4775459f859dfebd",
+    "driver_ideal_promediado/osciloscopio.jpg": "de5a244f5a7ffc808e6fa92c42f1ccbf6884a604fd93f2a36619729de3289bb5",
+    "driver_ideal_promediado/PANEL_ZY50M2C.LIB": "1a7f373e52bed10eaddd260f968ec51c8395fc8fd4051cf0c8c1a8eadad75541",
+    "driver_ideal_promediado/telemetria.csv": "c8f61d64cde62e288f18e35e4bae9da354bad2620f4df9626bda81349a29459b",
+    "driver_ideal_promediado/ZY50M2C-36.lib": "e0725a568b15567a049249da615019629649e4f39aca53c5b421016ff8ad57bc",
+    "empaquetar_firmware.py": "08e31b7cb205501bd17d9c8137f07e69c3498c61b098af1fa987409401b31a1b",
+    "graficar_telemetria.py": "bc757df8db860654eb605eb5270ab7fe217da95e58fc8268466aa6656f1997d6",
+    "ir2101/Boost_ESP32_DevKitC.pdsprj": "6c9247c70d0dc134246412b201d0f87ea67b0434c12daf54fd34cd1859145cf0",
+    "ir2101/ESP32_mppt_po.merged.bin": "9b7baf14a64ea7829d4edead4df629359148c6662343d255f0b95a5d0ca7c7be",
+    "ir2101/esp32model_ESP1.log": "c1dd6d9142f294f650026b8a87960fce1125abd97d6edf071828dcba1711dc1f",
+    "ir2101/etree-esp32_ESP1.log": "b753d84140a88ac34b95583a29ee74761f22ed7d8a7fb2e128db3b182fa55223",
+    "ir2101/osciloscopio.jpg": "d011db3709b2b0b62b14d85be16daa54610c71bb8e77dd96e2b7cb42879e60f3",
+    "ir2101/PANEL_ZY50M2C.LIB": "1a7f373e52bed10eaddd260f968ec51c8395fc8fd4051cf0c8c1a8eadad75541",
+    "ir2101/telemetria.csv": "464a1eac87367e4f637af9e1796ffa3a897803cffe2bb9ec891c3fc1cde0f2bf",
+    "ir2101/ZY50M2C-36.lib": "e0725a568b15567a049249da615019629649e4f39aca53c5b421016ff8ad57bc",
+    "main.py": "53dd862d9f62d39b64b64f8373c7791c54152f8747d91528bb92aca9ccbd7a75",
+    "main_promediado.py": "23eb74baf02c7f6fa495f2852182f6c8d9ebeb84a115979fe7b499bf6439b7e7",
+    "procesar_uart.py": "c2c745b49e558a00f81311381fcc85c220c6aac9dd0580046210495f7d0707ba"
+  }
+}

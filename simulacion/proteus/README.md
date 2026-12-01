@@ -1,6 +1,8 @@
 # Montaje auxiliar del convertidor Boost en Proteus
 
-[Descargar el ZIP original](Boost_ESP32_DevKitC_Compartir.zip). Su SHA-256 es `9b6ff85cf5a2b781c038f358d2d5648092d554629fed7df37421ca0a15c5f968`. La [captura del esquemático](../../figuras/modelo_proteus/Proteus_Boost_ESP32_DevKitC.png) se incluye en el Apéndice F del [manuscrito](../../docs/manuscrito/main.pdf).
+La [ejecución documentada de M7](ejecucion_M7/) reúne los proyectos corregidos de Proteus 8.13, fuentes, binarios, registros UART, capturas y huellas. El ZIP de esta página corresponde al montaje recibido antes de esas correcciones.
+
+[Descargar el ZIP original](Boost_ESP32_DevKitC_Compartir.zip). Su SHA-256 es `9b6ff85cf5a2b781c038f358d2d5648092d554629fed7df37421ca0a15c5f968`. La [captura de partida](../../figuras/modelo_proteus/Proteus_Boost_ESP32_DevKitC.png) conserva ese diseño. El Apéndice F del [manuscrito](../../docs/manuscrito/main.pdf) muestra el esquema corregido con el driver ideal y las tres corridas auxiliares.
 
 | Archivo del ZIP | Función |
 | --- | --- |
@@ -21,6 +23,6 @@
 
 La inspección del proyecto identifica INA219AID, IR2101, IRF540N, 6TQ045, un inductor de 220 µH y una carga de 20 Ω. El programa guardado en la imagen configura el PWM de GPIO18 a 75 kHz con `duty_u16=32768` y registra los ADC GPIO34 y GPIO35. Es una consigna fija. El programa archivado carece de transacciones I²C con el sensor y de control MPPT en lazo cerrado.
 
-El prototipo de la campaña experimental utiliza ESP32-S3, INA226, MCPWM, IR2110 y 2SK2698. El material de esta carpeta documenta un montaje auxiliar. La entrega incluye la captura del esquemático. La apertura y ejecución en Proteus quedan por verificar con su entorno y sus dependencias. Se requieren el registro de ejecución y las trazas para verificar el comportamiento temporal.
+El prototipo de la campaña experimental utiliza ESP32-S3, INA226, MCPWM, IR2110 y 2SK2698. El ZIP recibido documenta el montaje auxiliar previo al alineamiento de pines y a la incorporación del lazo P&O. Los resultados de las correcciones y su alcance se documentan en la [carpeta de ejecución](ejecucion_M7/).
 
 En la captura, la entrada LIN del IR2101 está unida a GPIO13. El binario asigna el PWM a GPIO18. Para comprobar el accionamiento, primero hay que hacer coincidir la salida PWM configurada con el pin conectado a LIN y luego verificar ambas señales en Proteus.

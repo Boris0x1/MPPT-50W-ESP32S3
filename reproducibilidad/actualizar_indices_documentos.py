@@ -62,7 +62,7 @@ for directory in [N,I]:
 info={}
 for stem in STEMS:
     p=pdf(stem);info[stem]=dict(ruta_pdf=p.relative_to(R).as_posix(),ruta_fuente=fuente(stem).relative_to(R).as_posix(),paginas=len(PdfReader(p).pages),bytes=p.stat().st_size,sha256=sha(p))
-state=dict(fecha='2026-12-01',repositorio=URL,alcance='Incorporación del montaje auxiliar de Proteus como evidencia de M7. La ejecución del montaje y la simulación integrada del prototipo siguen pendientes de verificación.',documentos=info,paginas_guias=ranges,paginas_respuestas=starts,referencias_de_consulta=len(refs),rutas_distintas=len(set(row['Ruta_relativa_repositorio'] for row in refs)),archivos_catalogados=len(index))
+state=dict(fecha='2026-12-01',repositorio=URL,alcance='Ejecuciones auxiliares de Proteus para M7 con trazas, firmware y alcance documentado. La simulación integrada del prototipo físico sigue pendiente.',documentos=info,paginas_guias=ranges,paginas_respuestas=starts,referencias_de_consulta=len(refs),rutas_distintas=len(set(row['Ruta_relativa_repositorio'] for row in refs)),archivos_catalogados=len(index))
 for path in [N/'consultas_respuestas_verificadas.json',N/'verificacion_revision_final.json',I/'verificacion_entrega_github.json']:
     path.write_text(json.dumps(state,ensure_ascii=False,indent=2),encoding='utf8')
 inventory=I/'Inventario_SHA256.csv'

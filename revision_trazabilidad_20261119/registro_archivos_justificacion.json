@@ -950,7 +950,7 @@
     "Observaciones": "M7",
     "Ruta_relativa_proyecto": "simulacion/proteus/README.md",
     "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/README.md",
-    "SHA256": "8670e180080b2eaaada9d324dd1bedce92f8c39af0ea0d217d6e59151efbb557",
+    "SHA256": "47964b34b9a9c2bfd0a87c60202e7bcfe27e51624ef379bfa94b14c45cc724f3",
     "Alcance": "Identifica dependencias, configuración y alcance verificado por inspección."
   },
   {
@@ -960,6 +960,150 @@
     "Ruta_relativa_proyecto": "figuras/modelo_proteus/Proteus_Boost_ESP32_DevKitC.png",
     "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/figuras/modelo_proteus/Proteus_Boost_ESP32_DevKitC.png",
     "SHA256": "c20b4b1f64db6759b3b090ec5f3d152bb3565292bd5fb66bc00c30364bf85a69",
-    "Alcance": "Captura original del esquema auxiliar, reproducida en la figura F.1."
+    "Alcance": "Captura del montaje de partida recibido antes de las correcciones."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Ejecuciones auxiliares en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/README.md",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/README.md",
+    "SHA256": "1658aa2a16869aa09af15c43d016d9a300563ab5cf96b30a0415b0b51a508317",
+    "Alcance": "Dependencias, conexiones y procedimiento para repetir los ensayos."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Ejecuciones auxiliares en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/verificacion_proteus_M7.json",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/verificacion_proteus_M7.json",
+    "SHA256": "d9eab2554ef1ccef3c3ce091d181b6c78553abe228f57d6da0cdf24db375f929",
+    "Alcance": "Configuración, estadísticas de telemetría y huellas SHA-256."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Ejecuciones auxiliares en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "figuras/modelo_proteus/Proteus_M7_Telemetria.pdf",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/figuras/modelo_proteus/Proteus_M7_Telemetria.pdf",
+    "SHA256": "71cf0f6612bb2ae7fd0b3d924d69e847581b8a71a96e80bbb824155b5275cfc9",
+    "Alcance": "Gráfica construida a partir de tramas UART de Proteus."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Ejecuciones auxiliares en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "figuras/modelo_proteus/Proteus_M7_Boost_Instrumentado.pdf",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/figuras/modelo_proteus/Proteus_M7_Boost_Instrumentado.pdf",
+    "SHA256": "e24a192c991f2e5af5cd29af41eb7a865413b84b897f1d55b96d1d2c757cf903",
+    "Alcance": "Esquema exportado desde el proyecto Proteus ejecutado con E1."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Ejecuciones auxiliares en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/ir2101/Boost_ESP32_DevKitC.pdsprj",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/ir2101/Boost_ESP32_DevKitC.pdsprj",
+    "SHA256": "6c9247c70d0dc134246412b201d0f87ea67b0434c12daf54fd34cd1859145cf0",
+    "Alcance": "Circuito editable ejecutado en Proteus 8.13."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Ejecuciones auxiliares en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/ir2101/telemetria.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/ir2101/telemetria.csv",
+    "SHA256": "464a1eac87367e4f637af9e1796ffa3a897803cffe2bb9ec891c3fc1cde0f2bf",
+    "Alcance": "Tramas UART0 con tiempo, medidas del INA219AID y duty."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Ejecuciones auxiliares en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/ir2101/esp32model_ESP1.log",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/ir2101/esp32model_ESP1.log",
+    "SHA256": "c1dd6d9142f294f650026b8a87960fce1125abd97d6edf071828dcba1711dc1f",
+    "Alcance": "Registro UART0 del modelo ESP32 durante la ejecución."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Ejecuciones auxiliares en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/ir2101/osciloscopio.jpg",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/ir2101/osciloscopio.jpg",
+    "SHA256": "d011db3709b2b0b62b14d85be16daa54610c71bb8e77dd96e2b7cb42879e60f3",
+    "Alcance": "Captura de las señales eléctricas del circuito auxiliar."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Ejecuciones auxiliares en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/driver_ideal/Boost_ESP32_DevKitC.pdsprj",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/driver_ideal/Boost_ESP32_DevKitC.pdsprj",
+    "SHA256": "b4695277bbab57035d9e407e3577653650a3dc2b6489d6e5433018dd9501314e",
+    "Alcance": "Circuito editable ejecutado en Proteus 8.13."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Ejecuciones auxiliares en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/driver_ideal/telemetria.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/driver_ideal/telemetria.csv",
+    "SHA256": "1d6fcbecbbfcb345dcfda66f7d1a9bf019015e2e77baa8e6dfd1df89437430e7",
+    "Alcance": "Tramas UART0 con tiempo, medidas del INA219AID y duty."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Ejecuciones auxiliares en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/driver_ideal/esp32model_ESP1.log",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/driver_ideal/esp32model_ESP1.log",
+    "SHA256": "5bcdf6028b6f420bf97f110f15ea1fcb32b4aec17af761b3078f9947b9b596c5",
+    "Alcance": "Registro UART0 del modelo ESP32 durante la ejecución."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Ejecuciones auxiliares en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/driver_ideal/osciloscopio.jpg",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/driver_ideal/osciloscopio.jpg",
+    "SHA256": "a642ffccc8590b78a3542b8251d7d3554ac28327b0c08b4377f84eeb3e56e13b",
+    "Alcance": "Captura de las señales eléctricas del circuito auxiliar."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Ejecuciones auxiliares en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/driver_ideal_promediado/Boost_ESP32_DevKitC.pdsprj",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/driver_ideal_promediado/Boost_ESP32_DevKitC.pdsprj",
+    "SHA256": "ab26dc365fc55bf788d93c0155601dc364d6bbdd56b12be7dad1f0607468737a",
+    "Alcance": "Circuito editable ejecutado en Proteus 8.13."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Ejecuciones auxiliares en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/driver_ideal_promediado/telemetria.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/driver_ideal_promediado/telemetria.csv",
+    "SHA256": "c8f61d64cde62e288f18e35e4bae9da354bad2620f4df9626bda81349a29459b",
+    "Alcance": "Tramas UART0 con tiempo, medidas del INA219AID y duty."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Ejecuciones auxiliares en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/driver_ideal_promediado/esp32model_ESP1.log",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/driver_ideal_promediado/esp32model_ESP1.log",
+    "SHA256": "2836637530994051597a054958112a780cd61f8b880d10199f602745b2c0640d",
+    "Alcance": "Registro UART0 del modelo ESP32 durante la ejecución."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Ejecuciones auxiliares en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/driver_ideal_promediado/osciloscopio.jpg",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/driver_ideal_promediado/osciloscopio.jpg",
+    "SHA256": "de5a244f5a7ffc808e6fa92c42f1ccbf6884a604fd93f2a36619729de3289bb5",
+    "Alcance": "Captura de las señales eléctricas del circuito auxiliar."
   }
 ]
