@@ -280,6 +280,15 @@ M6
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/manuscrito/main.pdf
 
 M7
+- simulacion/proteus/Boost_ESP32_DevKitC_Compartir.zip
+  Proyecto auxiliar de Proteus 8.13 con binario MicroPython y bibliotecas del panel.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/Boost_ESP32_DevKitC_Compartir.zip
+- simulacion/proteus/README.md
+  Identifica dependencias, configuración y alcance verificado por inspección.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/README.md
+- figuras/modelo_proteus/Proteus_Boost_ESP32_DevKitC.png
+  Captura original del esquema auxiliar, reproducida en la figura F.1.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/figuras/modelo_proteus/Proteus_Boost_ESP32_DevKitC.png
 - simulacion/modelos/MPPT_50W_Unificado.slx
   Modelo ejecutable de la planta y los controladores del banco de referencia.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/modelos/MPPT_50W_Unificado.slx

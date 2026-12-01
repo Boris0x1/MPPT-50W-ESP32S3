@@ -1,0 +1,12 @@
+\clearpage
+\section{Montaje auxiliar del convertidor Boost en Proteus}\label{anexo:montaje_proteus}
+
+El proyecto de la Fig.~\ref{fig:anexo_proteus} se preparó en Proteus 8.13 con ESP32 DevKitC, INA219AID, IR2101, IRF540N y un panel representado por un modelo SPICE de diodo único a irradiancia fija. La carga es de \SI{20}{\ohm}. El binario enlazado configura PWM fijo de \SI{75}{kHz} con ciclo de trabajo nominal del \SI{50}{\percent} en GPIO18 y registra lecturas de los ADC GPIO34 y GPIO35. En la captura, la entrada LIN del IR2101 se conecta a GPIO13. El programa de prueba carece de adquisición I\textsuperscript{2}C y de lógica MPPT. La Tabla~\ref{tab:componentes_prototipo} identifica los componentes del prototipo físico. F27 reúne el proyecto, el binario, las bibliotecas del panel y las instrucciones del montaje auxiliar.
+
+\setcounter{figure}{0}
+\renewcommand{\thefigure}{F.\arabic{figure}}
+\renewcommand{\theHfigure}{F.\arabic{figure}}
+\begin{figure}[!ht]\centering
+\includegraphics[width=.87\linewidth,height=.74\textheight,keepaspectratio]{modelo_proteus/Proteus_Boost_ESP32_DevKitC.png}
+\caption{Esquemático del montaje auxiliar en Proteus. Se muestran el modelo fotovoltaico, el sensor INA219AID, el ESP32 DevKitC, el driver IR2101 y la etapa Boost con una carga de \SI{20}{\ohm}.}\label{fig:anexo_proteus}
+\end{figure}

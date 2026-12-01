@@ -934,5 +934,32 @@
     "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/bitacora_ejecucion/INFORME_BITACORA_M3_M4_M8.txt",
     "SHA256": "e8c4a0863953b54402592b0768eee4998928430aa6ba03e86d1932f01f8b4cb9",
     "Alcance": "175 ensayos, 25 bloques y fuentes/configuraciones conservadas; IDs de catálogo diferenciados del protocolo; no añade trazas ni WCET."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Montaje auxiliar en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/Boost_ESP32_DevKitC_Compartir.zip",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/Boost_ESP32_DevKitC_Compartir.zip",
+    "SHA256": "9b6ff85cf5a2b781c038f358d2d5648092d554629fed7df37421ca0a15c5f968",
+    "Alcance": "Proyecto auxiliar de Proteus 8.13 con binario MicroPython y bibliotecas del panel."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Montaje auxiliar en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/README.md",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/README.md",
+    "SHA256": "8670e180080b2eaaada9d324dd1bedce92f8c39af0ea0d217d6e59151efbb557",
+    "Alcance": "Identifica dependencias, configuración y alcance verificado por inspección."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Montaje auxiliar en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "figuras/modelo_proteus/Proteus_Boost_ESP32_DevKitC.png",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/figuras/modelo_proteus/Proteus_Boost_ESP32_DevKitC.png",
+    "SHA256": "c20b4b1f64db6759b3b090ec5f3d152bb3565292bd5fb66bc00c30364bf85a69",
+    "Alcance": "Captura original del esquema auxiliar, reproducida en la figura F.1."
   }
 ]

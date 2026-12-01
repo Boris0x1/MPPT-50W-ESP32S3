@@ -13,7 +13,7 @@ Materiales del artículo **Diseño, implementación y evaluación experimental d
 |---|---|
 | `datos/` | Registros experimentales originales y bitácora de las 175 corridas. |
 | `validacion_experimental/` | Scripts, tablas derivadas, incertidumbre, referencia GMPP y verificaciones de la campaña. |
-| `simulacion/` | Modelos Simulink y controladores MATLAB. |
+| `simulacion/` | Modelos Simulink, controladores MATLAB y [montaje auxiliar del Boost en Proteus](simulacion/proteus/README.md). |
 | `simulacion_unificada/` | Configuración del estudio numérico, MAT originales, resultados y figuras. |
 | `firmware/MPPT_ESP32-S3_7_algoritmos/` | Firmware de los siete modos de control físicos. |
 | `docs/manuscrito/`, `docs/respuestas/` | Artículo y respuestas al evaluador. |
