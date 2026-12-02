@@ -87,7 +87,7 @@ Las ventajas medias de Adaptive Meng son positivas en los cinco perfiles. Las de
 \section{Síntesis metrológica y reproducción}
 La Observación mayor 5 se registra como \textbf{corregida mediante repetibilidad y evaluación explícita de incertidumbre}. Se presentan cinco repeticiones por grupo, media, SD e IC95, la cadena instrumental correcta sin DAC, la referencia GMPP asignada por bloques y la propagación a energía y eficiencia con covarianzas. La caracterización térmica y las comprobaciones pre/post aportan entradas experimentales adicionales al presupuesto. Las fuentes, distribuciones y escenarios permiten interpretar por separado los IC estadísticos, la evaluación Tipo B y la referencia metodológica adoptada.
 
-La evaluación cubre las magnitudes y condiciones declaradas. La transferencia de la envolvente térmica, la variación dentro del bloque y la diferencia entre máximo discreto y continuo se tratan mediante hipótesis explícitas. La sección final de este suplemento desarrolla el análisis de referencia GMPP y sensibilidad correspondiente a la Observación mayor 6.
+La evaluación cubre las magnitudes y condiciones declaradas. La transferencia de la envolvente térmica, la variación dentro del bloque y la diferencia entre máximo discreto y continuo se tratan mediante hipótesis explícitas. Las secciones 8 y 9 desarrollan la sensibilidad de la referencia y las validaciones adicionales.
 
 La reproducción comienza ejecutando \path{validacion_experimental/observacion_5/verificar_incertidumbre.py} con Python 3 y NumPy desde el proyecto. El script comprueba los SHA-256 de las copias y de los originales de Descargas, genera tablas CSV/LaTeX y \path{verificacion.json}, y deja intactos los cuatro originales. No depende de datos nuevos o simulaciones. Los contrastes emplean el cálculo t de Welch ya disponible en \path{comparar_ablacion_campana.py}. La convención revisada se reproduce con \path{adoptar_referencia_k2.py}, usando las tablas derivadas ya verificadas, sin repetir estadísticas. La clasificación de cobertura y el análisis de correlación se reproducen con \path{aclarar_cobertura_correlacion.py}: genera solo escenarios analíticos y el registro de búsqueda, sin repetir las estadísticas de las 175 corridas.
 La contrastación estática adicional se reproduce con \path{validacion_experimental/observacion_5/analizar_contrastacion_fluke.py}. Conserva el quinto CSV, verifica su SHA-256 y genera las dos tablas de contraste, los escenarios de referencia y el registro de verificación, sin recalcular las estadísticas de la campaña.
@@ -95,5 +95,55 @@ La reconstrucción de covarianzas se ejecuta con \path{validacion_experimental/o
 La comprobación integral se reproduce con \path{validacion_experimental/observacion_5/auditoria_integral.py}, que contrasta de forma independiente la estadística, los valores de las figuras y las relaciones numéricas, sin sobrescribir tablas ni mediciones.
 El cierre con los dos registros adicionales se reproduce con \path{validacion_experimental/observacion_5/integrar_registros_cierre.py}. Genera las tablas de caracterización, 25 bloques, contrastes emparejados, sensibilidad de malla y presupuesto actualizado; \path{cierre_bloques_verificacion.json} conserva las huellas y las hipótesis. No genera nuevos ensayos o simulaciones.
 \input{validacion_experimental/observacion_6/referencia_GMPP_suplemento}
+
+\section{Validación cuantitativa de M5 y M6}\label{sec:s3_validacion_m5m6}
+\textbf{Incertidumbre absoluta y residual.} Sean $A=\int VI\,dt$ y $B=E_{GMPP}$. Las sensibilidades relativas de $A$ a offsets de tensión y corriente son $s_V^A=\int I\,dt/A$ y $s_I^A=\int V\,dt/A$. Para $B$ se evalúan en los máximos discretos con sus pesos temporales. El presupuesto absoluto nominal considera ganancias de bus y shunt de $\pm0{,}1\%$ cada una, tolerancia de R010 de $\pm1\%$, los offsets de bus de $\pm7{,}5$ mV y de shunt de $\pm10\,\mu$V, cuantización y deriva térmica. Para entradas rectangulares, $u=a/\sqrt3$ con semiancho $a$. En las ocho trazas se obtiene $U_{\mathrm{abs}}(k=2)=1{,}172$--$1{,}179\%$. R010 aporta por sí solo 1,155\%.
+
+En $A/B$ se cancelan las ganancias estables compartidas, incluida la tolerancia fija del shunt. Al relajar la cancelación de una ganancia con igual incertidumbre $u_g$ en ambas energías, su aporte a la varianza relativa es $2u_g^2(1-\rho_E)$. El escenario residual incluye deriva térmica de 0,051\%, deriva pre/post de 0,13\%, offset fijo común con sensibilidad $s^A-s^B$, cuantización independiente con varianza proporcional a $(s^A)^2+(s^B)^2$ y cambios intrabloque supuestos de 2,5 mV y 1 mA, aplicados al lado de mayor sensibilidad. Con cancelación multiplicativa y entradas rectangulares independientes entre fuentes se obtiene $U_{\mathrm{res}}(k=2)=0{,}173$--$0{,}186\%$. F28 evalúa offsets fijos, entradas triangulares y cinco correlaciones. La correlación y el cambio diferencial de offset carecen de mediciones dedicadas.
+
+\textbf{Contraste estático y térmico.} Se calculan semianchos de fabricante $b_{\mathrm{INA}}$ y $b_F$ con INA226 SBOS547C, R010 y Fluke~\cite{fluke87v_manual}, bajo los rangos de 60 V CC y 10 A CC Hi-Res (sección 6.3). Los cuatro pares cumplen el límite aditivo $b_{\mathrm{INA}}+b_F$. En el escenario rectangular independiente $E_n=|\delta|/[2\sqrt{(b_{\mathrm{INA}}^2+b_F^2)/3}]$ supera uno a 5,01 V. El CSV 5 sustenta un chequeo funcional y carece de trazabilidad acreditada.
+
+\begin{table}[H]\centering\small
+\caption{Contraste funcional del CSV 5. $|\delta V|$ y $|\delta I|$ son diferencias observadas. $L_V$ y $L_I$ son límites aditivos de fabricante. Los cocientes $E_n$ corresponden al escenario rectangular independiente.}\label{tab:s3_validacion_fluke}
+\begin{tabular}{rrrrrrr}
+\toprule
+$V_F$ (V) & $|\delta V|$ (mV) & $L_V$ (mV) & $E_{n,V}$ &
+$|\delta I|$ (mA) & $L_I$ (mA) & $E_{n,I}$\\
+\midrule
+5,01 & 25,0 & 25,640 & 1,194 & 6,5 & 56,930 & 0,139\\
+12,00 & 20,0 & 36,125 & 0,674 & 2,5 & 47,385 & 0,065\\
+18,00 & 9,0 & 45,125 & 0,241 & 4,0 & 54,165 & 0,090\\
+21,99 & 1,0 & 51,110 & 0,024 & 0,5 & 22,940 & 0,021\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+El CSV 6 da derivas máximas de 0,01598\% a 6 s y de 0,04994\% a 60 s. La envolvente de 0,051\% cubre ambos valores y es 3,19 veces la mayor deriva a 6 s. Se ensayó de 0,50 a 2,79 A. Los perfiles registrados duran 1--6 s. Los 15 picos I--V están entre 0,865 y 2,649 A. Las ocho trazas llegan a 2,709 A y descienden a 0,385 A. La temperatura del panel en las 175 corridas va de 23,79 a 26,27\,$^\circ$C, con amplitud intrabloque de hasta 2,04\,$^\circ$C. La transferencia de la envolvente a toda la campaña es una hipótesis basada en el dominio ensayado. La temperatura del shunt durante la campaña y las series de corriente de las otras 167 corridas quedan fuera de los registros disponibles.
+
+\textbf{Inferencia de cinco bloques.} En los 20 contrastes, Shapiro--Wilk dio $p_{\min}=0{,}0917$ con cinco observaciones por contraste. La prueba tiene poca potencia con ese tamaño muestral. Los 17 IC95 de Student separados de cero tienen igual signo en las cinco diferencias y $p=2/32=0{,}0625$ bilateral en la inversión exacta de signos. F28 informa cada alternativa unilateral y los rangos observados. La inversión requiere simetría bajo la nula o intercambiabilidad de etiquetas. Con cinco bloques, su resolución bilateral impide el rechazo al 5\%. Se reporta además el bootstrap descriptivo de $5^5$ remuestreos. Los cinco bloques de Final/P\&O superan las cotas GUM sin fijar correlación residual de 0,570 pp (X1) y 0,606 pp (X3). Sus menores diferencias son 6,386 y 7,777 pp, respectivamente.
+
+\textbf{Escalado de referencia.}\label{par:s3_validacion_escalado}
+Para dos capturas $A_r$ y $B_r$ en el bloque $r$, $100(A_r/B_r-1)$ elimina su denominador común $G_r$ y conserva el signo de $100(A_r-B_r)/G_r$. La coincidencia del signo medio y la clasificación de los IC de Student se comprueba en los 20 contrastes. Los 17 con IC separado de cero mantienen su signo en la repetición 3. Los otros tres cambian de signo en esa repetición (U2 final/sin sondeo periódico, X5 Adaptive Meng/Meng V/I y X5 final/P\&O), con IC que incluye cero. La repetición 3 es parte de la campaña y conserva las 15 curvas de 100 puntos. En las otras 60 ventanas se dispone de asignaciones agregadas (factores de 0,9987 a 1,0011, deriva pre/post de 0,04 a 0,13\%). Reemplazar los factores por uno desplaza hasta 0,1292 pp por corrida y 0,000217 pp por contraste medio.
+
+\textbf{Malla y estrés.} Se ajustan tres puntos medidos alrededor de cada pico discreto, con paso mediano de 0,224 a 0,228 V. La Tabla~\ref{tab:s3_validacion_malla} compara dos escenarios de combinación con el residuo máximo. La convención de 0,30\% equivale a 1,61 veces ese residuo. X1 la supera en ambas combinaciones y X5 en la suma unilateral. Estos ajustes estiman incrementos locales sin acotar el máximo continuo.
+
+\begin{table}[H]\centering\small
+\caption{Mayor incremento local de malla por perfil y combinación con la escala residual de las ocho trazas. Valores en porcentaje relativo.}\label{tab:s3_validacion_malla}
+\begin{tabular}{lrrr}
+\toprule
+Perfil & Incremento de malla & Suma cuadrática & Suma unilateral\\
+\midrule
+E1 & 0,071 & 0,199 & 0,257\\
+U2 & 0,047 & 0,192 & 0,233\\
+X1 & 0,302 & 0,354 & 0,488\\
+X3 & 0,052 & 0,193 & 0,237\\
+X5 & 0,234 & 0,298 & 0,419\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Con captura fija se aplican sesgos comunes de $\pm0{,}3$, $\pm0{,}5$, $\pm1{,}0$ y $\pm1{,}5\%$. El cambio máximo es 1,509 pp en las 35 medias y 0,1341 pp en los 20 contrastes. El escalado común positivo conserva signos y clases de IC. El máximo instantáneo en las ocho trazas es 96,389\%, con cero muestras por encima del 100\%. La sección 8 trata desajustes específicos de corrida.
+
+\textbf{Reproducción.} Ejecute \path{validacion_experimental/observacion_5/validar_hipotesis_M5_M6.py} con Python y SciPy. Lee los CSV 1, 3, 4, 5, 6 y 7 de \path{datos/}. Los cinco CSV de salida y sus huellas, las de los originales y la del script se identifican en \path{validacion_hipotesis_M5_M6.json} (F28).
 \bibliographystyle{plain}\bibliography{referencias_vi}
 \end{document}

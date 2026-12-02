@@ -1186,5 +1186,68 @@
     "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/driver_ideal_promediado/osciloscopio.jpg",
     "SHA256": "de5a244f5a7ffc808e6fa92c42f1ccbf6884a604fd93f2a36619729de3289bb5",
     "Alcance": "Captura de las señales eléctricas del circuito auxiliar."
+  },
+  {
+    "ID": "F28",
+    "Asunto": "Validación de hipótesis M5/M6",
+    "Observaciones": "M5; M6",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_5/validar_hipotesis_M5_M6.py",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/validar_hipotesis_M5_M6.py",
+    "SHA256": "6ad3623545d69e37895912cba7c1b45161bb0a052017df4a8964cd31f75c9586",
+    "Alcance": "Cálculo reproducible desde seis CSV originales. Requiere Python y SciPy."
+  },
+  {
+    "ID": "F28",
+    "Asunto": "Validación de hipótesis M5/M6",
+    "Observaciones": "M5; M6",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_5/validacion_hipotesis_M5_M6.json",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/validacion_hipotesis_M5_M6.json",
+    "SHA256": "68c408f17e07ae132189e21d6ffa45c8ddb5375be3d2a09bbd1ba8893973f3bf",
+    "Alcance": "Hipótesis, 25 registros de escala, resultados y huellas SHA-256."
+  },
+  {
+    "ID": "F28",
+    "Asunto": "Validación de hipótesis M5/M6",
+    "Observaciones": "M5",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_5/validacion_normalidad_noparametrica_20_contrastes.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/validacion_normalidad_noparametrica_20_contrastes.csv",
+    "SHA256": "f505673b0084bf5bffacaffaa9c2a1d6d3529f791fb1de68e3e6df6adee25f8f",
+    "Alcance": "Shapiro–Wilk, IC95, inversión exacta de signos y comparación por bloque con las cotas GUM."
+  },
+  {
+    "ID": "F28",
+    "Asunto": "Validación de hipótesis M5/M6",
+    "Observaciones": "M5",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_5/validacion_compatibilidad_fluke_y_termica_M5.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/validacion_compatibilidad_fluke_y_termica_M5.csv",
+    "SHA256": "28d392c5a43bfdd96a8c95ef2f3e9198eef51792a7e479d0c6c5f8e31ce76241",
+    "Alcance": "Límites aditivos, cocientes En y verificación del dominio térmico documentado."
+  },
+  {
+    "ID": "F28",
+    "Asunto": "Validación de hipótesis M5/M6",
+    "Observaciones": "M5; M6",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_5/descomposicion_cancelacion_vs_03pct_M5_M6.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/descomposicion_cancelacion_vs_03pct_M5_M6.csv",
+    "SHA256": "0a5fc5edb1368ec9b1a212c65edfac459e0e0a2f858b9ed9fa9cde3646ae8794",
+    "Alcance": "Presupuestos absoluto y residual, covarianzas e incrementos locales de malla."
+  },
+  {
+    "ID": "F28",
+    "Asunto": "Validación de hipótesis M5/M6",
+    "Observaciones": "M6",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_5/validacion_libre_denominador_y_rep3_M6.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/validacion_libre_denominador_y_rep3_M6.csv",
+    "SHA256": "ad96a4f097142f5b071e732d93aebe948175fe1f0e0aa88a197fc0616f333bdc",
+    "Alcance": "Razones directas, IC95, contraste con la repetición 3 y factores archivados."
+  },
+  {
+    "ID": "F28",
+    "Asunto": "Validación de hipótesis M5/M6",
+    "Observaciones": "M6",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_5/sensibilidad_estres_GMPP_M6.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/sensibilidad_estres_GMPP_M6.csv",
+    "SHA256": "da09e2691a86668127e7be2345e71e47a77d5725dd9f309ba79e4479b966af25",
+    "Alcance": "Sesgos comunes hasta ±1,5 % sobre 35 medias, 20 contrastes y 8 trazas."
   }
 ]

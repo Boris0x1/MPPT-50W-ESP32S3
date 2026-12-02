@@ -1,6 +1,7 @@
 \Needspace{6\baselineskip}\label{consulta:M6}\par\textbf{Cómo llegar a los archivos en GitHub y qué comprobar.}\par\nopagebreak
 \begin{enumerate}\setlength{\itemsep}{4pt}\setlength{\parsep}{3pt}
 \item Abra el repositorio \url{https://github.com/Boris0x1/MPPT-50W-ESP32S3}. Para descargar todos los archivos, pulse \textit{Code} y luego \textit{Download ZIP}; descomprima el archivo conservando sus carpetas. Para descargar un archivo individual, ábralo y pulse \textit{Download raw file}. Los pasos siguientes parten de la raíz del repositorio.
+\item Desde la raíz, abra \path{validacion_experimental/observacion_5/}. Descargue \path{validacion_libre_denominador_y_rep3_M6.csv} para cotejar las razones directas, el signo en la repetición 3 y el escalado. \path{descomposicion_cancelacion_vs_03pct_M5_M6.csv} contiene los ajustes locales de las 15 curvas. \path{sensibilidad_estres_GMPP_M6.csv} muestra las perturbaciones aplicadas a las medias, los contrastes y las ocho trazas. El JSON \path{validacion_hipotesis_M5_M6.json} detalla los 25 bloques y registra las huellas. Reproduzca F28 con \path{validar_hipotesis_M5_M6.py}, Python y SciPy.
 \item Regrese a la raíz del repositorio.
 \item Abra la carpeta \path{validacion_experimental}.
 \item Abra la carpeta \path{campana_175_revision}.

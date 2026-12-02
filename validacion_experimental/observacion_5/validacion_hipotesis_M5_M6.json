@@ -1,0 +1,624 @@
+{
+  "sha256_entradas_originales": {
+    "datos/1_Campana_175_Corridas.csv": "17c0c88359884c29fdc54aa8f327a7456aa54a32094e5718ee1a9f5bdc3f2849",
+    "datos/3_Trazas_X1_X3_5002_Muestras.csv": "48cd5569ba9bf3793f17ed317cf3751f7f991b1a630ea50939f5bfa61bd463b1",
+    "datos/4_Curvas_IV_1500_Puntos.csv": "fbfc1fbef67af5b97c09de3e293af47829ea47dd46679c40a6c10dc0d8f08f65",
+    "datos/5_Registros_Contrastacion_Fluke87V_vs_INA226.csv": "10f5c942b691b299e4a88a2e047242a3785fa162134fb815b5ee9503b4477ca8",
+    "datos/6_Caracterizacion_Termica_Shunt_R010.csv": "462e2d38dd0820a6078678e4cf513d8643b5d8dd86150b1ab242bf35e74171bd",
+    "datos/7_Registro_Procedimiento_Barridos_GMPP_por_Bloque.csv": "98abef58a73f058ef096636675b12152001ecf21bec296acbacef799aece0a85"
+  },
+  "sha256_script": "6ad3623545d69e37895912cba7c1b45161bb0a052017df4a8964cd31f75c9586",
+  "sha256_salidas": {
+    "validacion_experimental/observacion_5/validacion_normalidad_noparametrica_20_contrastes.csv": "f505673b0084bf5bffacaffaa9c2a1d6d3529f791fb1de68e3e6df6adee25f8f",
+    "validacion_experimental/observacion_5/validacion_compatibilidad_fluke_y_termica_M5.csv": "28d392c5a43bfdd96a8c95ef2f3e9198eef51792a7e479d0c6c5f8e31ce76241",
+    "validacion_experimental/observacion_5/descomposicion_cancelacion_vs_03pct_M5_M6.csv": "0a5fc5edb1368ec9b1a212c65edfac459e0e0a2f858b9ed9fa9cde3646ae8794",
+    "validacion_experimental/observacion_5/validacion_libre_denominador_y_rep3_M6.csv": "ad96a4f097142f5b071e732d93aebe948175fe1f0e0aa88a197fc0616f333bdc",
+    "validacion_experimental/observacion_5/sensibilidad_estres_GMPP_M6.csv": "da09e2691a86668127e7be2345e71e47a77d5725dd9f309ba79e4479b966af25"
+  },
+  "entradas_originales_modificadas": 0,
+  "scipy_version": "1.18.1",
+  "escalado_bloques": [
+    {
+      "perfil": "E1",
+      "repeticion": 1,
+      "ventanas": 3,
+      "curvas_en_CSV4": false,
+      "factor_respecto_rep3": 0.9987,
+      "E_GMPP_rep3_J": 37.3,
+      "E_GMPP_asignada_J": 37.25151,
+      "temp_panel_min_C": 24.29,
+      "temp_panel_max_C": 25.66,
+      "amplitud_termica_bloque_C": 1.37,
+      "residuo_asignacion_J": 7.105427357601002e-15,
+      "residuo_max_eta_exportada_pp": 1.3801268892166263e-06,
+      "deriva_pre_post_pct": 0.13,
+      "max_cambio_eta_al_usar_rep3_pp": 0.12492745206837072
+    },
+    {
+      "perfil": "E1",
+      "repeticion": 2,
+      "ventanas": 3,
+      "curvas_en_CSV4": false,
+      "factor_respecto_rep3": 1.0011,
+      "E_GMPP_rep3_J": 37.3,
+      "E_GMPP_asignada_J": 37.34103,
+      "temp_panel_min_C": 24.82,
+      "temp_panel_max_C": 25.78,
+      "amplitud_termica_bloque_C": 0.96,
+      "residuo_asignacion_J": 0.0,
+      "residuo_max_eta_exportada_pp": 1.3038703059464751e-06,
+      "deriva_pre_post_pct": 0.11,
+      "max_cambio_eta_al_usar_rep3_pp": 0.10561018134744955
+    },
+    {
+      "perfil": "E1",
+      "repeticion": 3,
+      "ventanas": 3,
+      "curvas_en_CSV4": true,
+      "factor_respecto_rep3": 1.0,
+      "E_GMPP_rep3_J": 37.3,
+      "E_GMPP_asignada_J": 37.3,
+      "temp_panel_min_C": 23.85,
+      "temp_panel_max_C": 25.44,
+      "amplitud_termica_bloque_C": 1.59,
+      "residuo_asignacion_J": 0.0,
+      "residuo_max_eta_exportada_pp": 1.7050938225793288e-06,
+      "deriva_pre_post_pct": 0.04,
+      "max_cambio_eta_al_usar_rep3_pp": 0.0
+    },
+    {
+      "perfil": "E1",
+      "repeticion": 4,
+      "ventanas": 3,
+      "curvas_en_CSV4": false,
+      "factor_respecto_rep3": 0.9994,
+      "E_GMPP_rep3_J": 37.3,
+      "E_GMPP_asignada_J": 37.27762,
+      "temp_panel_min_C": 24.33,
+      "temp_panel_max_C": 25.4,
+      "amplitud_termica_bloque_C": 1.07,
+      "residuo_asignacion_J": 0.0,
+      "residuo_max_eta_exportada_pp": 1.1045651575614102e-06,
+      "deriva_pre_post_pct": 0.06,
+      "max_cambio_eta_al_usar_rep3_pp": 0.05755100030528226
+    },
+    {
+      "perfil": "E1",
+      "repeticion": 5,
+      "ventanas": 3,
+      "curvas_en_CSV4": false,
+      "factor_respecto_rep3": 1.0008,
+      "E_GMPP_rep3_J": 37.3,
+      "E_GMPP_asignada_J": 37.32984,
+      "temp_panel_min_C": 24.07,
+      "temp_panel_max_C": 25.13,
+      "amplitud_termica_bloque_C": 1.06,
+      "residuo_asignacion_J": 0.0,
+      "residuo_max_eta_exportada_pp": 1.7397063771795729e-06,
+      "deriva_pre_post_pct": 0.08,
+      "max_cambio_eta_al_usar_rep3_pp": 0.07690586619176094
+    },
+    {
+      "perfil": "U2",
+      "repeticion": 1,
+      "ventanas": 4,
+      "curvas_en_CSV4": false,
+      "factor_respecto_rep3": 0.9987,
+      "E_GMPP_rep3_J": 99.5,
+      "E_GMPP_asignada_J": 99.37065,
+      "temp_panel_min_C": 23.9,
+      "temp_panel_max_C": 25.32,
+      "amplitud_termica_bloque_C": 1.42,
+      "residuo_asignacion_J": 0.0,
+      "residuo_max_eta_exportada_pp": 7.175675023063377e-07,
+      "deriva_pre_post_pct": 0.13,
+      "max_cambio_eta_al_usar_rep3_pp": 0.1282925474473683
+    },
+    {
+      "perfil": "U2",
+      "repeticion": 2,
+      "ventanas": 4,
+      "curvas_en_CSV4": false,
+      "factor_respecto_rep3": 1.0011,
+      "E_GMPP_rep3_J": 99.5,
+      "E_GMPP_asignada_J": 99.60945,
+      "temp_panel_min_C": 24.28,
+      "temp_panel_max_C": 25.38,
+      "amplitud_termica_bloque_C": 1.1,
+      "residuo_asignacion_J": -1.4210854715202004e-14,
+      "residuo_max_eta_exportada_pp": 8.349759923476086e-07,
+      "deriva_pre_post_pct": 0.11,
+      "max_cambio_eta_al_usar_rep3_pp": 0.1085697336949352
+    },
+    {
+      "perfil": "U2",
+      "repeticion": 3,
+      "ventanas": 4,
+      "curvas_en_CSV4": true,
+      "factor_respecto_rep3": 1.0,
+      "E_GMPP_rep3_J": 99.5,
+      "E_GMPP_asignada_J": 99.5,
+      "temp_panel_min_C": 24.34,
+      "temp_panel_max_C": 25.38,
+      "amplitud_termica_bloque_C": 1.04,
+      "residuo_asignacion_J": 0.0,
+      "residuo_max_eta_exportada_pp": 8.14070347132656e-07,
+      "deriva_pre_post_pct": 0.04,
+      "max_cambio_eta_al_usar_rep3_pp": 0.0
+    },
+    {
+      "perfil": "U2",
+      "repeticion": 4,
+      "ventanas": 4,
+      "curvas_en_CSV4": false,
+      "factor_respecto_rep3": 0.9994,
+      "E_GMPP_rep3_J": 99.5,
+      "E_GMPP_asignada_J": 99.4403,
+      "temp_panel_min_C": 24.48,
+      "temp_panel_max_C": 25.48,
+      "amplitud_termica_bloque_C": 1.0,
+      "residuo_asignacion_J": 0.0,
+      "residuo_max_eta_exportada_pp": 5.844773198759867e-07,
+      "deriva_pre_post_pct": 0.06,
+      "max_cambio_eta_al_usar_rep3_pp": 0.059248079903231235
+    },
+    {
+      "perfil": "U2",
+      "repeticion": 5,
+      "ventanas": 4,
+      "curvas_en_CSV4": false,
+      "factor_respecto_rep3": 1.0008,
+      "E_GMPP_rep3_J": 99.5,
+      "E_GMPP_asignada_J": 99.5796,
+      "temp_panel_min_C": 23.8,
+      "temp_panel_max_C": 25.76,
+      "amplitud_termica_bloque_C": 1.96,
+      "residuo_asignacion_J": 1.4210854715202004e-14,
+      "residuo_max_eta_exportada_pp": 5.914143059726484e-07,
+      "deriva_pre_post_pct": 0.08,
+      "max_cambio_eta_al_usar_rep3_pp": 0.07905451237000423
+    },
+    {
+      "perfil": "X1",
+      "repeticion": 1,
+      "ventanas": 3,
+      "curvas_en_CSV4": false,
+      "factor_respecto_rep3": 0.9987,
+      "E_GMPP_rep3_J": 98.72345,
+      "E_GMPP_asignada_J": 98.59511,
+      "temp_panel_min_C": 24.63,
+      "temp_panel_max_C": 25.6,
+      "amplitud_termica_bloque_C": 0.97,
+      "residuo_asignacion_J": 4.850000010492295e-07,
+      "residuo_max_eta_exportada_pp": 1.071009194220096e-06,
+      "deriva_pre_post_pct": 0.13,
+      "max_cambio_eta_al_usar_rep3_pp": 0.12058454725595431
+    },
+    {
+      "perfil": "X1",
+      "repeticion": 2,
+      "ventanas": 3,
+      "curvas_en_CSV4": false,
+      "factor_respecto_rep3": 1.0011,
+      "E_GMPP_rep3_J": 98.72345,
+      "E_GMPP_asignada_J": 98.832046,
+      "temp_panel_min_C": 24.21,
+      "temp_panel_max_C": 25.4,
+      "amplitud_termica_bloque_C": 1.19,
+      "residuo_asignacion_J": 2.049999920927803e-07,
+      "residuo_max_eta_exportada_pp": 5.319375873114041e-07,
+      "deriva_pre_post_pct": 0.11,
+      "max_cambio_eta_al_usar_rep3_pp": 0.10147019926231297
+    },
+    {
+      "perfil": "X1",
+      "repeticion": 3,
+      "ventanas": 3,
+      "curvas_en_CSV4": true,
+      "factor_respecto_rep3": 1.0,
+      "E_GMPP_rep3_J": 98.72345,
+      "E_GMPP_asignada_J": 98.72345,
+      "temp_panel_min_C": 24.08,
+      "temp_panel_max_C": 25.8,
+      "amplitud_termica_bloque_C": 1.72,
+      "residuo_asignacion_J": 0.0,
+      "residuo_max_eta_exportada_pp": 5.194095251681574e-07,
+      "deriva_pre_post_pct": 0.04,
+      "max_cambio_eta_al_usar_rep3_pp": 0.0
+    },
+    {
+      "perfil": "X1",
+      "repeticion": 4,
+      "ventanas": 3,
+      "curvas_en_CSV4": false,
+      "factor_respecto_rep3": 0.9994,
+      "E_GMPP_rep3_J": 98.72345,
+      "E_GMPP_asignada_J": 98.664216,
+      "temp_panel_min_C": 24.14,
+      "temp_panel_max_C": 25.51,
+      "amplitud_termica_bloque_C": 1.37,
+      "residuo_asignacion_J": 6.999999868639861e-08,
+      "residuo_max_eta_exportada_pp": 9.558149116628556e-07,
+      "deriva_pre_post_pct": 0.06,
+      "max_cambio_eta_al_usar_rep3_pp": 0.05559991352110839
+    },
+    {
+      "perfil": "X1",
+      "repeticion": 5,
+      "ventanas": 3,
+      "curvas_en_CSV4": false,
+      "factor_respecto_rep3": 1.0008,
+      "E_GMPP_rep3_J": 98.72345,
+      "E_GMPP_asignada_J": 98.802429,
+      "temp_panel_min_C": 24.32,
+      "temp_panel_max_C": 25.01,
+      "amplitud_termica_bloque_C": 0.69,
+      "residuo_asignacion_J": 2.400000056468343e-07,
+      "residuo_max_eta_exportada_pp": 3.4796286740856885e-07,
+      "deriva_pre_post_pct": 0.08,
+      "max_cambio_eta_al_usar_rep3_pp": 0.07444876595523411
+    },
+    {
+      "perfil": "X3",
+      "repeticion": 1,
+      "ventanas": 2,
+      "curvas_en_CSV4": false,
+      "factor_respecto_rep3": 0.9987,
+      "E_GMPP_rep3_J": 85.6001,
+      "E_GMPP_asignada_J": 85.48882,
+      "temp_panel_min_C": 24.04,
+      "temp_panel_max_C": 25.75,
+      "amplitud_termica_bloque_C": 1.71,
+      "residuo_asignacion_J": 1.3000000365082087e-07,
+      "residuo_max_eta_exportada_pp": 5.129351592358944e-07,
+      "deriva_pre_post_pct": 0.13,
+      "max_cambio_eta_al_usar_rep3_pp": 0.1211851543537911
+    },
+    {
+      "perfil": "X3",
+      "repeticion": 2,
+      "ventanas": 2,
+      "curvas_en_CSV4": false,
+      "factor_respecto_rep3": 1.0011,
+      "E_GMPP_rep3_J": 85.6001,
+      "E_GMPP_asignada_J": 85.69426,
+      "temp_panel_min_C": 24.23,
+      "temp_panel_max_C": 26.27,
+      "amplitud_termica_bloque_C": 2.04,
+      "residuo_asignacion_J": -1.1000000199601345e-07,
+      "residuo_max_eta_exportada_pp": 8.830759554712131e-07,
+      "deriva_pre_post_pct": 0.11,
+      "max_cambio_eta_al_usar_rep3_pp": 0.10264357571137118
+    },
+    {
+      "perfil": "X3",
+      "repeticion": 3,
+      "ventanas": 2,
+      "curvas_en_CSV4": true,
+      "factor_respecto_rep3": 1.0,
+      "E_GMPP_rep3_J": 85.6001,
+      "E_GMPP_asignada_J": 85.6001,
+      "temp_panel_min_C": 23.79,
+      "temp_panel_max_C": 25.53,
+      "amplitud_termica_bloque_C": 1.74,
+      "residuo_asignacion_J": 0.0,
+      "residuo_max_eta_exportada_pp": 7.807829689454593e-07,
+      "deriva_pre_post_pct": 0.04,
+      "max_cambio_eta_al_usar_rep3_pp": 0.0
+    },
+    {
+      "perfil": "X3",
+      "repeticion": 4,
+      "ventanas": 2,
+      "curvas_en_CSV4": false,
+      "factor_respecto_rep3": 0.9994,
+      "E_GMPP_rep3_J": 85.6001,
+      "E_GMPP_asignada_J": 85.54874,
+      "temp_panel_min_C": 24.27,
+      "temp_panel_max_C": 25.38,
+      "amplitud_termica_bloque_C": 1.11,
+      "residuo_asignacion_J": 6.000000496442226e-08,
+      "residuo_max_eta_exportada_pp": 9.834847247702783e-07,
+      "deriva_pre_post_pct": 0.06,
+      "max_cambio_eta_al_usar_rep3_pp": 0.05610158832497589
+    },
+    {
+      "perfil": "X3",
+      "repeticion": 5,
+      "ventanas": 2,
+      "curvas_en_CSV4": false,
+      "factor_respecto_rep3": 1.0008,
+      "E_GMPP_rep3_J": 85.6001,
+      "E_GMPP_asignada_J": 85.66858,
+      "temp_panel_min_C": 24.42,
+      "temp_panel_max_C": 25.22,
+      "amplitud_termica_bloque_C": 0.8,
+      "residuo_asignacion_J": -7.999997819752025e-08,
+      "residuo_max_eta_exportada_pp": 5.332491781473436e-07,
+      "deriva_pre_post_pct": 0.08,
+      "max_cambio_eta_al_usar_rep3_pp": 0.07467327188908367
+    },
+    {
+      "perfil": "X5",
+      "repeticion": 1,
+      "ventanas": 3,
+      "curvas_en_CSV4": false,
+      "factor_respecto_rep3": 0.9987,
+      "E_GMPP_rep3_J": 76.211,
+      "E_GMPP_asignada_J": 76.111926,
+      "temp_panel_min_C": 24.18,
+      "temp_panel_max_C": 25.43,
+      "amplitud_termica_bloque_C": 1.25,
+      "residuo_asignacion_J": 2.9999999640040187e-07,
+      "residuo_max_eta_exportada_pp": 7.096093810332604e-07,
+      "deriva_pre_post_pct": 0.13,
+      "max_cambio_eta_al_usar_rep3_pp": 0.1291356748495635
+    },
+    {
+      "perfil": "X5",
+      "repeticion": 2,
+      "ventanas": 3,
+      "curvas_en_CSV4": false,
+      "factor_respecto_rep3": 1.0011,
+      "E_GMPP_rep3_J": 76.211,
+      "E_GMPP_asignada_J": 76.294832,
+      "temp_panel_min_C": 24.71,
+      "temp_panel_max_C": 25.55,
+      "amplitud_termica_bloque_C": 0.84,
+      "residuo_asignacion_J": -1.000000082740371e-07,
+      "residuo_max_eta_exportada_pp": 9.221841850148849e-07,
+      "deriva_pre_post_pct": 0.11,
+      "max_cambio_eta_al_usar_rep3_pp": 0.10919043982776439
+    },
+    {
+      "perfil": "X5",
+      "repeticion": 3,
+      "ventanas": 3,
+      "curvas_en_CSV4": true,
+      "factor_respecto_rep3": 1.0,
+      "E_GMPP_rep3_J": 76.211,
+      "E_GMPP_asignada_J": 76.211,
+      "temp_panel_min_C": 24.25,
+      "temp_panel_max_C": 25.77,
+      "amplitud_termica_bloque_C": 1.52,
+      "residuo_asignacion_J": 0.0,
+      "residuo_max_eta_exportada_pp": 9.36754545932672e-07,
+      "deriva_pre_post_pct": 0.04,
+      "max_cambio_eta_al_usar_rep3_pp": 0.0
+    },
+    {
+      "perfil": "X5",
+      "repeticion": 4,
+      "ventanas": 3,
+      "curvas_en_CSV4": false,
+      "factor_respecto_rep3": 0.9994,
+      "E_GMPP_rep3_J": 76.211,
+      "E_GMPP_asignada_J": 76.165273,
+      "temp_panel_min_C": 24.24,
+      "temp_panel_max_C": 24.92,
+      "amplitud_termica_bloque_C": 0.68,
+      "residuo_asignacion_J": -3.9999999046358425e-07,
+      "residuo_max_eta_exportada_pp": 7.238799071274116e-07,
+      "deriva_pre_post_pct": 0.06,
+      "max_cambio_eta_al_usar_rep3_pp": 0.0594365983599581
+    },
+    {
+      "perfil": "X5",
+      "repeticion": 5,
+      "ventanas": 3,
+      "curvas_en_CSV4": false,
+      "factor_respecto_rep3": 1.0008,
+      "E_GMPP_rep3_J": 76.211,
+      "E_GMPP_asignada_J": 76.271969,
+      "temp_panel_min_C": 24.57,
+      "temp_panel_max_C": 25.32,
+      "amplitud_termica_bloque_C": 0.75,
+      "residuo_asignacion_J": 2.0000000233721948e-07,
+      "residuo_max_eta_exportada_pp": 1.3236376332770305e-06,
+      "deriva_pre_post_pct": 0.08,
+      "max_cambio_eta_al_usar_rep3_pp": 0.07949887606224001
+    }
+  ],
+  "hipotesis": {
+    "GUM": "Linealización; k=2. Mitades de intervalo rectangulares o triangulares.",
+    "ganancias_y_R_mitades": [
+      0.001,
+      0.001,
+      0.01
+    ],
+    "offsets_absolutos_V_A": [
+      0.0075,
+      0.001
+    ],
+    "offsets_diferenciales_supuestos_V_A": [
+      0.0025,
+      0.001
+    ],
+    "mitad_LSB_V_A": [
+      0.000625,
+      0.000125
+    ],
+    "deriva_termica_mitad_rel": 0.0005099999999999999,
+    "deriva_bloque_mitad_rel": 0.0013,
+    "diferencias": "Las escalas Tipo B y los IC de cinco bloques se informan por separado.",
+    "signos": "Inversiones: 32 asignaciones con simetría bajo la nula o intercambiabilidad de etiquetas; se publican ambas direcciones unilaterales, sin selección de una dirección.",
+    "fluke": "Límite combinado aditivo; para En se expanden a k=2 los límites por instrumento como rectangulares e independientes. Rangos asumidos, sin certificado de calibración.",
+    "offset": "Offset fijo de bus, 7.5 mV según S3, multiplicado por la diferencia de sensibilidades. Se añade un cambio intrabloque hipotético de 2.5 mV y 1 mA y se modela la cuantización sin correlación.",
+    "termica": "Pruebas puntuales de duración y corriente frente a picos I-V y ocho trazas. No hay temperatura del shunt durante las 175 corridas.",
+    "bootstrap": "Percentiles empíricos exploratorios; 5^5 remuestreos ordenados.",
+    "malla": "Ajuste local en puntos medidos; RSS exploratoria; sin cobertura del máximo continuo.",
+    "estres": "Sesgo común en todos los denominadores, capturas fijas. 0.3% es una convención."
+  },
+  "resumen": {
+    "corridas": 175,
+    "bloques": 25,
+    "contrastes": 20,
+    "curvas_medidas": 15,
+    "ventanas_escaladas": 60,
+    "factor_por_repeticion": {
+      "1": 0.9987,
+      "2": 1.0011,
+      "3": 1.0,
+      "4": 0.9994,
+      "5": 1.0008
+    },
+    "deriva_termica_observada_pct": 0.04993957311651975,
+    "dominio_transferencia_termica": {
+      "tipo": "dominio_archivado",
+      "perfiles_duracion_s": "{\"E1\": 1.0, \"U2\": 3.0, \"X1\": 4.0, \"X3\": 6.0, \"X5\": 6.0}",
+      "corriente_caracterizacion_min_A": 0.5,
+      "corriente_caracterizacion_max_A": 2.79,
+      "corriente_picos_IV_min_A": 0.86451609,
+      "corriente_picos_IV_max_A": 2.64903347,
+      "corriente_8_trazas_min_A": 0.38537562,
+      "corriente_8_trazas_max_A": 2.7085871,
+      "temp_panel_min_C": 23.79,
+      "temp_panel_max_C": 26.27,
+      "panel_amplitud_max_bloque_C": 2.04,
+      "deriva_max_6s_pct": 0.01598066339729698,
+      "deriva_max_60s_pct": 0.04993957311651975,
+      "envolvente_termica_adoptada_pct": 0.051,
+      "envolvente_veces_deriva_6s": 3.1913568749984624
+    },
+    "deriva_bloque_min_pct": 0.04,
+    "shapiro_min_p": 0.09169683164487352,
+    "shapiro_p_mayor_igual_005": 20,
+    "t95_sin_cero_signo_uniforme": 17,
+    "t95_sin_cero_p_exacto_bilateral": [
+      0.0625
+    ],
+    "cota_GUM_contrastes_principales": [
+      {
+        "perfil": "X1",
+        "contraste": "Final / P&O",
+        "min_5blq_pp": 6.385985371586855,
+        "cota_GUM_S3_pp": 0.57,
+        "bloques_superan_cota_GUM": 5
+      },
+      {
+        "perfil": "X3",
+        "contraste": "Final / P&O",
+        "min_5blq_pp": 7.776832036411179,
+        "cota_GUM_S3_pp": 0.606,
+        "bloques_superan_cota_GUM": 5
+      }
+    ],
+    "fluke_pares_en_envolvente": 4,
+    "fluke_pares_En_le_1": 3,
+    "fluke_En_por_punto": {
+      "Baja Tensión": [
+        1.1938136984624215,
+        0.13903623952368127
+      ],
+      "Tensión Media": [
+        0.673681722325089,
+        0.06461137092195594
+      ],
+      "Tensión Nominal": [
+        0.24128129935592996,
+        0.0901764317965139
+      ],
+      "Tensión Voc": [
+        0.023590301628240645,
+        0.021243517757404358
+      ]
+    },
+    "deriva_bloque_max_pct": 0.13,
+    "abs_k2_pct": [
+      1.1717635225861773,
+      1.1790011396482274
+    ],
+    "residual_k2_pct": [
+      0.17290060430224832,
+      0.18583631752889004
+    ],
+    "offset_comun_k2_pct": [
+      0.16206509989328688,
+      0.1650455853286838
+    ],
+    "max_fluke_mV": 24.999999999999467,
+    "max_fluke_mA": 6.49999999999995,
+    "comparaciones_razon_coincidentes": 20,
+    "contrastes_t95_sin_cero": 17,
+    "t95_sin_cero_mismo_signo_rep3": 17,
+    "t95_sin_cero_robustos_en_rango_de_factores": 17,
+    "contrastes_cambio_signo_rep3": [
+      [
+        "U2",
+        "Final / sin sondeo periódico"
+      ],
+      [
+        "X5",
+        "Adaptive Meng / Meng V/I"
+      ],
+      [
+        "X5",
+        "Final / P&O"
+      ]
+    ],
+    "p_min_signos": 0.0625,
+    "p_min_inversion": 0.0625,
+    "contrastes_bootstrap_sin_cero": 18,
+    "max_cambio_eta_bloque_sin_escalado_pp": 0.1291356748495635,
+    "max_cambio_delta_bloque_sin_escalado_pp": 0.011237806390111515,
+    "max_cambio_delta_media_sin_escalado_pp": 0.00021676306575058035,
+    "clases_t_sin_escalado_conservadas": 20,
+    "malla_max_por_perfil": {
+      "E1": {
+        "incremento_local_pct": 0.07092762261438491,
+        "escenario_RSS_pct": 0.19891170041610687,
+        "escenario_suma_positiva_pct": 0.25676394014327497
+      },
+      "U2": {
+        "incremento_local_pct": 0.04680343050465114,
+        "escenario_RSS_pct": 0.19163950015511455,
+        "escenario_suma_positiva_pct": 0.23263974803354118
+      },
+      "X1": {
+        "incremento_local_pct": 0.3018325603939402,
+        "escenario_RSS_pct": 0.3544545548115583,
+        "escenario_suma_positiva_pct": 0.4876688779228302
+      },
+      "X3": {
+        "incremento_local_pct": 0.05164962406404323,
+        "escenario_RSS_pct": 0.19288032709080374,
+        "escenario_suma_positiva_pct": 0.23748594159293326
+      },
+      "X5": {
+        "incremento_local_pct": 0.23350715588162071,
+        "escenario_RSS_pct": 0.29843044208093444,
+        "escenario_suma_positiva_pct": 0.41934347341051076
+      }
+    },
+    "paso_mediano_V": [
+      0.22391000000000005,
+      0.22787899999999972
+    ],
+    "estres": {
+      "0.3": {
+        "max_cambio_media_pp": 0.2981591345569683,
+        "max_cambio_delta_pp": 0.026492144109843352,
+        "max_eta_inst_pct": 95.22859494307842,
+        "muestras_mayor_100": 0
+      },
+      "0.5": {
+        "max_cambio_media_pp": 0.4979307490004885,
+        "max_cambio_delta_pp": 0.04424232441794551,
+        "max_eta_inst_pct": 95.42000920427053,
+        "muestras_mayor_100": 0
+      },
+      "1.0": {
+        "max_cambio_media_pp": 1.0008911015262498,
+        "max_cambio_delta_pp": 0.08893154100172929,
+        "max_eta_inst_pct": 95.90192844267594,
+        "muestras_mayor_100": 0
+      },
+      "1.5": {
+        "max_cambio_media_pp": 1.5089576505243372,
+        "max_cambio_delta_pp": 0.1340744552158064,
+        "max_eta_inst_pct": 96.38874026218191,
+        "muestras_mayor_100": 0
+      }
+    }
+  }
+}

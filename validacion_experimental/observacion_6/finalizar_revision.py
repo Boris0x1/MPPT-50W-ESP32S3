@@ -48,14 +48,17 @@ def locators():
         kind = 'figura' if key.startswith('fig:') else 'tabla'
         lines.append(f'\\item {doc}, {kind} {n}, página {p}: {description}.')
     lines.append(f'\\item Suplemento S3, sección {sn}, página {sp}: análisis por ventanas, hipótesis comunes y específicas, alcance del barrido y dictamen de la Observación 6.')
+    n, p = label('Suplemento_Incertidumbre', 'tab:s3_validacion_malla')
+    lines.append(f'\\item Suplemento S3, tabla {n}, página {p}: ajuste local y escenarios combinados con la escala residual de F28.')
     lines.append(r'\end{itemize}')
     (H / 'localizadores_respuesta_6.tex').write_text('\n'.join(lines) + '\n', encoding='utf-8')
     # Update the end locator of section 5.6, keeping the Observation 5 body intact.
     five = R / 'validacion_experimental/observacion_5/localizadores_respuesta_5.tex'
     text = five.read_text(encoding='utf-8')
     old_section, start = label('main', 'sec:incertidumbre_exp')
+    _, end = label('main', 'fin:incertidumbre_exp')
     text = re.sub(r'(\\item Manuscrito, sección )[^,]+(, páginas )\d+--\d+(: ecuaciones)',
-                  lambda m: m[1] + old_section + m[2] + f'{start}--{page}' + m[3], text, count=1)
+                  lambda m: m[1] + old_section + m[2] + f'{start}--{end}' + m[3], text, count=1)
     five.write_text(text, encoding='utf-8')
     (H / 'localizadores_verificados.json').write_text(json.dumps({
         'main_section': [section, page], 'main_table': [number, table_page],

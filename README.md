@@ -4,10 +4,12 @@ Materiales del artículo **Diseño, implementación y evaluación experimental d
 
 ## Para revisar los resultados
 
-1. Abra [main.pdf](docs/manuscrito/main.pdf) y [Respuestas_observaciones.pdf](docs/respuestas/Respuestas_observaciones.pdf).
+1. Abra el [manuscrito](docs/manuscrito/main.pdf), las [respuestas al evaluador](docs/respuestas/Respuestas_observaciones.pdf) y el [Suplemento S3](docs/suplementos/Suplemento_Incertidumbre.pdf). Estas rutas corresponden a los PDF vigentes.
 2. Busque la observación en [la guía de consulta](reproducibilidad/indices/GUIA_DE_CONSULTA_POR_OBSERVACION.txt). Cada entrada identifica el archivo y lo que permite comprobar.
-3. Consulte [el índice de evidencias](reproducibilidad/indices/INDICE_ARCHIVOS_JUSTIFICACION.csv), [la matriz de requisitos](reproducibilidad/indices/MATRIZ_REQUISITOS_Y_EVIDENCIAS.csv) o [los 42 CSV de verificación](reproducibilidad/indices/INDICE_CSV_VALIDACION.csv).
+3. Consulte [el índice de evidencias](reproducibilidad/indices/INDICE_ARCHIVOS_JUSTIFICACION.csv), [la matriz de requisitos](reproducibilidad/indices/MATRIZ_REQUISITOS_Y_EVIDENCIAS.csv) o [los CSV de verificación](reproducibilidad/indices/INDICE_CSV_VALIDACION.csv).
 4. Para repetir los cálculos, descargue **Code > Download ZIP**, descomprima el conjunto y siga [LEEME.txt](docs/LEEME.txt). Descargar un archivo aislado puede omitir dependencias.
+
+**Revisión de M5 y M6.** El [registro F28](validacion_experimental/observacion_5/validacion_hipotesis_M5_M6.json) identifica las cinco tablas nuevas, las hipótesis y las huellas SHA-256. El [script de validación](validacion_experimental/observacion_5/validar_hipotesis_M5_M6.py) reproduce los cálculos con Python y SciPy desde la raíz del repositorio.
 
 | Carpeta | Contenido |
 |---|---|

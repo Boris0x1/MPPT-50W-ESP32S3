@@ -16,7 +16,7 @@ def label(stem,key):
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 
 def locators():
-    sec,pg=label('main','sec:incertidumbre_exp');_,end=label('main','sec:discusion')
+    sec,pg=label('main','sec:incertidumbre_exp');_,end=label('main','fin:incertidumbre_exp')
     eqs=[label('main',k)[0] for k in ['eq:estadistica_exp','eq:inc_potencia','eq:inc_energia','eq:inc_eficiencia']]
     fn,fp=label('main','fig:campana_eficiencia')
     sn,sp=label('Suplemento_Campana_175','tab:s3_estadistica')
@@ -49,6 +49,8 @@ def locators():
     for key,description in [('tab:s3_termico','cinco condiciones de caracterización térmica'),('tab:s3_bloques','25 referencias enlazadas a las 175 corridas'),('tab:s3_malla_cierre','sensibilidad de la referencia a la malla de cien puntos'),('tab:s3_presupuesto_actual','presupuesto actualizado de las ocho trazas'),('tab:s3_delta_actual','propagación de diferencias con covarianzas y escenarios térmicos'),('tab:s3_pareados','20 contrastes complementarios emparejados por bloque')]:
         n,p=label('Suplemento_Incertidumbre',key)
         lines.append(f'\\item Suplemento S3, tabla {n}, página {p}: {description}.')
+    n, p = label('Suplemento_Incertidumbre', 'tab:s3_validacion_fluke')
+    lines.append(f'\\item Suplemento S3, tabla {n}, página {p}: contraste funcional, límites aditivos y cocientes $E_n$ de F28.')
     lines.append(r'\end{itemize}')
     (H/'localizadores_respuesta_5.tex').write_text('\n'.join(lines)+'\n',encoding='utf-8')
     print('\n'.join(lines))

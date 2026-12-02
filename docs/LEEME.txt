@@ -81,9 +81,15 @@ su independencia del seguimiento y la sensibilidad de las eficiencias.
 Las tablas derivadas, el script, el dictamen y la verificación vigente están en
 validacion_experimental/observacion_6/. Los PDF principales incorporan esa corrección.
 
+VALIDACIÓN CUANTITATIVA DE M5 Y M6 (F28)
+La sección 9 del Suplemento S3 resume la validación adicional. Desde la raíz,
+ejecute con Python y SciPy validacion_experimental/observacion_5/validar_hipotesis_M5_M6.py.
+En esa carpeta, validacion_hipotesis_M5_M6.json identifica los cinco CSV de salida,
+las hipótesis y las huellas SHA-256 de las entradas y las salidas.
+
 CONSULTA DE RESULTADOS Y ALCANCE
-El catálogo de evidencias identifica F01-F26. INDICE_CSV_VALIDACION.csv reúne
-los 42 CSV de verificación con sus enlaces individuales; MAPA_CONSULTA_RESPUESTAS.csv
+El catálogo de evidencias identifica F01-F28. INDICE_CSV_VALIDACION.csv reúne
+los CSV de verificación con sus enlaces individuales; MAPA_CONSULTA_RESPUESTAS.csv
 relaciona cada observación con sus archivos y explica qué comprobar.
 El inventario permite verificar todos los archivos publicados salvo el propio inventario.
 
@@ -93,8 +99,8 @@ configuración y fuentes; las trazas completas conservadas abarcan ocho corridas
 La revisión histórica 79ff909b13bace7604f7733f8a02c012274df6e1 corresponde al depósito
 del firmware. Sus fuentes no equivalen a una lectura del binario grabado en cada ensayo.
 
-La observación 7 está parcialmente atendida: la documentación eléctrica está disponible,
-pero la simulación electrónica ejecutable y sus resultados permanecen pendientes.
-Se conservan los siete modos preparados y la prueba funcional de 40 ms en MATLAB/Simulink
-como evidencia del lazo numérico, diferenciada de la emulación de las interfaces del ESP32-S3.
+La observación 7 cuenta con la documentación eléctrica y la ejecución en Proteus 8.13
+con equivalentes funcionales. F27 reúne configuración, proyecto editable y telemetría en
+simulacion/proteus/ejecucion_M7/. La prueba cubre P&O con carga e irradiancia fijas.
+Los siete modos y la prueba de 40 ms en MATLAB/Simulink documentan el lazo numérico.
 La ficha técnica del panel no forma parte de esta entrega por indicación del autor.

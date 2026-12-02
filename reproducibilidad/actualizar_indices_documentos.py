@@ -54,6 +54,8 @@ for row in refs:
     name=DOCUMENTOS.get(row['Ruta_relativa_repositorio'],row['Ruta_relativa_repositorio']);assert (R/name).is_file(),name
     row.update(Ruta_relativa_repositorio=name,URL_GitHub=URL+'/blob/main/'+quote(name,safe='/'))
 for directory in [N,I]:writecsv(directory/'MAPA_CONSULTA_RESPUESTAS.csv',refs)
+guide = 'GUIA_DE_CONSULTA_POR_OBSERVACION.txt'
+(I / guide).write_text((N / guide).read_text(encoding='utf-8-sig'), encoding='utf-8', newline='\r\n')
 for directory in [N,I]:
     path=directory/'INDICE_CSV_VALIDACION.csv'
     if path.exists():
@@ -62,7 +64,7 @@ for directory in [N,I]:
 info={}
 for stem in STEMS:
     p=pdf(stem);info[stem]=dict(ruta_pdf=p.relative_to(R).as_posix(),ruta_fuente=fuente(stem).relative_to(R).as_posix(),paginas=len(PdfReader(p).pages),bytes=p.stat().st_size,sha256=sha(p))
-state=dict(fecha='2026-12-01',repositorio=URL,alcance='M7 incluye el lazo electrónico ejecutado en Proteus con ESP32 DevKitC, INA219AID e IR2101, junto con su configuración, firmware, netlist y resultados.',documentos=info,paginas_guias=ranges,paginas_respuestas=starts,referencias_de_consulta=len(refs),rutas_distintas=len(set(row['Ruta_relativa_repositorio'] for row in refs)),archivos_catalogados=len(index))
+state=dict(fecha='2026-12-01',repositorio=URL,alcance='M5 y M6 incluyen la validación de hipótesis, escalado y sensibilidad archivada en F28. M7 incluye el lazo electrónico con equivalentes ejecutado en Proteus y sus evidencias (F27).',documentos=info,paginas_guias=ranges,paginas_respuestas=starts,referencias_de_consulta=len(refs),rutas_distintas=len(set(row['Ruta_relativa_repositorio'] for row in refs)),archivos_catalogados=len(index))
 for path in [N/'consultas_respuestas_verificadas.json',N/'verificacion_revision_final.json',I/'verificacion_entrega_github.json']:
     path.write_text(json.dumps(state,ensure_ascii=False,indent=2),encoding='utf8')
 inventory=I/'Inventario_SHA256.csv'

@@ -186,6 +186,21 @@ C5
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/manuscrito/main.pdf
 
 M5
+- validacion_experimental/observacion_5/validar_hipotesis_M5_M6.py
+  Cálculo reproducible desde seis CSV originales. Requiere Python y SciPy.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/validar_hipotesis_M5_M6.py
+- validacion_experimental/observacion_5/validacion_hipotesis_M5_M6.json
+  Hipótesis, 25 registros de escala, resultados y huellas SHA-256.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/validacion_hipotesis_M5_M6.json
+- validacion_experimental/observacion_5/validacion_normalidad_noparametrica_20_contrastes.csv
+  Shapiro–Wilk, IC95, inversión exacta de signos y comparación por bloque con las cotas GUM.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/validacion_normalidad_noparametrica_20_contrastes.csv
+- validacion_experimental/observacion_5/validacion_compatibilidad_fluke_y_termica_M5.csv
+  Límites aditivos, cocientes En y verificación del dominio térmico documentado.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/validacion_compatibilidad_fluke_y_termica_M5.csv
+- validacion_experimental/observacion_5/descomposicion_cancelacion_vs_03pct_M5_M6.csv
+  Presupuestos absoluto y residual, covarianzas e incrementos locales de malla.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/descomposicion_cancelacion_vs_03pct_M5_M6.csv
 - validacion_experimental/campana_175_revision/datos/1_Campana_175_Corridas.csv
   Contiene los 175 ensayos. Permite identificar perfil, controlador y repetición, y comprobar las energías y la eficiencia de cada corrida.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/campana_175_revision/datos/1_Campana_175_Corridas.csv
@@ -242,6 +257,21 @@ M5
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/manuscrito/main.pdf
 
 M6
+- validacion_experimental/observacion_5/validar_hipotesis_M5_M6.py
+  Cálculo reproducible desde seis CSV originales. Requiere Python y SciPy.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/validar_hipotesis_M5_M6.py
+- validacion_experimental/observacion_5/validacion_hipotesis_M5_M6.json
+  Hipótesis, 25 registros de escala, resultados y huellas SHA-256.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/validacion_hipotesis_M5_M6.json
+- validacion_experimental/observacion_5/descomposicion_cancelacion_vs_03pct_M5_M6.csv
+  Presupuestos absoluto y residual, covarianzas e incrementos locales de malla.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/descomposicion_cancelacion_vs_03pct_M5_M6.csv
+- validacion_experimental/observacion_5/validacion_libre_denominador_y_rep3_M6.csv
+  Razones directas, IC95, contraste con la repetición 3 y factores archivados.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/validacion_libre_denominador_y_rep3_M6.csv
+- validacion_experimental/observacion_5/sensibilidad_estres_GMPP_M6.csv
+  Sesgos comunes hasta ±1,5 % sobre 35 medias, 20 contrastes y 8 trazas.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/sensibilidad_estres_GMPP_M6.csv
 - validacion_experimental/campana_175_revision/datos/4_Curvas_IV_1500_Puntos.csv
   Revise los cien puntos por curva y sus máximos de potencia muestreados.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/campana_175_revision/datos/4_Curvas_IV_1500_Puntos.csv

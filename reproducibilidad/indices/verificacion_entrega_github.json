@@ -1,21 +1,21 @@
 {
   "fecha": "2026-12-01",
   "repositorio": "https://github.com/Boris0x1/MPPT-50W-ESP32S3",
-  "alcance": "M7 incluye el lazo electrónico ejecutado en Proteus con ESP32 DevKitC, INA219AID e IR2101, junto con su configuración, firmware, netlist y resultados.",
+  "alcance": "M5 y M6 incluyen la validación de hipótesis, escalado y sensibilidad archivada en F28. M7 incluye el lazo electrónico con equivalentes ejecutado en Proteus y sus evidencias (F27).",
   "documentos": {
     "main": {
       "ruta_pdf": "docs/manuscrito/main.pdf",
       "ruta_fuente": "docs/fuentes_latex/main.tex",
       "paginas": 41,
-      "bytes": 7937645,
-      "sha256": "f585f53c581ddc0124043500d08a991214ab68380eb4782deff371c2fcda8a14"
+      "bytes": 7938924,
+      "sha256": "ac0dedb410a50e0a72e734fd934a8b75e7695cc7bc5cb38e8d5db0584739b9d3"
     },
     "Respuestas_observaciones": {
       "ruta_pdf": "docs/respuestas/Respuestas_observaciones.pdf",
       "ruta_fuente": "docs/fuentes_latex/Respuestas_observaciones.tex",
       "paginas": 38,
-      "bytes": 480480,
-      "sha256": "6111a98506eb168d2e2694e9ffceb26f9a8440c5c5ba0234997db8bb0ab15ed6"
+      "bytes": 485808,
+      "sha256": "42fe39b7fa605a366057c40a6154afc17af855530fbd0e0d23270e86c33efe46"
     },
     "Suplemento_R9": {
       "ruta_pdf": "docs/suplementos/Suplemento_R9.pdf",
@@ -34,9 +34,9 @@
     "Suplemento_Incertidumbre": {
       "ruta_pdf": "docs/suplementos/Suplemento_Incertidumbre.pdf",
       "ruta_fuente": "docs/fuentes_latex/Suplemento_Incertidumbre.tex",
-      "paginas": 17,
-      "bytes": 451927,
-      "sha256": "63495d648809cead54a9e440a3d5ab70f7701fe310abcd3aac2e190ed8424d0b"
+      "paginas": 18,
+      "bytes": 463957,
+      "sha256": "df48cb91095ef64d64250373ea9552697491db842055ae5e0607e203eb3f7d6f"
     },
     "Suplemento_Presupuesto_Conservador": {
       "ruta_pdf": "docs/suplementos/Suplemento_Presupuesto_Conservador.pdf",
@@ -182,7 +182,7 @@
     "A8.5": 36,
     "A8.6": 36
   },
-  "referencias_de_consulta": 231,
-  "rutas_distintas": 161,
-  "archivos_catalogados": 132
+  "referencias_de_consulta": 241,
+  "rutas_distintas": 168,
+  "archivos_catalogados": 139
 }

@@ -1,6 +1,7 @@
 \Needspace{6\baselineskip}\label{consulta:M5}\par\textbf{Cómo llegar a los archivos en GitHub y qué comprobar.}\par\nopagebreak
 \begin{enumerate}\setlength{\itemsep}{4pt}\setlength{\parsep}{3pt}
 \item Abra el repositorio \url{https://github.com/Boris0x1/MPPT-50W-ESP32S3}. Para descargar todos los archivos, pulse \textit{Code} y luego \textit{Download ZIP}; descomprima el archivo conservando sus carpetas. Para descargar un archivo individual, ábralo y pulse \textit{Download raw file}. Los pasos siguientes parten de la raíz del repositorio.
+\item Desde la raíz, abra \path{validacion_experimental/observacion_5/}. Descargue \path{validacion_normalidad_noparametrica_20_contrastes.csv} para revisar los IC, Shapiro--Wilk y las inversiones de signos. En \path{validacion_compatibilidad_fluke_y_termica_M5.csv} figuran las cuatro comparaciones del CSV 5 y el dominio térmico del CSV 6. En \path{descomposicion_cancelacion_vs_03pct_M5_M6.csv} se desglosan el presupuesto de las ocho trazas y los escenarios de covarianza. El archivo \path{validacion_hipotesis_M5_M6.json} registra las huellas. Ejecute \path{validar_hipotesis_M5_M6.py} con Python y SciPy para reproducir F28.
 \item Regrese a la raíz del repositorio.
 \item Abra la carpeta \path{validacion_experimental}.
 \item Abra la carpeta \path{campana_175_revision}.
