@@ -1301,7 +1301,7 @@
     "Observaciones": "M6",
     "Ruta_relativa_proyecto": "validacion_experimental/observacion_6/verificacion_suficiencia_escalado_M6.json",
     "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/verificacion_suficiencia_escalado_M6.json",
-    "SHA256": "50d65fb72f5f1c39beecaba61f4f60b847eb3c95308cf8b45938252e6adad96b",
+    "SHA256": "8169b3c9d4a2cded746278b3a43f07aaf267b948e051f2351171d10591545b4d",
     "Alcance": "Parámetros, malla, resultados y huellas SHA-256 de fuentes, originales y salidas del modelo."
   }
 ]

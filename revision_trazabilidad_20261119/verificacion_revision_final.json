@@ -7,8 +7,8 @@
       "ruta_pdf": "docs/manuscrito/main.pdf",
       "ruta_fuente": "docs/fuentes_latex/main.tex",
       "paginas": 41,
-      "bytes": 7940361,
-      "sha256": "def38ea4026eaa97e0158d9199c36fe987ed2856b6de3419b77dfe9ccd7196f2"
+      "bytes": 7940360,
+      "sha256": "4cb7c3526a4a1874b03c07e7a9459b79e3a85a3a2257af75e53c17747083390d"
     },
     "Respuestas_observaciones": {
       "ruta_pdf": "docs/respuestas/Respuestas_observaciones.pdf",
