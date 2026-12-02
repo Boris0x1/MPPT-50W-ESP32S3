@@ -2,7 +2,7 @@
 
 La [ejecución documentada de M7](ejecucion_M7/) reúne los proyectos corregidos de Proteus 8.13, fuentes, binarios, registros UART, capturas y huellas. El ZIP de esta página corresponde al montaje recibido antes de esas correcciones.
 
-[Descargar el ZIP original](Boost_ESP32_DevKitC_Compartir.zip). Su SHA-256 es `9b6ff85cf5a2b781c038f358d2d5648092d554629fed7df37421ca0a15c5f968`. La [captura de partida](../../figuras/modelo_proteus/Proteus_Boost_ESP32_DevKitC.png) conserva ese diseño. El Apéndice F del [manuscrito](../../docs/manuscrito/main.pdf) muestra el esquema ordenado con IR2101 y los resultados de la corrida en lazo cerrado.
+[Descargar el ZIP original](Boost_ESP32_DevKitC_Compartir.zip). Su SHA-256 es `9b6ff85cf5a2b781c038f358d2d5648092d554629fed7df37421ca0a15c5f968`. La [captura de partida](../../figuras/modelo_proteus/Proteus_Boost_ESP32_DevKitC.png) conserva ese diseño. El Apéndice F del [manuscrito](../../docs/manuscrito/main.pdf) muestra el esquema ordenado con IR2101 y los resultados en lazo cerrado. La [comparación complementaria](ejecucion_M7/comparacion_adaptive_meng/) añade la regla local de Adaptive Meng al mismo circuito.
 
 | Archivo del ZIP | Función |
 | --- | --- |

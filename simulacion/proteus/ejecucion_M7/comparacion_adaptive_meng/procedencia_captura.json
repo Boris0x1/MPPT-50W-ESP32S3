@@ -1,0 +1,16 @@
+{
+  "fecha": "2026-12-02",
+  "ejecutor": "Proteus 8.13 SP0 Build 31525",
+  "proyecto_base": "001dcfbe6292c31b0e22379d32b4d0967306d68f",
+  "tratamiento": "Se reemplazaron directorios de la instalación, trabajo y archivos temporales por <ruta-local> y se normalizaron los finales de línea y los espacios al final de cada línea. Las tramas UART0 y las frecuencias se conservaron.",
+  "archivos": {
+    "esp32model_ESP1.log": {
+      "sha256_captura": "ebe4145de9e4325261f65fde973feaffe84f3765839dbeb5275d81a729a3e3f6",
+      "sha256_publicado": "1d338949e406c95464607b422bae24174e40da538a5b4978da949233d846fda2"
+    },
+    "etree-esp32_ESP1.log": {
+      "sha256_captura": "67a66e2de8a219f7b9a6ef1affd1b54627a8c0d44eefc17d7c46f1a1146bcaba",
+      "sha256_publicado": "e02ff5016ca0a4145d4c1467a30d19dc86c4be861de0aa144da704f1ededea6f"
+    }
+  }
+}

@@ -328,6 +328,18 @@ M6
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/manuscrito/main.pdf
 
 M7
+- simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/README.md
+  Justificación, condiciones y pasos para repetir la comparación a carga fija.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/README.md
+- simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/comparacion_M7.json
+  Potencia, seguimiento energético, ventanas comunes, parámetros y huellas.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/comparacion_M7.json
+- simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/AdaptiveMeng/Boost_Adaptive_Meng.pdsprj
+  Proyecto Proteus ejecutado con la regla local de Adaptive Meng.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/AdaptiveMeng/Boost_Adaptive_Meng.pdsprj
+- simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/AdaptiveMeng/telemetria_adaptive_meng.csv
+  Veintitrés tramas válidas de tensión, corriente, potencia y duty de Adaptive Meng.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/AdaptiveMeng/telemetria_adaptive_meng.csv
 - simulacion/proteus/ejecucion_M7/README.md
   Dependencias, conexiones y procedimiento para repetir los ensayos.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/README.md

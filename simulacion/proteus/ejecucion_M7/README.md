@@ -9,7 +9,11 @@ Los proyectos de esta carpeta se ejecutaron en **Proteus 8.13 SP0, Build 31525**
 | [`driver_ideal/`](driver_ideal/) | Mismo P&O y planta con una fuente controlada E1 de ganancia 12/3,3 en la ruta de compuerta. Se observa conmutación y un máximo transitorio de 49,52 W. La corrida se aleja después del MPP. |
 | [`driver_ideal_promediado/`](driver_ideal_promediado/) | E1 y P&O con un intervalo de 20 ms por perturbación. El INA219AID se consulta cada 2 ms y se promedian las últimas cinco lecturas de cada intervalo. El osciloscopio registra 31,38 V en C en una captura puntual. El promedio de las muestras de potencia entre 57,998 y 497,997 ms es de 49,86 W. El cociente energético de esa ventana es 99,73 %. |
 
-## Repetir la ejecución
+## Comparación adicional a STC
+
+La [comparación con Adaptive Meng](comparacion_adaptive_meng/) ejecuta su regla local en el mismo circuito ordenado de P&O. En 58–398 ms, el seguimiento energético fue de 98,27 % con P&O y 99,49 % con Adaptive Meng. Ambas corridas promediaron 49,96 W en 218–398 ms. La carpeta contiene el proyecto ejecutado, el firmware, los registros de UART y la reproducción del cálculo.
+
+## Repetir la ejecución de P&O
 
 1. Descargue el repositorio completo y conserve las carpetas. Instale la biblioteca de Electronics Tree y su motor para Windows x64 según el proveedor. Las distribuciones externas se obtienen del autor. [Modelo ESP32](https://electronicstree.com/esp32-library-for-proteus/) · [Motor 1.1.0](https://github.com/electronicstree/etree-esp32/releases/tag/v1.1.0)
 2. Abra `ir2101_corregido/Boost_ESP32_DevKitC.pdsprj`. Mantenga el binario y los dos archivos del panel en la misma carpeta. En ESP1 revise **Firmware file** y seleccione `ESP32_mppt_po_promediado.merged.bin` si Proteus pide localizarlo. El archivo con sufijo `_corrida.pdsprj` conserva la disposición previa a ordenar los cables. `netlist_verificada.json` identifica las redes de ambas disposiciones y la corrección respecto al diagnóstico inicial.
@@ -23,4 +27,4 @@ Los proyectos de esta carpeta se ejecutaron en **Proteus 8.13 SP0, Build 31525**
 - En el circuito corregido, U1 tiene V+ y VB a 12 V y COM, HIN y VS a masa. LO llega a la compuerta del IRF540N a través de 10 Ω. La carga es de 20 Ω, L es de 220 µH y los capacitores son de 1000 µF y 110 µF. Las variantes con E1 se conservan como diagnósticos anteriores.
 - El máximo de referencia es 50,0067 W. Se obtiene maximizando (V \cdot I) de la ecuación de diodo único y sus resistencias en `ZY50M2C-36.lib` a la temperatura de simulación de 27 °C indicada por la biblioteca para la curva STC. Para el cociente de seguimiento se integra la potencia de las tramas por trapecios desde la primera trama con `t_ms >= 40` hasta la última y se divide por 50,0067 W multiplicados por la duración de la misma ventana.
 - Para regenerar el binario, extraiga `ESP32_prueba.merged.bin` del ZIP recibido, instale `littlefs-python==0.19.1` y ejecute `python empaquetar_firmware.py ESP32_prueba.merged.bin main.py ESP32_mppt_po.merged.bin`. Para la variante promediada, use `main_promediado.py` como entrada y `ESP32_mppt_po_promediado.merged.bin` como salida. El script preserva el resto de la imagen MicroPython y comprueba la copia del programa que la imagen ejecutará como `main.py`.
-- La prueba utiliza un ESP32 clásico con LEDC, INA219AID e IR2101 y cubre P&O con irradiancia y carga fijas. El prototipo experimental emplea ESP32-S3, INA226, MCPWM e IR2110.
+- La prueba utiliza un ESP32 clásico con LEDC, INA219AID e IR2101 y cubre P&O y la regla local de Adaptive Meng con irradiancia y carga fijas. El prototipo experimental emplea ESP32-S3, INA226, MCPWM e IR2110.

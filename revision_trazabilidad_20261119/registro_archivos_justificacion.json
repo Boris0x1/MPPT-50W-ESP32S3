@@ -959,7 +959,7 @@
     "Observaciones": "M7",
     "Ruta_relativa_proyecto": "simulacion/proteus/README.md",
     "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/README.md",
-    "SHA256": "a0ed2a17676ff120f67cba65b1312f60bc199bd733c758abd0f7e71cfbb9dfe4",
+    "SHA256": "65dad459119d99d8a0d43d01d23c78aa316188e29bba1624b516ae922da28b03",
     "Alcance": "Identifica dependencias, configuración y alcance verificado por inspección."
   },
   {
@@ -977,7 +977,7 @@
     "Observaciones": "M7",
     "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/README.md",
     "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/README.md",
-    "SHA256": "354d2fe1af16f9cedd2fed9eabfdfcca86dd2f7f802708a33377c426f134cfbd",
+    "SHA256": "39853b8e88eadbd35c6ae96418d01ac5c88904950eb7eaf1a8bce998038c08c6",
     "Alcance": "Dependencias, conexiones y procedimiento para repetir los ensayos."
   },
   {
@@ -1195,6 +1195,96 @@
     "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/driver_ideal_promediado/osciloscopio.jpg",
     "SHA256": "de5a244f5a7ffc808e6fa92c42f1ccbf6884a604fd93f2a36619729de3289bb5",
     "Alcance": "Captura de las señales eléctricas del circuito auxiliar."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Comparación de controladores en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/README.md",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/README.md",
+    "SHA256": "a96f425d6e4331c9a274b46ddc42a9c8e045aba0e1313b1a1797e01faa7e63cf",
+    "Alcance": "Justificación, condiciones y pasos para repetir la comparación a carga fija."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Comparación de controladores en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/comparacion_M7.json",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/comparacion_M7.json",
+    "SHA256": "531c01cc1d2f2004e9a87f6c9872d875d5cbd0376556e1c10c9749bd0c735b5c",
+    "Alcance": "Potencia, seguimiento energético, ventanas comunes, parámetros y huellas."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Comparación de controladores en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/comparar_corridas_M7.py",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/comparar_corridas_M7.py",
+    "SHA256": "e972cb0650d706298f8cc60dac0c5a3dfcf6e140e329d2870b89ed2215267704",
+    "Alcance": "Reconstruye los resultados a partir de las tramas UART0 archivadas."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Comparación de controladores en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/procedencia_captura.json",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/procedencia_captura.json",
+    "SHA256": "442f1c0a93d3f467e1a4e8694f496739982cf1008d4126648e23012ff64a1f3a",
+    "Alcance": "Fecha, revisión de partida y huellas de los registros antes y después de enmascarar rutas locales."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Comparación de controladores en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/AdaptiveMeng/Boost_Adaptive_Meng.pdsprj",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/AdaptiveMeng/Boost_Adaptive_Meng.pdsprj",
+    "SHA256": "1d4266cfa8dc86ba8e721dacde806adc3b42c74d215edb7e07f81aa7237a29bf",
+    "Alcance": "Proyecto Proteus ejecutado con la regla local de Adaptive Meng."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Comparación de controladores en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/AdaptiveMeng/ESP32_mppt_po_promediado.merged.bin",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/AdaptiveMeng/ESP32_mppt_po_promediado.merged.bin",
+    "SHA256": "4e9dd6b53cb4640a78c62d00d259462576d6b39f4660845ed08cb6e18701f810",
+    "Alcance": "Binario de Adaptive Meng con el nombre que el esquema carga de forma relativa."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Comparación de controladores en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/AdaptiveMeng/main.py",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/AdaptiveMeng/main.py",
+    "SHA256": "ae42cef877d32262be4470947a79fb7f949755ef7de24458cb552707a1d0f481",
+    "Alcance": "Implementación de la regla local de Adaptive Meng para el montaje auxiliar."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Comparación de controladores en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/AdaptiveMeng/esp32model_ESP1.log",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/AdaptiveMeng/esp32model_ESP1.log",
+    "SHA256": "1d338949e406c95464607b422bae24174e40da538a5b4978da949233d846fda2",
+    "Alcance": "Tramas UART0 de la ejecución de Adaptive Meng en Proteus."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Comparación de controladores en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/AdaptiveMeng/etree-esp32_ESP1.log",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/AdaptiveMeng/etree-esp32_ESP1.log",
+    "SHA256": "e02ff5016ca0a4145d4c1467a30d19dc86c4be861de0aa144da704f1ededea6f",
+    "Alcance": "Arranque del emulador y frecuencia PWM registrada en GPIO13."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Comparación de controladores en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/AdaptiveMeng/telemetria_adaptive_meng.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/AdaptiveMeng/telemetria_adaptive_meng.csv",
+    "SHA256": "50ab0b966ec6ae48ac40d72f7f0d8676cd0830d46598837bfe0fe2bfb625fe2a",
+    "Alcance": "Veintitrés tramas válidas de tensión, corriente, potencia y duty de Adaptive Meng."
   },
   {
     "ID": "F28",

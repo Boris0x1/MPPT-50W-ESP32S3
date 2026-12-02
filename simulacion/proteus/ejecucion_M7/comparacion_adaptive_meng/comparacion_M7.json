@@ -1,0 +1,158 @@
+{
+  "alcance": "Comparación descriptiva de dos corridas auxiliares con ESP32 clásico, INA219AID e IR2101 en Proteus 8.13 SP0. Irradiancia STC y carga fija de 20 Ω. P&O es la corrida archivada del circuito ordenado. Adaptive Meng es la rama fastLocal de adaptive_meng_mppt.m portada a MicroPython con el mismo promediado del INA219AID. El ensayo cubre el control local con STC y carga fija.",
+  "parametros": {
+    "frecuencia_PWM_configurada_Hz": 75000,
+    "frecuencia_PWM_registrada_Hz": 74906,
+    "paso_medicion_nominal_ms": 2,
+    "periodo_actualizacion_usado_ms": 20,
+    "carga_ohm": 20,
+    "potencia_MPP_modelo_W": 50.00667625147193,
+    "ventana_comun_pasos": [
+      29,
+      199
+    ]
+  },
+  "PO": {
+    "ventana_t_ms": [
+      57.998,
+      397.998
+    ],
+    "tramas": 18,
+    "energia_J": 16.708823182475,
+    "potencia_media_temporal_W": 49.143597595514706,
+    "seguimiento_energetico_pct": 98.27407314252001,
+    "minimo_media_maximo": {
+      "V_pv_V": [
+        16.4977,
+        17.792125555555554,
+        18.42021
+      ],
+      "I_pv_A": [
+        2.70824,
+        2.758948888888889,
+        2.786
+      ],
+      "P_pv_W": [
+        45.96259,
+        49.075652222222224,
+        49.99694
+      ],
+      "duty": [
+        0.36,
+        0.37533333333333335,
+        0.4
+      ]
+    }
+  },
+  "Adaptive_Meng": {
+    "ventana_t_ms": [
+      57.998,
+      397.998
+    ],
+    "tramas": 18,
+    "energia_J": 16.91599,
+    "potencia_media_temporal_W": 49.75291176470588,
+    "seguimiento_energetico_pct": 99.49253878524155,
+    "minimo_media_maximo": {
+      "V_pv_V": [
+        17.5751,
+        18.259013333333332,
+        18.78255
+      ],
+      "I_pv_A": [
+        2.595,
+        2.7242622222222224,
+        2.78196
+      ],
+      "P_pv_W": [
+        48.74072,
+        49.731340555555555,
+        50.00732
+      ],
+      "duty": [
+        0.34089,
+        0.36424877777777775,
+        0.380953
+      ]
+    }
+  },
+  "regimen_tardio": {
+    "PO": {
+      "ventana_t_ms": [
+        217.998,
+        397.998
+      ],
+      "tramas": 10,
+      "energia_J": 8.99310604581,
+      "potencia_media_temporal_W": 49.9617002545,
+      "seguimiento_energetico_pct": 99.91006001529526,
+      "minimo_media_maximo": {
+        "V_pv_V": [
+          18.05731,
+          18.225781,
+          18.42021
+        ],
+        "I_pv_A": [
+          2.70824,
+          2.741224,
+          2.76224
+        ],
+        "P_pv_W": [
+          49.87791,
+          49.959199,
+          49.99694
+        ],
+        "duty": [
+          0.36,
+          0.3668,
+          0.372
+        ]
+      }
+    },
+    "Adaptive_Meng": {
+      "ventana_t_ms": [
+        217.998,
+        397.998
+      ],
+      "tramas": 10,
+      "energia_J": 8.992815,
+      "potencia_media_temporal_W": 49.96008333333334,
+      "seguimiento_energetico_pct": 99.90682660470317,
+      "minimo_media_maximo": {
+        "V_pv_V": [
+          18.31645,
+          18.351725,
+          18.37117
+        ],
+        "I_pv_A": [
+          2.71844,
+          2.7225200000000003,
+          2.72916
+        ],
+        "P_pv_W": [
+          49.93862,
+          49.962855,
+          49.98854
+        ],
+        "duty": [
+          0.361991,
+          0.3627019,
+          0.364114
+        ]
+      }
+    }
+  },
+  "huellas": {
+    "proyecto_ambos": "1d4266cfa8dc86ba8e721dacde806adc3b42c74d215edb7e07f81aa7237a29bf",
+    "firmware_PO": "151901345ca5590a482b022e2532ad8995f7c87b2e57a6178cf81946b35013c5",
+    "firmware_Adaptive_Meng": "4e9dd6b53cb4640a78c62d00d259462576d6b39f4660845ed08cb6e18701f810",
+    "programa_Adaptive_Meng": "ae42cef877d32262be4470947a79fb7f949755ef7de24458cb552707a1d0f481",
+    "UART_PO_archivado": "f6812fd4223bcfc888250e6d24e2e3ed22570380c1cd3a4d91d229aaa3764e7f",
+    "motor_PO_archivado": "7851858fb834032c1ff2c4ab544183f633eb44006f1f8f0b1320e21811f873d3",
+    "UART_Adaptive_Meng": "1d338949e406c95464607b422bae24174e40da538a5b4978da949233d846fda2",
+    "motor_Adaptive_Meng": "e02ff5016ca0a4145d4c1467a30d19dc86c4be861de0aa144da704f1ededea6f",
+    "telemetria_Adaptive_Meng": "50ab0b966ec6ae48ac40d72f7f0d8676cd0830d46598837bfe0fe2bfb625fe2a",
+    "referencia_MATLAB": "02b5672f8148bebf3aa4ae25bf488693a89feac97d8956f54168902889d81d0e",
+    "procedencia_captura": "442f1c0a93d3f467e1a4e8694f496739982cf1008d4126648e23012ff64a1f3a"
+  }
+}

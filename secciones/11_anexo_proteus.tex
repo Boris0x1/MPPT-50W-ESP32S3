@@ -3,7 +3,7 @@
 
 Se ejecutó el circuito de la Fig.~\ref{fig:anexo_proteus} en Proteus 8.13 SP0 con un ESP32 DevKitC emulado por QEMU, un INA219AID por I\textsuperscript{2}C y el modelo SPICE ZY50M2C-36 a STC fijas. La etapa utiliza un IR2101, un IRF540N, un diodo 6TQ045, un inductor de \SI{220}{\micro\henry} y una carga de \SI{20}{\ohm}. En el diagnóstico inicial, V+ y VB del IR2101 estaban aislados de la fuente de \SI{12}{\volt}. Al conectar los dos pines a esa fuente, LO conmutó con el PWM aplicado a LIN desde GPIO13. El osciloscopio registró \SI{12.13}{\volt} en el nivel alto de LO y \SI{31.13}{\volt} en la salida del Boost en una repetición con el cableado ordenado. F27 conserva ambas capturas y las listas de conexiones que verifican la equivalencia eléctrica.
 
-El lazo P\&O empleó adquisiciones cada \SI{2}{\milli\second} y perturbaciones cada \SI{20}{\milli\second}. El firmware promedió las últimas cinco lecturas de cada intervalo y ajustó el duty a partir de la potencia del panel. Desde \SI{58.0}{\milli\second} hasta \SI{418.0}{\milli\second}, la potencia media fue de \SI{49.12}{\watt} y el cociente energético respecto del máximo de \SI{50.0067}{\watt} del modelo fue de \SI{98.36}{\percent}. Entre \SI{218.0}{\milli\second} y \SI{418.0}{\milli\second}, se registraron \SI{49.96}{\watt} de media y un duty de 0.360 a 0.372. La Fig.~\ref{fig:proteus_uart} muestra la evolución de ambas variables. F27 conserva el proyecto, firmware, configuración, capturas y registros UART. La prueba se limita a P\&O y a los modelos electrónicos indicados bajo una condición fija de carga e irradiancia. El prototipo físico emplea ESP32-S3, INA226, MCPWM e IR2110.
+El lazo P\&O empleó adquisiciones cada \SI{2}{\milli\second} y perturbaciones cada \SI{20}{\milli\second}. El firmware promedió las últimas cinco lecturas de cada intervalo y ajustó el duty a partir de la potencia del panel. Desde \SI{58.0}{\milli\second} hasta \SI{418.0}{\milli\second}, la potencia media fue de \SI{49.12}{\watt} y el cociente energético respecto del máximo de \SI{50.0067}{\watt} del modelo fue de \SI{98.36}{\percent}. Entre \SI{218.0}{\milli\second} y \SI{418.0}{\milli\second}, se registraron \SI{49.96}{\watt} de media y un duty de 0.360 a 0.372. La Fig.~\ref{fig:proteus_uart} muestra la evolución de ambas variables. F27 conserva el proyecto, firmware, configuración, capturas y registros UART. Estas cifras corresponden a la primera corrida corregida de P\&O. El prototipo físico emplea ESP32-S3, INA226, MCPWM e IR2110.
 
 \setcounter{figure}{0}
 \renewcommand{\thefigure}{F.\arabic{figure}}
@@ -12,8 +12,14 @@ El lazo P\&O empleó adquisiciones cada \SI{2}{\milli\second} y perturbaciones c
 \includegraphics[width=.99\linewidth,height=.62\textheight,keepaspectratio]{modelo_proteus/Proteus_M7_Boost_IR2101.pdf}
 \caption{Esquema del Boost simulado en Proteus con el IR2101 alimentado a \SI{12}{\volt}. El osciloscopio recibe LO (A), LIN (B), la tensión de salida (C) y la alimentación del driver (D). El terminal virtual recibe las tramas UART0.}\label{fig:anexo_proteus}
 \end{figure}
+\clearpage
 
 \begin{figure}[!ht]\centering
 \includegraphics[width=.99\linewidth]{modelo_proteus/Proteus_M7_Telemetria.pdf}
 \caption{Potencia fotovoltaica y ciclo de trabajo registrados por UART0 en el diagnóstico inicial y en el lazo cerrado corregido con P\&O promediado. La línea horizontal indica el máximo del modelo del panel a STC.}\label{fig:proteus_uart}
 \end{figure}
+
+\subsection{Comparación con la regla local de Adaptive Meng}\label{sec:comparacion_proteus_m7}
+Se contrastó la corrida archivada de P\&O con cableado ordenado con una ejecución de la regla local de Adaptive Meng portada a MicroPython. La huella del proyecto confirma que el circuito es idéntico. Ambas corridas usan STC, \SI{20}{\ohm}, lecturas cada \SI{2}{\milli\second} y actualizaciones cada \SI{20}{\milli\second} sobre el promedio de las últimas cinco lecturas. Se integró la potencia por trapecios en la misma ventana de 58--398 ms y se dividió la energía por el máximo del modelo multiplicado por la duración de esa ventana.
+
+P\&O promedió \SI{49.14}{\watt} y alcanzó un seguimiento energético del \SI{98.27}{\percent}. Adaptive Meng promedió \SI{49.75}{\watt} y alcanzó el \SI{99.49}{\percent}. La diferencia de 1,22 puntos porcentuales se concentra en el arranque. Entre 218 y 398 ms, ambos promediaron \SI{49.96}{\watt}. La comparación es descriptiva, con una corrida por controlador y condiciones fijas. F27 conserva el \href{https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/comparacion_M7.json}{cálculo reproducible, la configuración y las huellas}.
