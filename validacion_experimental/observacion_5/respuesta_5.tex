@@ -37,13 +37,15 @@ En las dos parejas de trazas originales, las diferencias Adaptive Meng with prob
 
 El contraste funcional con Fluke sitúa 4/4 pares dentro de la suma de límites y 3/4 dentro de $E_n\le1$ en ambas magnitudes bajo el supuesto rectangular independiente. La excepción de tensión a 5,01 V da $E_{n,V}=1{,}194$. En los 20 contrastes, Shapiro--Wilk da $p_{\min}=0{,}0917$. Los 17 IC95 de Student separados de cero tienen cinco diferencias de igual signo y $p=0{,}0625$ bilateral en la prueba exacta. Los mínimos de Adaptive Meng with probing frente a P\&O son 6,386 pp (X1) y 7,777 pp (X3), superiores a las cotas de 0,570 y 0,606 pp en los cinco bloques de cada perfil.
 
+\textbf{Reproducción de F28.} La ejecución en una copia limpia regeneró, a partir de seis CSV originales, las cinco tablas y el JSON con coincidencia byte por byte. Un recálculo independiente confirmó los presupuestos y las cotas de X1/X3. El \href{https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/Informe_verificacion_F28_M5.md}{informe de verificación de F28} documenta los resultados, las huellas y el alcance del contraste Fluke.
+
 \textbf{Resultados experimentales.} Las medias de Adaptive Meng with probing superan a las de P\&O en 6,884 pp en X1 y 8,151 pp en X3. La activación del sondeo aporta 6,690 y 8,804 pp frente a su retirada en esos perfiles, mientras en X5 introduce un coste de 0,903 pp. Adaptive Meng tiene mayor media que el original en los cinco perfiles. Se presentan los 20 contrastes y sus IC, incluidos los de menor magnitud.
 
 \textbf{Evidencias y ubicación.}
 \input{validacion_experimental/observacion_5/localizadores_respuesta_5}
 Los cuatro archivos de campaña se conservan en \path{validacion_experimental/campana_175_revision/datos/}. La carpeta \path{validacion_experimental/observacion_5/} conserva la contrastación Fluke, el cálculo exploratorio, el registro térmico y el de barridos, con sus nombres originales. El script \path{integrar_registros_cierre.py} genera las tablas y \path{cierre_bloques_verificacion.json}, que registra el enlace de los 25 bloques, los ocho presupuestos temporales y la comprobación de covarianzas. La auditoría independiente comprueba además los 20 IC de Welch, las 5002 muestras y los 1500 puntos I--V.
 
-\textbf{Estado. Observación mayor 5 --- Corregida mediante repetibilidad y evaluación explícita de incertidumbre.} Se incorporan las cinco repeticiones, las estadísticas solicitadas y la propagación de sensor y referencia para el procedimiento y el dominio experimental declarados. Las condiciones del modelo y los análisis de sensibilidad forman parte de la metodología.
+\textbf{Estado. Observación mayor 5 --- Atendida en el alcance experimental declarado.} Se incorporan las cinco repeticiones, las estadísticas solicitadas y la propagación de sensor y referencia para el procedimiento y el dominio experimental declarados. Las condiciones del modelo y los análisis de sensibilidad forman parte de la metodología.
 
 \input{revision_trazabilidad_20261119/evidencias_M5}
 

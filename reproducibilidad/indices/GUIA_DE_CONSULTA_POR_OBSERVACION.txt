@@ -186,6 +186,12 @@ C5
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/manuscrito/main.pdf
 
 M5
+- validacion_experimental/observacion_5/Informe_verificacion_F28_M5.md
+  Acta de reejecución de F28, cotejo con los PDF, recálculo de las cotas de X1/X3 y alcance de M5.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/Informe_verificacion_F28_M5.md
+- validacion_experimental/observacion_5/cotejar_M5_independiente.py
+  Recálculo independiente del presupuesto, la compatibilidad Fluke, las cotas de S3 y los contrastes.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/cotejar_M5_independiente.py
 - validacion_experimental/observacion_5/validar_hipotesis_M5_M6.py
   Cálculo reproducible desde seis CSV originales. Requiere Python y SciPy.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/validar_hipotesis_M5_M6.py

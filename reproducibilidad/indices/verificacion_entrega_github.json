@@ -14,8 +14,8 @@
       "ruta_pdf": "docs/respuestas/Respuestas_observaciones.pdf",
       "ruta_fuente": "docs/fuentes_latex/Respuestas_observaciones.tex",
       "paginas": 38,
-      "bytes": 485808,
-      "sha256": "29840f5d84bc7847e280bcebe7e83a3a03af0a9804d560c6ee18519b3e9748db"
+      "bytes": 486492,
+      "sha256": "47b479ce0fd376efd5f54a495841b191fa70a3baf3b84dd21ed906c19d08e7ec"
     },
     "Suplemento_R9": {
       "ruta_pdf": "docs/suplementos/Suplemento_R9.pdf",
@@ -182,7 +182,7 @@
     "A8.5": 36,
     "A8.6": 36
   },
-  "referencias_de_consulta": 241,
-  "rutas_distintas": 168,
-  "archivos_catalogados": 139
+  "referencias_de_consulta": 243,
+  "rutas_distintas": 170,
+  "archivos_catalogados": 141
 }

@@ -1249,5 +1249,23 @@
     "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/sensibilidad_estres_GMPP_M6.csv",
     "SHA256": "da09e2691a86668127e7be2345e71e47a77d5725dd9f309ba79e4479b966af25",
     "Alcance": "Sesgos comunes hasta ±1,5 % sobre 35 medias, 20 contrastes y 8 trazas."
+  },
+  {
+    "ID": "F28",
+    "Asunto": "Verificación independiente de M5",
+    "Observaciones": "M5",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_5/Informe_verificacion_F28_M5.md",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/Informe_verificacion_F28_M5.md",
+    "SHA256": "bcd3bcd41817edeae770ff484675a081fabfcde9c007715cc1e5c0808cb00746",
+    "Alcance": "Acta de reejecución de F28, cotejo con los PDF, recálculo de las cotas de X1/X3 y alcance de M5."
+  },
+  {
+    "ID": "F28",
+    "Asunto": "Verificación independiente de M5",
+    "Observaciones": "M5",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_5/cotejar_M5_independiente.py",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/cotejar_M5_independiente.py",
+    "SHA256": "a77c57d11d95a8f15df37dfd8ed4e7bcdb9d906a571601f93a14bcf65e3e28e8",
+    "Alcance": "Recálculo independiente del presupuesto, la compatibilidad Fluke, las cotas de S3 y los contrastes."
   }
 ]
