@@ -145,5 +145,22 @@ X5 & 0,234 & 0,298 & 0,419\\
 Con captura fija se aplican sesgos comunes de $\pm0{,}3$, $\pm0{,}5$, $\pm1{,}0$ y $\pm1{,}5\%$. El cambio máximo es 1,509 pp en las 35 medias y 0,1341 pp en los 20 contrastes. El escalado común positivo conserva signos y clases de IC. El máximo instantáneo en las ocho trazas es 96,389\%, con cero muestras por encima del 100\%. La sección 8 trata desajustes específicos de corrida.
 
 \textbf{Reproducción.} Ejecute \path{validacion_experimental/observacion_5/validar_hipotesis_M5_M6.py} con Python y SciPy. Lee los CSV 1, 3, 4, 5, 6 y 7 de \path{datos/}. Los cinco CSV de salida y sus huellas, las de los originales y la del script se identifican en \path{validacion_hipotesis_M5_M6.json} (F28).
+\subsection{Verificación físico-analítica del escalado para M6}\label{sec:s3_escalado_fisico}
+Se aplica la ecuación de un diodo del manuscrito a tres grupos de once celdas en serie. Para cada $I$, se limita la tensión de grupo con el bypass de la referencia numérica, $-V_f-R_{\mathrm{on}}\max(I-I_{ph},0)$. Se buscan los extremos de $P=IV(I)$ por rama y en cada transición de bypass. A 25\,$^\circ$C, se multiplica por un factor común $s$ la irradiancia de cada grupo en los patrones de la Tabla 3. El error relativo es $100[P_{\mathrm{GMPP}}(sG)/(sP_{\mathrm{GMPP}}(G))-1]$. Se evalúan 51 factores de 0,9987 a 1,0011, incluidos los cinco archivados, y ambas rampas de U2 a 1 ms. Los extremos se cotejan con una submalla y otra tolerancia del solucionador.
+
+El CSV 7 registra $0{,}27\,^\circ$C entre sus lecturas pre/post y hasta $2{,}04\,^\circ$C de excursión del panel entre corridas del mismo bloque. Para el escenario pre/post se usa $I_{ph}\propto G$ con la pendiente térmica $\alpha_{Isc}$ archivada. Se calcula $I_0(T)$ imponiendo la pendiente $\beta_{Voc}$ archivada a circuito abierto en el grupo de referencia. La variación modelada ($-0{,}1131\%$ a $-0{,}0906\%$) tiene magnitud dentro del intervalo de deriva pre/post registrado (0,04--0,13\%). Esta sensibilidad usa patrones numéricos y un cambio térmico hipotético. Los factores del CSV 7 son escalas energéticas de bloque y se usan aquí como perturbaciones comunes de irradiancia.
+
+\begin{table}[H]\centering\small
+\caption{Sensibilidad físico-analítica del máximo de potencia. Se indican los máximos en valor absoluto del error y el desplazamiento al escalar irradiancia. La última columna corresponde al escenario térmico pre/post.}\label{tab:s3_escalado_fisico}
+\begin{tabular}{lrrr}\toprule
+Perfil & Error (\%) & $|\Delta V_{\rm GMPP}|$ (mV) & Cambio térmico (\%)\\
+\midrule
+E1 & 0,006188 & 0,9642 & $[-0{,}1030;\,-0{,}1018]$\\
+U2 & 0,006188 & 0,9642 & $[-0{,}1040;\,-0{,}1018]$\\
+X1 & 0,004940 & 0,7669 & $[-0{,}1130;\,-0{,}0906]$\\
+X3 & 0,006853 & 0,3157 & $[-0{,}1131;\,-0{,}1053]$\\
+X5 & 0,004804 & 0,2192 & $[-0{,}1131;\,-0{,}1130]$\\
+\bottomrule\end{tabular}\end{table}
+El script \path{validacion_experimental/observacion_6/verificar_suficiencia_escalado_fisico_M6.py} usa Python con NumPy y SciPy. La tabla completa y el registro de cálculo se consultan en \href{https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/suficiencia_escalado_fisico_M6.csv}{CSV por perfil} y \href{https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/verificacion_suficiencia_escalado_M6.json}{JSON de verificación}. El JSON identifica los parámetros y los SHA-256. La prueba no reconstruye puntos experimentales de las ventanas escaladas.
 \bibliographystyle{plain}\bibliography{referencias_vi}
 \end{document}

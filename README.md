@@ -9,7 +9,7 @@ Materiales del artículo **Diseño, implementación y evaluación experimental d
 3. Consulte [el índice de evidencias](reproducibilidad/indices/INDICE_ARCHIVOS_JUSTIFICACION.csv), [la matriz de requisitos](reproducibilidad/indices/MATRIZ_REQUISITOS_Y_EVIDENCIAS.csv) o [los CSV de verificación](reproducibilidad/indices/INDICE_CSV_VALIDACION.csv).
 4. Para repetir los cálculos, descargue **Code > Download ZIP**, descomprima el conjunto y siga [LEEME.txt](docs/LEEME.txt). Descargar un archivo aislado puede omitir dependencias.
 
-**Revisión de M5 y M6.** El [registro F28](validacion_experimental/observacion_5/validacion_hipotesis_M5_M6.json) identifica las cinco tablas nuevas, las hipótesis y las huellas SHA-256. El [script de validación](validacion_experimental/observacion_5/validar_hipotesis_M5_M6.py) reproduce los cálculos con Python y SciPy desde la raíz del repositorio. El [informe de verificación de M5](validacion_experimental/observacion_5/Informe_verificacion_F28_M5.md) documenta la reejecución y el cotejo con los PDF.
+**Revisión de M5 y M6.** El [registro F28](validacion_experimental/observacion_5/validacion_hipotesis_M5_M6.json) identifica las cinco tablas nuevas, las hipótesis y las huellas SHA-256. El [script de validación](validacion_experimental/observacion_5/validar_hipotesis_M5_M6.py) reproduce los cálculos con Python y SciPy desde la raíz del repositorio. El [informe de verificación de M5](validacion_experimental/observacion_5/Informe_verificacion_F28_M5.md) documenta la reejecución y el cotejo con los PDF. La [verificación físico-analítica de M6](validacion_experimental/observacion_6/verificacion_suficiencia_escalado_M6.json) documenta el escalado con el modelo de un diodo, sus resultados y huellas.
 
 | Carpeta | Contenido |
 |---|---|

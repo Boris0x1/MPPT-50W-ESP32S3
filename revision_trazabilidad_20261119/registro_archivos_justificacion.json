@@ -1267,5 +1267,32 @@
     "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/cotejar_M5_independiente.py",
     "SHA256": "a77c57d11d95a8f15df37dfd8ed4e7bcdb9d906a571601f93a14bcf65e3e28e8",
     "Alcance": "Recálculo independiente del presupuesto, la compatibilidad Fluke, las cotas de S3 y los contrastes."
+  },
+  {
+    "ID": "F28",
+    "Asunto": "Verificación físico-analítica de M6",
+    "Observaciones": "M6",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_6/verificar_suficiencia_escalado_fisico_M6.py",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/verificar_suficiencia_escalado_fisico_M6.py",
+    "SHA256": "6f289aff48521d2e5abd7e282b426d87d9e957825e959ac3437f7a3ebfd7e424",
+    "Alcance": "Reconstruye el modelo de un diodo con tres grupos y bypass y calcula sensibilidad de escala y temperatura."
+  },
+  {
+    "ID": "F28",
+    "Asunto": "Verificación físico-analítica de M6",
+    "Observaciones": "M6",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_6/suficiencia_escalado_fisico_M6.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/suficiencia_escalado_fisico_M6.csv",
+    "SHA256": "7addfb57daa39f4e24e76dfb3787fbf52d3f02385aa6ed4b2b512108eb409169",
+    "Alcance": "Error de escalado, desplazamiento del GMPP y sensibilidad térmica por perfil. Resultados del modelo."
+  },
+  {
+    "ID": "F28",
+    "Asunto": "Verificación físico-analítica de M6",
+    "Observaciones": "M6",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_6/verificacion_suficiencia_escalado_M6.json",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/verificacion_suficiencia_escalado_M6.json",
+    "SHA256": "50d65fb72f5f1c39beecaba61f4f60b847eb3c95308cf8b45938252e6adad96b",
+    "Alcance": "Parámetros, malla, resultados y huellas SHA-256 de fuentes, originales y salidas del modelo."
   }
 ]

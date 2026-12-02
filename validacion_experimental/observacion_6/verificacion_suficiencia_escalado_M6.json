@@ -1,0 +1,223 @@
+{
+  "alcance": "Sensibilidad físico-analítica del modelo publicado; irradiancias de Tabla 3 y factores de CSV 7 tratados como perturbaciones comunes hipotéticas. No son irradiancias experimentales reconstruidas.",
+  "software": {
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  },
+  "modelo_por_grupo": {
+    "il": 2.8521,
+    "i0": 9.4809e-12,
+    "n": 1.0068,
+    "rs": 0.21261,
+    "rsh": 6554.1264,
+    "cells": 11,
+    "alpha_isc": 0.0012834,
+    "beta_voc": -0.02256
+  },
+  "bypass": {
+    "Vf_V": 0.3,
+    "Ron_ohm": 0.001
+  },
+  "temperatura": {
+    "base_C": 25.0,
+    "diferencia_pre_post_C": 0.27,
+    "excursión_panel_intrabloque_máx_C": 2.04,
+    "extension": "Iph proporcional a G con pendiente alfa de Isc. I0(T) resulta de imponer el coeficiente beta de Voc al grupo uniforme a 1000 W/m2 en la ecuación de un diodo."
+  },
+  "csv7": {
+    "bloques": 25,
+    "factores": [
+      0.9987,
+      0.9994,
+      1.0,
+      1.0008,
+      1.0011
+    ],
+    "deriva_pre_post_pct": [
+      0.04,
+      0.13
+    ],
+    "curvas_completas_repetición_3": 15,
+    "ventanas_escaladas": 60
+  },
+  "malla": {
+    "factores": [
+      0.9987,
+      0.99875,
+      0.9988,
+      0.99885,
+      0.9989,
+      0.99895,
+      0.999,
+      0.99905,
+      0.9991000000000001,
+      0.9991500000000001,
+      0.9992000000000001,
+      0.9992500000000001,
+      0.9993000000000001,
+      0.9993500000000001,
+      0.9994,
+      0.9994000000000001,
+      0.9994500000000001,
+      0.9995,
+      0.99955,
+      0.9996,
+      0.99965,
+      0.9997,
+      0.99975,
+      0.9998,
+      0.99985,
+      0.9999,
+      0.9999500000000001,
+      1.0,
+      1.00005,
+      1.0001,
+      1.00015,
+      1.0002,
+      1.00025,
+      1.0003000000000002,
+      1.00035,
+      1.0004000000000002,
+      1.00045,
+      1.0005000000000002,
+      1.00055,
+      1.0006000000000002,
+      1.00065,
+      1.0007000000000001,
+      1.00075,
+      1.0008,
+      1.0008000000000001,
+      1.00085,
+      1.0009000000000001,
+      1.00095,
+      1.0010000000000001,
+      1.00105,
+      1.0011
+    ],
+    "rampas_U2_s": 0.001,
+    "biseccion_iteraciones": 44,
+    "biseccion_control": 50,
+    "comparacion_grid_26_vs_51": {
+      "E1": {
+        "cambio_max_error_pct": 0.0,
+        "cambio_max_desplazamiento_mV": 6.465938895416912e-10
+      },
+      "U2": {
+        "cambio_max_error_pct": 0.0,
+        "cambio_max_desplazamiento_mV": 6.465938895416912e-10
+      },
+      "X1": {
+        "cambio_max_error_pct": 2.220446049250313e-14,
+        "cambio_max_desplazamiento_mV": 8.171241461241152e-10
+      },
+      "X3": {
+        "cambio_max_error_pct": 0.0,
+        "cambio_max_desplazamiento_mV": 1.865174681370263e-11
+      },
+      "X5": {
+        "cambio_max_error_pct": 0.0,
+        "cambio_max_desplazamiento_mV": 9.237055564881302e-11
+      }
+    }
+  },
+  "resultados": [
+    {
+      "perfil": "E1",
+      "patrones": 3,
+      "factores": 51,
+      "max_abs_error_no_lineal_pct": 0.006188118208028115,
+      "irradiancia_error_W_m2": "1000/1000/1000",
+      "factor_error": 0.9987,
+      "max_abs_desplazamiento_VGMPP_mV": 0.964194595674428,
+      "irradiancia_desplazamiento_W_m2": "1000/1000/1000",
+      "factor_desplazamiento": 0.9987,
+      "termico_delta_C": 0.27,
+      "termico_min_pct": -0.10300601387251973,
+      "termico_max_pct": -0.10181029201858927
+    },
+    {
+      "perfil": "U2",
+      "patrones": 1668,
+      "factores": 51,
+      "max_abs_error_no_lineal_pct": 0.006188118208028115,
+      "irradiancia_error_W_m2": "1000/1000/1000",
+      "factor_error": 0.9987,
+      "max_abs_desplazamiento_VGMPP_mV": 0.964194595674428,
+      "irradiancia_desplazamiento_W_m2": "1000/1000/1000",
+      "factor_desplazamiento": 0.9987,
+      "termico_delta_C": 0.27,
+      "termico_min_pct": -0.1039914896305505,
+      "termico_max_pct": -0.1017587215855209
+    },
+    {
+      "perfil": "X1",
+      "patrones": 3,
+      "factores": 51,
+      "max_abs_error_no_lineal_pct": 0.0049402899859885,
+      "irradiancia_error_W_m2": "900/900/900",
+      "factor_error": 0.9987,
+      "max_abs_desplazamiento_VGMPP_mV": 0.7669245406241032,
+      "irradiancia_desplazamiento_W_m2": "900/900/900",
+      "factor_desplazamiento": 0.9987,
+      "termico_delta_C": 0.27,
+      "termico_min_pct": -0.11304934822998769,
+      "termico_max_pct": -0.09056585856299648
+    },
+    {
+      "perfil": "X3",
+      "patrones": 2,
+      "factores": 51,
+      "max_abs_error_no_lineal_pct": 0.006853224937342084,
+      "irradiancia_error_W_m2": "1000/350/100",
+      "factor_error": 0.9987,
+      "max_abs_desplazamiento_VGMPP_mV": 0.31568612807486574,
+      "irradiancia_desplazamiento_W_m2": "1000/350/100",
+      "factor_desplazamiento": 0.9987,
+      "termico_delta_C": 0.27,
+      "termico_min_pct": -0.11313092965131721,
+      "termico_max_pct": -0.105259231168231
+    },
+    {
+      "perfil": "X5",
+      "patrones": 3,
+      "factores": 51,
+      "max_abs_error_no_lineal_pct": 0.004803640298334244,
+      "irradiancia_error_W_m2": "850/100/75",
+      "factor_error": 0.9987,
+      "max_abs_desplazamiento_VGMPP_mV": 0.2192403219041239,
+      "irradiancia_desplazamiento_W_m2": "850/100/75",
+      "factor_desplazamiento": 0.9987,
+      "termico_delta_C": 0.27,
+      "termico_min_pct": -0.11305743891616427,
+      "termico_max_pct": -0.11303931707991044
+    }
+  ],
+  "resumen": {
+    "max_no_linealidad_pct": 0.006853224937342084,
+    "max_desplazamiento_mV": 0.964194595674428,
+    "variacion_termica_pct": [
+      -0.11313092965131721,
+      -0.09056585856299648
+    ]
+  },
+  "sha256_entradas_originales": {
+    "datos/1_Campana_175_Corridas.csv": "17c0c88359884c29fdc54aa8f327a7456aa54a32094e5718ee1a9f5bdc3f2849",
+    "datos/2_Tabla_Estadistica.csv": "11fbb8c9a6e4d470ad9a98bcfb27ff26ada8d6c17ac8133ab6e6c3def2fd74b4",
+    "datos/3_Trazas_X1_X3_5002_Muestras.csv": "48cd5569ba9bf3793f17ed317cf3751f7f991b1a630ea50939f5bfa61bd463b1",
+    "datos/4_Curvas_IV_1500_Puntos.csv": "fbfc1fbef67af5b97c09de3e293af47829ea47dd46679c40a6c10dc0d8f08f65",
+    "datos/5_Registros_Contrastacion_Fluke87V_vs_INA226.csv": "10f5c942b691b299e4a88a2e047242a3785fa162134fb815b5ee9503b4477ca8",
+    "datos/6_Caracterizacion_Termica_Shunt_R010.csv": "462e2d38dd0820a6078678e4cf513d8643b5d8dd86150b1ab242bf35e74171bd",
+    "datos/7_Registro_Procedimiento_Barridos_GMPP_por_Bloque.csv": "98abef58a73f058ef096636675b12152001ecf21bec296acbacef799aece0a85",
+    "datos/8_Bitacora_Ejecucion_Firmware_175_Corridas-v2.csv": "3b5f65241f57d9f859fd43df8509667c9332dbe62043d0583f8408ecf7017579"
+  },
+  "originales_modificados": 0,
+  "sha256_fuentes_modelo": {
+    "simulacion_unificada/verificacion_planta.json": "90746b9b45a8560b4feb082034ea5c43a188d0d9f00900cc4e65fe101d18703f",
+    "simulacion_unificada/fuentes/referencia_psc.m": "0de99a9930e311c78e110333016893cdd0fa1992f9722cf30ee21a1b2447240e",
+    "secciones/02_modelado_metodologia.tex": "f51835b47eeeeeebbab6b2c9952e2bd54f465c66c0ebabb0638f04e60bc8eff2",
+    "secciones/03_configuracion_validacion.tex": "eb53d83fa8828416b22bbb3a1054c2db277144d29488f1356fb99c823f0c454c"
+  },
+  "sha256_script": "6f289aff48521d2e5abd7e282b426d87d9e957825e959ac3437f7a3ebfd7e424",
+  "sha256_csv": "7addfb57daa39f4e24e76dfb3787fbf52d3f02385aa6ed4b2b512108eb409169"
+}

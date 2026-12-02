@@ -263,6 +263,15 @@ M5
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/manuscrito/main.pdf
 
 M6
+- validacion_experimental/observacion_6/verificar_suficiencia_escalado_fisico_M6.py
+  Reconstruye el modelo de un diodo con tres grupos y bypass y calcula sensibilidad de escala y temperatura.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/verificar_suficiencia_escalado_fisico_M6.py
+- validacion_experimental/observacion_6/suficiencia_escalado_fisico_M6.csv
+  Error de escalado, desplazamiento del GMPP y sensibilidad térmica por perfil. Resultados del modelo.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/suficiencia_escalado_fisico_M6.csv
+- validacion_experimental/observacion_6/verificacion_suficiencia_escalado_M6.json
+  Parámetros, malla, resultados y huellas SHA-256 de fuentes, originales y salidas del modelo.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/verificacion_suficiencia_escalado_M6.json
 - validacion_experimental/observacion_5/validar_hipotesis_M5_M6.py
   Cálculo reproducible desde seis CSV originales. Requiere Python y SciPy.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/validar_hipotesis_M5_M6.py

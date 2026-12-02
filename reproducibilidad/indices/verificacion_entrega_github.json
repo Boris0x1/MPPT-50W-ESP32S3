@@ -7,15 +7,15 @@
       "ruta_pdf": "docs/manuscrito/main.pdf",
       "ruta_fuente": "docs/fuentes_latex/main.tex",
       "paginas": 41,
-      "bytes": 7938924,
-      "sha256": "ac0dedb410a50e0a72e734fd934a8b75e7695cc7bc5cb38e8d5db0584739b9d3"
+      "bytes": 7939953,
+      "sha256": "2502f43cc4765dd3817aa280fb6e074d6bd647a3196cc8228ac8b388a760e3b7"
     },
     "Respuestas_observaciones": {
       "ruta_pdf": "docs/respuestas/Respuestas_observaciones.pdf",
       "ruta_fuente": "docs/fuentes_latex/Respuestas_observaciones.tex",
       "paginas": 38,
-      "bytes": 486492,
-      "sha256": "47b479ce0fd376efd5f54a495841b191fa70a3baf3b84dd21ed906c19d08e7ec"
+      "bytes": 487470,
+      "sha256": "db8fe66cf9f81fa5a354ea6ba878efe0fe7167d590d919f53b23e22900a52bf4"
     },
     "Suplemento_R9": {
       "ruta_pdf": "docs/suplementos/Suplemento_R9.pdf",
@@ -34,9 +34,9 @@
     "Suplemento_Incertidumbre": {
       "ruta_pdf": "docs/suplementos/Suplemento_Incertidumbre.pdf",
       "ruta_fuente": "docs/fuentes_latex/Suplemento_Incertidumbre.tex",
-      "paginas": 18,
-      "bytes": 463957,
-      "sha256": "df48cb91095ef64d64250373ea9552697491db842055ae5e0607e203eb3f7d6f"
+      "paginas": 19,
+      "bytes": 473206,
+      "sha256": "0f8e42c3aaf5e6937c85af86837c007dfd5d18c6526b29a1adee07473bafb51f"
     },
     "Suplemento_Presupuesto_Conservador": {
       "ruta_pdf": "docs/suplementos/Suplemento_Presupuesto_Conservador.pdf",
@@ -182,7 +182,7 @@
     "A8.5": 36,
     "A8.6": 36
   },
-  "referencias_de_consulta": 243,
-  "rutas_distintas": 170,
-  "archivos_catalogados": 141
+  "referencias_de_consulta": 246,
+  "rutas_distintas": 173,
+  "archivos_catalogados": 144
 }
