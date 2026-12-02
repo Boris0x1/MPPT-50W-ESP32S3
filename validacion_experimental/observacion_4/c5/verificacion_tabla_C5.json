@@ -9,11 +9,12 @@
     "validacion_experimental/observacion_5/5_Registros_Contrastacion_Fluke87V_vs_INA226.csv": "755b6b39accb3480e060933d2a302422904db769797946c916ab4294319bc1de",
     "validacion_experimental/observacion_5/6_Caracterizacion_Termica_Shunt_R010.csv": "462e2d38dd0820a6078678e4cf513d8643b5d8dd86150b1ab242bf35e74171bd",
     "validacion_experimental/observacion_5/7_Registro_Procedimiento_Barridos_GMPP_por_Bloque.csv": "98abef58a73f058ef096636675b12152001ecf21bec296acbacef799aece0a85",
-    "docs/fuentes_latex/Suplemento_Incertidumbre.tex": "eb9726feabf182082e0cf09dab52d8b7bfb22ca1e39ccee110b0432fd73339ec",
-    "secciones/04m_incertidumbre_experimental.tex": "c7f1fedc0a8ea9ce7f74ff3eae56a204a5660b4b27f47d4c785990127224adef",
+    "docs/fuentes_latex/Suplemento_Incertidumbre.tex": "e5abd934fc74c82fc5de9f31e26748314656b12fb980244a520d3f138aef8a80",
+    "secciones/04m_incertidumbre_experimental.tex": "570e6dfbdcd093cc21e375e92c36f0e52cf094454b58b0eb866f81f0457c7493",
     "figuras/SCH_MPPT_ESP32-S3_2026-11-14.pdf": "582669ae0eea99f065106c574a7035c5485da15292d7283b293b209e69617db5",
     "validacion_experimental/observacion_4/c5/protocolo_banco_declarado.md": "823a40feca28f596b46fc75ab2737375f1e95fea4f989925f1dd4ee303c78908",
-    "validacion_experimental/observacion_4/c5/aclaraciones_metodo.json": "cfdae2cac22095602929a1beb866903d6e8601ab64822f79e96ec9485ad926bc"
+    "validacion_experimental/observacion_4/c5/aclaraciones_metodo.json": "13d450c9dc71f17137f774e3c7a1496ac38c8a2d7a56ea4fb1a46268975e92cf",
+    "validacion_experimental/observacion_4/c5/verificar_independencia_fluke_C5.py": "66eaba810cf1a00180f0b1dc168be5b9b4fa37b7d2d74c9dc103b5c0e50f6ef9"
   },
   "evidence_map": {
     "F1": [
@@ -46,6 +47,9 @@
     "F9": [
       "validacion_experimental/observacion_4/c5/protocolo_banco_declarado.md",
       "validacion_experimental/observacion_4/c5/aclaraciones_metodo.json"
+    ],
+    "F10": [
+      "validacion_experimental/observacion_4/c5/verificar_independencia_fluke_C5.py"
     ]
   },
   "firmware_paths_in_delivery": [
@@ -70,5 +74,83 @@
   "contemporaneous_LED_or_load_log_provided": false,
   "source_csvs_modified": false,
   "new_experiments": false,
-  "new_simulations": false
+  "new_simulations": false,
+  "correcciones_fluke_aplicadas_a_campana": false,
+  "reproduccion_sin_csv_5": {
+    "alcance": "Los resultados archivados se reproducen a la precisión de exportación sin parámetros derivados del contraste estático.",
+    "corridas_sin_ajuste": 175,
+    "trazas_sin_ajuste": 8,
+    "curvas_sin_ajuste": 15,
+    "corridas_con_ajuste_desde_csv_5": 0,
+    "trazas_con_ajuste_desde_csv_5": 0,
+    "curvas_con_ajuste_desde_csv_5": 0,
+    "residuo_max_eta_exportada_pp": 1.7397063771795729e-06,
+    "residuo_max_estadisticas_exportadas": 1.4815206470508713e-06,
+    "residuo_max_integrales_J": 5.000089231543825e-10,
+    "residuo_max_trazas_P_igual_VI_W": 1.0777241499226875e-07,
+    "residuo_max_barridos_P_igual_VI_W": 1.3654033566012913e-06
+  },
+  "dependencia_presupuesto_GUM_S3_respecto_a_fluke": false,
+  "reproduccion_presupuesto_s3": {
+    "tablas": {
+      "presupuesto_actualizado_8_trazas.csv": {
+        "filas": 16,
+        "max_diferencia_numerica": 0.0
+      },
+      "presupuesto_actualizado_diferencias.csv": {
+        "filas": 4,
+        "max_diferencia_numerica": 0.0
+      }
+    },
+    "entradas_fisicas": "Máximos del INA226 SBOS547C, R010 nominal ±1 %, registro térmico CSV 6 y deriva pre/post del CSV 7; sensibilidades evaluadas con las trazas y máximos I–V."
+  },
+  "invariancia_relativa_cancelacion_ganancia": {
+    "alcance": "El factor común positivo g_V*g_I se cancela algebraicamente. La malla numérica comprueba el redondeo, con ganancias iguales en cada par de energías del cociente.",
+    "rango_por_canal": [
+      0.95,
+      1.05
+    ],
+    "pares_ganancia": 441,
+    "corridas": 175,
+    "grupos": 35,
+    "contrastes": 20,
+    "razones": 20,
+    "tolerancia": 1e-12,
+    "max_diferencias": {
+      "eta_E_pp": 2.842170943040401e-14,
+      "media_eta_E_pp": 1.4210854715202004e-14,
+      "delta_eta_E_pp": 1.9984014443252818e-14,
+      "razon_E_A_E_B": 2.220446049250313e-16
+    }
+  },
+  "reclamo_exactitud_absoluta_certificada": false,
+  "estado_cierre_C5_NEW1": "Cerrada en el alcance metodologico declarado (comprobacion funcional sin reclamo de calibracion acreditada)",
+  "elementos_pendientes_verificacion": [],
+  "sha256_fuentes_verificacion": {
+    "validacion_experimental/campana_175_revision/datos/1_Campana_175_Corridas.csv": "17c0c88359884c29fdc54aa8f327a7456aa54a32094e5718ee1a9f5bdc3f2849",
+    "validacion_experimental/campana_175_revision/datos/2_Tabla_Estadistica.csv": "11fbb8c9a6e4d470ad9a98bcfb27ff26ada8d6c17ac8133ab6e6c3def2fd74b4",
+    "validacion_experimental/campana_175_revision/datos/3_Trazas_X1_X3_5002_Muestras.csv": "48cd5569ba9bf3793f17ed317cf3751f7f991b1a630ea50939f5bfa61bd463b1",
+    "validacion_experimental/campana_175_revision/datos/4_Curvas_IV_1500_Puntos.csv": "fbfc1fbef67af5b97c09de3e293af47829ea47dd46679c40a6c10dc0d8f08f65",
+    "validacion_experimental/observacion_5/6_Caracterizacion_Termica_Shunt_R010.csv": "462e2d38dd0820a6078678e4cf513d8643b5d8dd86150b1ab242bf35e74171bd",
+    "validacion_experimental/observacion_5/7_Registro_Procedimiento_Barridos_GMPP_por_Bloque.csv": "98abef58a73f058ef096636675b12152001ecf21bec296acbacef799aece0a85",
+    "validacion_experimental/observacion_5/validacion_libre_denominador_y_rep3_M6.csv": "ad96a4f097142f5b071e732d93aebe948175fe1f0e0aa88a197fc0616f333bdc",
+    "validacion_experimental/observacion_5/integrar_registros_cierre.py": "406e4d844cfe024de6352cfe05ec700d5cab6dbe526b57a4530b7db762b26af1",
+    "validacion_experimental/observacion_5/auditoria_integral.py": "1718f134041e3ba1f66292de0dd408d8c8a8122dbe68e3ee672d087c658c72f3",
+    "validacion_experimental/observacion_5/propagar_gum_trazas.py": "1fde65428a89726a702d2a48be52d9ec18b1ed4059ee448fdf9af63e0de895c9",
+    "validacion_experimental/observacion_5/verificacion.json": "6d8427407bec5f1d9a97ec305c4fe68c100175ddddf8635da9daf6d6a9bc1777",
+    "validacion_experimental/observacion_5/fuentes_cierre_bloques.json": "89ddba0a008c3850f2f7611ca77c030358d02c88e7668ae584abdb41d4145232",
+    "validacion_experimental/observacion_5/presupuesto_actualizado_8_trazas.csv": "ef6b64cdae6d8f5a6b2d75608d892f34e7818e66f18f0587f486cda49538d88c",
+    "validacion_experimental/observacion_5/presupuesto_actualizado_diferencias.csv": "368aa4a339a094a6e51c0bf0e973143479f60a6f6feb457ddab6e6c0688bdf9a"
+  },
+  "sha256_csv_originales": {
+    "datos/1_Campana_175_Corridas.csv": "17c0c88359884c29fdc54aa8f327a7456aa54a32094e5718ee1a9f5bdc3f2849",
+    "datos/2_Tabla_Estadistica.csv": "11fbb8c9a6e4d470ad9a98bcfb27ff26ada8d6c17ac8133ab6e6c3def2fd74b4",
+    "datos/3_Trazas_X1_X3_5002_Muestras.csv": "48cd5569ba9bf3793f17ed317cf3751f7f991b1a630ea50939f5bfa61bd463b1",
+    "datos/4_Curvas_IV_1500_Puntos.csv": "fbfc1fbef67af5b97c09de3e293af47829ea47dd46679c40a6c10dc0d8f08f65",
+    "datos/5_Registros_Contrastacion_Fluke87V_vs_INA226.csv": "10f5c942b691b299e4a88a2e047242a3785fa162134fb815b5ee9503b4477ca8",
+    "datos/6_Caracterizacion_Termica_Shunt_R010.csv": "462e2d38dd0820a6078678e4cf513d8643b5d8dd86150b1ab242bf35e74171bd",
+    "datos/7_Registro_Procedimiento_Barridos_GMPP_por_Bloque.csv": "98abef58a73f058ef096636675b12152001ecf21bec296acbacef799aece0a85",
+    "datos/8_Bitacora_Ejecucion_Firmware_175_Corridas-v2.csv": "3b5f65241f57d9f859fd43df8509667c9332dbe62043d0583f8408ecf7017579"
+  },
+  "originales_modificados": 0
 }

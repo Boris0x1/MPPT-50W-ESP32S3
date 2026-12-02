@@ -163,6 +163,9 @@ M4
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/bitacora_ejecucion/verificacion_bitacora.json
 
 C5
+- validacion_experimental/observacion_4/c5/verificar_independencia_fluke_C5.py
+  Verifica la campaña, la invariancia y el presupuesto de S3 sin CSV 5.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_4/c5/verificar_independencia_fluke_C5.py
 - validacion_experimental/observacion_4/c5/tabla_C5_configuracion_contrastacion.csv
   Reúne la configuración y la comprobación instrumental; cada fila identifica su fuente y alcance.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_4/c5/tabla_C5_configuracion_contrastacion.csv

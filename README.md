@@ -32,6 +32,8 @@ Los cuatro CSV de campaña se conservan íntegros en su versión corregida de me
 
 La revisión `79ff909b13bace7604f7733f8a02c012274df6e1` identifica el depósito histórico del firmware. Los resultados y verificaciones archivados mantienen su fecha y alcance; su inclusión no supone una nueva ejecución completa de la campaña ni una compilación ESP-IDF verificada.
 
+**Comprobación C5.** El [registro F25](validacion_experimental/observacion_4/c5/verificacion_tabla_C5.json) documenta el recálculo de la campaña y del presupuesto de S3 sin utilizar el CSV del Fluke para ajustar mediciones.
+
 ## Compilación de los documentos
 
 Desde la raíz del repositorio, ejecute `./reproducibilidad/compilar.ps1`. El script utiliza las fuentes de `docs/fuentes_latex/`, actualiza las referencias y guarda cada PDF en su carpeta de documentación. Requiere MiKTeX y Python con `pypdf`.
