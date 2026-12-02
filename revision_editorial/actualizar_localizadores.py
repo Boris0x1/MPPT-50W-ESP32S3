@@ -34,6 +34,7 @@ def norm(s):return re.sub(r'[-\s\u00ad]+','',s).lower()
 pdf=PdfReader(B/'main.pdf')
 integral_page=next(i+1 for i,p in enumerate(pdf.pages) if 'hay2001muestras' in norm(p.extract_text()))
 reejecucion_page=next(i+1 for i,p in enumerate(pdf.pages) if 'lareintegraciónenunacopialimpiadelrepositorio' in norm(p.extract_text()))
+proteus_discussion_page=next(i+1 for i,p in enumerate(pdf.pages) if 'f27documentaellazoelectrónicoejecutadoenproteus' in norm(p.extract_text()))
 method_start=page('sec:campana_fuentes')
 method_range=f'{method_start}--{page("sec:campana_eficiencia")}'
 architecture_location = (
@@ -85,7 +86,7 @@ write('validacion_experimental/observacion_7/localizadores_respuesta_7.tex',ul([
     f'Apéndice F, figuras {number("fig:anexo_proteus")} y {number("fig:proteus_uart")}, páginas {page("fig:anexo_proteus")} y {page("fig:proteus_uart")}: esquema instrumentado y telemetría de P\\&O en Proteus (F27).',
     f'Apéndice F, página {page("sec:comparacion_proteus_m7")}: comparación de P\\&O y la regla local de Adaptive Meng (F27).',
     f'{architecture_location}: interconexiones de potencia, adquisición I\\textsuperscript{{2}}C y accionamiento GPIO4--IR2110--MOSFET (M7.a). \\href{{{architecture_asset}}}{{PDF y SVG de la figura en GitHub}}. Tabla {number("tab:componentes_prototipo")}, página {page("tab:componentes_prototipo")}: componentes físicos.',
-    f'Sección {number("sec:discusion")}, página {page("sec:discusion")}: comprobación ejecutable del lazo funcional y distinción de parámetros numéricos y físicos.',
+    f'Discusión del lazo electrónico en Proteus con modelos equivalentes (F27), sección {number("sec:discusion")}, página {proteus_discussion_page}.',
     f'Apéndice A, figura {number("fig:anexo_esquematico")}, página {page("fig:anexo_esquematico")}; figuras {number("fig:anexo_placa_2d")} y {number("fig:anexo_placa_3d")}, página {page("fig:anexo_placa_2d")}: esquemático y vistas de la PCB.',
     f'Sección {number("sec:disponibilidad")}, página {page("sec:disponibilidad")}; apéndice D, Tabla {number("tab:archivos_verificacion")}, páginas {page("anexo:archivos")}--{page("fin:archivos")}: modelos F08, prueba F21 y fabricación F22--F23.'
 ]))
