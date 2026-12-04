@@ -22,7 +22,12 @@
 \item \path{correspondencia_trazas.csv}: Relaciona cada traza de X1/X3 con su identificador de ensayo y su repetición.
 \item \path{metricas_recuperacion_rectificadas.csv}: Identifica las recuperaciones censuradas, los umbrales y la rectificación de los valores derivados.
 \item \path{fuentes.json}: Conserva las huellas de los cuatro CSV originales para comprobar su identidad.
+\item \path{verificar_cumplimiento_M3.py}: Verificador de solo lectura de las 175 corridas, las 25 de P\&O with probing y los 25 pares de ablación. Requiere Python, NumPy y SciPy; no ejecuta experimentos ni simulaciones.
+\item \path{matriz_cumplimiento_M3.csv}: Matriz auditable de M3.a y M3.b, con conteos, métricas, archivos, SHA-256 y estado booleano. M3.c y M3.d son verificaciones de soporte, no nuevos requisitos originales.
+\item \path{informe_verificacion_M3.json}: Resultados de las 955/955 comprobaciones, los 175 cocientes, 35 grupos, 25 pares y ocho trazas. Distingue 171 filas dentro del umbral fijo y cuatro compatibles con redondeo, sin modificar los originales.
+\item \path{INFORME_VERIFICACION_M3.md}: Informe autocontenido que explica los dos requisitos cumplidos, el criterio de precisión, las censuras rectificadas, los 167 resúmenes sin traza y la causa no establecida de E1.
 \end{itemize}
+\item Desde la raíz, ejecute \texttt{python}\ \path{validacion_experimental/campana_175_revision/verificar_cumplimiento_M3.py}. El código de salida es 0 solo si aprueba todas las comprobaciones bajo el criterio de precisión declarado; únicamente se regeneran los tres informes derivados anteriores.
 \item Regrese a la raíz del repositorio. Abra la carpeta \path{docs}. Abra la carpeta \path{suplementos}.
 \item Descargue de esa carpeta los siguientes archivos y revíselos según se indica:
 \begin{itemize}\setlength{\itemsep}{2pt}\setlength{\parsep}{2pt}

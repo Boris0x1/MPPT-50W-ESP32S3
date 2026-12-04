@@ -123,6 +123,18 @@ M3
 - validacion_experimental/bitacora_ejecucion/bloques_verificados.csv
   Contrasta los 25 bloques con el registro GMPP por bloque.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/bitacora_ejecucion/bloques_verificados.csv
+- validacion_experimental/campana_175_revision/verificar_cumplimiento_M3.py
+  Reproduce la auditoría de solo lectura de M3.a/M3.b y de los 175 registros, sin experimentos ni simulaciones nuevas.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/campana_175_revision/verificar_cumplimiento_M3.py
+- validacion_experimental/campana_175_revision/matriz_cumplimiento_M3.csv
+  Distingue M3.a/M3.b (requisitos originales) y M3.c/M3.d (soporte), con conteos, métricas, fuentes, SHA-256 y estado booleano.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/campana_175_revision/matriz_cumplimiento_M3.csv
+- validacion_experimental/campana_175_revision/informe_verificacion_M3.json
+  955/955 comprobaciones: 175 registros, 35 grupos, 25 bloques, 25 P&O con sondeo y 25 pares; 171 filas bajo umbral fijo y cuatro compatibles con redondeo, con diagnóstico explícito.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/campana_175_revision/informe_verificacion_M3.json
+- validacion_experimental/campana_175_revision/INFORME_VERIFICACION_M3.md
+  Informe autocontenido de cumplimiento, reproducción y límites: ocho trazas, 167 resúmenes, dos censuras rectificadas y E1 con causa no establecida.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/campana_175_revision/INFORME_VERIFICACION_M3.md
 
 M4
 - reproducibilidad/indices/Inventario_SHA256.csv

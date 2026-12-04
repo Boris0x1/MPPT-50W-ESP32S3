@@ -65,6 +65,7 @@ write('Respuestas_observaciones.tex',text.rstrip())
 
 ns=len(PdfReader(B/'Suplemento_Campana_175.pdf').pages)
 write('validacion_experimental/campana_175_revision/localizadores_respuesta_3.tex',ul([
+    f'Sección {number("sec:campana_fuentes")}, página {page("par:verificacion_M3")}, y Tabla {number("tab:archivos_verificacion")}, páginas {page("anexo:archivos")}--{page("fin:archivos")}: matriz individual de M3.a/M3.b e informe automático en F13; archivos e instrucciones en la guía GitHub de esta respuesta.',
     f'Sección {number("sec:campana_fuentes")}, página {page("par:bitacora")}; tablas {number("tab:archivos_verificacion")} y {number("tab:ids_bitacora")}, páginas {page("tab:archivos_verificacion")}--{page("tab:ids_bitacora")}: bitácora F26, 175 vinculaciones por ensayo y correspondencia de identificadores.',
     f'Sección {number("sec:campana_fuentes")}, páginas {method_range}: plataforma, siete controladores, 175 registros, ablación e integración energética.',
     f'Sección {number("sec:campana_eficiencia")}, página {page("sec:campana_eficiencia")}; tabla {number("tab:campana_contrastes")}, página {page("tab:campana_contrastes")}: P\\&O with probing y diferencias entre comparadores. Figura {number("fig:campana_eficiencia")}, página {page("fig:campana_eficiencia")}, y figura {number("fig:campana_ablacion")}, página {page("fig:campana_ablacion")}: medias e intervalos con cinco repeticiones.',

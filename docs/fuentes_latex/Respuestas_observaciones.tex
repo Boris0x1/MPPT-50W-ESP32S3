@@ -28,7 +28,7 @@ Se responde a las observaciones mayores 1--8 de \path{OBSERVACIONES.docx}, las s
 
 \textbf{Consulta de archivos.} Cada respuesta incluye una guía numerada para localizar en GitHub los archivos concretos que la respaldan y explica qué comprobar en ellos. El repositorio es \url{https://github.com/Boris0x1/MPPT-50W-ESP32S3}. Las rutas parten de su raíz; los índices están en \path{reproducibilidad/indices/}. Para descargar el conjunto, pulse \textit{Code} y después \textit{Download ZIP}. F01--F28 remiten a la Tabla \TablaArchivos, apéndice D del manuscrito, páginas \PaginaInicioArchivos--\PaginaFinArchivos.
 
-\textbf{Consulta directa de los CSV.} \path{reproducibilidad/indices/INDICE_CSV_VALIDACION.csv} reúne los enlaces individuales de los 54 archivos CSV de resultados y trazabilidad. Permite abrir y descargar cada archivo desde GitHub sin recorrer manualmente todas las subcarpetas.
+\textbf{Consulta directa de los CSV.} \path{reproducibilidad/indices/INDICE_CSV_VALIDACION.csv} reúne los enlaces individuales de los 55 archivos CSV de resultados y trazabilidad. Permite abrir y descargar cada archivo desde GitHub sin recorrer manualmente todas las subcarpetas.
 
 
 \paragraph{Aclaración y enmienda editorial sobre la versión previa de M7.}
@@ -222,8 +222,9 @@ estuvo inactivo en ambas variantes.
 \newpage
 \textbf{Observación mayor 3 (continuación).}
 
-\textbf{Rectificación de recuperación.} Las 5002 muestras disponibles
-corresponden a ocho trazas de cuatro controles de la repetición 3.
+\textbf{Rectificación de recuperación.} Las 5002 filas temporales disponibles
+reúnen 2001 instantes en X1 y 3001 en X3, con cuatro series por perfil:
+ocho trazas de cuatro controles de la repetición 3.
 Cada traza representa una corrida. Con el criterio de al menos 95\% del GMPP
 durante 50 ms, los tiempos originales de 0,262 s en
 \texttt{EXP-2026-046} y 1,314 s en \texttt{EXP-2026-044} no se confirman.
@@ -234,6 +235,34 @@ originales y rectificados, las ventanas y los umbrales. La censura se
 aplica únicamente a las corridas con traza disponible. Las energías,
 eficiencias y seis figuras se verificaron de forma independiente.
 
+\textbf{Matriz verificada de cumplimiento de los requisitos originales.}
+El procedimiento \path{verificar_cumplimiento_M3.py}, en
+\path{validacion_experimental/campana_175_revision/}, genera
+\path{matriz_cumplimiento_M3.csv}, \path{informe_verificacion_M3.json} e
+\path{INFORME_VERIFICACION_M3.md} (F13). Sus 955/955 comprobaciones
+cotejan los 175 identificadores, 35 grupos y 25 bloques con CSV1, CSV2,
+CSV7 y la bitácora F26, además de las fuentes y configuraciones conservadas.
+\begin{center}\small
+\begin{tabular}{@{}p{.09\linewidth}p{.71\linewidth}p{.12\linewidth}@{}}\toprule
+Requisito & Evidencia verificada & Estado\\\midrule
+M3.a & 25 corridas de P\&O with probing: cinco perfiles por cinco repeticiones; correspondencia F26/Tabla D.2 y 30 contrastes frente a los seis comparadores restantes. & Cumple\\[4pt]
+M3.b & 25 pares de ablación (50 corridas), con memoria, adaptación, retorno, recuperación, auditorías y ganancia 0,024 conservados; solo cambia el sondeo periódico. Cuatro pares MAT respaldan la contraparte numérica. & Cumple\\\bottomrule
+\end{tabular}
+\end{center}
+Los dos requisitos originales quedan cumplidos íntegramente y verificados
+de forma programática sobre la evidencia archivada. La disponibilidad de
+ocho trazas completas frente a 167 registros resumidos y la causa no
+establecida de E1 permanecen como límites explícitos del análisis temporal
+y de la atribución causal.
+
+\textbf{Precisión del cotejo.} Las estadísticas de los 35 grupos cumplen
+la tolerancia de \(1{,}5\times10^{-6}\). En CSV1, 171 cocientes cumplen
+ese umbral; cuatro presentan residuos de hasta
+\(1{,}740\times10^{-6}\) puntos porcentuales y se aceptan por
+compatibilidad aritmética de redondeo de las cifras impresas, con sus
+identificadores e intervalos conservados en el JSON. No se atribuye ese
+criterio a exactitud instrumental ni se modifica ningún CSV original.
+
 \textbf{Evidencias y ubicación exacta.}
 \input{validacion_experimental/campana_175_revision/localizadores_respuesta_3.tex}
 
@@ -243,10 +272,10 @@ alternativa. El suplemento S2 identifica los cuatro CSV y sus huellas.
 La interpretación conserva la diferencia de causa no establecida en E1,
 las recuperaciones censuradas y el alcance de las trazas disponibles.
 
-\textbf{Estado.} Observación mayor 3 --- Corregida mediante ampliación
-de la validación experimental, en el alcance documentado anterior.
-Se incorporan P\&O with probing y una ablación con reglas conservadas,
-se mantienen los resultados de X5 y E1 y se rectifica la recuperación.
+\textbf{Estado.} M3.a y M3.b --- Cumplidos íntegramente y verificados
+programáticamente. Se incorporan P\&O with probing y una ablación con
+reglas conservadas; se mantienen los resultados de X5, la causa abierta
+de E1, las dos censuras rectificadas y los límites de cobertura temporal.
 
 \input{revision_trazabilidad_20261119/evidencias_M3}
 

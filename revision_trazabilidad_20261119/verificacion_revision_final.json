@@ -1,56 +1,56 @@
 {
   "fecha": "2026-12-04",
   "repositorio": "https://github.com/Boris0x1/MPPT-50W-ESP32S3",
-  "alcance": "M2 incorpora la auditoría automática del ajuste escalar común, selección congelada y casos adversos (F10). C5 incorpora la solicitud de aceptación del alcance metrológico y la verificación del contraste funcional (F25). M5 y M6 incluyen la validación de hipótesis, escalado y sensibilidad archivada en F28. M7 incluye la matriz de equivalencia funcional y las pruebas focalizadas de F27. La carta contiene la enmienda editorial de M7.",
+  "alcance": "M3 incorpora la matriz individual de los dos requisitos experimentales y el cotejo integral de 175 registros (F13), con diagnóstico de redondeo y límites temporales/causales conservados. M2 incorpora la auditoría automática del ajuste escalar común, selección congelada y casos adversos (F10). C5 incorpora la solicitud de aceptación del alcance metrológico y la verificación del contraste funcional (F25). M5 y M6 incluyen la validación de hipótesis, escalado y sensibilidad archivada en F28. M7 incluye la matriz de equivalencia funcional y las pruebas focalizadas de F27. La carta contiene la enmienda editorial de M7.",
   "documentos": {
     "main": {
       "ruta_pdf": "docs/manuscrito/main.pdf",
       "ruta_fuente": "docs/fuentes_latex/main.tex",
       "paginas": 42,
-      "bytes": 7954542,
-      "sha256": "6c065ce4af3c44517d5e54aa9ea7583e4315a137b088a83ba90cf52853e990c7"
+      "bytes": 7955049,
+      "sha256": "ae835f60377331413e613eb15779bc4adfc9131c473e39dfc7057dbf38456187"
     },
     "Respuestas_observaciones": {
       "ruta_pdf": "docs/respuestas/Respuestas_observaciones.pdf",
       "ruta_fuente": "docs/fuentes_latex/Respuestas_observaciones.tex",
-      "paginas": 41,
-      "bytes": 597472,
-      "sha256": "ccaba5fe1dd8eabb9d54b51f5a8baa9325fff93935afecfcee8151b249772283"
+      "paginas": 42,
+      "bytes": 602517,
+      "sha256": "fc2b1efa32c671525962c25b61b97da0a601195406787100660aad24b2f3f252"
     },
     "Suplemento_R9": {
       "ruta_pdf": "docs/suplementos/Suplemento_R9.pdf",
       "ruta_fuente": "docs/fuentes_latex/Suplemento_R9.tex",
       "paginas": 2,
       "bytes": 312996,
-      "sha256": "105bf499e5647723a00dbda143990dd339d4d0e49d00bf2f18f1a72d56026596"
+      "sha256": "d2d6cfb7409f338af9e3e4bf8f3d94d710fe356834444aaa5d31b9c60233e7b9"
     },
     "Suplemento_Campana_175": {
       "ruta_pdf": "docs/suplementos/Suplemento_Campana_175.pdf",
       "ruta_fuente": "docs/fuentes_latex/Suplemento_Campana_175.tex",
       "paginas": 8,
       "bytes": 1276087,
-      "sha256": "a1ecfc232172089242469f621e7d6fdcd10d58858a6f7fa56073bec7cbdc6044"
+      "sha256": "6598fbf141e551e7394db0378fe9abe2e2b68cbfd35c4567cd7871a94d05490d"
     },
     "Suplemento_Incertidumbre": {
       "ruta_pdf": "docs/suplementos/Suplemento_Incertidumbre.pdf",
       "ruta_fuente": "docs/fuentes_latex/Suplemento_Incertidumbre.tex",
       "paginas": 19,
       "bytes": 473858,
-      "sha256": "caa7cb1dcf8379ae171a43c1dc48c41559f4397190fe7b5a1f17d228b9e6b619"
+      "sha256": "473e91b28e0e4a19a850211f10250eaa42ec1fface95fc949592b7be83f8c2ef"
     },
     "Suplemento_Presupuesto_Conservador": {
       "ruta_pdf": "docs/suplementos/Suplemento_Presupuesto_Conservador.pdf",
       "ruta_fuente": "docs/fuentes_latex/Suplemento_Presupuesto_Conservador.tex",
       "paginas": 3,
       "bytes": 283253,
-      "sha256": "67eb71047316a4b3e6c822e724591ef7342e6d8c7ff4a3a2e77b03345efa36a5"
+      "sha256": "35fe82e8e747c1332e4320ab14291905f40a0e3c73591c07118845eb89457cdb"
     },
     "Informe_Verificacion_Campana_175": {
       "ruta_pdf": "docs/verificacion/Informe_Verificacion_Campana_175.pdf",
       "ruta_fuente": "docs/fuentes_latex/Informe_Verificacion_Campana_175.tex",
       "paginas": 2,
       "bytes": 136918,
-      "sha256": "8cfbaefa3b340ffabb4012476b5afba9a89c7c800c84ea605cee3401c0608cf1"
+      "sha256": "78899436ca7a1d9215fa8dd1ccfd07a2c55a12412f7797922efe385e1edb4a62"
     }
   },
   "paginas_guias": {
@@ -63,126 +63,126 @@
       "finconsulta": 5
     },
     "M3": {
-      "consulta": 7,
-      "finconsulta": 8
+      "consulta": 8,
+      "finconsulta": 9
     },
     "M4": {
-      "consulta": 10,
-      "finconsulta": 11
+      "consulta": 11,
+      "finconsulta": 12
     },
     "C5": {
-      "consulta": 12,
-      "finconsulta": 13
+      "consulta": 13,
+      "finconsulta": 14
     },
     "M5": {
-      "consulta": 16,
-      "finconsulta": 17
+      "consulta": 17,
+      "finconsulta": 18
     },
     "M6": {
-      "consulta": 19,
-      "finconsulta": 20
+      "consulta": 20,
+      "finconsulta": 21
     },
     "M7": {
-      "consulta": 23,
-      "finconsulta": 25
+      "consulta": 24,
+      "finconsulta": 26
     },
     "M8": {
-      "consulta": 27,
-      "finconsulta": 28
-    },
-    "m1": {
-      "consulta": 29,
+      "consulta": 28,
       "finconsulta": 29
     },
-    "m2": {
-      "consulta": 29,
-      "finconsulta": 30
-    },
-    "m3": {
+    "m1": {
       "consulta": 30,
       "finconsulta": 30
     },
-    "m4": {
+    "m2": {
+      "consulta": 30,
+      "finconsulta": 31
+    },
+    "m3": {
       "consulta": 31,
       "finconsulta": 31
     },
-    "m5": {
-      "consulta": 31,
+    "m4": {
+      "consulta": 32,
       "finconsulta": 32
     },
-    "m6": {
+    "m5": {
       "consulta": 32,
       "finconsulta": 33
     },
-    "3c": {
-      "consulta": 34,
+    "m6": {
+      "consulta": 33,
       "finconsulta": 34
     },
+    "3c": {
+      "consulta": 35,
+      "finconsulta": 35
+    },
     "3d": {
-      "consulta": 35,
-      "finconsulta": 35
-    },
-    "3e": {
-      "consulta": 35,
-      "finconsulta": 35
-    },
-    "3f": {
       "consulta": 36,
       "finconsulta": 36
     },
-    "A8.1": {
+    "3e": {
       "consulta": 36,
-      "finconsulta": 37
+      "finconsulta": 36
     },
-    "A8.2": {
+    "3f": {
       "consulta": 37,
       "finconsulta": 37
     },
-    "A8.3": {
+    "A8.1": {
+      "consulta": 37,
+      "finconsulta": 38
+    },
+    "A8.2": {
       "consulta": 38,
       "finconsulta": 38
     },
-    "A8.4": {
-      "consulta": 38,
-      "finconsulta": 39
-    },
-    "A8.5": {
+    "A8.3": {
       "consulta": 39,
       "finconsulta": 39
     },
-    "A8.6": {
+    "A8.4": {
+      "consulta": 39,
+      "finconsulta": 40
+    },
+    "A8.5": {
       "consulta": 40,
       "finconsulta": 40
+    },
+    "A8.6": {
+      "consulta": 41,
+      "finconsulta": 41
     }
   },
   "paginas_respuestas": {
     "M1": 1,
     "M2": 4,
     "M3": 6,
-    "M4": 9,
-    "C5": 12,
-    "M5": 14,
-    "M6": 18,
-    "M7": 21,
-    "M8": 26,
-    "m1": 29,
-    "m2": 29,
-    "m3": 30,
-    "m4": 30,
-    "m5": 31,
-    "m6": 32,
-    "3c": 34,
-    "3d": 34,
-    "3e": 35,
-    "3f": 35,
-    "A8.1": 36,
-    "A8.2": 37,
-    "A8.3": 37,
-    "A8.4": 38,
-    "A8.5": 39,
-    "A8.6": 39
+    "M4": 10,
+    "C5": 13,
+    "M5": 15,
+    "M6": 19,
+    "M7": 22,
+    "M8": 27,
+    "m1": 30,
+    "m2": 30,
+    "m3": 31,
+    "m4": 31,
+    "m5": 32,
+    "m6": 33,
+    "3c": 35,
+    "3d": 35,
+    "3e": 36,
+    "3f": 36,
+    "A8.1": 37,
+    "A8.2": 38,
+    "A8.3": 38,
+    "A8.4": 39,
+    "A8.5": 40,
+    "A8.6": 40
   },
-  "referencias_de_consulta": 265,
-  "rutas_distintas": 192,
-  "archivos_catalogados": 185
+  "referencias_de_consulta": 269,
+  "rutas_distintas": 196,
+  "archivos_catalogados": 189
 }
