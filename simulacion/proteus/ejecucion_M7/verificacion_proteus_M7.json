@@ -362,5 +362,318 @@
     "ir2101_corregido/telemetria.csv": "ac90190cece4fc433d60b661bba4602ed32d633e247539b0d1db6415107d3aaa",
     "ir2101_corregido/telemetria_ordenado.csv": "d7277edbd5e393287889a84d78c1e768d6dead10cc57fe043be459740973eff1",
     "ir2101_corregido/ZY50M2C-36.lib": "e0725a568b15567a049249da615019629649e4f39aca53c5b421016ff8ad57bc"
+  },
+  "pruebas_focalizadas_M7b": {
+    "fecha": "2026-12-03",
+    "version_proteus": "8.13 SP0 (Build 31525)",
+    "matriz": "pruebas_focalizadas_M7b/matriz_equivalencia_M7b.csv",
+    "temporizacion": {
+      "fuente": "Una corrida por calendario en Proteus 8.13 SP0 (31525), Adaptive Meng local, STC y 20 Ω",
+      "alcance": "El alcance de los máximos y mínimos es la telemetría desacoplada de la portadora. La corrida de 20 ms promedia 5 lecturas; la de 2 ms emite una lectura de cada 10 actualizaciones.",
+      "P_mpp_STC_W": 50.00667625147193,
+      "n_tramas_2ms": 21,
+      "n_actualizaciones_reportadas_2ms": 210,
+      "periodo_ciclos_informados_us": [
+        1994,
+        2003
+      ],
+      "resultados": [
+        {
+          "ventana_nominal_ms": [
+            58,
+            398
+          ],
+          "actualizacion_2ms": {
+            "n_tramas": 18,
+            "t_ms": [
+              57.998,
+              397.998
+            ],
+            "V_pv_V": {
+              "media": 18.365176666666667,
+              "min": 18.20937,
+              "max": 18.60874,
+              "max_menos_min": 0.3993700000000011,
+              "desv_tipica": 0.10878254026573717
+            },
+            "I_pv_A": {
+              "media": 2.7168666666666668,
+              "min": 2.6548,
+              "max": 2.7474,
+              "max_menos_min": 0.09260000000000002,
+              "desv_tipica": 0.0241197014906901
+            },
+            "P_pv_W": {
+              "media": 49.893144444444445,
+              "min": 49.40248,
+              "max": 50.02842,
+              "max_menos_min": 0.6259399999999999,
+              "desv_tipica": 0.16105644611688943
+            },
+            "duty": {
+              "media": 0.3617686666666667,
+              "min": 0.351161,
+              "max": 0.367801,
+              "max_menos_min": 0.016639999999999988,
+              "desv_tipica": 0.004616027958224597
+            },
+            "P_media_trapecios_W": 49.89145764705883,
+            "eta_energetica_pct": 99.769593556201
+          },
+          "actualizacion_20ms": {
+            "n_tramas": 18,
+            "t_ms": [
+              57.998,
+              397.998
+            ],
+            "V_pv_V": {
+              "media": 18.259013333333332,
+              "min": 17.5751,
+              "max": 18.78255,
+              "max_menos_min": 1.2074500000000015,
+              "desv_tipica": 0.29124867778431396
+            },
+            "I_pv_A": {
+              "media": 2.7242622222222224,
+              "min": 2.595,
+              "max": 2.78196,
+              "max_menos_min": 0.18696000000000002,
+              "desv_tipica": 0.04291096357647693
+            },
+            "P_pv_W": {
+              "media": 49.731340555555555,
+              "min": 48.74072,
+              "max": 50.00732,
+              "max_menos_min": 1.2665999999999968,
+              "desv_tipica": 0.4047521686095519
+            },
+            "duty": {
+              "media": 0.36424877777777775,
+              "min": 0.34089,
+              "max": 0.380953,
+              "max_menos_min": 0.04006299999999996,
+              "desv_tipica": 0.009104970977777618
+            },
+            "P_media_trapecios_W": 49.75291176470588,
+            "eta_energetica_pct": 99.49253878524154
+          }
+        },
+        {
+          "ventana_nominal_ms": [
+            218,
+            398
+          ],
+          "actualizacion_2ms": {
+            "n_tramas": 10,
+            "t_ms": [
+              217.998,
+              397.998
+            ],
+            "V_pv_V": {
+              "media": 18.3899,
+              "min": 18.20937,
+              "max": 18.60874,
+              "max_menos_min": 0.3993700000000011,
+              "desv_tipica": 0.12970113792870155
+            },
+            "I_pv_A": {
+              "media": 2.71,
+              "min": 2.6548,
+              "max": 2.7474,
+              "max_menos_min": 0.09260000000000002,
+              "desv_tipica": 0.029183419950375922
+            },
+            "P_pv_W": {
+              "media": 49.832867,
+              "min": 49.40248,
+              "max": 50.02842,
+              "max_menos_min": 0.6259399999999999,
+              "desv_tipica": 0.19360388927136796
+            },
+            "duty": {
+              "media": 0.3606687,
+              "min": 0.351161,
+              "max": 0.367505,
+              "max_menos_min": 0.016344000000000025,
+              "desv_tipica": 0.005548646628683436
+            },
+            "P_media_trapecios_W": 49.83472111111111,
+            "eta_energetica_pct": 99.65613563377799
+          },
+          "actualizacion_20ms": {
+            "n_tramas": 10,
+            "t_ms": [
+              217.998,
+              397.998
+            ],
+            "V_pv_V": {
+              "media": 18.351725,
+              "min": 18.31645,
+              "max": 18.37117,
+              "max_menos_min": 0.05471999999999966,
+              "desv_tipica": 0.020968104945369038
+            },
+            "I_pv_A": {
+              "media": 2.7225200000000003,
+              "min": 2.71844,
+              "max": 2.72916,
+              "max_menos_min": 0.010719999999999619,
+              "desv_tipica": 0.003973673363526507
+            },
+            "P_pv_W": {
+              "media": 49.962855,
+              "min": 49.93862,
+              "max": 49.98854,
+              "max_menos_min": 0.049920000000000186,
+              "desv_tipica": 0.01691968040478321
+            },
+            "duty": {
+              "media": 0.3627019,
+              "min": 0.361991,
+              "max": 0.364114,
+              "max_menos_min": 0.002122999999999986,
+              "desv_tipica": 0.0006820024120191935
+            },
+            "P_media_trapecios_W": 49.96008333333334,
+            "eta_energetica_pct": 99.90682660470317
+          }
+        }
+      ],
+      "sha256_entradas": {
+        "esp32model_ESP1.log": "0e5256681f16116f8ef28067dd0ede19c090da07f0786e3342a19b7e8acb4c2e",
+        "telemetria_adaptive_meng.csv": "50ab0b966ec6ae48ac40d72f7f0d8676cd0830d46598837bfe0fe2bfb625fe2a"
+      }
+    },
+    "escalon": {
+      "condicion": "Una corrida de Adaptive Meng local, STC fijas, adquisición nominal de 2 ms y duty cada 20 ms",
+      "carga_ohm": [
+        20,
+        30
+      ],
+      "configuracion": "R1 = 60 Ω en paralelo con S1 (VCR), 30 Ω a 0 V y 60 Ω a 5 V",
+      "escalon_inicio_s_proteus": 0.64,
+      "pulso_subida_s": 1e-06,
+      "referencia_STC_W": 50.00667625147193,
+      "escalon_ms_aprox_reloj_firmware": 221.86149999999992,
+      "nota_temporal": "La marca Proteus corresponde a la recepción UART de la trama. Las ventanas evitan el borde del escalón y los dos relojes no se equiparan exactamente.",
+      "n_tramas": 30,
+      "antes": {
+        "n": 3,
+        "ventana_UART_s": [
+          0.576052,
+          0.616038
+        ],
+        "P_media_integrada_W": 49.97203228017306,
+        "V_pv_V": {
+          "media": 18.21396,
+          "min": 18.07564,
+          "max": 18.31327
+        },
+        "I_pv_A": {
+          "media": 2.7431466666666666,
+          "min": 2.72936,
+          "max": 2.76072
+        },
+        "P_pv_W": {
+          "media": 49.96224,
+          "min": 49.90177,
+          "max": 50.00145
+        },
+        "duty": {
+          "media": 0.36680033333333334,
+          "min": 0.364188,
+          "max": 0.370305
+        }
+      },
+      "despues_inmediato": {
+        "n": 5,
+        "ventana_UART_s": [
+          0.656141,
+          0.736137
+        ],
+        "P_media_integrada_W": 45.823699944872246,
+        "V_pv_V": {
+          "media": 18.562236,
+          "min": 16.1977,
+          "max": 19.65841
+        },
+        "I_pv_A": {
+          "media": 2.46068,
+          "min": 2.14408,
+          "max": 2.78604
+        },
+        "P_pv_W": {
+          "media": 45.386758,
+          "min": 42.14919,
+          "max": 49.97811
+        },
+        "duty": {
+          "media": 0.4326176,
+          "min": 0.364338,
+          "max": 0.505071
+        }
+      },
+      "despues_tardio": {
+        "n": 7,
+        "ventana_UART_s": [
+          0.896133,
+          1.016145
+        ],
+        "P_media_integrada_W": 49.971120856664335,
+        "V_pv_V": {
+          "media": 18.20908,
+          "min": 18.00472,
+          "max": 18.30855
+        },
+        "I_pv_A": {
+          "media": 2.7438228571428573,
+          "min": 2.73048,
+          "max": 2.76628
+        },
+        "P_pv_W": {
+          "media": 49.961101428571425,
+          "min": 49.80608,
+          "max": 50.01938
+        },
+        "duty": {
+          "media": 0.46970028571428574,
+          "min": 0.467765,
+          "max": 0.474381
+        }
+      },
+      "sha256_registro": "896ee962a5714ce73f1b913d32e142b2d5b110338db619915bd8bad09de48db4"
+    },
+    "capturas_scope_t_proteus_s_aprox": {
+      "20_ohm": 0.628,
+      "30_ohm": 0.828
+    },
+    "sha256": {
+      "pruebas_focalizadas_M7b/analizar_escalon.py": "10dad6a0575c548b2d7347d387967ca3b648963d4c8c55a0915046d36d080bdb",
+      "pruebas_focalizadas_M7b/analizar_temporizacion.py": "2a7b18757661ab81e7f8cff7bbe6f1afb13e0881bed86dc83cd3d54bf456f7e0",
+      "pruebas_focalizadas_M7b/comparacion_escalon_M7b.json": "6613270b6773be95b288f85b2262280d2968d3308be003cd5fca63ee63b8e23e",
+      "pruebas_focalizadas_M7b/comparacion_temporizacion_M7b.json": "c2f242b0b2ab2ab958632a89c06a72ec0a908a0e619429363f13728ceeec05fb",
+      "pruebas_focalizadas_M7b/control_2ms/Boost_Adaptive_Meng.pdsprj": "1d4266cfa8dc86ba8e721dacde806adc3b42c74d215edb7e07f81aa7237a29bf",
+      "pruebas_focalizadas_M7b/control_2ms/ESP32_mppt_po_promediado.merged.bin": "3cc14c27b28a8b28066e2272d9ac62beed8dec43fb0c1cef5161fbb79d03ea5f",
+      "pruebas_focalizadas_M7b/control_2ms/esp32model_ESP1.log": "0e5256681f16116f8ef28067dd0ede19c090da07f0786e3342a19b7e8acb4c2e",
+      "pruebas_focalizadas_M7b/control_2ms/etree-esp32_ESP1.log": "5fd7d265e0cd0185017e8e7dad083a0fb85cb6174ea2eb615110444f212216c8",
+      "pruebas_focalizadas_M7b/control_2ms/main.py": "49ce69d623940c20dac295677fa4c2004213dea44470c87f9e3fb40707c1860c",
+      "pruebas_focalizadas_M7b/control_2ms/PANEL_ZY50M2C.LIB": "1a7f373e52bed10eaddd260f968ec51c8395fc8fd4051cf0c8c1a8eadad75541",
+      "pruebas_focalizadas_M7b/control_2ms/telemetria_2ms.csv": "551e99a8ee2fc8db782136b894bce66623a996af1031c1fe08b6b5408e589323",
+      "pruebas_focalizadas_M7b/control_2ms/ZY50M2C-36.lib": "e0725a568b15567a049249da615019629649e4f39aca53c5b421016ff8ad57bc",
+      "pruebas_focalizadas_M7b/escalon_carga/Boost_Escalon_20_30.pdsprj": "5c3ade84707b2c0db1ec121de791d56b318c919435d429113220339073ed852e",
+      "pruebas_focalizadas_M7b/escalon_carga/ESP32_mppt_po_promediado.merged.bin": "4e9dd6b53cb4640a78c62d00d259462576d6b39f4660845ed08cb6e18701f810",
+      "pruebas_focalizadas_M7b/escalon_carga/esp32model_ESP1.log": "896ee962a5714ce73f1b913d32e142b2d5b110338db619915bd8bad09de48db4",
+      "pruebas_focalizadas_M7b/escalon_carga/etree-esp32_ESP1.log": "cc9bb9e87fdd9a02fa7e8962adcbc6141837ee2c2d9e5b7c20da45c65d27d37c",
+      "pruebas_focalizadas_M7b/escalon_carga/main.py": "ae42cef877d32262be4470947a79fb7f949755ef7de24458cb552707a1d0f481",
+      "pruebas_focalizadas_M7b/escalon_carga/netlist_Proteus.json": "13bfd89a3483c32bf1da324ba23ec8689e53316298715658d164d2e6f5e3fc46",
+      "pruebas_focalizadas_M7b/escalon_carga/osciloscopio_20ohm.jpg": "b799a083a5abc5587ae5cf894af896f8e64cf321342db42d23452bf1126d870f",
+      "pruebas_focalizadas_M7b/escalon_carga/osciloscopio_30ohm.jpg": "f1e3f3d87d35c43b8e60c68f6d86d38c7cf1a2b227f5eb8a0977226f402d78a6",
+      "pruebas_focalizadas_M7b/escalon_carga/PANEL_ZY50M2C.LIB": "1a7f373e52bed10eaddd260f968ec51c8395fc8fd4051cf0c8c1a8eadad75541",
+      "pruebas_focalizadas_M7b/escalon_carga/telemetria_escalon.csv": "bb68570fa94e3f271c21d522fe083c1d586711112a99c1b4a10808bd439dc943",
+      "pruebas_focalizadas_M7b/escalon_carga/ZY50M2C-36.lib": "e0725a568b15567a049249da615019629649e4f39aca53c5b421016ff8ad57bc",
+      "pruebas_focalizadas_M7b/matriz_equivalencia_M7b.csv": "74a179a7349b70245bde8abd01f3e92152d9865cf81646fd92717de63e1a99be",
+      "pruebas_focalizadas_M7b/procedencia_capturas.json": "0a1901a0eabbbccdd06f2ca0e49251e430854efa0a4d85c1daa51f01f143176a",
+      "pruebas_focalizadas_M7b/README.md": "851ae43dc3cef9dd73a1b79cbabc3397bb50145db0615b00a51274ad334178c8"
+    }
   }
 }

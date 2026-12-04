@@ -85,6 +85,7 @@ write('validacion_experimental/observacion_7/localizadores_respuesta_7.tex',ul([
     f'Apéndice E, figura {number("fig:anexo_pv_array")}, página {page("fig:anexo_pv_array")}: detalle de los tres grupos de once celdas que representan un único panel de 50 W en el modelo.',
     f'Apéndice F, figuras {number("fig:anexo_proteus")} y {number("fig:proteus_uart")}, páginas {page("fig:anexo_proteus")} y {page("fig:proteus_uart")}: esquema instrumentado y telemetría de P\\&O en Proteus (F27).',
     f'Apéndice F, página {page("sec:comparacion_proteus_m7")}: comparación de P\\&O y la regla local de Adaptive Meng (F27).',
+    f'Apéndice F, páginas {page("sec:temporizacion_proteus_m7b")}--{page("sec:equivalencia_m7b")}: pruebas focalizadas y matriz de equivalencia funcional (F27).',
     f'{architecture_location}: interconexiones de potencia, adquisición I\\textsuperscript{{2}}C y accionamiento GPIO4--IR2110--MOSFET (M7.a). \\href{{{architecture_asset}}}{{PDF y SVG de la figura en GitHub}}. Tabla {number("tab:componentes_prototipo")}, página {page("tab:componentes_prototipo")}: componentes físicos.',
     f'Discusión del lazo electrónico en Proteus con modelos equivalentes (F27), sección {number("sec:discusion")}, página {proteus_discussion_page}.',
     f'Apéndice A, figura {number("fig:anexo_esquematico")}, página {page("fig:anexo_esquematico")}; figuras {number("fig:anexo_placa_2d")} y {number("fig:anexo_placa_3d")}, página {page("fig:anexo_placa_2d")}: esquemático y vistas de la PCB.',

@@ -1,0 +1,70 @@
+[etree-esp32] RMT wrap patch applied (QEMU read channel 0's memory for every channel)
+[etree-esp32] RMT wait patch applied (QEMU stalled on a pending threshold bit)
+[etree-esp32] soft-AP patch applied (probe request without the wrong channel)
+[etree-esp32] soft-AP DHCP patch applied (BOOTP op = request, chaddr = the station)
+[etree-esp32] flash: <ruta-local>/ESP32_mppt_po_promediado.merged.bin (4194304 bytes) -> <ruta-local>/etree-esp32_4828.bin (4 MB)
+[etree-esp32] qemu args: <ruta-local>/etree-esp32_4828.bin,if=mtd,format=raw -icount shift=2,align=off,sleep=off -S -display none -monitor none -serial null -global driver=timer.esp32.timg,property=wdt_disable,value=true -object can-bus,id=canbus0 -nic hubport,hubid=0,model=esp32_wifi
+[etree-esp32] Wi-Fi: no network (WIFI=NO), access points hidden
+Adding SPI flash device
+<ruta-local>
+[etree-esp32] clock probe ok: XTAL APB 40000000 Hz, PLL APB 80000000 Hz
+[etree-esp32] built-in TMP105 moved from I2C address 0x48 to 0x7F (0x48 is free for Proteus parts)
+[etree-esp32] RTC IO pull-up/pull-down registers installed
+[etree-esp32] GPIO32-39 OUT1/ENABLE1 registers installed
+[etree-esp32] touch sensor registers installed
+[etree-esp32] RMT receive status registers installed
+[etree-esp32] TWAI: controller created, registers at 0x3FF6B000, interrupt source 45
+[etree-esp32] TWAI (CAN) connected: engine joined canbus0, CMR / BTR / error registers installed
+[etree-esp32] PCNT installed (8 units, interrupt on)
+[etree-esp32] MCPWM installed (2 units, interrupts on)
+[etree-esp32] I2C slave support installed (QEMU I2C block 0x100 bytes)
+[etree-esp32] SPI slave support installed (QEMU SPI block 0x1000 bytes)
+[etree-esp32] I2S installed (2 ports, TX + RX master, interrupts on, DMA on)
+[etree-esp32] sleep registers installed (deep / light sleep: timer, ext0, ext1)
+[etree-esp32] running, base 0 ns, slice 10000 ns, icount shift 2
+[etree-esp32] UART1 baud: qemu 115200, clock XTAL, APB -> 57600
+[etree-esp32] UART2 baud: qemu 115200, clock XTAL, APB -> 57600
+[etree-esp32] UART0 baud: qemu 354472, clock XTAL, APB -> 115200
+[etree-esp32] UART1 baud: qemu 115200, clock PLL, APB -> 115200
+[etree-esp32] UART2 baud: qemu 115200, clock PLL, APB -> 115200
+[etree-esp32] RTC IO write 0x8C = 0x00000000
+[etree-esp32] RTC IO write 0x8C = 0x00000000
+[etree-esp32] RTC IO write 0x8C = 0x00000000
+[etree-esp32] UART1 baud: qemu 115200, clock XTAL, APB -> 57600
+[etree-esp32] UART2 baud: qemu 115200, clock XTAL, APB -> 57600
+[etree-esp32] UART1 baud: qemu 115200, clock PLL, APB -> 115200
+[etree-esp32] UART2 baud: qemu 115200, clock PLL, APB -> 115200
+[etree-esp32] RTC IO write 0x88 = 0x00000000
+[etree-esp32] RTC IO write 0x88 = 0x08000000
+[etree-esp32] I2C0 pins (board pins): 0 10 0 0  extra 0x00000000
+[etree-esp32] I2C0 pins (board pins): 11 10 0 0  extra 0x00000000
+[etree-esp32] RTC IO write 0xB0 = 0x00000000
+[etree-esp32] RTC IO write 0xB0 = 0x08000000
+[etree-esp32] PWM on GPIO13: 74906 Hz, duty 0.000 %
+[etree-esp32] UART0 baud: qemu 115942, clock PLL, REF_TICK -> 115942
+[etree-esp32] PWM on GPIO13: 74906 Hz, duty 39.980 %
+[etree-esp32] PWM on GPIO13: 74906 Hz, duty 36.950 %
+[etree-esp32] PWM on GPIO13: 74906 Hz, duty 34.115 %
+[etree-esp32] PWM on GPIO13: 74906 Hz, duty 35.093 %
+[etree-esp32] PWM on GPIO13: 74906 Hz, duty 38.123 %
+[etree-esp32] PWM on GPIO13: 74906 Hz, duty 37.537 %
+[etree-esp32] PWM on GPIO13: 74906 Hz, duty 37.048 %
+[etree-esp32] PWM on GPIO13: 74906 Hz, duty 36.559 %
+[etree-esp32] PWM on GPIO13: 74906 Hz, duty 36.364 %
+[etree-esp32] PWM on GPIO13: 74906 Hz, duty 36.461 %
+[etree-esp32] PWM on GPIO13: 74906 Hz, duty 39.589 %
+[etree-esp32] PWM on GPIO13: 74906 Hz, duty 43.011 %
+[etree-esp32] PWM on GPIO13: 74906 Hz, duty 46.725 %
+[etree-esp32] PWM on GPIO13: 74906 Hz, duty 50.538 %
+[etree-esp32] PWM on GPIO13: 74906 Hz, duty 49.462 %
+[etree-esp32] PWM on GPIO13: 74906 Hz, duty 47.996 %
+[etree-esp32] PWM on GPIO13: 74906 Hz, duty 46.334 %
+[etree-esp32] PWM on GPIO13: 74906 Hz, duty 45.357 %
+[etree-esp32] PWM on GPIO13: 74906 Hz, duty 46.530 %
+[etree-esp32] PWM on GPIO13: 74906 Hz, duty 47.703 %
+[etree-esp32] PWM on GPIO13: 74906 Hz, duty 47.410 %
+[etree-esp32] PWM on GPIO13: 74906 Hz, duty 47.214 %
+[etree-esp32] PWM on GPIO13: 74906 Hz, duty 47.019 %
+[etree-esp32] PWM on GPIO13: 74906 Hz, duty 46.823 %
+[etree-esp32] PWM on GPIO13: 74906 Hz, duty 46.725 %
+[etree-esp32] PWM on GPIO13: 74906 Hz, duty 46.823 %

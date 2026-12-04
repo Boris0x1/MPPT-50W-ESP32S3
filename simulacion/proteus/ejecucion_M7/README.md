@@ -13,6 +13,10 @@ Los proyectos de esta carpeta se ejecutaron en **Proteus 8.13 SP0, Build 31525**
 
 La [comparación con Adaptive Meng](comparacion_adaptive_meng/) ejecuta su regla local en el mismo circuito ordenado de P&O. En 58–398 ms, el seguimiento energético fue de 98,27 % con P&O y 99,49 % con Adaptive Meng. Ambas corridas promediaron 49,96 W en 218–398 ms. La carpeta contiene el proyecto ejecutado, el firmware, los registros de UART y la reproducción del cálculo.
 
+## Pruebas focalizadas y equivalencia funcional
+
+La [carpeta de M7.b](pruebas_focalizadas_M7b/) reúne la matriz auditable, la prueba de actualización del duty a 2 ms y el ensayo con carga variable. Cada prueba tiene su propio proyecto, firmware y registros. La prueba de carga incluye capturas de osciloscopio.
+
 ## Repetir la ejecución de P&O
 
 1. Descargue el repositorio completo y conserve las carpetas. Instale la biblioteca de Electronics Tree y su motor para Windows x64 según el proveedor. Las distribuciones externas se obtienen del autor. [Modelo ESP32](https://electronicstree.com/esp32-library-for-proteus/) · [Motor 1.1.0](https://github.com/electronicstree/etree-esp32/releases/tag/v1.1.0)

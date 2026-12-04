@@ -1,0 +1,21 @@
+{
+  "tratamiento": "Se conservaron las tramas UART, el registro del motor y las frecuencias. Se enmascararon rutas locales y se normalizaron saltos de línea y espacios finales.",
+  "archivos": {
+    "control_2ms/esp32model_ESP1.log": {
+      "sha256_crudo": "4cb950b5735d61f2210849b9e26c7999d512cc0021e8c21944e64238c209b886",
+      "sha256_publicado": "0e5256681f16116f8ef28067dd0ede19c090da07f0786e3342a19b7e8acb4c2e"
+    },
+    "control_2ms/etree-esp32_ESP1.log": {
+      "sha256_crudo": "db825b55bf68e08165130a1a47d9625833df21309cabddcb53752fe54fee6c80",
+      "sha256_publicado": "5fd7d265e0cd0185017e8e7dad083a0fb85cb6174ea2eb615110444f212216c8"
+    },
+    "escalon_carga/esp32model_ESP1.log": {
+      "sha256_crudo": "d6ddbe05f76c791c68eb3e94bfc1f680cd08233d44d0cb65bfbd7e870a6cee3d",
+      "sha256_publicado": "896ee962a5714ce73f1b913d32e142b2d5b110338db619915bd8bad09de48db4"
+    },
+    "escalon_carga/etree-esp32_ESP1.log": {
+      "sha256_crudo": "cc66cdd0a8640103288b3fffdd964ac9c31fcc9abba20164126fd8b0fddaaa6e",
+      "sha256_publicado": "cc9bb9e87fdd9a02fa7e8962adcbc6141837ee2c2d9e5b7c20da45c65d27d37c"
+    }
+  }
+}

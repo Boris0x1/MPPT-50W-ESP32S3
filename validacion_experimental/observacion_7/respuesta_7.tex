@@ -3,24 +3,22 @@
 \section*{Observación mayor 7. Documentación eléctrica y simulación electrónica del prototipo}
 \textbf{Observación.} El evaluador solicitó esquemático, BOM, netlist y documentación de interfaces, junto con una simulación electrónica ejecutable, inicialmente planteada en Proteus, CirKit Designer o un entorno equivalente.
 
+\textbf{Enmienda editorial.} En la respuesta preliminar del 26 de noviembre atribuimos erróneamente al evaluador la autorización de limitar M7 a MATLAB/Simulink. La revisión del 2 de diciembre retiró y corrigió íntegramente esa atribución. La documentación física y la verificación en Proteus descritas aquí constituyen la evidencia de M7.
+
 \textbf{Ejecución en Proteus (F27).} El banco de Proteus 8.13 SP0 (Build 31525) usa un ESP32 DevKitC V4 de Electronics Tree 1.1.2 con motor de emulación 1.1.0. Se probaron P\&O y la regla local de Adaptive Meng. El GPIO13 entrega a LIN el PWM de LEDC de \(75~\mathrm{kHz}\) nominales y \(74{,}906~\mathrm{kHz}\) según el motor. El INA219AID entrega tensión y corriente mediante I\textsuperscript{2}C (GPIO27/SCL, GPIO26/SDA) y un shunt de \(0{,}05~\Omega\). La lista de conexiones reveló que la fuente de 12 V llegaba a la sonda y que V+ y VB del IR2101 pertenecían a otra red. Tras unirlas, la salida LO conmutó y se midió \(12{,}13~\mathrm{V}\) en su nivel alto.
 
 \textbf{Corrida inicial del lazo P\&O corregido.} Se hicieron lecturas cada 2 ms y perturbaciones cada 20 ms con carga de \(20~\Omega\) y STC fijas. Entre 58,0 y 418,0 ms de control, las medias fueron \(17{,}81~\mathrm{V}\), \(2{,}758~\mathrm{A}\) y \(49{,}12~\mathrm{W}\). En la misma ventana, el cociente energético respecto del máximo de \(50{,}0067~\mathrm{W}\) del panel modelado fue de 98,36\%. De 218,0 a 418,0 ms, se obtuvieron \(49{,}96~\mathrm{W}\) de media con duty entre \(0{,}360\) y \(0{,}372\). En una repetición con el cableado ordenado se midieron \(31{,}13~\mathrm{V}\) en la salida del Boost. El Apéndice F presenta el esquema y la telemetría. \path{netlist_verificada.json} permite cotejar las conexiones. Los archivos se consultan en \path{simulacion/proteus/ejecucion_M7/ir2101_corregido/}.
 
 \textbf{Comparación en el mismo circuito.} Se tomó como referencia la corrida archivada de P\&O con cableado ordenado y se ejecutó la regla local de Adaptive Meng en MicroPython. El proyecto, la carga de \(20~\Omega\), las STC y el promediado de lecturas se mantuvieron iguales. En 58--398 ms, la potencia media integrada pasó de \(49{,}14\) a \(49{,}75~\mathrm{W}\) y el seguimiento energético respecto al máximo del panel modelado pasó de 98,27\% a 99,49\%. En 218--398 ms, ambos promediaron \(49{,}96~\mathrm{W}\). La diferencia de arranque describe una corrida por controlador. El \href{https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/comparacion_M7.json}{registro comparativo F27} conserva las ventanas, las métricas y sus huellas.
 
-\begin{center}\small
-\begin{tabular}{@{}lll@{}}
-\toprule
-Función & Prototipo ensayado & Montaje auxiliar en Proteus \\
-\midrule
-Control y PWM & ESP32-S3, MCPWM & ESP32 DevKitC emulado, LEDC \\
-Medición I\textsuperscript{2}C & INA226, shunt de \(0{,}01~\Omega\) & INA219AID, shunt de \(0{,}05~\Omega\) \\
-Etapa de compuerta & IR2110 y 2SK2698 & IR2101 e IRF540N \\
-Planta fotovoltaica & Panel físico de 50 W & ZY50M2C-36 (SPICE a STC fijas) \\
-\bottomrule
-\end{tabular}
-\end{center}
+\textbf{Prueba focalizada de temporización.} Con Adaptive Meng local y 20~$\Omega$, se confirmaron 210 actualizaciones en periodos de 1994 a 2003~$\mu$s en el reloj de QEMU. En 218--398~ms, la potencia media fue de 49,83~W a 2~ms y de 49,96~W a 20~ms. La amplitud de la potencia reportada fue de 0,626~W y 0,050~W, respectivamente. El Apéndice F explica la función de $C_1$ y del filtrado. F27 conserva el UART, el CSV y el cálculo pareado por ventana. La prueba verifica el calendario del emulador y complementa la comprobación lógica de F20.
+
+\textbf{Prueba focalizada de carga.} En la corrida con Adaptive Meng local a STC, un pulso programado cambió la carga de 20 a 30~$\Omega$ a los 640~ms de Proteus (unos 222~ms de control). La potencia media integrada pasó de 49,972~W antes a 45,824~W en la primera ventana posterior y a 49,971~W en 896--1016~ms de Proteus. El duty medio se reajustó de 0,3668 a 0,4697. El Apéndice F presenta también la tensión y la corriente. El expediente F27 conserva el proyecto programado, el UART y las capturas de LIN, LO y salida en ambas cargas.
+
+\Needspace{27\baselineskip}
+\textbf{Matriz de equivalencia funcional y alcance (M7.b).}
+\par\input{validacion_experimental/observacion_7/matriz_equivalencia_M7b}
+
 
 \textbf{Modelos funcionales disponibles.} Se entregan \path{simulacion/modelos/MPPT_50W_Unificado.slx}, \path{MPPT_50W_Extendido.slx} y \path{MPPT_50W_Combinacion_Mejorada.slx}, los dos últimos en la misma carpeta, junto con sus núcleos MATLAB y perfiles (F08). \path{reproducibilidad/scripts/preparar_simulacion.m} prepara copias de trabajo con el código y la configuración de cada controlador; \path{ejecutar_caso.m} permite ejecutar y guardar una corrida numérica. La planta conmutada representa el panel, el Boost, la adquisición y la actuación de duty bajo los parámetros numéricos declarados.
 
@@ -32,7 +30,7 @@ Planta fotovoltaica & Panel físico de 50 W & ZY50M2C-36 (SPICE a STC fijas) \\
 \textbf{Ubicación en el manuscrito.}
 \input{validacion_experimental/observacion_7/localizadores_respuesta_7}
 
-\textbf{Estado.} M7.a cuenta con la documentación eléctrica. M7.b y M7.c se atienden con un circuito electrónico integrado y ejecutado en Proteus, con su configuración, fuentes y resultados. El alcance verificado es el seguimiento con P\&O y la regla local de Adaptive Meng a carga e irradiancia fijas, con los modelos equivalentes de la tabla. La emulación de los componentes y periféricos exactos del prototipo queda fuera de esta prueba.
+\textbf{Estado y solicitud al evaluador.} M7.a se sustenta en los archivos eléctricos de fabricación. M7.c se sustenta en el proyecto Proteus, la configuración, las fuentes y los registros de ejecución de F27. Solicitamos que M7.b se dé por atendida en el alcance de verificación electrónica auxiliar establecido en la matriz. Las métricas describen el banco emulado y la regla local ensayada. La campaña física y Simulink proporcionan por separado los resultados de sombreado parcial y del supervisor con sondeo.
 
 \input{revision_trazabilidad_20261119/evidencias_M7}
 

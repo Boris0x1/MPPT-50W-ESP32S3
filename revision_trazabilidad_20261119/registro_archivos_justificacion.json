@@ -824,7 +824,7 @@
     "Observaciones": "M4; M5; C5",
     "Ruta_relativa_proyecto": "validacion_experimental/observacion_4/c5/verificacion_tabla_C5.json",
     "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_4/c5/verificacion_tabla_C5.json",
-    "SHA256": "3e8f8a6f907f3cefa5b05e6cf75b29b07480526c8caca3be9a9e3cecadd653dc",
+    "SHA256": "ec9db801e65a7a39d8ee8e8f10fd0c03177277aa5eb5f2e3c2654b72d3d16c10",
     "Alcance": "Reproducción de la campaña y de S3 sin CSV 5, prueba de ganancias comunes y alcance de la contrastación."
   },
   {
@@ -977,7 +977,7 @@
     "Observaciones": "M7",
     "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/README.md",
     "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/README.md",
-    "SHA256": "39853b8e88eadbd35c6ae96418d01ac5c88904950eb7eaf1a8bce998038c08c6",
+    "SHA256": "fc2d08c9566a2bb5e4399ca47ec0e3bd804b4d786dac73fe28b00900690f1cad",
     "Alcance": "Dependencias, conexiones y procedimiento para repetir los ensayos."
   },
   {
@@ -986,7 +986,7 @@
     "Observaciones": "M7",
     "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/verificacion_proteus_M7.json",
     "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/verificacion_proteus_M7.json",
-    "SHA256": "4fa30bd809efe0da7b9fb57d0208302bd0e41c1608f6344c79f710a56db93d74",
+    "SHA256": "db27770fbcdc7acd9a4879bcefb816a6f96f86a57a0ce08f75f554a5d9e3445e",
     "Alcance": "Configuración, estadísticas de telemetría y huellas SHA-256."
   },
   {
@@ -1393,5 +1393,239 @@
     "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/verificacion_suficiencia_escalado_M6.json",
     "SHA256": "8169b3c9d4a2cded746278b3a43f07aaf267b948e051f2351171d10591545b4d",
     "Alcance": "Parámetros, malla, resultados y huellas SHA-256 de fuentes, originales y salidas del modelo."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Pruebas focalizadas y equivalencias en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/README.md",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/README.md",
+    "SHA256": "851ae43dc3cef9dd73a1b79cbabc3397bb50145db0615b00a51274ad334178c8",
+    "Alcance": "Procedimiento, condiciones y límites de las pruebas focalizadas de F27."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Pruebas focalizadas y equivalencias en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/matriz_equivalencia_M7b.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/matriz_equivalencia_M7b.csv",
+    "SHA256": "74a179a7349b70245bde8abd01f3e92152d9865cf81646fd92717de63e1a99be",
+    "Alcance": "Cinco interfaces cotejadas con el prototipo y el alcance de cada evidencia."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Pruebas focalizadas y equivalencias en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/analizar_temporizacion.py",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/analizar_temporizacion.py",
+    "SHA256": "2a7b18757661ab81e7f8cff7bbe6f1afb13e0881bed86dc83cd3d54bf456f7e0",
+    "Alcance": "Reproduce la comparación de Adaptive Meng a 2 y 20 ms."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Pruebas focalizadas y equivalencias en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/comparacion_temporizacion_M7b.json",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/comparacion_temporizacion_M7b.json",
+    "SHA256": "c2f242b0b2ab2ab958632a89c06a72ec0a908a0e619429363f13728ceeec05fb",
+    "Alcance": "Cadencia observada, potencia media y dispersión de telemetría en ventanas comunes."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Pruebas focalizadas y equivalencias en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/analizar_escalon.py",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/analizar_escalon.py",
+    "SHA256": "10dad6a0575c548b2d7347d387967ca3b648963d4c8c55a0915046d36d080bdb",
+    "Alcance": "Reproduce la comparación antes y después del escalón de carga."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Pruebas focalizadas y equivalencias en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/comparacion_escalon_M7b.json",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/comparacion_escalon_M7b.json",
+    "SHA256": "6613270b6773be95b288f85b2262280d2968d3308be003cd5fca63ee63b8e23e",
+    "Alcance": "Resultados de Adaptive Meng local ante el escalón de carga a STC."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Pruebas focalizadas y equivalencias en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/procedencia_capturas.json",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/procedencia_capturas.json",
+    "SHA256": "0a1901a0eabbbccdd06f2ca0e49251e430854efa0a4d85c1daa51f01f143176a",
+    "Alcance": "Relaciona las huellas de los registros originales y las versiones con rutas locales enmascaradas."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Pruebas focalizadas y equivalencias en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/control_2ms/Boost_Adaptive_Meng.pdsprj",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/control_2ms/Boost_Adaptive_Meng.pdsprj",
+    "SHA256": "1d4266cfa8dc86ba8e721dacde806adc3b42c74d215edb7e07f81aa7237a29bf",
+    "Alcance": "Proyecto de Proteus con circuito fijo de 20 Ω, listo para el firmware de 2 ms."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Pruebas focalizadas y equivalencias en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/control_2ms/main.py",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/control_2ms/main.py",
+    "SHA256": "49ce69d623940c20dac295677fa4c2004213dea44470c87f9e3fb40707c1860c",
+    "Alcance": "Código MicroPython con una actualización del duty por lectura."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Pruebas focalizadas y equivalencias en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/control_2ms/ESP32_mppt_po_promediado.merged.bin",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/control_2ms/ESP32_mppt_po_promediado.merged.bin",
+    "SHA256": "3cc14c27b28a8b28066e2272d9ac62beed8dec43fb0c1cef5161fbb79d03ea5f",
+    "Alcance": "Binario ejecutado para el ensayo con Adaptive Meng a 2 ms."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Pruebas focalizadas y equivalencias en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/control_2ms/esp32model_ESP1.log",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/control_2ms/esp32model_ESP1.log",
+    "SHA256": "0e5256681f16116f8ef28067dd0ede19c090da07f0786e3342a19b7e8acb4c2e",
+    "Alcance": "Tramas UART y tiempos del ensayo de 2 ms."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Pruebas focalizadas y equivalencias en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/control_2ms/etree-esp32_ESP1.log",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/control_2ms/etree-esp32_ESP1.log",
+    "SHA256": "5fd7d265e0cd0185017e8e7dad083a0fb85cb6174ea2eb615110444f212216c8",
+    "Alcance": "Registro del motor y frecuencia de PWM a 2 ms."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Pruebas focalizadas y equivalencias en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/control_2ms/telemetria_2ms.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/control_2ms/telemetria_2ms.csv",
+    "SHA256": "551e99a8ee2fc8db782136b894bce66623a996af1031c1fe08b6b5408e589323",
+    "Alcance": "CSV extraído del UART con muestras y contadores."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Pruebas focalizadas y equivalencias en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/escalon_carga/Boost_Escalon_20_30.pdsprj",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/escalon_carga/Boost_Escalon_20_30.pdsprj",
+    "SHA256": "5c3ade84707b2c0db1ec121de791d56b318c919435d429113220339073ed852e",
+    "Alcance": "Proyecto ejecutado con la resistencia conmutable."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Pruebas focalizadas y equivalencias en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/escalon_carga/netlist_Proteus.json",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/escalon_carga/netlist_Proteus.json",
+    "SHA256": "13bfd89a3483c32bf1da324ba23ec8689e53316298715658d164d2e6f5e3fc46",
+    "Alcance": "Conectividad de los componentes y los instrumentos según Proteus."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Pruebas focalizadas y equivalencias en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/escalon_carga/esp32model_ESP1.log",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/escalon_carga/esp32model_ESP1.log",
+    "SHA256": "896ee962a5714ce73f1b913d32e142b2d5b110338db619915bd8bad09de48db4",
+    "Alcance": "Tramas UART de Adaptive Meng durante el escalón."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Pruebas focalizadas y equivalencias en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/escalon_carga/etree-esp32_ESP1.log",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/escalon_carga/etree-esp32_ESP1.log",
+    "SHA256": "cc9bb9e87fdd9a02fa7e8962adcbc6141837ee2c2d9e5b7c20da45c65d27d37c",
+    "Alcance": "Registro del motor y frecuencia de PWM durante el escalón."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Pruebas focalizadas y equivalencias en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/escalon_carga/telemetria_escalon.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/escalon_carga/telemetria_escalon.csv",
+    "SHA256": "bb68570fa94e3f271c21d522fe083c1d586711112a99c1b4a10808bd439dc943",
+    "Alcance": "Telemetría procesada de tensión, corriente, potencia y duty."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Pruebas focalizadas y equivalencias en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/escalon_carga/osciloscopio_30ohm.jpg",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/escalon_carga/osciloscopio_30ohm.jpg",
+    "SHA256": "f1e3f3d87d35c43b8e60c68f6d86d38c7cf1a2b227f5eb8a0977226f402d78a6",
+    "Alcance": "Captura de LO, LIN y Vout después del escalón."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Pruebas focalizadas y equivalencias en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/escalon_carga/osciloscopio_20ohm.jpg",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/escalon_carga/osciloscopio_20ohm.jpg",
+    "SHA256": "b799a083a5abc5587ae5cf894af896f8e64cf321342db42d23452bf1126d870f",
+    "Alcance": "Captura de LO, LIN y Vout antes del escalón."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Pruebas focalizadas y equivalencias en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/escalon_carga/main.py",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/escalon_carga/main.py",
+    "SHA256": "ae42cef877d32262be4470947a79fb7f949755ef7de24458cb552707a1d0f481",
+    "Alcance": "Código MicroPython de Adaptive Meng local a 20 ms."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Pruebas focalizadas y equivalencias en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/escalon_carga/ESP32_mppt_po_promediado.merged.bin",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/escalon_carga/ESP32_mppt_po_promediado.merged.bin",
+    "SHA256": "4e9dd6b53cb4640a78c62d00d259462576d6b39f4660845ed08cb6e18701f810",
+    "Alcance": "Binario ejecutado para la prueba a 20 ms con carga variable."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Pruebas focalizadas y equivalencias en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/control_2ms/ZY50M2C-36.lib",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/control_2ms/ZY50M2C-36.lib",
+    "SHA256": "e0725a568b15567a049249da615019629649e4f39aca53c5b421016ff8ad57bc",
+    "Alcance": "Modelo del panel conservado junto al proyecto para su ejecución."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Pruebas focalizadas y equivalencias en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/control_2ms/PANEL_ZY50M2C.LIB",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/control_2ms/PANEL_ZY50M2C.LIB",
+    "SHA256": "1a7f373e52bed10eaddd260f968ec51c8395fc8fd4051cf0c8c1a8eadad75541",
+    "Alcance": "Modelo del panel conservado junto al proyecto para su ejecución."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Pruebas focalizadas y equivalencias en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/escalon_carga/ZY50M2C-36.lib",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/escalon_carga/ZY50M2C-36.lib",
+    "SHA256": "e0725a568b15567a049249da615019629649e4f39aca53c5b421016ff8ad57bc",
+    "Alcance": "Modelo del panel conservado junto al proyecto para su ejecución."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Pruebas focalizadas y equivalencias en Proteus",
+    "Observaciones": "M7",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/escalon_carga/PANEL_ZY50M2C.LIB",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/escalon_carga/PANEL_ZY50M2C.LIB",
+    "SHA256": "1a7f373e52bed10eaddd260f968ec51c8395fc8fd4051cf0c8c1a8eadad75541",
+    "Alcance": "Modelo del panel conservado junto al proyecto para su ejecución."
   }
 ]

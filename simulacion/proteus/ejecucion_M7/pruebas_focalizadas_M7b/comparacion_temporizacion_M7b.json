@@ -1,0 +1,177 @@
+{
+  "fuente": "Una corrida por calendario en Proteus 8.13 SP0 (31525), Adaptive Meng local, STC y 20 Ω",
+  "alcance": "El alcance de los máximos y mínimos es la telemetría desacoplada de la portadora. La corrida de 20 ms promedia 5 lecturas; la de 2 ms emite una lectura de cada 10 actualizaciones.",
+  "P_mpp_STC_W": 50.00667625147193,
+  "n_tramas_2ms": 21,
+  "n_actualizaciones_reportadas_2ms": 210,
+  "periodo_ciclos_informados_us": [
+    1994,
+    2003
+  ],
+  "resultados": [
+    {
+      "ventana_nominal_ms": [
+        58,
+        398
+      ],
+      "actualizacion_2ms": {
+        "n_tramas": 18,
+        "t_ms": [
+          57.998,
+          397.998
+        ],
+        "V_pv_V": {
+          "media": 18.365176666666667,
+          "min": 18.20937,
+          "max": 18.60874,
+          "max_menos_min": 0.3993700000000011,
+          "desv_tipica": 0.10878254026573717
+        },
+        "I_pv_A": {
+          "media": 2.7168666666666668,
+          "min": 2.6548,
+          "max": 2.7474,
+          "max_menos_min": 0.09260000000000002,
+          "desv_tipica": 0.0241197014906901
+        },
+        "P_pv_W": {
+          "media": 49.893144444444445,
+          "min": 49.40248,
+          "max": 50.02842,
+          "max_menos_min": 0.6259399999999999,
+          "desv_tipica": 0.16105644611688943
+        },
+        "duty": {
+          "media": 0.3617686666666667,
+          "min": 0.351161,
+          "max": 0.367801,
+          "max_menos_min": 0.016639999999999988,
+          "desv_tipica": 0.004616027958224597
+        },
+        "P_media_trapecios_W": 49.89145764705883,
+        "eta_energetica_pct": 99.769593556201
+      },
+      "actualizacion_20ms": {
+        "n_tramas": 18,
+        "t_ms": [
+          57.998,
+          397.998
+        ],
+        "V_pv_V": {
+          "media": 18.259013333333332,
+          "min": 17.5751,
+          "max": 18.78255,
+          "max_menos_min": 1.2074500000000015,
+          "desv_tipica": 0.29124867778431396
+        },
+        "I_pv_A": {
+          "media": 2.7242622222222224,
+          "min": 2.595,
+          "max": 2.78196,
+          "max_menos_min": 0.18696000000000002,
+          "desv_tipica": 0.04291096357647693
+        },
+        "P_pv_W": {
+          "media": 49.731340555555555,
+          "min": 48.74072,
+          "max": 50.00732,
+          "max_menos_min": 1.2665999999999968,
+          "desv_tipica": 0.4047521686095519
+        },
+        "duty": {
+          "media": 0.36424877777777775,
+          "min": 0.34089,
+          "max": 0.380953,
+          "max_menos_min": 0.04006299999999996,
+          "desv_tipica": 0.009104970977777618
+        },
+        "P_media_trapecios_W": 49.75291176470588,
+        "eta_energetica_pct": 99.49253878524154
+      }
+    },
+    {
+      "ventana_nominal_ms": [
+        218,
+        398
+      ],
+      "actualizacion_2ms": {
+        "n_tramas": 10,
+        "t_ms": [
+          217.998,
+          397.998
+        ],
+        "V_pv_V": {
+          "media": 18.3899,
+          "min": 18.20937,
+          "max": 18.60874,
+          "max_menos_min": 0.3993700000000011,
+          "desv_tipica": 0.12970113792870155
+        },
+        "I_pv_A": {
+          "media": 2.71,
+          "min": 2.6548,
+          "max": 2.7474,
+          "max_menos_min": 0.09260000000000002,
+          "desv_tipica": 0.029183419950375922
+        },
+        "P_pv_W": {
+          "media": 49.832867,
+          "min": 49.40248,
+          "max": 50.02842,
+          "max_menos_min": 0.6259399999999999,
+          "desv_tipica": 0.19360388927136796
+        },
+        "duty": {
+          "media": 0.3606687,
+          "min": 0.351161,
+          "max": 0.367505,
+          "max_menos_min": 0.016344000000000025,
+          "desv_tipica": 0.005548646628683436
+        },
+        "P_media_trapecios_W": 49.83472111111111,
+        "eta_energetica_pct": 99.65613563377799
+      },
+      "actualizacion_20ms": {
+        "n_tramas": 10,
+        "t_ms": [
+          217.998,
+          397.998
+        ],
+        "V_pv_V": {
+          "media": 18.351725,
+          "min": 18.31645,
+          "max": 18.37117,
+          "max_menos_min": 0.05471999999999966,
+          "desv_tipica": 0.020968104945369038
+        },
+        "I_pv_A": {
+          "media": 2.7225200000000003,
+          "min": 2.71844,
+          "max": 2.72916,
+          "max_menos_min": 0.010719999999999619,
+          "desv_tipica": 0.003973673363526507
+        },
+        "P_pv_W": {
+          "media": 49.962855,
+          "min": 49.93862,
+          "max": 49.98854,
+          "max_menos_min": 0.049920000000000186,
+          "desv_tipica": 0.01691968040478321
+        },
+        "duty": {
+          "media": 0.3627019,
+          "min": 0.361991,
+          "max": 0.364114,
+          "max_menos_min": 0.002122999999999986,
+          "desv_tipica": 0.0006820024120191935
+        },
+        "P_media_trapecios_W": 49.96008333333334,
+        "eta_energetica_pct": 99.90682660470317
+      }
+    }
+  ],
+  "sha256_entradas": {
+    "esp32model_ESP1.log": "0e5256681f16116f8ef28067dd0ede19c090da07f0786e3342a19b7e8acb4c2e",
+    "telemetria_adaptive_meng.csv": "50ab0b966ec6ae48ac40d72f7f0d8676cd0830d46598837bfe0fe2bfb625fe2a"
+  }
+}

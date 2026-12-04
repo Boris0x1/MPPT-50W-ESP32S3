@@ -1,0 +1,45 @@
+    0.000000  INFO  [Boot] model: <ruta-local>/ESP32DevKitCv4.DLL (built Nov 29 2026 15:43:58)
+    0.000000  TRACE [Boot] engine started, firmware <ruta-local>/ESP32_mppt_po_promediado.merged.bin, log <ruta-local>/etree-esp32_ESP1.log
+    0.000000  INFO  [Pins] analog pins with a DSIM pin: IO26 IO27
+    0.000000  INFO  [Board] EN button: symbol 5 at x 317..483 y -1073..-877 - click it while the simulation runs
+    0.000000  INFO  [Board] BOOT button: symbol 6 at x -423..-257 y -1073..-877 - click it while the simulation runs
+    0.001000  INFO  [Pins] power pins (node: voltage to ground): 3V3=11:3.300V 5V=37:5.000V GND1=12:0.000V GND2=6:0.000V GND3=0:0.000V -> 3V3-GND1 = 3.300 V
+    0.001000  INFO  [Pins] analog pins with no SPICE node: none
+    0.250010  INFO  [Perf] 0.250 sim s in 62.60 s real (waiting for engine 39.65 s): 0 SPI bytes (0 virtual, avg 0 ns on the bus, 0 ns before it), 25002 slices (0 fast), 377698 SPICE steps, 428461 trunc
+    0.302285  UART0 ets Jul 29 2019 12:21:46
+    0.302459  UART0
+    0.307407  UART0 rst:0x1 (POWERON_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+    0.309664  UART0 configsip: 0, SPIWP:0xee
+    0.316000  UART0 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+    0.317997  UART0 mode:DIO, clock div:2
+    0.320254  UART0 load:0x3fff0030,len:4112
+    0.322598  UART0 load:0x40078000,len:15072
+    0.324594  UART0 load:0x40080400,len:4
+    0.326851  UART0 load:0x40080404,len:3332
+    0.328413  UART0 entry 0x400805ac
+    0.408990  TRACE [I2C] I2C0: SCL=- SDA=IO26
+    0.408992  TRACE [I2C] I2C0: SCL=IO27 SDA=IO26
+    0.418520  UART0 step,t_ms,V_pv_V,I_pv_A,P_pv_W,duty,algo,updates,dt_min_us,dt_max_us
+    0.437674  UART0 9,17.998,18.47518,2.70360,49.94949,0.357695,AdaptiveMeng2ms,10,1994,2001
+    0.457746  UART0 19,37.998,18.38380,2.71600,49.93040,0.362632,AdaptiveMeng2ms,20,1997,2003
+    0.477769  UART0 29,57.998,18.22114,2.74280,49.97694,0.367801,AdaptiveMeng2ms,30,2000,2000
+    0.497760  UART0 39,77.998,18.28874,2.73480,50.01604,0.365158,AdaptiveMeng2ms,40,1999,2001
+    0.500015  INFO  [Perf] 0.250 sim s in 103.07 s real (waiting for engine 26.60 s): 0 SPI bytes (0 virtual, avg 0 ns on the bus, 0 ns before it), 26363 slices (2653 fast), 1364724 SPICE steps, 1849807 trunc
+    0.517764  UART0 49,97.998,18.28476,2.73520,50.01248,0.364870,AdaptiveMeng2ms,50,2000,2000
+    0.537849  UART0 59,117.998,18.32824,2.72480,49.94079,0.362587,AdaptiveMeng2ms,60,1997,2003
+    0.557845  UART0 69,137.998,18.41562,2.71240,49.95053,0.360264,AdaptiveMeng2ms,70,2000,2000
+    0.577828  UART0 79,157.998,18.39960,2.71200,49.89971,0.361215,AdaptiveMeng2ms,80,1999,2001
+    0.597827  UART0 89,177.998,18.35218,2.72360,49.98400,0.362808,AdaptiveMeng2ms,90,1997,2003
+    0.617940  UART0 99,197.998,18.38390,2.71800,49.96744,0.360446,AdaptiveMeng2ms,100,2000,2000
+    0.638015  UART0 109,217.998,18.45086,2.69720,49.76566,0.357873,AdaptiveMeng2ms,110,2000,2000
+    0.658026  UART0 119,237.998,18.46679,2.69580,49.78278,0.356792,AdaptiveMeng2ms,120,1997,2003
+    0.678018  UART0 129,257.998,18.56157,2.67140,49.58538,0.353437,AdaptiveMeng2ms,130,2000,2000
+    0.698025  UART0 139,277.998,18.60874,2.65480,49.40248,0.351161,AdaptiveMeng2ms,140,2000,2000
+    0.718027  UART0 149,297.998,18.27283,2.73660,50.00543,0.367420,AdaptiveMeng2ms,150,1997,2003
+    0.738012  UART0 159,317.998,18.20937,2.74740,50.02842,0.367505,AdaptiveMeng2ms,160,2000,2000
+    0.750015  INFO  [Perf] 0.250 sim s in 173.29 s real (waiting for engine 0.60 s): 0 SPI bytes (0 virtual, avg 0 ns on the bus, 0 ns before it), 22967 slices (0 fast), 3157627 SPICE steps, 4438806 trunc
+    0.758021  UART0 169,337.998,18.23704,2.74080,49.98407,0.366361,AdaptiveMeng2ms,170,1999,2001
+    0.778023  UART0 179,357.998,18.31636,2.72720,49.95237,0.364103,AdaptiveMeng2ms,180,1997,2003
+    0.798027  UART0 189,377.998,18.33225,2.72500,49.95538,0.362688,AdaptiveMeng2ms,190,2000,2000
+    0.818025  UART0 199,397.998,18.44319,2.70380,49.86670,0.359347,AdaptiveMeng2ms,200,2000,2000
+    0.838017  UART0 209,417.998,18.34408,2.72160,49.92524,0.361552,AdaptiveMeng2ms,210,2000,2000

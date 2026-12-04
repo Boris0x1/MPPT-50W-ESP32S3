@@ -1,0 +1,99 @@
+{
+  "condicion": "Una corrida de Adaptive Meng local, STC fijas, adquisición nominal de 2 ms y duty cada 20 ms",
+  "carga_ohm": [
+    20,
+    30
+  ],
+  "configuracion": "R1 = 60 Ω en paralelo con S1 (VCR), 30 Ω a 0 V y 60 Ω a 5 V",
+  "escalon_inicio_s_proteus": 0.64,
+  "pulso_subida_s": 1e-06,
+  "referencia_STC_W": 50.00667625147193,
+  "escalon_ms_aprox_reloj_firmware": 221.86149999999992,
+  "nota_temporal": "La marca Proteus corresponde a la recepción UART de la trama. Las ventanas evitan el borde del escalón y los dos relojes no se equiparan exactamente.",
+  "n_tramas": 30,
+  "antes": {
+    "n": 3,
+    "ventana_UART_s": [
+      0.576052,
+      0.616038
+    ],
+    "P_media_integrada_W": 49.97203228017306,
+    "V_pv_V": {
+      "media": 18.21396,
+      "min": 18.07564,
+      "max": 18.31327
+    },
+    "I_pv_A": {
+      "media": 2.7431466666666666,
+      "min": 2.72936,
+      "max": 2.76072
+    },
+    "P_pv_W": {
+      "media": 49.96224,
+      "min": 49.90177,
+      "max": 50.00145
+    },
+    "duty": {
+      "media": 0.36680033333333334,
+      "min": 0.364188,
+      "max": 0.370305
+    }
+  },
+  "despues_inmediato": {
+    "n": 5,
+    "ventana_UART_s": [
+      0.656141,
+      0.736137
+    ],
+    "P_media_integrada_W": 45.823699944872246,
+    "V_pv_V": {
+      "media": 18.562236,
+      "min": 16.1977,
+      "max": 19.65841
+    },
+    "I_pv_A": {
+      "media": 2.46068,
+      "min": 2.14408,
+      "max": 2.78604
+    },
+    "P_pv_W": {
+      "media": 45.386758,
+      "min": 42.14919,
+      "max": 49.97811
+    },
+    "duty": {
+      "media": 0.4326176,
+      "min": 0.364338,
+      "max": 0.505071
+    }
+  },
+  "despues_tardio": {
+    "n": 7,
+    "ventana_UART_s": [
+      0.896133,
+      1.016145
+    ],
+    "P_media_integrada_W": 49.971120856664335,
+    "V_pv_V": {
+      "media": 18.20908,
+      "min": 18.00472,
+      "max": 18.30855
+    },
+    "I_pv_A": {
+      "media": 2.7438228571428573,
+      "min": 2.73048,
+      "max": 2.76628
+    },
+    "P_pv_W": {
+      "media": 49.961101428571425,
+      "min": 49.80608,
+      "max": 50.01938
+    },
+    "duty": {
+      "media": 0.46970028571428574,
+      "min": 0.467765,
+      "max": 0.474381
+    }
+  },
+  "sha256_registro": "896ee962a5714ce73f1b913d32e142b2d5b110338db619915bd8bad09de48db4"
+}
