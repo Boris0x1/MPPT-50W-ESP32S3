@@ -1,0 +1,5 @@
+﻿controlador,candidatos,perfiles_A,celdas_ajuste,parametro,seleccionado,media_A_pct,perfiles_E,celdas_E,media_E_pct,media_10_pct,congelamiento_verificado,desarrollo_posterior_separado
+P&O,0.001;0.002;0.004;0.008,PSC-M;U2;X1,12,paso,0.004,94.0196938426828,E1;E2;E3;PSC-D;PSC-F;X3;X5,7,93.53243628022031,93.67861354895908,True,True
+INC,0.001;0.002;0.004;0.008,PSC-M;U2;X1,12,paso,0.004,94.021025640419,E1;E2;E3;PSC-D;PSC-F;X3;X5,7,93.5296536878718,93.67706527363596,True,True
+Adaptive Meng,0.008;0.016;0.024;0.032,PSC-M;U2;X1,12,ganancia,0.032,95.13815681805467,E1;E2;E3;PSC-D;PSC-F;X3;X5,7,94.60521511868653,94.76509762849699,True,True
+Adaptive Meng with probing (conventional return),0.008;0.016;0.024;0.032,PSC-M;U2;X1,12,ganancia,0.024,95.04389595507347,E1;E2;E3;PSC-D;PSC-F;X3;X5,7,95.78338206767117,95.56153623389186,True,True

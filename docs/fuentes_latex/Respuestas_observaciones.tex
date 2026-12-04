@@ -28,7 +28,7 @@ Se responde a las observaciones mayores 1--8 de \path{OBSERVACIONES.docx}, las s
 
 \textbf{Consulta de archivos.} Cada respuesta incluye una guía numerada para localizar en GitHub los archivos concretos que la respaldan y explica qué comprobar en ellos. El repositorio es \url{https://github.com/Boris0x1/MPPT-50W-ESP32S3}. Las rutas parten de su raíz; los índices están en \path{reproducibilidad/indices/}. Para descargar el conjunto, pulse \textit{Code} y después \textit{Download ZIP}. F01--F28 remiten a la Tabla \TablaArchivos, apéndice D del manuscrito, páginas \PaginaInicioArchivos--\PaginaFinArchivos.
 
-\textbf{Consulta directa de los CSV.} \path{reproducibilidad/indices/INDICE_CSV_VALIDACION.csv} reúne los enlaces individuales de los 53 archivos CSV de resultados y trazabilidad. Permite abrir y descargar cada archivo desde GitHub sin recorrer manualmente todas las subcarpetas.
+\textbf{Consulta directa de los CSV.} \path{reproducibilidad/indices/INDICE_CSV_VALIDACION.csv} reúne los enlaces individuales de los 54 archivos CSV de resultados y trazabilidad. Permite abrir y descargar cada archivo desde GitHub sin recorrer manualmente todas las subcarpetas.
 
 
 \paragraph{Aclaración y enmienda editorial sobre la versión previa de M7.}
@@ -80,7 +80,7 @@ La magnitud mide el aprovechamiento energético en el lado fotovoltaico.
 \item La página 5, sección 3.2, «Métricas y ablación», presenta la
 ecuación (10), las definiciones de potencia y de \(t_f\) y la convención
 de integración común a todos los controles.
-\item La página 12, sección 5.1, describe la integración de los
+\item La página 13, sección 5.1, describe la integración de los
 registros experimentales y remite a la ecuación (10).
 \end{itemize}
 
@@ -134,15 +134,33 @@ El recuento final de diez casos favorables se identifica como desarrollo.
 R9 permanece como comprobación posterior al cierre final, sin reajuste.
 Esta corrección no requirió nuevas simulaciones.
 
+\textbf{Verificación automática de cumplimiento (M2).}
+En \path{simulacion_unificada/revision_mayor2/},
+\path{verificar_cumplimiento_M2.py} genera
+\path{informe_verificacion_M2.json}, \path{tabla_verificacion_M2.csv} e
+\path{INFORME_VERIFICACION_M2.md} (F10).
+Se aprobaron las 1\,174 comprobaciones: 48/48 celdas de ajuste equivalentes,
+28/28 celdas E con parámetros congelados, selección máxima dentro de los
+candidatos declarados, separación del retorno acelerado y conservación
+de los casos adversos X5, PSC-D y R9. La lectura independiente reintegró
+108 MAT, incluidos los 76 principales, y contrastó los SHA-256 de los
+208 MAT del índice histórico, sin discrepancias ni modificaciones.
+La diferencia máxima con las integrales archivadas fue
+\(7{,}82\times10^{-13}\) puntos porcentuales.
+Esta comprobación respalda el requisito de ajuste escalar equivalente;
+no transforma los perfiles conocidos en validación externa ciega ni
+equipara el esfuerzo histórico completo de desarrollo.
+
 \textbf{Evidencias en el artículo.}
 \begin{itemize}
 \item Sección 3.3, página 6: candidatos y selección única del paso. Sección 2.5, página 4: presupuesto común y separación del desarrollo posterior del retorno.
-\item Sección 4.5, páginas 8--10: comparación principal, medias y alcance de las versiones.
+\item Sección 4.5, páginas 9--10: comparación principal, medias y alcance de las versiones.
 \item Tabla 8, página 9: barrido de P\&O e INC. Tabla 9, página 10: perfiles A/E, ajuste común y desarrollo, con las referencias y los resultados adversos.
+\item Sección 3.5, página 7, y Tabla D.1, páginas 37--38: verificación automática de cumplimiento de M2 y registro de sus archivos en F10.
 \end{itemize}
 
-\textbf{Estado.} Corregida mediante una comparación principal con
-presupuestos de ajuste escalar equivalentes y la separación expresa
+\textbf{Estado.} Corregida y verificada computacionalmente mediante una
+comparación principal con presupuestos de ajuste escalar equivalentes y la separación expresa
 del desarrollo posterior. No se afirma equivalencia del desarrollo
 completo de Adaptive Meng with probing ni superioridad universal.
 

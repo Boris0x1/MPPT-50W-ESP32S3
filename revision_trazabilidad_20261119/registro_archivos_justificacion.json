@@ -1627,5 +1627,41 @@
     "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/escalon_carga/PANEL_ZY50M2C.LIB",
     "SHA256": "1a7f373e52bed10eaddd260f968ec51c8395fc8fd4051cf0c8c1a8eadad75541",
     "Alcance": "Modelo del panel conservado junto al proyecto para su ejecución."
+  },
+  {
+    "ID": "F10",
+    "Asunto": "Verificación automática de cumplimiento de M2",
+    "Observaciones": "M2",
+    "Ruta_relativa_proyecto": "simulacion_unificada/revision_mayor2/verificar_cumplimiento_M2.py",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion_unificada/revision_mayor2/verificar_cumplimiento_M2.py",
+    "SHA256": "33e794bcbd6c2684d3def31ee74a11fe435dd781ad3344dfab657baa79f78399",
+    "Alcance": "Audita el presupuesto escalar, reintegra los MAT existentes y verifica selección, congelamiento, separación del desarrollo y casos adversos; no simula."
+  },
+  {
+    "ID": "F10",
+    "Asunto": "Verificación automática de cumplimiento de M2",
+    "Observaciones": "M2",
+    "Ruta_relativa_proyecto": "simulacion_unificada/revision_mayor2/informe_verificacion_M2.json",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion_unificada/revision_mayor2/informe_verificacion_M2.json",
+    "SHA256": "ca84cca1ecb85970444d2f7a9774c042f604e2d04d2975084559167a2be3ca2c",
+    "Alcance": "Conserva 1174/1174 comprobaciones, 48/48 celdas A, 28/28 E, 108 MAT reintegrados y huellas antes/después; mantiene la visibilidad previa de los perfiles."
+  },
+  {
+    "ID": "F10",
+    "Asunto": "Verificación automática de cumplimiento de M2",
+    "Observaciones": "M2",
+    "Ruta_relativa_proyecto": "simulacion_unificada/revision_mayor2/tabla_verificacion_M2.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion_unificada/revision_mayor2/tabla_verificacion_M2.csv",
+    "SHA256": "2ea0acb21eff3c36ee51b8babaf415e66a48f434d473cb6e835d8165236fead0",
+    "Alcance": "Resume los cuatro controladores: candidatos, perfiles, celdas, parámetro congelado y medias A/E/10."
+  },
+  {
+    "ID": "F10",
+    "Asunto": "Verificación automática de cumplimiento de M2",
+    "Observaciones": "M2",
+    "Ruta_relativa_proyecto": "simulacion_unificada/revision_mayor2/INFORME_VERIFICACION_M2.md",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion_unificada/revision_mayor2/INFORME_VERIFICACION_M2.md",
+    "SHA256": "b2f60679228e91bac652744525f77867b70b5477f201e99480b4f5d2f7d698b8",
+    "Alcance": "Informe autocontenido con resultados, procedimiento de reproducción y límites de la equivalencia del ajuste escalar."
   }
 ]

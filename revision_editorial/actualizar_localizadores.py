@@ -58,7 +58,8 @@ end=text.index('\\textbf{Estado.}',start)
 text=text[:start]+'\\textbf{Evidencias en el artículo.}\n'+ul([
     f'Sección {number("sec:ajuste_paso")}, página {page("sec:ajuste_paso")}: candidatos y selección única del paso. Sección {number("sec:extension")}, página {page("sec:extension")}: presupuesto común y separación del desarrollo posterior del retorno.',
     f'Sección {number("sec:resultados_ajuste")}, páginas {page("sec:resultados_ajuste")}--{page("tab:pasos_evaluacion")}: comparación principal, medias y alcance de las versiones.',
-    f'Tabla {number("tab:barrido_pasos")}, página {page("tab:barrido_pasos")}: barrido de P\\&O e INC. Tabla {number("tab:pasos_evaluacion")}, página {page("tab:pasos_evaluacion")}: perfiles A/E, ajuste común y desarrollo, con las referencias y los resultados adversos.'
+    f'Tabla {number("tab:barrido_pasos")}, página {page("tab:barrido_pasos")}: barrido de P\\&O e INC. Tabla {number("tab:pasos_evaluacion")}, página {page("tab:pasos_evaluacion")}: perfiles A/E, ajuste común y desarrollo, con las referencias y los resultados adversos.',
+    f'Sección {number("sec:comparacion_ajuste_m2")}, página {page("sec:comparacion_ajuste_m2")}, y Tabla {number("tab:archivos_verificacion")}, páginas {page("anexo:archivos")}--{page("fin:archivos")}: verificación automática de cumplimiento de M2 y registro de sus archivos en F10.'
 ])+'\n\n'+text[end:]
 write('Respuestas_observaciones.tex',text.rstrip())
 
