@@ -541,6 +541,18 @@ M7
 - docs/manuscrito/main.pdf
   Abra el manuscrito y contraste las secciones, ecuaciones, tablas o figuras indicadas en la ubicación de esta respuesta.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/manuscrito/main.pdf
+- simulacion/proteus/ejecucion_M7/verificar_cumplimiento_M7.py
+  Auditor de seis ejes: UART/CSV, binarios LittleFS/fuentes, configuración física, redes/BOM y reproducción host; no nuevas medidas físicas ni ejecución Proteus.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/verificar_cumplimiento_M7.py
+- simulacion/proteus/ejecucion_M7/matriz_verificacion_M7_6_ejes.csv
+  Seis ejes con evidencia emulada, código/netlists físicos y mediciones de banco no archivadas; equivalencia funcional y diferencias explícitas.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/matriz_verificacion_M7_6_ejes.csv
+- simulacion/proteus/ejecucion_M7/informe_verificacion_M7.json
+  345/345 criterios; 424 archivos originales intactos, SHA-256, métricas reintegradas; AM local Python/C en 20008 entradas sin discrepancias. P&O auxiliar no idéntico; F20 archivado separado.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/informe_verificacion_M7.json
+- simulacion/proteus/ejecucion_M7/INFORME_VERIFICACION_M7.md
+  Informe autocontenido M7.a–M7.c: reproducción y límites; sin WCET físico, sin osciloscopio físico ni identidad de plataformas; discrepancia nominal/MPN de D1 conservada.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/INFORME_VERIFICACION_M7.md
 
 M8
 - docs/diagramas/Diagramas_MPPT.pdf

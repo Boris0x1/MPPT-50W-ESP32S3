@@ -1,56 +1,56 @@
 {
   "fecha": "2026-12-04",
   "repositorio": "https://github.com/Boris0x1/MPPT-50W-ESP32S3",
-  "alcance": "M5 y A8.4 incorporan la reejecución consolidada F28: 462 comprobaciones, contribuciones individuales, covarianzas y escenarios con cobertura y limitaciones explícitas. M3 incorpora la matriz individual de los dos requisitos experimentales y el cotejo integral de 175 registros (F13), con diagnóstico de redondeo y límites temporales/causales conservados. M2 incorpora la auditoría automática del ajuste escalar común, selección congelada y casos adversos (F10). C5 incorpora la solicitud de aceptación del alcance metrológico y la verificación del contraste funcional (F25). M5 y M6 incluyen la validación de hipótesis, escalado y sensibilidad archivada en F28. M7 incluye la matriz de equivalencia funcional y las pruebas focalizadas de F27. La carta contiene la enmienda editorial de M7.",
+  "alcance": "M7 incorpora la auditoría F27 de seis ejes: 345 criterios, fuentes exactas en cuatro binarios, relectura de registros y reproducción host, con separación de instrumentación física no archivada y diferencias de P&O. M5 y A8.4 incorporan la reejecución consolidada F28: 462 comprobaciones, contribuciones individuales, covarianzas y escenarios con cobertura y limitaciones explícitas. M3 incorpora la matriz individual de los dos requisitos experimentales y el cotejo integral de 175 registros (F13), con diagnóstico de redondeo y límites temporales/causales conservados. M2 incorpora la auditoría automática del ajuste escalar común, selección congelada y casos adversos (F10). C5 incorpora la solicitud de aceptación del alcance metrológico y la verificación del contraste funcional (F25). M5 y M6 incluyen la validación de hipótesis, escalado y sensibilidad archivada en F28. M7 incluye la matriz de equivalencia funcional y las pruebas focalizadas de F27. La carta contiene la enmienda editorial de M7.",
   "documentos": {
     "main": {
       "ruta_pdf": "docs/manuscrito/main.pdf",
       "ruta_fuente": "docs/fuentes_latex/main.tex",
       "paginas": 43,
-      "bytes": 7956996,
-      "sha256": "0f2a4ea8072b396afc41deaddfeaad03e2556c8e3d62d7b30ec181f6734524e5"
+      "bytes": 7958148,
+      "sha256": "69b3f8c1807a2b868dd23c210125051ec664aa0d5cc5f6f686576af1884f8272"
     },
     "Respuestas_observaciones": {
       "ruta_pdf": "docs/respuestas/Respuestas_observaciones.pdf",
       "ruta_fuente": "docs/fuentes_latex/Respuestas_observaciones.tex",
       "paginas": 43,
-      "bytes": 610471,
-      "sha256": "a6f583837d0f9a776bba77a01ee9b75692a3b932406dd5b491cf7c60dcdbed14"
+      "bytes": 634701,
+      "sha256": "df6d428a1e2d178e55a94a507b107d9e510df8923e7412bc54a082d3fa2fc7ea"
     },
     "Suplemento_R9": {
       "ruta_pdf": "docs/suplementos/Suplemento_R9.pdf",
       "ruta_fuente": "docs/fuentes_latex/Suplemento_R9.tex",
       "paginas": 2,
       "bytes": 312996,
-      "sha256": "25a61f91fe0ad0cba43630def96e9c2c309321417b4e78ddf5b8ec5fa92256f3"
+      "sha256": "3c45846ad3fc0dca165f95ad80c28ea858a8b9c0a402b1237bd2c057d22839b7"
     },
     "Suplemento_Campana_175": {
       "ruta_pdf": "docs/suplementos/Suplemento_Campana_175.pdf",
       "ruta_fuente": "docs/fuentes_latex/Suplemento_Campana_175.tex",
       "paginas": 8,
       "bytes": 1276087,
-      "sha256": "68460384add970e658cb80161cf65e9a88a1ba4ef8e9810dd78e5b6e9a4698e9"
+      "sha256": "def6a328984356a251641c7983c5f568006a505b9c49bc792950b4f22b9d778d"
     },
     "Suplemento_Incertidumbre": {
       "ruta_pdf": "docs/suplementos/Suplemento_Incertidumbre.pdf",
       "ruta_fuente": "docs/fuentes_latex/Suplemento_Incertidumbre.tex",
       "paginas": 20,
       "bytes": 481868,
-      "sha256": "abbab51bc1953102dc67be9d89adb01d3485e33b087d1c228013f086a8fc5216"
+      "sha256": "0641c14c65ba6c18ec6123d2f2933439923cf250f9499340970ff70403fe15de"
     },
     "Suplemento_Presupuesto_Conservador": {
       "ruta_pdf": "docs/suplementos/Suplemento_Presupuesto_Conservador.pdf",
       "ruta_fuente": "docs/fuentes_latex/Suplemento_Presupuesto_Conservador.tex",
       "paginas": 3,
       "bytes": 283253,
-      "sha256": "3846547dad044fd6dbcb9a4eea5185c1bf635573e847221a487e7664e79d04c4"
+      "sha256": "4dee3c54ec5e56ce514500d1ccd885a9681d40a691a0a18658b384d5691c2b37"
     },
     "Informe_Verificacion_Campana_175": {
       "ruta_pdf": "docs/verificacion/Informe_Verificacion_Campana_175.pdf",
       "ruta_fuente": "docs/fuentes_latex/Informe_Verificacion_Campana_175.tex",
       "paginas": 2,
       "bytes": 136918,
-      "sha256": "e4e0f5956c55e63c504ab5bd03ea7c2a0c1e71da671c9fd8f0faa0a64ac154d2"
+      "sha256": "162d952d938adf39685ab43323093da25de2f7cc47ecd2aa88ba593dfc81b13a"
     }
   },
   "paginas_guias": {
@@ -83,7 +83,7 @@
       "finconsulta": 22
     },
     "M7": {
-      "consulta": 25,
+      "consulta": 26,
       "finconsulta": 27
     },
     "M8": {
@@ -182,7 +182,7 @@
     "A8.5": 41,
     "A8.6": 42
   },
-  "referencias_de_consulta": 283,
-  "rutas_distintas": 203,
-  "archivos_catalogados": 196
+  "referencias_de_consulta": 287,
+  "rutas_distintas": 207,
+  "archivos_catalogados": 200
 }

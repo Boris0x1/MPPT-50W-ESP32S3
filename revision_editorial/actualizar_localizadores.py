@@ -83,6 +83,7 @@ for name in ['validacion_experimental/observacion_5/localizadores_respuesta_5.te
     write(name,latex((R/ruta_relativa_documento(name)).read_text(encoding='utf-8')).rstrip())
 
 write('validacion_experimental/observacion_7/localizadores_respuesta_7.tex',ul([
+    f'Apéndice F.4, página {page("par:auditoria_M7")}: auditoría consolidada F27 en seis ejes, fuentes exactas de binarios, métricas, diferencias de software y límites de instrumentación física.',
     f'Secciones 2.1 y 3.1; figuras {number("fig:simulink_pv_boost")} y {number("fig:simulink_comparison_bench")}, páginas {page("fig:simulink_pv_boost")} y {page("fig:simulink_comparison_bench")}: planta conmutada y lazo común de Simulink, con un controlador por ejecución y la instancia final identificada.',
     f'Apéndice E, figura {number("fig:anexo_pv_array")}, página {page("fig:anexo_pv_array")}: detalle de los tres grupos de once celdas que representan un único panel de 50 W en el modelo.',
     f'Apéndice F, figuras {number("fig:anexo_proteus")} y {number("fig:proteus_uart")}, páginas {page("fig:anexo_proteus")} y {page("fig:proteus_uart")}: esquema instrumentado y telemetría de P\\&O en Proteus (F27).',

@@ -1762,5 +1762,41 @@
     "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/tabla_consolidacion_M5.tex",
     "SHA256": "e8e5d9dcde04f1b0f48cda19952bb930d364b01b27525e48662da6a7846994fd",
     "Alcance": "Tabla vectorial de S3 generada desde la auditoría M5; cotas de X1/X3 con CI estable y sensibilidad térmica extrema."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Verificación integral M7 en seis ejes",
+    "Observaciones": "M7.a; M7.b; M7.c",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/verificar_cumplimiento_M7.py",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/verificar_cumplimiento_M7.py",
+    "SHA256": "fc35d90e7cf6d7d70298f683e9e4cb9d2e393749e32d89ce270c5c249c1d422e",
+    "Alcance": "Auditor de seis ejes: UART/CSV, binarios LittleFS/fuentes, configuración física, redes/BOM y reproducción host; no nuevas medidas físicas ni ejecución Proteus."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Verificación integral M7 en seis ejes",
+    "Observaciones": "M7.a; M7.b; M7.c",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/matriz_verificacion_M7_6_ejes.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/matriz_verificacion_M7_6_ejes.csv",
+    "SHA256": "cf7e10cdbcf994b01226d4999bde0890cab7e42525c9f4485105d263ebb3c558",
+    "Alcance": "Seis ejes con evidencia emulada, código/netlists físicos y mediciones de banco no archivadas; equivalencia funcional y diferencias explícitas."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Verificación integral M7 en seis ejes",
+    "Observaciones": "M7.a; M7.b; M7.c",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/informe_verificacion_M7.json",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/informe_verificacion_M7.json",
+    "SHA256": "4a0dfdc8eae65eedf692296efe17077df397c556ca6bd9032ae396d93805e0f7",
+    "Alcance": "345/345 criterios; 424 archivos originales intactos, SHA-256, métricas reintegradas; AM local Python/C en 20008 entradas sin discrepancias. P&O auxiliar no idéntico; F20 archivado separado."
+  },
+  {
+    "ID": "F27",
+    "Asunto": "Verificación integral M7 en seis ejes",
+    "Observaciones": "M7.a; M7.b; M7.c",
+    "Ruta_relativa_proyecto": "simulacion/proteus/ejecucion_M7/INFORME_VERIFICACION_M7.md",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/INFORME_VERIFICACION_M7.md",
+    "SHA256": "7e8dba4c56570b1bbda2afd68c22c46704860df5a23792fb3d8007bab3ddbf22",
+    "Alcance": "Informe autocontenido M7.a–M7.c: reproducción y límites; sin WCET físico, sin osciloscopio físico ni identidad de plataformas; discrepancia nominal/MPN de D1 conservada."
   }
 ]
