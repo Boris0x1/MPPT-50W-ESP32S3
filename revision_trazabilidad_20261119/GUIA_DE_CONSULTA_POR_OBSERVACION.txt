@@ -288,6 +288,27 @@ M5
 - docs/manuscrito/main.pdf
   Abra el manuscrito y contraste las secciones, ecuaciones, tablas o figuras indicadas en la ubicación de esta respuesta.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/manuscrito/main.pdf
+- validacion_experimental/observacion_5/verificar_cumplimiento_M5.py
+  Auditor de solo lectura: estadísticas, presupuestos, cancelación, covarianzas e integridad; no requiere nuevas mediciones.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/verificar_cumplimiento_M5.py
+- validacion_experimental/observacion_5/tabla_contribuciones_instrumentales_M5.csv
+  17 entradas: valores, distribuciones, divisores, sensibilidades, cancelación, fuentes y límites de verificación.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/tabla_contribuciones_instrumentales_M5.csv
+- validacion_experimental/observacion_5/matriz_covarianzas_hipotesis_M5.csv
+  14 filas de covarianzas, hipótesis, barrido rho_E y cobertura; separa absoluto, residual, convención y correlaciones desconocidas.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/matriz_covarianzas_hipotesis_M5.csv
+- validacion_experimental/observacion_5/estabilidad_escenarios_conservadores_M5.csv
+  70 evaluaciones: 14 hallazgos por cinco escenarios. Cuatro pares conservan separación en todos; cotas de dominio condicionales para pares sin ambas trazas.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/estabilidad_escenarios_conservadores_M5.csv
+- validacion_experimental/observacion_5/informe_verificacion_M5.json
+  462/462 comprobaciones; 35 estadísticas, 20 pares, 16 presupuestos y cuatro diferencias de escenario; cero alteraciones de originales.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/informe_verificacion_M5.json
+- validacion_experimental/observacion_5/INFORME_VERIFICACION_M5.md
+  Informe autocontenido: reproducción, conciliación y límites de M5/A8.4; En,V=1,194, n=5 y ausencia de calibración acreditada conservados.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/INFORME_VERIFICACION_M5.md
+- validacion_experimental/observacion_5/tabla_consolidacion_M5.tex
+  Tabla vectorial de S3 generada desde la auditoría M5; cotas de X1/X3 con CI estable y sensibilidad térmica extrema.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/tabla_consolidacion_M5.tex
 
 M6
 - validacion_experimental/observacion_6/verificar_suficiencia_escalado_fisico_M6.py

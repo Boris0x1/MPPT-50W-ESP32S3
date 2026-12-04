@@ -164,5 +164,28 @@ X3 & 0,006853 & 0,3157 & $[-0{,}1131;\,-0{,}1053]$\\
 X5 & 0,004804 & 0,2192 & $[-0{,}1131;\,-0{,}1130]$\\
 \bottomrule\end{tabular}\end{table}
 El script \path{validacion_experimental/observacion_6/verificar_suficiencia_escalado_fisico_M6.py} usa Python con NumPy y SciPy. La tabla completa y el registro de cálculo se consultan en \href{https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/suficiencia_escalado_fisico_M6.csv}{CSV por perfil} y \href{https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/verificacion_suficiencia_escalado_M6.json}{JSON de verificación}. El JSON identifica los parámetros y los SHA-256. La prueba no reconstruye puntos experimentales de las ventanas escaladas.
+\subsection{Auditoría consolidada de M5 y A8.4}\label{sec:s3_auditoria_M5}
+El verificador de solo lectura \path{validacion_experimental/observacion_5/verificar_cumplimiento_M5.py} concilia 462/462 comprobaciones. Recalcula las 35 medias, DE e IC95 de cinco repeticiones con error máximo de $1{,}481521\,10^{-6}$ pp frente al CSV 2; la escala de referencia difiere como máximo $4{,}548842\,10^{-7}$ pp. Reproduce los 20 contrastes, la inversión exacta de 32 signos y los presupuestos físicos conservados. Sus tres tablas y el JSON identifican 17 entradas, 14 filas de covarianzas/hipótesis y 70 evaluaciones de estabilidad. La Tabla~\ref{tab:s3_auditoria_M5} procede directamente de la reejecución de los vectores de contribuciones.
+
+\input{validacion_experimental/observacion_5/tabla_consolidacion_M5}
+
+En los vectores, una coordenada representa un parámetro compartido: su producto escalar retiene la covarianza entre energías y entre eficiencias. Los sistemáticos persistentes no disminuyen como $1/\sqrt N$. La norma euclídea corresponde al modelo diagonal entre fuentes; $2\sum_i|J_i u_i|$ acota la escala para cualquier correlación residual semidefinida positiva del conjunto modelado. La ganancia común del bus, la del shunt y la resistencia fija tienen derivada nula en el cociente. Se distinguen el residuo condicionado a estabilidad, $0{,}172901$--$0{,}185836\%$, y la potencia absoluta, $1{,}171764$--$1{,}179001\%$. El cambio diferencial de offset de 2,5 mV es una hipótesis de sensibilidad de F28, no el máximo de fabricante de 7,5 mV.
+
+\begin{table}[H]\centering\small
+\caption{Estabilidad conservadora de 14 hallazgos de M5. «Separación» significa que el intervalo de sensibilidad excluye cero, no un nuevo IC95 metrológico.}\label{tab:s3_estabilidad_M5}
+\begin{tabular}{p{0.72\linewidth}r}\toprule Escenario & Separados/14\\\midrule
+IC de bloques más escala diagonal estable & 4/14\\
+IC más cota sin fijar correlación residual & 4/14\\
+IC más cota del intervalo térmico extremo del CI & 4/14\\
+Referencia adversa 0,60\% y estrés común $\pm1{,}5\%$ & 9/14\\
+IC más cota Tipo B: suma aritmética conservadora & 4/14\\
+\bottomrule\end{tabular}\end{table}
+
+Los cuatro contrastes que conservan separación en los cinco escenarios son Final/P\&O y Final/sin sondeo en X1/X3. Sus presupuestos provienen de ambas trazas en repetición 3. La transferencia a la media de cinco bloques es condicional a sensibilidades comparables. En los otros pares, sin ambas series temporales, se evalúa una cota de dominio con $0\le V\le36$ V, $0\le I\le8{,}192$ A y la duración registrada: $\int I\,dt\le8{,}192T$ y $\int V\,dt\le36T$. Los errores persistentes no se reducen por cinco repeticiones. Estas cotas amplias son escenarios condicionales; no reconstruyen las 167 trazas ausentes ni certifican incertidumbres de esos pares. El CSV informa ambas combinaciones, $\sqrt{h_{IC}^2+U_B^2}$ y $h_{IC}+U_B$, junto con la razón señal/escala. El resultado conserva diferencias débiles como no concluyentes y no afirma estabilidad universal de los 14 hallazgos.
+
+El escenario de referencia parte de $U_{\eta}/\eta=0{,}003\sqrt{2(1-\rho_E)}$, con máximo 0,006 para $\rho_E=-1$. Una combinación adversa entre controladores aporta $0{,}006(\eta_A+\eta_B)$ y se aplica después un factor común $1/(1\pm0{,}015)$. Solo este último factor conserva algebraicamente los signos. Este ensayo se mantiene separado del presupuesto físico. El intervalo completo del CI ($165$ K) no se atribuye a la temperatura medida del panel. La envolvente empírica del shunt y la estabilidad de las ganancias siguen siendo hipótesis con el dominio declarado. Se conservan los límites de $E_n$, la prueba exacta de cinco bloques y la falta de calibración acreditada descritos anteriormente.
+
+El \href{https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/INFORME_VERIFICACION_M5.md}{informe de cumplimiento M5/A8.4} y \path{informe_verificacion_M5.json}, en esa misma carpeta, registran cada comprobación y las huellas de originales, MAT, firmware y resultados previos. El código cero certifica conciliación computacional y conservación de archivos, dentro de las hipótesis y límites explícitos.
+
 \bibliographystyle{plain}\bibliography{referencias_vi}
 \end{document}

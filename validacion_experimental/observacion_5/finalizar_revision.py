@@ -51,6 +51,11 @@ def locators():
         lines.append(f'\\item Suplemento S3, tabla {n}, página {p}: {description}.')
     n, p = label('Suplemento_Incertidumbre', 'tab:s3_validacion_fluke')
     lines.append(f'\\item Suplemento S3, tabla {n}, página {p}: contraste funcional, límites aditivos y cocientes $E_n$ de F28.')
+    n,p=label('main','par:auditoria_M5')
+    lines.append(f'\\item Manuscrito, sección {sec}, página {p}: reejecución consolidada M5/A8.4 y límites de los escenarios conservadores (F28).')
+    for key,description in [('sec:s3_auditoria_M5','auditoría consolidada M5/A8.4'),('tab:s3_auditoria_M5','covarianzas y cotas físicas reejecutadas'),('tab:s3_estabilidad_M5','estabilidad de 14 hallazgos bajo cinco escenarios')]:
+        n,p=label('Suplemento_Incertidumbre',key)
+        lines.append(f'\\item Suplemento S3, sección o tabla {n}, página {p}: {description}. JSON, tablas y reproducción en \\path{{validacion_experimental/observacion_5/}}.')
     lines.append(r'\end{itemize}')
     (H/'localizadores_respuesta_5.tex').write_text('\n'.join(lines)+'\n',encoding='utf-8')
     print('\n'.join(lines))

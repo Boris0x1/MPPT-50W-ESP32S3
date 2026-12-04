@@ -1699,5 +1699,68 @@
     "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/campana_175_revision/INFORME_VERIFICACION_M3.md",
     "SHA256": "3da6df37c516c5d62182e36669456c866f7dc6d37ca83cec19ab5690815db040",
     "Alcance": "Informe autocontenido de cumplimiento, reproducción y límites: ocho trazas, 167 resúmenes, dos censuras rectificadas y E1 con causa no establecida."
+  },
+  {
+    "ID": "F28",
+    "Asunto": "Auditoría consolidada M5/A8.4",
+    "Observaciones": "M5; A8.4",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_5/verificar_cumplimiento_M5.py",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/verificar_cumplimiento_M5.py",
+    "SHA256": "d408ffcf9a908ffb4fdc0901f4e00e067b3bae690ab1d7174c46414bf761bcfd",
+    "Alcance": "Auditor de solo lectura: estadísticas, presupuestos, cancelación, covarianzas e integridad; no requiere nuevas mediciones."
+  },
+  {
+    "ID": "F28",
+    "Asunto": "Auditoría consolidada M5/A8.4",
+    "Observaciones": "M5; A8.4",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_5/tabla_contribuciones_instrumentales_M5.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/tabla_contribuciones_instrumentales_M5.csv",
+    "SHA256": "a492b3cb878071d3800ebc56897e702ad84f75d7c4e5c903b6b9d9d11d17e90d",
+    "Alcance": "17 entradas: valores, distribuciones, divisores, sensibilidades, cancelación, fuentes y límites de verificación."
+  },
+  {
+    "ID": "F28",
+    "Asunto": "Auditoría consolidada M5/A8.4",
+    "Observaciones": "M5; A8.4",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_5/matriz_covarianzas_hipotesis_M5.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/matriz_covarianzas_hipotesis_M5.csv",
+    "SHA256": "ac8e9956d18220d71bafd819b95a3fb75be10c83312bcb62f3800062cb799827",
+    "Alcance": "14 filas de covarianzas, hipótesis, barrido rho_E y cobertura; separa absoluto, residual, convención y correlaciones desconocidas."
+  },
+  {
+    "ID": "F28",
+    "Asunto": "Auditoría consolidada M5/A8.4",
+    "Observaciones": "M5; A8.4",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_5/estabilidad_escenarios_conservadores_M5.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/estabilidad_escenarios_conservadores_M5.csv",
+    "SHA256": "e9b8725de76f553ee8a0ecb05db42b24499de6bc530a971af80a41ddc7ef21d3",
+    "Alcance": "70 evaluaciones: 14 hallazgos por cinco escenarios. Cuatro pares conservan separación en todos; cotas de dominio condicionales para pares sin ambas trazas."
+  },
+  {
+    "ID": "F28",
+    "Asunto": "Auditoría consolidada M5/A8.4",
+    "Observaciones": "M5; A8.4",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_5/informe_verificacion_M5.json",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/informe_verificacion_M5.json",
+    "SHA256": "b8488e29e8a3cea18d56a2a37bb1bc6c7c481aafbd1241a379991a7feed561e0",
+    "Alcance": "462/462 comprobaciones; 35 estadísticas, 20 pares, 16 presupuestos y cuatro diferencias de escenario; cero alteraciones de originales."
+  },
+  {
+    "ID": "F28",
+    "Asunto": "Auditoría consolidada M5/A8.4",
+    "Observaciones": "M5; A8.4",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_5/INFORME_VERIFICACION_M5.md",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/INFORME_VERIFICACION_M5.md",
+    "SHA256": "f4755dbbc7890219aa63af8afdc0a48250475273a3f413716ac8c77fdde7522c",
+    "Alcance": "Informe autocontenido: reproducción, conciliación y límites de M5/A8.4; En,V=1,194, n=5 y ausencia de calibración acreditada conservados."
+  },
+  {
+    "ID": "F28",
+    "Asunto": "Auditoría consolidada M5/A8.4",
+    "Observaciones": "M5; A8.4",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_5/tabla_consolidacion_M5.tex",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/tabla_consolidacion_M5.tex",
+    "SHA256": "e8e5d9dcde04f1b0f48cda19952bb930d364b01b27525e48662da6a7846994fd",
+    "Alcance": "Tabla vectorial de S3 generada desde la auditoría M5; cotas de X1/X3 con CI estable y sensibilidad térmica extrema."
   }
 ]
