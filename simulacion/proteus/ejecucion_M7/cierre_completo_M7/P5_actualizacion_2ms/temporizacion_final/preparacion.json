@@ -1,0 +1,14 @@
+{
+  "ICOUNT": 1,
+  "SLICE_US": 10,
+  "periodo_control_us": 2000,
+  "referencia_ESP32": "ESP8",
+  "proyecto": "Boost_P5_Final.pdsprj",
+  "cambio": "Primer vencimiento del temporizador a origin+2000 us; conserva GC antes de esperar y mismo núcleo cotejado con C",
+  "limite": "Ritmo de instrucciones QEMU ajustado; no WCET ni velocidad física de CPU",
+  "sha256_binario": "05efe49aaca7f1786d3bd16be5e23c839b92a00ba7e707e99338ce197d8953f4",
+  "fuentes": {
+    "main.py": "7076a444656a17d21b75329e2055a69c71134c85456b587205bbe4bb67af8ba6",
+    "mppt_nucleo_c_equivalente.py": "cee4138ff4e8407d7d146a3e6e561f6a2fc82a5b3b1b774137ac10a3eefaae25"
+  }
+}

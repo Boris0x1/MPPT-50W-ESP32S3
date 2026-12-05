@@ -1,0 +1,14 @@
+{
+  "ciclo_carga": {
+    "archivo_fuente": "P4_escalon_carga_20_30_20/telemetria.csv",
+    "SHA256_csv": "79d7183feb0805aadb73a6f4fb1120788166051a5540045d58ced43d70c1d171",
+    "numero_muestras": 71,
+    "muestras_nuevas_generadas": 0
+  },
+  "sombreado": {
+    "archivo_fuente": "P6_sombreado_parcial_PSC/telemetria.csv",
+    "SHA256_csv": "83cfa5cdb6714a4e9468fadc9a1cac85868876aa2bbf57ad34a3837c627d3d49",
+    "numero_muestras": 68,
+    "muestras_nuevas_generadas": 0
+  }
+}

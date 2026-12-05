@@ -1,0 +1,71 @@
+{
+  "ejecutada": true,
+  "n_tramas": 15,
+  "t_ms": [
+    17.998,
+    297.997
+  ],
+  "estados": {
+    "4": 15
+  },
+  "eventos_sondeo_max": 0,
+  "retencion_tramas": 0,
+  "periodo_actualizacion_us": [
+    19999,
+    20001
+  ],
+  "compute_max_us": 98,
+  "status": {
+    "0": 15
+  },
+  "arranque_comun_58_278ms": {
+    "n": 12,
+    "disponible": true,
+    "t_ms": [
+      57.997,
+      277.997
+    ],
+    "P_media_integrada_W": 49.032910980318185,
+    "eta_energetica_modelo_pct": 98.05272946704774,
+    "P_min_W": 46.43842,
+    "P_max_W": 49.99672,
+    "P_desv_W": 1.221060605797499,
+    "V_pv_V": 17.742821666666668,
+    "I_pv_A": 2.7604266666666666,
+    "duty_applied": 0.37599995333333336
+  },
+  "regimen_comun_218_278ms": {
+    "n": 4,
+    "disponible": true,
+    "t_ms": [
+      217.998,
+      277.997
+    ],
+    "P_media_integrada_W": 49.95195351930865,
+    "eta_energetica_modelo_pct": 99.89056914743126,
+    "P_min_W": 49.88487,
+    "P_max_W": 49.99672,
+    "P_desv_W": 0.04526417595626828,
+    "V_pv_V": 18.31242,
+    "I_pv_A": 2.72839,
+    "duty_applied": 0.36399992
+  },
+  "ultimos_100ms": {
+    "n": 6,
+    "disponible": true,
+    "t_ms": [
+      197.997,
+      297.997
+    ],
+    "P_media_integrada_W": 49.957287545650004,
+    "eta_energetica_modelo_pct": 99.90123577585209,
+    "P_min_W": 49.88011,
+    "P_max_W": 49.99672,
+    "P_desv_W": 0.05088160661443992,
+    "V_pv_V": 18.249536666666668,
+    "I_pv_A": 2.73738,
+    "duty_applied": 0.36599992666666664
+  },
+  "sha256_log": "a5e76cfe049029856ed6c198088a1f2536ee6d1634b1d04bb27b08669b8f8da6",
+  "sha256_csv": "633f44f47d44d6f12ec304acf59f144d1229ff4f0e542595b3ad7b7856b19a40"
+}

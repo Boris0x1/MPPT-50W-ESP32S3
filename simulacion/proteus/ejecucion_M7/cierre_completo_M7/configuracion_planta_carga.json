@@ -1,0 +1,30 @@
+{
+  "P4": {
+    "retardo_s": 1.2,
+    "ancho_pulso_s": 0.5,
+    "carga_ohm": [
+      20,
+      30,
+      20
+    ],
+    "sha256_proyecto_base": "5c3ade84707b2c0db1ec121de791d56b318c919435d429113220339073ed852e",
+    "sha256_proyecto_modificado": "68e9a83a5c7281ab405314a9473380c2bcea493ef5d19d949c4f236db9251bf2",
+    "modificacion": "ROOT.DSN: {TD=640m} -> {TD=1.2s}; todos los demás bytes de miembros idénticos"
+  },
+  "P6": {
+    "tipo": "Modelo físico-analítico SPICE, no medición",
+    "G_W_m2": [
+      1000,
+      350,
+      100
+    ],
+    "Nc": 11,
+    "Iph_ref_A": 2.8521,
+    "I0_ref_A": 9.4809e-12,
+    "n": 1.0068,
+    "Rs_ohm": 0.21261,
+    "Rsh_ohm": 6554.1264,
+    "bypass": "Aproximación suave de fuente 0.3 V + diodo N=0.01 y Rs=0.001 ohm",
+    "sha256_modelo": "3b505856cdf25873f03555c2fa3d6f4b59dc7d3d2d83d5f1efb3ab7dc67d5be9"
+  }
+}

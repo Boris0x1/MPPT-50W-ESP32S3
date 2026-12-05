@@ -1,0 +1,39 @@
+    0.000000  INFO  [Boot] model: C:\Program Files (x86)\Labcenter Electronics\Proteus 8 Professional\DATA\Models\ESP32DevKitCv4.DLL (built Nov 29 2026 15:43:58)
+    0.000000  TRACE [Boot] engine started, firmware C:\Users\dbori\.codex\visualizations\2026\11\10\01a1c582-2706-7613-a37a-b737a08fe2bd\migracion_github_20261126\repositorio\simulacion\proteus\ejecucion_M7\cierre_completo_M7\P3_adaptive_meng_probing_completo_STC\ESP32_mppt_po_promediado.merged.bin, log C:\Users\dbori\AppData\Local\Temp\etree-esp32_ESP1.log
+    0.000000  INFO  [Pins] analog pins with a DSIM pin: IO26 IO27
+    0.000000  INFO  [Board] EN button: symbol 5 at x 317..483 y -1073..-877 - click it while the simulation runs
+    0.000000  INFO  [Board] BOOT button: symbol 6 at x -423..-257 y -1073..-877 - click it while the simulation runs
+    0.001000  INFO  [Pins] power pins (node: voltage to ground): 3V3=11:3.300V 5V=37:5.000V GND1=12:0.000V GND2=6:0.000V GND3=0:0.000V -> 3V3-GND1 = 3.300 V
+    0.001000  INFO  [Pins] analog pins with no SPICE node: none
+    0.250010  INFO  [Perf] 0.250 sim s in 63.95 s real (waiting for engine 39.24 s): 0 SPI bytes (0 virtual, avg 0 ns on the bus, 0 ns before it), 25002 slices (0 fast), 377870 SPICE steps, 428649 trunc
+    0.302285  UART0 ets Jul 29 2019 12:21:46
+    0.302459  UART0 
+    0.307407  UART0 rst:0x1 (POWERON_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+    0.309664  UART0 configsip: 0, SPIWP:0xee
+    0.316000  UART0 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+    0.317997  UART0 mode:DIO, clock div:2
+    0.320254  UART0 load:0x3fff0030,len:4112
+    0.322598  UART0 load:0x40078000,len:15072
+    0.324594  UART0 load:0x40080400,len:4
+    0.326851  UART0 load:0x40080404,len:3332
+    0.328413  UART0 entry 0x400805ac
+    0.500010  INFO  [Perf] 0.250 sim s in 85.75 s real (waiting for engine 57.38 s): 0 SPI bytes (0 virtual, avg 0 ns on the bus, 0 ns before it), 25000 slices (0 fast), 377285 SPICE steps, 428003 trunc
+    0.593380  TRACE [I2C] I2C0: SCL=- SDA=IO26
+    0.593380  TRACE [I2C] I2C0: SCL=IO27 SDA=IO26
+    0.610760  UART0 case,step,t_ms,V_pv_V,I_pv_A,P_pv_W,duty_applied,duty_next,algo,state,probe_count,hold_flag,scan_type,trigger,updates,dt_min_us,dt_max_us,compute_max_us,status
+    0.628059  UART0 P3,9,17.998,16.62329,2.78580,46.30916,0.400000000,0.400000000,AMP,0,0,0,0,0,10,1994,2002,149,0
+    0.648432  UART0 P3,19,37.998,18.93882,2.53640,48.03642,0.333860920,0.325905980,AMP,4,0,0,0,0,20,1994,2002,239,0
+    0.668430  UART0 P3,29,57.997,18.84030,2.56600,48.34421,0.338667000,0.341568320,AMP,4,0,0,0,0,30,1994,2002,239,0
+    0.688409  UART0 P3,39,77.997,18.26095,2.73900,50.01674,0.368850100,0.371138200,AMP,4,0,0,0,0,40,1994,2002,264,0
+    0.708427  UART0 P3,49,97.999,18.19347,2.74940,50.02113,0.368756840,0.368756840,AMP,4,0,0,0,0,50,1994,2002,264,0
+    0.729980  UART0 P3,59,118.611,18.28473,2.73460,50.00143,0.365195320,0.365040480,AMP,4,0,0,0,0,60,1475,3138,2629,0
+    0.748501  UART0 P3,69,137.998,18.27282,2.73640,50.00175,0.365485100,0.365485100,AMP,3,0,1,0,0,70,1475,3138,2629,0
+    0.750018  INFO  [Perf] 0.250 sim s in 125.87 s real (waiting for engine 11.12 s): 0 SPI bytes (0 virtual, avg 0 ns on the bus, 0 ns before it), 26091 slices (2926 fast), 2049460 SPICE steps, 2836551 trunc
+    0.768485  UART0 P3,79,157.997,18.25696,2.73920,50.00946,0.365485100,0.365485100,AMP,3,0,1,0,0,80,1475,3138,2629,0
+    0.788493  UART0 P3,89,177.997,18.25697,2.73940,50.01314,0.365485100,0.365485100,AMP,3,0,1,0,0,90,1475,3138,2629,0
+    0.808603  UART0 P3,99,198.001,18.25692,2.73840,49.99475,0.365485100,0.365485100,AMP,3,0,1,0,0,100,1475,3138,2629,0
+    0.828672  UART0 P3,109,217.998,18.26493,2.73860,50.02034,0.365485100,0.365485100,AMP,3,0,1,0,0,110,1475,3138,2629,0
+    0.848679  UART0 P3,119,237.998,18.25693,2.73860,49.99843,0.365485100,0.365485100,AMP,3,0,1,0,0,120,1475,3138,2629,0
+    0.868669  UART0 P3,129,257.997,18.25696,2.73920,50.00946,0.365485100,0.365485100,AMP,3,0,1,0,0,130,1475,3138,2629,0
+    0.888677  UART0 P3,139,277.998,18.26094,2.73880,50.01306,0.365485100,0.365485100,AMP,3,0,1,0,0,140,1475,3138,2629,0
+    0.908679  UART0 P3,149,297.998,18.25695,2.73900,50.00579,0.365485100,0.365485100,AMP,3,0,1,0,0,150,1475,3138,2629,0

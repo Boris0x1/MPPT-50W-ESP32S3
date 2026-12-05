@@ -1,0 +1,80 @@
+[
+  {
+    "prueba": "P1_po_corregido_STC",
+    "algoritmo": "PO",
+    "periodo_adquisicion_us": 2000,
+    "lecturas_por_actualizacion": 10,
+    "lecturas_promediadas": 5,
+    "proyecto": "Boost_P1_po_corregido_STC.pdsprj",
+    "fuentes_binario": {
+      "main.py": "2e4bd592e176a08d97cd09feb0dcf16a688f263067287ba12b93cd32c0f66359",
+      "mppt_nucleo_c_equivalente.py": "25734542f247e02a7ddbb0e83d353c1d2fdf1e91d9947ad53cf4755ab3a3965f"
+    },
+    "sha256_binario": "0d4437c0634e8c21dbb4aff27ca4e116ad5bd600e59284aabddf076ee4fee964"
+  },
+  {
+    "prueba": "P2_adaptive_meng_local_STC",
+    "algoritmo": "AM",
+    "periodo_adquisicion_us": 2000,
+    "lecturas_por_actualizacion": 10,
+    "lecturas_promediadas": 5,
+    "proyecto": "Boost_P2_adaptive_meng_local_STC.pdsprj",
+    "fuentes_binario": {
+      "main.py": "e523925d0bbf1572ad7c27bfa2528105336cd51ef28135687d166f8bc5b12175",
+      "mppt_nucleo_c_equivalente.py": "25734542f247e02a7ddbb0e83d353c1d2fdf1e91d9947ad53cf4755ab3a3965f"
+    },
+    "sha256_binario": "7eab8f1724ccc510336f06af603db24ed173c89ce9d1209b100394cdcd4095da"
+  },
+  {
+    "prueba": "P3_adaptive_meng_probing_completo_STC",
+    "algoritmo": "AMP",
+    "periodo_adquisicion_us": 2000,
+    "lecturas_por_actualizacion": 1,
+    "lecturas_promediadas": 1,
+    "proyecto": "Boost_M7_P3.pdsprj",
+    "fuentes_binario": {
+      "main.py": "19fd59f431620ecdf45e720736d128b064587dde43074db578ad8139049fb313",
+      "mppt_nucleo_c_equivalente.py": "25734542f247e02a7ddbb0e83d353c1d2fdf1e91d9947ad53cf4755ab3a3965f"
+    },
+    "sha256_binario": "5a63d97184a3313ffd3ac2df85bf7e53a366a4cba7b765649b61814adf0940b1"
+  },
+  {
+    "prueba": "P4_escalon_carga_20_30_20",
+    "algoritmo": "AMP",
+    "periodo_adquisicion_us": 2000,
+    "lecturas_por_actualizacion": 1,
+    "lecturas_promediadas": 1,
+    "proyecto": "Boost_P4_escalon_carga_20_30_20.pdsprj",
+    "fuentes_binario": {
+      "main.py": "febfd2a454de0c01d66a81feedfda1d54c113c7b60c81209b26f96443078df16",
+      "mppt_nucleo_c_equivalente.py": "cee4138ff4e8407d7d146a3e6e561f6a2fc82a5b3b1b774137ac10a3eefaae25"
+    },
+    "sha256_binario": "5fd1199201621cac512654417ac1d90588ef5c290c997ed2b4073fbf2f4aa4c6"
+  },
+  {
+    "prueba": "P5_actualizacion_2ms",
+    "algoritmo": "AMP",
+    "periodo_adquisicion_us": 2000,
+    "lecturas_por_actualizacion": 1,
+    "lecturas_promediadas": 1,
+    "proyecto": "Boost_P5_actualizacion_2ms.pdsprj",
+    "fuentes_binario": {
+      "main.py": "b05883971a9170425715bb2dccc1c4c4fd7798a2c1b80ba74c7e2468dc292c4f",
+      "mppt_nucleo_c_equivalente.py": "cee4138ff4e8407d7d146a3e6e561f6a2fc82a5b3b1b774137ac10a3eefaae25"
+    },
+    "sha256_binario": "7194941c46706d05432c3dff5056717db497b0272b1cc382fea778d57f73de6d"
+  },
+  {
+    "prueba": "P6_sombreado_parcial_PSC",
+    "algoritmo": "AMP",
+    "periodo_adquisicion_us": 2000,
+    "lecturas_por_actualizacion": 1,
+    "lecturas_promediadas": 1,
+    "proyecto": "Boost_P6_sombreado_parcial_PSC.pdsprj",
+    "fuentes_binario": {
+      "main.py": "9cf49406f09d64db32d18471225fc875d13168394646ce34cbc921168497785f",
+      "mppt_nucleo_c_equivalente.py": "cee4138ff4e8407d7d146a3e6e561f6a2fc82a5b3b1b774137ac10a3eefaae25"
+    },
+    "sha256_binario": "d9ea51d4dc47623c325f5b84e4b736a2dc439f13abababfa706bdd5db02749e5"
+  }
+]

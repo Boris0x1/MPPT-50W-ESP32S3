@@ -1,0 +1,10 @@
+{
+  "cambio": "Recolección explícita de basura antes de esperar el próximo periodo; núcleo C equivalente sin cambios",
+  "referencia": "ESP5",
+  "periodo_us": 2000,
+  "sha256_binario": "afb88357a5ff981b47aa92a3dc35d6020861c07e7b4026e7985c9e414a20a2f7",
+  "fuentes": {
+    "main.py": "649d191040359c661562043c29f79be839577f01a5fcba60e5d67ae853b31ecc",
+    "mppt_nucleo_c_equivalente.py": "cee4138ff4e8407d7d146a3e6e561f6a2fc82a5b3b1b774137ac10a3eefaae25"
+  }
+}

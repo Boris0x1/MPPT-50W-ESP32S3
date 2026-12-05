@@ -1,3 +1,11 @@
+# Evidencia vigente M7
+
+La ampliación de 4 de diciembre de 2026 está en [cierre_completo_M7](cierre_completo_M7/README.md): tres controladores C-equivalentes, cotejo en PC sin discrepancias, seis pruebas reales Proteus, supervisor completo, ciclo 20–30–20 ohm, calendario emulado de 2 ms y una planta multipico auxiliar. Consulte la [matriz vigente](matriz_equivalencia_M7b.csv), [informe](INFORME_VERIFICACION_M7.md) y [auditoría JSON](informe_verificacion_M7.json). Las mediciones físicas adicionales permanecen fuera de alcance.
+
+## Documentación histórica conservada
+
+Lo que sigue describe etapas anteriores, preservadas para trazabilidad. Sus comparaciones y diferencias de software no describen el núcleo corregido de la ampliación.
+
 # Ejecuciones auxiliares de M7 en Proteus
 
 Los proyectos de esta carpeta se ejecutaron en **Proteus 8.13 SP0, Build 31525**, con el modelo **ESP32 DevKitC V4 1.1.2** de Electronics Tree y el motor `etree-esp32` **1.1.0**. Se conservan el diseño editable, el firmware exacto, el modelo SPICE del panel y los registros de la corrida. El [ZIP recibido](../Boost_ESP32_DevKitC_Compartir.zip) conserva el punto de partida.

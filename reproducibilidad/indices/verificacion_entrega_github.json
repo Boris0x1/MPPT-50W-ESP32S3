@@ -1,56 +1,56 @@
 {
   "fecha": "2026-12-04",
   "repositorio": "https://github.com/Boris0x1/MPPT-50W-ESP32S3",
-  "alcance": "M7 incorpora la auditoría F27 de seis ejes: 345 criterios, fuentes exactas en cuatro binarios, relectura de registros y reproducción host, con separación de instrumentación física no archivada y diferencias de P&O. M5 y A8.4 incorporan la reejecución consolidada F28: 462 comprobaciones, contribuciones individuales, covarianzas y escenarios con cobertura y limitaciones explícitas. M3 incorpora la matriz individual de los dos requisitos experimentales y el cotejo integral de 175 registros (F13), con diagnóstico de redondeo y límites temporales/causales conservados. M2 incorpora la auditoría automática del ajuste escalar común, selección congelada y casos adversos (F10). C5 incorpora la solicitud de aceptación del alcance metrológico y la verificación del contraste funcional (F25). M5 y M6 incluyen la validación de hipótesis, escalado y sensibilidad archivada en F28. M7 incluye la matriz de equivalencia funcional y las pruebas focalizadas de F27. La carta contiene la enmienda editorial de M7.",
+  "alcance": "F27: 428/428 criterios; tres cotejos C/CPython de 20008 entradas, sin discrepancias; seis ejecuciones reales Proteus, supervisor completo, 20–30–20 ohm y patrón PSC auxiliar. P5 final: 180 actualizaciones en 1998–2002 us con ICOUNT1. Sin WCET ni osciloscopio físicos, sin identidad de plataformas. Históricos y discrepancia D1 conservados. M5 y A8.4 incorporan la reejecución consolidada F28: 462 comprobaciones, contribuciones individuales, covarianzas y escenarios con cobertura y limitaciones explícitas. M3 incorpora la matriz individual de los dos requisitos experimentales y el cotejo integral de 175 registros (F13), con diagnóstico de redondeo y límites temporales/causales conservados. M2 incorpora la auditoría automática del ajuste escalar común, selección congelada y casos adversos (F10). C5 incorpora la solicitud de aceptación del alcance metrológico y la verificación del contraste funcional (F25). M5 y M6 incluyen la validación de hipótesis, escalado y sensibilidad archivada en F28. M7 incluye la matriz de equivalencia funcional y las pruebas focalizadas de F27. La carta contiene la enmienda editorial de M7.",
   "documentos": {
     "main": {
       "ruta_pdf": "docs/manuscrito/main.pdf",
       "ruta_fuente": "docs/fuentes_latex/main.tex",
-      "paginas": 43,
-      "bytes": 7958148,
-      "sha256": "69b3f8c1807a2b868dd23c210125051ec664aa0d5cc5f6f686576af1884f8272"
+      "paginas": 46,
+      "bytes": 8044219,
+      "sha256": "61c99e1fe3930dd90e8480ecda2d02a753cbd589c36fb38404c736d3ddff76b5"
     },
     "Respuestas_observaciones": {
       "ruta_pdf": "docs/respuestas/Respuestas_observaciones.pdf",
       "ruta_fuente": "docs/fuentes_latex/Respuestas_observaciones.tex",
       "paginas": 43,
-      "bytes": 634701,
-      "sha256": "df6d428a1e2d178e55a94a507b107d9e510df8923e7412bc54a082d3fa2fc7ea"
+      "bytes": 601884,
+      "sha256": "510c11a92f4aa0f1069ca4e23554aa559500b7b624917b65f952f5834d678666"
     },
     "Suplemento_R9": {
       "ruta_pdf": "docs/suplementos/Suplemento_R9.pdf",
       "ruta_fuente": "docs/fuentes_latex/Suplemento_R9.tex",
       "paginas": 2,
       "bytes": 312996,
-      "sha256": "3c45846ad3fc0dca165f95ad80c28ea858a8b9c0a402b1237bd2c057d22839b7"
+      "sha256": "29784f4cc18ea194c70d25a00573ac9c94d59a741b7bb4c35c92585abcc52c1b"
     },
     "Suplemento_Campana_175": {
       "ruta_pdf": "docs/suplementos/Suplemento_Campana_175.pdf",
       "ruta_fuente": "docs/fuentes_latex/Suplemento_Campana_175.tex",
       "paginas": 8,
       "bytes": 1276087,
-      "sha256": "def6a328984356a251641c7983c5f568006a505b9c49bc792950b4f22b9d778d"
+      "sha256": "fe7758bd57e2a42e6acc2e6b79885a768d615a8840b03f11090ea929fbb48e7b"
     },
     "Suplemento_Incertidumbre": {
       "ruta_pdf": "docs/suplementos/Suplemento_Incertidumbre.pdf",
       "ruta_fuente": "docs/fuentes_latex/Suplemento_Incertidumbre.tex",
       "paginas": 20,
       "bytes": 481868,
-      "sha256": "0641c14c65ba6c18ec6123d2f2933439923cf250f9499340970ff70403fe15de"
+      "sha256": "bb5550a594ed40584677adf47a817de5bcd81e7106119f6b917ec8ad2994b3fd"
     },
     "Suplemento_Presupuesto_Conservador": {
       "ruta_pdf": "docs/suplementos/Suplemento_Presupuesto_Conservador.pdf",
       "ruta_fuente": "docs/fuentes_latex/Suplemento_Presupuesto_Conservador.tex",
       "paginas": 3,
       "bytes": 283253,
-      "sha256": "4dee3c54ec5e56ce514500d1ccd885a9681d40a691a0a18658b384d5691c2b37"
+      "sha256": "a1a4851421b598bea026d4c079815d871ecc3dddb7616a83bcfe24f4e7a848ef"
     },
     "Informe_Verificacion_Campana_175": {
       "ruta_pdf": "docs/verificacion/Informe_Verificacion_Campana_175.pdf",
       "ruta_fuente": "docs/fuentes_latex/Informe_Verificacion_Campana_175.tex",
       "paginas": 2,
       "bytes": 136918,
-      "sha256": "162d952d938adf39685ab43323093da25de2f7cc47ecd2aa88ba593dfc81b13a"
+      "sha256": "1f805345bc088de58d5db112b4c92658a11568854281c8ee63c881ecf664e53a"
     }
   },
   "paginas_guias": {
@@ -83,7 +83,7 @@
       "finconsulta": 22
     },
     "M7": {
-      "consulta": 26,
+      "consulta": 25,
       "finconsulta": 27
     },
     "M8": {
@@ -182,7 +182,7 @@
     "A8.5": 41,
     "A8.6": 42
   },
-  "referencias_de_consulta": 287,
-  "rutas_distintas": 207,
-  "archivos_catalogados": 200
+  "referencias_de_consulta": 296,
+  "rutas_distintas": 216,
+  "archivos_catalogados": 381
 }

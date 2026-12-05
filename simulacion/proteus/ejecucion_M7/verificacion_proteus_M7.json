@@ -675,5 +675,679 @@
       "pruebas_focalizadas_M7b/procedencia_capturas.json": "0a1901a0eabbbccdd06f2ca0e49251e430854efa0a4d85c1daa51f01f143176a",
       "pruebas_focalizadas_M7b/README.md": "851ae43dc3cef9dd73a1b79cbabc3397bb50145db0615b00a51274ad334178c8"
     }
+  },
+  "cierre_completo_M7": {
+    "pruebas": {
+      "P1": {
+        "ejecutada": true,
+        "n_tramas": 15,
+        "t_ms": [
+          17.998,
+          297.997
+        ],
+        "estados": {
+          "4": 15
+        },
+        "eventos_sondeo_max": 0,
+        "retencion_tramas": 0,
+        "periodo_actualizacion_us": [
+          19999,
+          20001
+        ],
+        "compute_max_us": 98,
+        "status": {
+          "0": 15
+        },
+        "arranque_comun_58_278ms": {
+          "n": 12,
+          "disponible": true,
+          "t_ms": [
+            57.997,
+            277.997
+          ],
+          "P_media_integrada_W": 49.032910980318185,
+          "eta_energetica_modelo_pct": 98.05272946704774,
+          "P_min_W": 46.43842,
+          "P_max_W": 49.99672,
+          "P_desv_W": 1.221060605797499,
+          "V_pv_V": 17.742821666666668,
+          "I_pv_A": 2.7604266666666666,
+          "duty_applied": 0.37599995333333336
+        },
+        "regimen_comun_218_278ms": {
+          "n": 4,
+          "disponible": true,
+          "t_ms": [
+            217.998,
+            277.997
+          ],
+          "P_media_integrada_W": 49.95195351930865,
+          "eta_energetica_modelo_pct": 99.89056914743126,
+          "P_min_W": 49.88487,
+          "P_max_W": 49.99672,
+          "P_desv_W": 0.04526417595626828,
+          "V_pv_V": 18.31242,
+          "I_pv_A": 2.72839,
+          "duty_applied": 0.36399992
+        },
+        "ultimos_100ms": {
+          "n": 6,
+          "disponible": true,
+          "t_ms": [
+            197.997,
+            297.997
+          ],
+          "P_media_integrada_W": 49.957287545650004,
+          "eta_energetica_modelo_pct": 99.90123577585209,
+          "P_min_W": 49.88011,
+          "P_max_W": 49.99672,
+          "P_desv_W": 0.05088160661443992,
+          "V_pv_V": 18.249536666666668,
+          "I_pv_A": 2.73738,
+          "duty_applied": 0.36599992666666664
+        },
+        "sha256_log": "a5e76cfe049029856ed6c198088a1f2536ee6d1634b1d04bb27b08669b8f8da6",
+        "sha256_csv": "633f44f47d44d6f12ec304acf59f144d1229ff4f0e542595b3ad7b7856b19a40",
+        "carpeta_evidencia": "P1_po_corregido_STC"
+      },
+      "P2": {
+        "ejecutada": true,
+        "n_tramas": 14,
+        "t_ms": [
+          17.998,
+          277.998
+        ],
+        "estados": {
+          "4": 14
+        },
+        "eventos_sondeo_max": 0,
+        "retencion_tramas": 3,
+        "periodo_actualizacion_us": [
+          19999,
+          20001
+        ],
+        "compute_max_us": 157,
+        "status": {
+          "0": 14
+        },
+        "arranque_comun_58_278ms": {
+          "n": 12,
+          "disponible": true,
+          "t_ms": [
+            57.997,
+            277.998
+          ],
+          "P_media_integrada_W": 49.57079170012864,
+          "eta_energetica_modelo_pct": 99.12834728476788,
+          "P_min_W": 48.5868,
+          "P_max_W": 50.00882,
+          "P_desv_W": 0.48195727418401835,
+          "V_pv_V": 18.167036666666668,
+          "I_pv_A": 2.7313966666666665,
+          "duty_applied": 0.36594460333333334
+        },
+        "regimen_comun_218_278ms": {
+          "n": 4,
+          "disponible": true,
+          "t_ms": [
+            217.997,
+            277.998
+          ],
+          "P_media_integrada_W": 49.98650836961052,
+          "eta_energetica_modelo_pct": 99.95966962139217,
+          "P_min_W": 49.9812,
+          "P_max_W": 49.99617,
+          "P_desv_W": 0.006896123458145148,
+          "V_pv_V": 18.3091125,
+          "I_pv_A": 2.73027,
+          "duty_applied": 0.36409334000000004
+        },
+        "ultimos_100ms": {
+          "n": 5,
+          "disponible": true,
+          "t_ms": [
+            197.997,
+            277.998
+          ],
+          "P_media_integrada_W": 49.99037872882839,
+          "eta_energetica_modelo_pct": 99.96740930638624,
+          "P_min_W": 49.9812,
+          "P_max_W": 50.00882,
+          "P_desv_W": 0.010108872142824903,
+          "V_pv_V": 18.297728,
+          "I_pv_A": 2.732192,
+          "duty_applied": 0.364463452
+        },
+        "sha256_log": "f12c14823f4e99e1df25516b854d014f914a44e6d7c30afc5182863ef563bd71",
+        "sha256_csv": "73a8664bc8bc0bb9a6aabf6a16a0eaf30bda82c8f1f1b5ece0c9bf0611a189a2",
+        "carpeta_evidencia": "P2_adaptive_meng_local_STC"
+      },
+      "P3": {
+        "ejecutada": true,
+        "n_tramas": 15,
+        "t_ms": [
+          17.998,
+          297.998
+        ],
+        "estados": {
+          "0": 1,
+          "4": 5,
+          "3": 9
+        },
+        "eventos_sondeo_max": 0,
+        "retencion_tramas": 9,
+        "periodo_actualizacion_us": [
+          1475,
+          3138
+        ],
+        "compute_max_us": 2629,
+        "status": {
+          "0": 15
+        },
+        "arranque_comun_58_278ms": {
+          "n": 12,
+          "disponible": true,
+          "t_ms": [
+            57.997,
+            277.998
+          ],
+          "P_media_integrada_W": 49.93323330991677,
+          "eta_energetica_modelo_pct": 99.85313372721309,
+          "P_min_W": 48.34421,
+          "P_max_W": 50.02113,
+          "P_desv_W": 0.46021290524966163,
+          "V_pv_V": 18.30524,
+          "I_pv_A": 2.7248,
+          "duty_applied": 0.3637791716666667
+        },
+        "regimen_comun_218_278ms": {
+          "n": 4,
+          "disponible": true,
+          "t_ms": [
+            217.998,
+            277.998
+          ],
+          "P_media_integrada_W": 50.008196788583334,
+          "eta_energetica_modelo_pct": 100.0030406682175,
+          "P_min_W": 49.99843,
+          "P_max_W": 50.02034,
+          "P_desv_W": 0.007906005233365189,
+          "V_pv_V": 18.25994,
+          "I_pv_A": 2.7388,
+          "duty_applied": 0.3654851
+        },
+        "ultimos_100ms": {
+          "n": 6,
+          "disponible": true,
+          "t_ms": [
+            198.001,
+            297.998
+          ],
+          "P_media_integrada_W": 50.00831209616288,
+          "eta_energetica_modelo_pct": 100.00327125258781,
+          "P_min_W": 49.99475,
+          "P_max_W": 50.02034,
+          "P_desv_W": 0.00861875361574229,
+          "V_pv_V": 18.258938333333333,
+          "I_pv_A": 2.738766666666667,
+          "duty_applied": 0.3654851
+        },
+        "sha256_log": "fc2476f1aa4b73f409ae697800537f939f2a5a300cadacca94a4e194b1dc4c14",
+        "sha256_csv": "f955b25d6c6f9d137f91034d19a418962b4d10995b3ecbb175250118ef86ea44",
+        "carpeta_evidencia": "P3_adaptive_meng_probing_completo_STC"
+      },
+      "P4": {
+        "ejecutada": true,
+        "n_tramas": 71,
+        "t_ms": [
+          17.998,
+          1417.997
+        ],
+        "estados": {
+          "0": 1,
+          "4": 13,
+          "3": 51,
+          "5": 6
+        },
+        "eventos_sondeo_max": 0,
+        "retencion_tramas": 51,
+        "periodo_actualizacion_us": [
+          1111,
+          2890
+        ],
+        "compute_max_us": 1892,
+        "status": {
+          "0": 71
+        },
+        "arranque_comun_58_278ms": {
+          "n": 12,
+          "disponible": true,
+          "t_ms": [
+            57.998,
+            277.998
+          ],
+          "P_media_integrada_W": 49.93503214784091,
+          "eta_energetica_modelo_pct": 99.85673092274573,
+          "P_min_W": 49.71958,
+          "P_max_W": 50.01378,
+          "P_desv_W": 0.06940520091382793,
+          "V_pv_V": 18.353710833333334,
+          "I_pv_A": 2.720883333333333,
+          "duty_applied": 0.3621050833333333
+        },
+        "regimen_comun_218_278ms": {
+          "n": 4,
+          "disponible": true,
+          "t_ms": [
+            217.998,
+            277.998
+          ],
+          "P_media_integrada_W": 49.955183240916675,
+          "eta_energetica_modelo_pct": 99.8970277282651,
+          "P_min_W": 49.94964,
+          "P_max_W": 49.96073,
+          "P_desv_W": 0.004027967074094719,
+          "V_pv_V": 18.3719575,
+          "I_pv_A": 2.71915,
+          "duty_applied": 0.36202608
+        },
+        "ultimos_100ms": {
+          "n": 6,
+          "disponible": true,
+          "t_ms": [
+            1317.997,
+            1417.997
+          ],
+          "P_media_integrada_W": 50.001674890050005,
+          "eta_energetica_modelo_pct": 99.9899986125917,
+          "P_min_W": 49.97931,
+          "P_max_W": 50.01962,
+          "P_desv_W": 0.01252618812284538,
+          "V_pv_V": 18.2887,
+          "I_pv_A": 2.734,
+          "duty_applied": 0.36512536
+        },
+        "sha256_log": "45970e4839fa6f5671fe742cada2e88b73fefc8ce17c121e4717686d598c5f7b",
+        "sha256_csv": "79d7183feb0805aadb73a6f4fb1120788166051a5540045d58ced43d70c1d171",
+        "ciclo_carga": {
+          "antes_20ohm": {
+            "n": 5,
+            "disponible": true,
+            "t_ms": [
+              477.998,
+              557.999
+            ],
+            "P_media_integrada_W": 49.94552254846815,
+            "eta_energetica_modelo_pct": 99.87770892291209,
+            "P_min_W": 49.92418,
+            "P_max_W": 49.95703,
+            "P_desv_W": 0.012024324346923576,
+            "V_pv_V": 18.370332,
+            "I_pv_A": 2.7186399999999997,
+            "duty_applied": 0.36202608
+          },
+          "carga_30ohm": {
+            "n": 10,
+            "disponible": true,
+            "t_ms": [
+              877.997,
+              1057.998
+            ],
+            "P_media_integrada_W": 50.00579343273093,
+            "eta_energetica_modelo_pct": 99.99823459824333,
+            "P_min_W": 49.97966,
+            "P_max_W": 50.03101,
+            "P_desv_W": 0.014603660123407216,
+            "V_pv_V": 18.274417,
+            "I_pv_A": 2.73634,
+            "duty_applied": 0.467908
+          },
+          "retorno_20ohm": {
+            "n": 7,
+            "disponible": true,
+            "t_ms": [
+              1297.997,
+              1417.997
+            ],
+            "P_media_integrada_W": 50.00099907504167,
+            "eta_energetica_modelo_pct": 99.98864716302738,
+            "P_min_W": 49.97931,
+            "P_max_W": 50.01962,
+            "P_desv_W": 0.011596996972299795,
+            "V_pv_V": 18.2887,
+            "I_pv_A": 2.734,
+            "duty_applied": 0.36512536
+          },
+          "nota": "Ventanas alejadas de bordes 1.2 y 1.7 s; reloj externo de recepción UART, no instante exacto de adquisición."
+        },
+        "carpeta_evidencia": "P4_escalon_carga_20_30_20"
+      },
+      "P5": {
+        "ejecutada": true,
+        "n_tramas": 18,
+        "t_ms": [
+          19.996,
+          359.996
+        ],
+        "estados": {
+          "0": 1,
+          "4": 6,
+          "3": 11
+        },
+        "eventos_sondeo_max": 0,
+        "retencion_tramas": 11,
+        "periodo_actualizacion_us": [
+          1998,
+          2002
+        ],
+        "compute_max_us": 321,
+        "status": {
+          "0": 18
+        },
+        "arranque_comun_58_278ms": {
+          "n": 11,
+          "disponible": true,
+          "t_ms": [
+            59.996,
+            259.996
+          ],
+          "P_media_integrada_W": 49.653725862550004,
+          "eta_energetica_modelo_pct": 99.2941934649945,
+          "P_min_W": 46.6251,
+          "P_max_W": 50.01336,
+          "P_desv_W": 1.0107228128088483,
+          "V_pv_V": 18.341654545454546,
+          "I_pv_A": 2.7021818181818182,
+          "duty_applied": 0.36048306
+        },
+        "regimen_comun_218_278ms": {
+          "n": 3,
+          "disponible": true,
+          "t_ms": [
+            219.997,
+            259.996
+          ],
+          "P_media_integrada_W": 49.998015068876725,
+          "eta_energetica_modelo_pct": 99.9826799474701,
+          "P_min_W": 49.99526,
+          "P_max_W": 50.00628,
+          "P_desv_W": 0.005194877819114776,
+          "V_pv_V": 18.22517,
+          "I_pv_A": 2.7434,
+          "duty_applied": 0.366991
+        },
+        "ultimos_100ms": {
+          "n": 6,
+          "disponible": true,
+          "t_ms": [
+            259.996,
+            359.996
+          ],
+          "P_media_integrada_W": 50.004045073200004,
+          "eta_energetica_modelo_pct": 99.99473834601865,
+          "P_min_W": 49.98792,
+          "P_max_W": 50.01358,
+          "P_desv_W": 0.008129070604248731,
+          "V_pv_V": 18.227831666666667,
+          "I_pv_A": 2.7432999999999996,
+          "duty_applied": 0.366991
+        },
+        "sha256_log": "ef762b40e6e0137d3af06cd8174f186291301e719e1372eaffe8b0943ff22f47",
+        "sha256_csv": "625efb8606ccba498b1ec3cf694ee2e74b1265f3121a642b6b23e95c61d829e4",
+        "carpeta_evidencia": "P5_actualizacion_2ms/temporizacion_final"
+      },
+      "P6": {
+        "ejecutada": true,
+        "n_tramas": 68,
+        "t_ms": [
+          17.997,
+          1357.998
+        ],
+        "estados": {
+          "0": 1,
+          "4": 14,
+          "3": 49,
+          "1": 2,
+          "2": 2
+        },
+        "eventos_sondeo_max": 1,
+        "retencion_tramas": 49,
+        "periodo_actualizacion_us": [
+          1115,
+          2886
+        ],
+        "compute_max_us": 2192,
+        "status": {
+          "0": 68
+        },
+        "arranque_comun_58_278ms": {
+          "n": 12,
+          "disponible": true,
+          "t_ms": [
+            57.999,
+            277.999
+          ],
+          "P_media_integrada_W": 12.305625163227273,
+          "P_min_W": 11.44365,
+          "P_max_W": 12.48374,
+          "P_desv_W": 0.29353119204874223,
+          "V_pv_V": 12.8695575,
+          "I_pv_A": 0.9578166666666666,
+          "duty_applied": 0.11896229750000001
+        },
+        "regimen_comun_218_278ms": {
+          "n": 4,
+          "disponible": true,
+          "t_ms": [
+            217.998,
+            277.999
+          ],
+          "P_media_integrada_W": 12.463018347527541,
+          "P_min_W": 12.46127,
+          "P_max_W": 12.46396,
+          "P_desv_W": 0.0011394159688188207,
+          "V_pv_V": 12.946135,
+          "I_pv_A": 0.9627,
+          "duty_applied": 0.130678395
+        },
+        "ultimos_100ms": {
+          "n": 6,
+          "disponible": true,
+          "t_ms": [
+            1257.998,
+            1357.998
+          ],
+          "P_media_integrada_W": 14.84735189045,
+          "P_min_W": 14.83856,
+          "P_max_W": 14.85836,
+          "P_desv_W": 0.006315053443954155,
+          "V_pv_V": 5.5230733333333335,
+          "I_pv_A": 2.6881333333333335,
+          "duty_applied": 0.62834552
+        },
+        "sha256_log": "c7212511c728fde06a76b479a33deec2f8dab032adec75311a3a56e3fdda5f56",
+        "sha256_csv": "83cfa5cdb6714a4e9468fadc9a1cac85868876aa2bbf57ad34a3837c627d3d49",
+        "referencia_STC_50W_aplicable": false,
+        "alcance": "Potencia UART del modelo de tres grupos bajo [1000,350,100] W/m2; no dividir por la referencia STC de 50 W.",
+        "carpeta_evidencia": "P6_sombreado_parcial_PSC"
+      }
+    },
+    "criterios": 83,
+    "aprobados": 83,
+    "cotejo": "cierre_completo_M7/cotejo_micropython_vs_c.json",
+    "sha256": {
+      "cierre_completo_M7/actualizar_auditoria_M7.py": "41bb12eb8549f2c0acb7d8d281ca46f206ed4b7b9b65a1db62d143053edbc779",
+      "cierre_completo_M7/analizar_cierre_M7.py": "fc4fc434db631c195c02137e802d32e1690597660385bbb185120c389cf9ab04",
+      "cierre_completo_M7/auditar_nuevas_pruebas.py": "5b22a79e231b0e426499f935673aec122e848147f828ea02045548ffae2ddecb",
+      "cierre_completo_M7/configuracion_planta_carga.json": "244ccfee76e576f119b0979fd7a944d14bd95d7dcbefc4c15f3b7d821ec86a72",
+      "cierre_completo_M7/cotejar_micropython_vs_c.py": "d345d4cb0cceb5203628e2b251141b25727ce7655ad318538d4c144e387d53b4",
+      "cierre_completo_M7/cotejo_micropython_vs_c.csv": "149ac90dab0dd48dc53a3c8d4451ac92d12639701afa2b3d1d266ad861b73362",
+      "cierre_completo_M7/cotejo_micropython_vs_c.json": "d2644316ef78fc421bce1a6de1efb5a4d592de777dac71b32502de3096d76e8b",
+      "cierre_completo_M7/diagnostico_revalidacion_C.json": "de97a3de2b51c36ead6966d3641f0a6b569560e24c5ba2f8579366aee0aea82d",
+      "cierre_completo_M7/firmware_micropython/main_plantilla.py": "2e4bd592e176a08d97cd09feb0dcf16a688f263067287ba12b93cd32c0f66359",
+      "cierre_completo_M7/firmware_micropython/mppt_nucleo_c_equivalente.py": "cee4138ff4e8407d7d146a3e6e561f6a2fc82a5b3b1b774137ac10a3eefaae25",
+      "cierre_completo_M7/firmware_micropython/version_1/cotejo_micropython_vs_c.csv": "149ac90dab0dd48dc53a3c8d4451ac92d12639701afa2b3d1d266ad861b73362",
+      "cierre_completo_M7/firmware_micropython/version_1/cotejo_micropython_vs_c.json": "5df04305b85cb6c0f52bed00ed060f8f4ee7f010a88a526ae4fea41a5e664895",
+      "cierre_completo_M7/firmware_micropython/version_1/mppt_nucleo_c_equivalente.py": "25734542f247e02a7ddbb0e83d353c1d2fdf1e91d9947ad53cf4755ab3a3965f",
+      "cierre_completo_M7/firmware_micropython/version_1/procedencia_portado.json": "062c6fd5a5076b537ac8fb32bb175161defe81cdcf97f25237e3e50d68372762",
+      "cierre_completo_M7/generar_figuras_cierre_M7.py": "d75bb79521e8c99d5fd993f7994ba1019a1a22a2f7127a4360990963470bd75a",
+      "cierre_completo_M7/generar_nucleo_desde_c.py": "8e8862aa50e6b3e7625567c88bee0c16137b0e07c3304f9fd94e793639dabee1",
+      "cierre_completo_M7/integridad_originales_antes.json": "7e32cfcd5151b6bbe6b04eade9f63dc3d793d45475a3d4785767e222751ea1c3",
+      "cierre_completo_M7/manifest_ejecuciones.json": "09d65089baef035c6358a8cd9fac07eb2c2e3a35925d7e42d1824ec8ac15e213",
+      "cierre_completo_M7/P1_po_corregido_STC/analisis.json": "23da40d5eb752206139210c6da5122d91b3838ce031ad085d752a9f67b58da2e",
+      "cierre_completo_M7/P1_po_corregido_STC/Boost_P1_po_corregido_STC.pdsprj": "1d4266cfa8dc86ba8e721dacde806adc3b42c74d215edb7e07f81aa7237a29bf",
+      "cierre_completo_M7/P1_po_corregido_STC/captura_Proteus_P1.png": "53e207384a2f4a69b557d56f325c47407cd9f304baba3052ff4af7401b743478",
+      "cierre_completo_M7/P1_po_corregido_STC/ESP32_mppt_po_promediado.merged.bin": "0d4437c0634e8c21dbb4aff27ca4e116ad5bd600e59284aabddf076ee4fee964",
+      "cierre_completo_M7/P1_po_corregido_STC/esp32model_ESP1.log": "a5e76cfe049029856ed6c198088a1f2536ee6d1634b1d04bb27b08669b8f8da6",
+      "cierre_completo_M7/P1_po_corregido_STC/etree-esp32_ESP1.log": "4f8185164de245626acee6ffa2076460f46db8fa1f0f9d95f70ea3e50f3df732",
+      "cierre_completo_M7/P1_po_corregido_STC/inicio_MCP.json": "63fdc3623985ab96e5b5c257f35aaf194baa18863be278ad9784029cf2edd276",
+      "cierre_completo_M7/P1_po_corregido_STC/main.py": "2e4bd592e176a08d97cd09feb0dcf16a688f263067287ba12b93cd32c0f66359",
+      "cierre_completo_M7/P1_po_corregido_STC/mppt_nucleo_c_equivalente.py": "25734542f247e02a7ddbb0e83d353c1d2fdf1e91d9947ad53cf4755ab3a3965f",
+      "cierre_completo_M7/P1_po_corregido_STC/netlist_MCP.json": "77d133962bf150d60d1f2d0532afe4af42c96e648907cae1e36a374d68f2423a",
+      "cierre_completo_M7/P1_po_corregido_STC/osciloscopio_P1.png": "aca984f7cd24b08b822f8a0b98c96fdcedb5cd0cccea75c3b3d0b56de3718ce5",
+      "cierre_completo_M7/P1_po_corregido_STC/PANEL_ZY50M2C.LIB": "1a7f373e52bed10eaddd260f968ec51c8395fc8fd4051cf0c8c1a8eadad75541",
+      "cierre_completo_M7/P1_po_corregido_STC/pausa_MCP.json": "a50a15b8ced314afe40d67340755ea20db18b1d9777d835c522563803054fcd2",
+      "cierre_completo_M7/P1_po_corregido_STC/telemetria.csv": "633f44f47d44d6f12ec304acf59f144d1229ff4f0e542595b3ad7b7856b19a40",
+      "cierre_completo_M7/P1_po_corregido_STC/ZY50M2C-36.lib": "e0725a568b15567a049249da615019629649e4f39aca53c5b421016ff8ad57bc",
+      "cierre_completo_M7/P2_adaptive_meng_local_STC/analisis.json": "c1b1d90a056aa579bad5e88673fd3161af5f9fd962bfc95b6e4f812cc8b1fe57",
+      "cierre_completo_M7/P2_adaptive_meng_local_STC/Boost_P2_adaptive_meng_local_STC.pdsprj": "1d4266cfa8dc86ba8e721dacde806adc3b42c74d215edb7e07f81aa7237a29bf",
+      "cierre_completo_M7/P2_adaptive_meng_local_STC/captura_Proteus_P2.png": "d83b36fb01b31f07dc71163710f2d48186b4ff1d60abe36bfeedf042b99156ca",
+      "cierre_completo_M7/P2_adaptive_meng_local_STC/ESP32_mppt_po_promediado.merged.bin": "7eab8f1724ccc510336f06af603db24ed173c89ce9d1209b100394cdcd4095da",
+      "cierre_completo_M7/P2_adaptive_meng_local_STC/esp32model_ESP1.log": "f12c14823f4e99e1df25516b854d014f914a44e6d7c30afc5182863ef563bd71",
+      "cierre_completo_M7/P2_adaptive_meng_local_STC/etree-esp32_ESP1.log": "6625644ab992f8fb8cf233c74ee1154378fb9da54b0fe0a6054d914b77675909",
+      "cierre_completo_M7/P2_adaptive_meng_local_STC/inicio_MCP.json": "63fdc3623985ab96e5b5c257f35aaf194baa18863be278ad9784029cf2edd276",
+      "cierre_completo_M7/P2_adaptive_meng_local_STC/main.py": "e523925d0bbf1572ad7c27bfa2528105336cd51ef28135687d166f8bc5b12175",
+      "cierre_completo_M7/P2_adaptive_meng_local_STC/mppt_nucleo_c_equivalente.py": "25734542f247e02a7ddbb0e83d353c1d2fdf1e91d9947ad53cf4755ab3a3965f",
+      "cierre_completo_M7/P2_adaptive_meng_local_STC/netlist_MCP.json": "77d133962bf150d60d1f2d0532afe4af42c96e648907cae1e36a374d68f2423a",
+      "cierre_completo_M7/P2_adaptive_meng_local_STC/osciloscopio_P2.png": "0760a3214abcd9a133004c3ce8efec20588e41dc082907cd7523f79cd90f5b26",
+      "cierre_completo_M7/P2_adaptive_meng_local_STC/PANEL_ZY50M2C.LIB": "1a7f373e52bed10eaddd260f968ec51c8395fc8fd4051cf0c8c1a8eadad75541",
+      "cierre_completo_M7/P2_adaptive_meng_local_STC/telemetria.csv": "73a8664bc8bc0bb9a6aabf6a16a0eaf30bda82c8f1f1b5ece0c9bf0611a189a2",
+      "cierre_completo_M7/P2_adaptive_meng_local_STC/ZY50M2C-36.lib": "e0725a568b15567a049249da615019629649e4f39aca53c5b421016ff8ad57bc",
+      "cierre_completo_M7/P3_adaptive_meng_probing_completo_STC/analisis.json": "be1599f0ef41d1cb04eae42a30b0d477ab3978f667fadfbe69555ca9caa0025e",
+      "cierre_completo_M7/P3_adaptive_meng_probing_completo_STC/Boost_M7_P3.pdsprj": "1d4266cfa8dc86ba8e721dacde806adc3b42c74d215edb7e07f81aa7237a29bf",
+      "cierre_completo_M7/P3_adaptive_meng_probing_completo_STC/captura_Proteus_P3.png": "41b2fe624fe4b5baf6ab0f1681067f1d53ee6e733f9e9504fa5d58181729be60",
+      "cierre_completo_M7/P3_adaptive_meng_probing_completo_STC/ESP32_mppt_po_promediado.merged.bin": "5a63d97184a3313ffd3ac2df85bf7e53a366a4cba7b765649b61814adf0940b1",
+      "cierre_completo_M7/P3_adaptive_meng_probing_completo_STC/esp32model_ESP1.log": "fc2476f1aa4b73f409ae697800537f939f2a5a300cadacca94a4e194b1dc4c14",
+      "cierre_completo_M7/P3_adaptive_meng_probing_completo_STC/etree-esp32_ESP1.log": "229d8f5bedc827dcbd89a31052ab9907d3ecdc3ff9a40d662679c50ff494c3f3",
+      "cierre_completo_M7/P3_adaptive_meng_probing_completo_STC/inicio_MCP.json": "63fdc3623985ab96e5b5c257f35aaf194baa18863be278ad9784029cf2edd276",
+      "cierre_completo_M7/P3_adaptive_meng_probing_completo_STC/main.py": "19fd59f431620ecdf45e720736d128b064587dde43074db578ad8139049fb313",
+      "cierre_completo_M7/P3_adaptive_meng_probing_completo_STC/mppt_nucleo_c_equivalente.py": "25734542f247e02a7ddbb0e83d353c1d2fdf1e91d9947ad53cf4755ab3a3965f",
+      "cierre_completo_M7/P3_adaptive_meng_probing_completo_STC/netlist_MCP.json": "77d133962bf150d60d1f2d0532afe4af42c96e648907cae1e36a374d68f2423a",
+      "cierre_completo_M7/P3_adaptive_meng_probing_completo_STC/osciloscopio_P3.png": "54ad3f473c2020af83faea573a4426271c1c5d7cb5663c85059b093478800aaa",
+      "cierre_completo_M7/P3_adaptive_meng_probing_completo_STC/PANEL_ZY50M2C.LIB": "1a7f373e52bed10eaddd260f968ec51c8395fc8fd4051cf0c8c1a8eadad75541",
+      "cierre_completo_M7/P3_adaptive_meng_probing_completo_STC/telemetria.csv": "f955b25d6c6f9d137f91034d19a418962b4d10995b3ecbb175250118ef86ea44",
+      "cierre_completo_M7/P3_adaptive_meng_probing_completo_STC/ZY50M2C-36.lib": "e0725a568b15567a049249da615019629649e4f39aca53c5b421016ff8ad57bc",
+      "cierre_completo_M7/P4_escalon_carga_20_30_20/analisis.json": "06341e002470a1e95310cb9279ed8e105bb00d667e2a0dae6a1d65ede97988a0",
+      "cierre_completo_M7/P4_escalon_carga_20_30_20/Boost_P4_escalon_carga_20_30_20.pdsprj": "d14411b260b15f21a8871c8e350fa1541f5b593974167f688e1f5b8ae537f72e",
+      "cierre_completo_M7/P4_escalon_carga_20_30_20/captura_P4_30ohm.png": "ecd0b4a847508c8f5ced0415770d89ee9ba169be01caa761702b112456b7dc89",
+      "cierre_completo_M7/P4_escalon_carga_20_30_20/captura_P4_antes.png": "a49e838c05bceb6277d115880e0aa3af53659ad25c7e88b0f20acaa74af84a12",
+      "cierre_completo_M7/P4_escalon_carga_20_30_20/captura_P4_retorno_20ohm.png": "02732e0ea586357ab47e33f94a8bff4834e116b9a3aef58ecff5198d854532f2",
+      "cierre_completo_M7/P4_escalon_carga_20_30_20/ESP32_mppt_po_promediado.merged.bin": "5fd1199201621cac512654417ac1d90588ef5c290c997ed2b4073fbf2f4aa4c6",
+      "cierre_completo_M7/P4_escalon_carga_20_30_20/esp32model_ESP4.log": "45970e4839fa6f5671fe742cada2e88b73fefc8ce17c121e4717686d598c5f7b",
+      "cierre_completo_M7/P4_escalon_carga_20_30_20/etree-esp32_ESP4.log": "2aa6b043e176859e02d82e4f4398833f9794f1cf97a5b78cbe9b8a3fb906c009",
+      "cierre_completo_M7/P4_escalon_carga_20_30_20/inicio_MCP.json": "5185705273e7513484c28ca4f574c8645e048a4586fbc4130097b126ac44a15b",
+      "cierre_completo_M7/P4_escalon_carga_20_30_20/main.py": "febfd2a454de0c01d66a81feedfda1d54c113c7b60c81209b26f96443078df16",
+      "cierre_completo_M7/P4_escalon_carga_20_30_20/mppt_nucleo_c_equivalente.py": "cee4138ff4e8407d7d146a3e6e561f6a2fc82a5b3b1b774137ac10a3eefaae25",
+      "cierre_completo_M7/P4_escalon_carga_20_30_20/netlist_MCP.json": "d41cef359bcc5f62b4087d8f241594e2628315341629db0d380fee2c37bbaa01",
+      "cierre_completo_M7/P4_escalon_carga_20_30_20/osciloscopio_P4_30ohm.png": "866b13286f144a65adc6402cbd1b9d8e7f6a4c9fd18e24470fe96a20436875b5",
+      "cierre_completo_M7/P4_escalon_carga_20_30_20/osciloscopio_P4_antes.png": "697c120287f9e68deb016a29ad160cde32544215f44603a53a02a48368af9cc2",
+      "cierre_completo_M7/P4_escalon_carga_20_30_20/osciloscopio_P4_retorno_20ohm.png": "27baecdd9b7e10af7e0c1afa2cba5a2c08ee6253a83b0185d53572699c09bb3e",
+      "cierre_completo_M7/P4_escalon_carga_20_30_20/PANEL_ZY50M2C.LIB": "1a7f373e52bed10eaddd260f968ec51c8395fc8fd4051cf0c8c1a8eadad75541",
+      "cierre_completo_M7/P4_escalon_carga_20_30_20/registro_Proteus_intermedio.json": "913542ce6d09054974742a6777d1b001a860975394c3131fb3bea8c2d112b9dd",
+      "cierre_completo_M7/P4_escalon_carga_20_30_20/registro_Proteus_transicion.json": "bb89d1953bc61b009fcf02b6980332a544edb53e58c0922887cee45a5a902e27",
+      "cierre_completo_M7/P4_escalon_carga_20_30_20/telemetria.csv": "79d7183feb0805aadb73a6f4fb1120788166051a5540045d58ced43d70c1d171",
+      "cierre_completo_M7/P4_escalon_carga_20_30_20/ZY50M2C-36.lib": "e0725a568b15567a049249da615019629649e4f39aca53c5b421016ff8ad57bc",
+      "cierre_completo_M7/P5_actualizacion_2ms/analisis.json": "1b988009ae997b5679e14a51ea8d5c593bd1255e6f49c7cdc96be3a960c5b299",
+      "cierre_completo_M7/P5_actualizacion_2ms/Boost_P5_actualizacion_2ms.pdsprj": "1d4266cfa8dc86ba8e721dacde806adc3b42c74d215edb7e07f81aa7237a29bf",
+      "cierre_completo_M7/P5_actualizacion_2ms/captura_Proteus_P5.png": "1f6b0842957db4cbd37d0629ed5daa2477f77e3bba67b53390f7f8a42730d2a6",
+      "cierre_completo_M7/P5_actualizacion_2ms/ESP32_mppt_po_promediado.merged.bin": "7194941c46706d05432c3dff5056717db497b0272b1cc382fea778d57f73de6d",
+      "cierre_completo_M7/P5_actualizacion_2ms/esp32model_ESP1.log": "cce75b565b28491cd89908010ff7bed5123a87e53974ecb0cf530054877d1c00",
+      "cierre_completo_M7/P5_actualizacion_2ms/etree-esp32_ESP1.log": "8aea243f40e6040794fa92b68396b1c2ccc14c8d12a4986f670c060aeb4874b3",
+      "cierre_completo_M7/P5_actualizacion_2ms/inicio_MCP.json": "63fdc3623985ab96e5b5c257f35aaf194baa18863be278ad9784029cf2edd276",
+      "cierre_completo_M7/P5_actualizacion_2ms/main.py": "b05883971a9170425715bb2dccc1c4c4fd7798a2c1b80ba74c7e2468dc292c4f",
+      "cierre_completo_M7/P5_actualizacion_2ms/mppt_nucleo_c_equivalente.py": "cee4138ff4e8407d7d146a3e6e561f6a2fc82a5b3b1b774137ac10a3eefaae25",
+      "cierre_completo_M7/P5_actualizacion_2ms/netlist_MCP.json": "77d133962bf150d60d1f2d0532afe4af42c96e648907cae1e36a374d68f2423a",
+      "cierre_completo_M7/P5_actualizacion_2ms/osciloscopio_P5.png": "c016727ec5d9b2cc33cb8aeff6dc2b0ea589cd7bf1375e051703df24c51d985f",
+      "cierre_completo_M7/P5_actualizacion_2ms/PANEL_ZY50M2C.LIB": "1a7f373e52bed10eaddd260f968ec51c8395fc8fd4051cf0c8c1a8eadad75541",
+      "cierre_completo_M7/P5_actualizacion_2ms/telemetria.csv": "0b3edede9bf84e9f3f634752a0c6d0306f72a40eb63a257576cadc68ef6b57b7",
+      "cierre_completo_M7/P5_actualizacion_2ms/temporizacion_final/analisis.json": "5d55d7ab6e3d4ffe05fabad4f0529490b42e7d8398dc37428d52abacf5c23502",
+      "cierre_completo_M7/P5_actualizacion_2ms/temporizacion_final/Boost_P5_Final.pdsprj": "16927ea7de827dd82be43198abf469c95c9ff710eff207e8ff5b2a8ad3fc5495",
+      "cierre_completo_M7/P5_actualizacion_2ms/temporizacion_final/captura_Proteus_P5_Final.png": "236354f21bc540e48ff8d2b7a84a9cd02098f5cf156e8126396173c9f76049f1",
+      "cierre_completo_M7/P5_actualizacion_2ms/temporizacion_final/ESP32_mppt_po_promediado.merged.bin": "05efe49aaca7f1786d3bd16be5e23c839b92a00ba7e707e99338ce197d8953f4",
+      "cierre_completo_M7/P5_actualizacion_2ms/temporizacion_final/esp32model_ESP8.log": "ef762b40e6e0137d3af06cd8174f186291301e719e1372eaffe8b0943ff22f47",
+      "cierre_completo_M7/P5_actualizacion_2ms/temporizacion_final/etree-esp32_ESP8.log": "108445656ab0510ceb57bd1c3f9425d5ce29b2841ae5ae023f701871f8d33f6e",
+      "cierre_completo_M7/P5_actualizacion_2ms/temporizacion_final/inicio_MCP.json": "5185705273e7513484c28ca4f574c8645e048a4586fbc4130097b126ac44a15b",
+      "cierre_completo_M7/P5_actualizacion_2ms/temporizacion_final/main.py": "7076a444656a17d21b75329e2055a69c71134c85456b587205bbe4bb67af8ba6",
+      "cierre_completo_M7/P5_actualizacion_2ms/temporizacion_final/mppt_nucleo_c_equivalente.py": "cee4138ff4e8407d7d146a3e6e561f6a2fc82a5b3b1b774137ac10a3eefaae25",
+      "cierre_completo_M7/P5_actualizacion_2ms/temporizacion_final/netlist_MCP.json": "18a57db9c4115cc54cd3ead6f6054f835d3803828d0e74562726ca4b9034ba34",
+      "cierre_completo_M7/P5_actualizacion_2ms/temporizacion_final/osciloscopio_P5_Final.png": "d97c0596d0bea264b0460f09c3cd417bb185a6b2fce88bd1779c06c63c5a7c7a",
+      "cierre_completo_M7/P5_actualizacion_2ms/temporizacion_final/PANEL_ZY50M2C.LIB": "1a7f373e52bed10eaddd260f968ec51c8395fc8fd4051cf0c8c1a8eadad75541",
+      "cierre_completo_M7/P5_actualizacion_2ms/temporizacion_final/preparacion.json": "83838821ae185c73aa4e5383231c76de1fc83b92ed7e749f58affa949d8ca481",
+      "cierre_completo_M7/P5_actualizacion_2ms/temporizacion_final/registro_intermedio.json": "21f09b83a4d8b4299d31d3240a0b8bea3a5c1ac84e235140597cd7e6f658e023",
+      "cierre_completo_M7/P5_actualizacion_2ms/temporizacion_final/telemetria.csv": "625efb8606ccba498b1ec3cf694ee2e74b1265f3121a642b6b23e95c61d829e4",
+      "cierre_completo_M7/P5_actualizacion_2ms/temporizacion_final/ZY50M2C-36.lib": "e0725a568b15567a049249da615019629649e4f39aca53c5b421016ff8ad57bc",
+      "cierre_completo_M7/P5_actualizacion_2ms/temporizacion_icount1/analisis.json": "00fb414657e14a86b8ae6de0932d02adde4feaf9928a818229e0f5552bf3c5ae",
+      "cierre_completo_M7/P5_actualizacion_2ms/temporizacion_icount1/Boost_P5_IC1.pdsprj": "6cc86c961c645271dc5b02e587d29be6f80ae605f81e051873b4ac126633b9cd",
+      "cierre_completo_M7/P5_actualizacion_2ms/temporizacion_icount1/configuracion_emulacion.json": "81e9b7e205213c0bdc0f24af17e3006a887bb38a627e5d29cf4a82c04b709bb0",
+      "cierre_completo_M7/P5_actualizacion_2ms/temporizacion_icount1/ESP32_mppt_po_promediado.merged.bin": "afb88357a5ff981b47aa92a3dc35d6020861c07e7b4026e7985c9e414a20a2f7",
+      "cierre_completo_M7/P5_actualizacion_2ms/temporizacion_icount1/esp32model_ESP7.log": "0a968d646554e0cc4b3661d3d7102409baa345a0747f50caaf133965d859a15e",
+      "cierre_completo_M7/P5_actualizacion_2ms/temporizacion_icount1/etree-esp32_ESP7.log": "de653e7f78497c0883cc57fd51aa73f0b6a7e08f89917368b700db41b849f3fd",
+      "cierre_completo_M7/P5_actualizacion_2ms/temporizacion_icount1/inicio_MCP.json": "5185705273e7513484c28ca4f574c8645e048a4586fbc4130097b126ac44a15b",
+      "cierre_completo_M7/P5_actualizacion_2ms/temporizacion_icount1/main.py": "649d191040359c661562043c29f79be839577f01a5fcba60e5d67ae853b31ecc",
+      "cierre_completo_M7/P5_actualizacion_2ms/temporizacion_icount1/mppt_nucleo_c_equivalente.py": "cee4138ff4e8407d7d146a3e6e561f6a2fc82a5b3b1b774137ac10a3eefaae25",
+      "cierre_completo_M7/P5_actualizacion_2ms/temporizacion_icount1/netlist_MCP.json": "b7b0a33fa4bc75d0bb648f0c6e35abab75176acec11d5015fc56f235702bc010",
+      "cierre_completo_M7/P5_actualizacion_2ms/temporizacion_icount1/PANEL_ZY50M2C.LIB": "1a7f373e52bed10eaddd260f968ec51c8395fc8fd4051cf0c8c1a8eadad75541",
+      "cierre_completo_M7/P5_actualizacion_2ms/temporizacion_icount1/registro_intermedio.json": "76bdc1cf4cd15e369b3d36aace7a06f455df661d0b92451c9e3fdd349240e254",
+      "cierre_completo_M7/P5_actualizacion_2ms/temporizacion_icount1/telemetria.csv": "231fcaba5a848b7ab4753a15acbc10c002be866ba865757a34052cce0303fcb8",
+      "cierre_completo_M7/P5_actualizacion_2ms/temporizacion_icount1/ZY50M2C-36.lib": "e0725a568b15567a049249da615019629649e4f39aca53c5b421016ff8ad57bc",
+      "cierre_completo_M7/P5_actualizacion_2ms/temporizacion_mejorada/analisis.json": "8d9b42081c27a8a3821ea62877b6615b3b55d8432ebb9186740644a8d0ce680f",
+      "cierre_completo_M7/P5_actualizacion_2ms/temporizacion_mejorada/Boost_P5_GC.pdsprj": "be9e6d2dba496c1b13858ca3dbc56d808f6110a5ae6ea1cf949e65660a176f0d",
+      "cierre_completo_M7/P5_actualizacion_2ms/temporizacion_mejorada/ESP32_mppt_po_promediado.merged.bin": "afb88357a5ff981b47aa92a3dc35d6020861c07e7b4026e7985c9e414a20a2f7",
+      "cierre_completo_M7/P5_actualizacion_2ms/temporizacion_mejorada/esp32model_ESP5.log": "95ffc7c05fd8aeb31bfd61d5f67a5179d7896ee4eec49a01ba046c75d5707e55",
+      "cierre_completo_M7/P5_actualizacion_2ms/temporizacion_mejorada/etree-esp32_ESP5.log": "81ba0ac0be44b55af26892f877ec58023e8637e4fb84bb32c8cfa490c1c2989f",
+      "cierre_completo_M7/P5_actualizacion_2ms/temporizacion_mejorada/inicio_MCP.json": "5185705273e7513484c28ca4f574c8645e048a4586fbc4130097b126ac44a15b",
+      "cierre_completo_M7/P5_actualizacion_2ms/temporizacion_mejorada/main.py": "649d191040359c661562043c29f79be839577f01a5fcba60e5d67ae853b31ecc",
+      "cierre_completo_M7/P5_actualizacion_2ms/temporizacion_mejorada/mppt_nucleo_c_equivalente.py": "cee4138ff4e8407d7d146a3e6e561f6a2fc82a5b3b1b774137ac10a3eefaae25",
+      "cierre_completo_M7/P5_actualizacion_2ms/temporizacion_mejorada/netlist_MCP.json": "3c731167c149c12d36e190e412b86e97c0e2e82b22c7bc716cb97c30d3332cca",
+      "cierre_completo_M7/P5_actualizacion_2ms/temporizacion_mejorada/PANEL_ZY50M2C.LIB": "1a7f373e52bed10eaddd260f968ec51c8395fc8fd4051cf0c8c1a8eadad75541",
+      "cierre_completo_M7/P5_actualizacion_2ms/temporizacion_mejorada/preparacion.json": "6d1d6409fc7442a455c27d527f07524905342c930201a4f962881806d3530756",
+      "cierre_completo_M7/P5_actualizacion_2ms/temporizacion_mejorada/telemetria.csv": "ae82942dc88ef91fb6389a0aa9b6ddd7c8032535ab2a1f6f33c8ade99b64149e",
+      "cierre_completo_M7/P5_actualizacion_2ms/temporizacion_mejorada/ZY50M2C-36.lib": "e0725a568b15567a049249da615019629649e4f39aca53c5b421016ff8ad57bc",
+      "cierre_completo_M7/P5_actualizacion_2ms/ZY50M2C-36.lib": "e0725a568b15567a049249da615019629649e4f39aca53c5b421016ff8ad57bc",
+      "cierre_completo_M7/P6_sombreado_parcial_PSC/analisis.json": "3934f137d1ba595b44c5d3a69f71f7254cc5a90e998c7498363d2497ea65bf32",
+      "cierre_completo_M7/P6_sombreado_parcial_PSC/Boost_P6_sombreado_parcial_PSC.pdsprj": "1da4b5fde05ac49c0a9ac60733565d4eafa97426b432e784193ba5553d26ff25",
+      "cierre_completo_M7/P6_sombreado_parcial_PSC/captura_P6_exploracion.png": "e5ea2ff47fa3ff1a8bae15473e7d4939871c4cbd23c3535a9046b8a5fdacc164",
+      "cierre_completo_M7/P6_sombreado_parcial_PSC/captura_P6_maximo_local.png": "2014c4d9c82017fcec65e1d511dd523661ab50367d69754899aa5dd17a73902e",
+      "cierre_completo_M7/P6_sombreado_parcial_PSC/captura_P6_retencion_estado3.png": "ec268cd77213c93b8b4074a5ff26e8b757fd9503ed835316fa3f6cdf31153888",
+      "cierre_completo_M7/P6_sombreado_parcial_PSC/captura_Proteus_P6.png": "840e7b7db32fe73f316a412e087141d168b5336d094189499c7daab7ab731f97",
+      "cierre_completo_M7/P6_sombreado_parcial_PSC/ESP32_mppt_po_promediado.merged.bin": "d9ea51d4dc47623c325f5b84e4b736a2dc439f13abababfa706bdd5db02749e5",
+      "cierre_completo_M7/P6_sombreado_parcial_PSC/esp32model_ESP6.log": "c7212511c728fde06a76b479a33deec2f8dab032adec75311a3a56e3fdda5f56",
+      "cierre_completo_M7/P6_sombreado_parcial_PSC/etree-esp32_ESP6.log": "d318289854fe630a091e232d795bd73cccf9d61e24e05029ebabe3a1a9bea239",
+      "cierre_completo_M7/P6_sombreado_parcial_PSC/inicio_MCP.json": "5185705273e7513484c28ca4f574c8645e048a4586fbc4130097b126ac44a15b",
+      "cierre_completo_M7/P6_sombreado_parcial_PSC/main.py": "9cf49406f09d64db32d18471225fc875d13168394646ce34cbc921168497785f",
+      "cierre_completo_M7/P6_sombreado_parcial_PSC/mppt_nucleo_c_equivalente.py": "cee4138ff4e8407d7d146a3e6e561f6a2fc82a5b3b1b774137ac10a3eefaae25",
+      "cierre_completo_M7/P6_sombreado_parcial_PSC/netlist_MCP.json": "b2b995b03ea2bb38042c8ae2f1a7d9ea6a83e8c6767cf943baeec811529f7697",
+      "cierre_completo_M7/P6_sombreado_parcial_PSC/osciloscopio_P6.png": "00633073061d378c9b1c069d3fb682c3723bbe2e4f32bde43e674fb37b9bd144",
+      "cierre_completo_M7/P6_sombreado_parcial_PSC/PANEL_ZY50M2C.LIB": "1a7f373e52bed10eaddd260f968ec51c8395fc8fd4051cf0c8c1a8eadad75541",
+      "cierre_completo_M7/P6_sombreado_parcial_PSC/telemetria.csv": "83cfa5cdb6714a4e9468fadc9a1cac85868876aa2bbf57ad34a3837c627d3d49",
+      "cierre_completo_M7/P6_sombreado_parcial_PSC/ZY50M2C-36.lib": "3b505856cdf25873f03555c2fa3d6f4b59dc7d3d2d83d5f1efb3ab7dc67d5be9",
+      "cierre_completo_M7/P6_sombreado_parcial_PSC/ZY50M2C_3G_PSC.lib": "3b505856cdf25873f03555c2fa3d6f4b59dc7d3d2d83d5f1efb3ab7dc67d5be9",
+      "cierre_completo_M7/P6_sombreado_parcial_PSC/ZY50M2C_STC_base.lib": "e0725a568b15567a049249da615019629649e4f39aca53c5b421016ff8ad57bc",
+      "cierre_completo_M7/preparacion_pruebas.json": "2af7506d58ec85a600c1f70855c8bb4178260ba3bb87112b00a4ef03bf9cc020",
+      "cierre_completo_M7/preparar_planta_y_carga.py": "83c265fa7e420f179abbf16b47b1adb1412a6e5a71a93f3f17d3be6140a67cd0",
+      "cierre_completo_M7/preparar_pruebas.py": "9ca30a884c8fa4fff7115efd6903f21d7e7a3a5f80510e1087758d7787032fd5",
+      "cierre_completo_M7/procedencia_figuras.json": "ecc1cdb3d1c1e97ba90ee45cb21fdee9857f76fd533b9526425e8ddb11f41f6f",
+      "cierre_completo_M7/procedencia_portado.json": "016f750aa7740d380cbf809def5afd8ed704716bf769917beabff5c2fec11d22",
+      "cierre_completo_M7/Proteus_M7_Ciclo_Carga.pdf": "28a372acd82be8510408750b281db9293478efd0e6149b3a3ce9df4fbedb8d6f",
+      "cierre_completo_M7/Proteus_M7_Ciclo_Carga.png": "71ee415b8bf7326408826da7f6f7e928f3a58f0220e519af7c87085391db5879",
+      "cierre_completo_M7/Proteus_M7_Sombreado_Parcial.pdf": "61c81af1d5e654d2a58637dde67259b090c31a8d3a77637e7c5f283b107abd36",
+      "cierre_completo_M7/Proteus_M7_Sombreado_Parcial.png": "94db784347991b70bbf32e4c55188419907ef454e5cde9e06f4549066ad401f6",
+      "cierre_completo_M7/README.md": "4baca414574fb56fcc0c49231b43410dcf933839fea0ea6f907d34941d3d10b3",
+      "cierre_completo_M7/referencia_c_proceso.py": "8678a7bd2c004ab7198e6d19fff4be3e5d86938957d3556299a94a6e425e3182",
+      "cierre_completo_M7/referencias_instancias.json": "dbae9bc884b5ad27c6e63c1a453b622b6399fc34dbb8438600558fe50fa636d3",
+      "cierre_completo_M7/resultados_pruebas_Proteus.json": "e64218fd0415287f4af8f90f2793f9dcb17fb9d7a211d70d4499b32a6cf1e8b2",
+      "cierre_completo_M7/verificar_cotejo_archivado.py": "41c9883baee794a78f45fc023a3fd5bef1d5d9a2456c4d742aaf2863948a9fee"
+    },
+    "alcance": "Tres reglas C equivalentes cotejadas en CPython y pruebas electrónicas P1-P6; cadencia QEMU y aritmética del intérprete no certifican WCET ni velocidad física ESP32-S3."
   }
 }

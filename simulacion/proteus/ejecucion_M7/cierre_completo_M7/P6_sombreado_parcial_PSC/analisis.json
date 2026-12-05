@@ -1,0 +1,74 @@
+{
+  "ejecutada": true,
+  "n_tramas": 68,
+  "t_ms": [
+    17.997,
+    1357.998
+  ],
+  "estados": {
+    "0": 1,
+    "4": 14,
+    "3": 49,
+    "1": 2,
+    "2": 2
+  },
+  "eventos_sondeo_max": 1,
+  "retencion_tramas": 49,
+  "periodo_actualizacion_us": [
+    1115,
+    2886
+  ],
+  "compute_max_us": 2192,
+  "status": {
+    "0": 68
+  },
+  "arranque_comun_58_278ms": {
+    "n": 12,
+    "disponible": true,
+    "t_ms": [
+      57.999,
+      277.999
+    ],
+    "P_media_integrada_W": 12.305625163227273,
+    "P_min_W": 11.44365,
+    "P_max_W": 12.48374,
+    "P_desv_W": 0.29353119204874223,
+    "V_pv_V": 12.8695575,
+    "I_pv_A": 0.9578166666666666,
+    "duty_applied": 0.11896229750000001
+  },
+  "regimen_comun_218_278ms": {
+    "n": 4,
+    "disponible": true,
+    "t_ms": [
+      217.998,
+      277.999
+    ],
+    "P_media_integrada_W": 12.463018347527541,
+    "P_min_W": 12.46127,
+    "P_max_W": 12.46396,
+    "P_desv_W": 0.0011394159688188207,
+    "V_pv_V": 12.946135,
+    "I_pv_A": 0.9627,
+    "duty_applied": 0.130678395
+  },
+  "ultimos_100ms": {
+    "n": 6,
+    "disponible": true,
+    "t_ms": [
+      1257.998,
+      1357.998
+    ],
+    "P_media_integrada_W": 14.84735189045,
+    "P_min_W": 14.83856,
+    "P_max_W": 14.85836,
+    "P_desv_W": 0.006315053443954155,
+    "V_pv_V": 5.5230733333333335,
+    "I_pv_A": 2.6881333333333335,
+    "duty_applied": 0.62834552
+  },
+  "sha256_log": "c7212511c728fde06a76b479a33deec2f8dab032adec75311a3a56e3fdda5f56",
+  "sha256_csv": "83cfa5cdb6714a4e9468fadc9a1cac85868876aa2bbf57ad34a3837c627d3d49",
+  "referencia_STC_50W_aplicable": false,
+  "alcance": "Potencia UART del modelo de tres grupos bajo [1000,350,100] W/m2; no dividir por la referencia STC de 50 W."
+}

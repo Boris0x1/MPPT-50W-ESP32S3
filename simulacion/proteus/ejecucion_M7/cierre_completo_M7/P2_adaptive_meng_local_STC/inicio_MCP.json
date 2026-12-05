@@ -1,0 +1,13 @@
+{
+  "tool": "sim_start",
+  "error": false,
+  "result": [
+    {
+      "ok": true,
+      "status": {
+        "state": "running",
+        "simulation_seconds": null
+      }
+    }
+  ]
+}

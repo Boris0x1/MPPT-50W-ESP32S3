@@ -1,0 +1,22 @@
+{
+  "P4_escalon_carga_20_30_20": {
+    "referencia_ESP32": "ESP4",
+    "cambio": "Solo designador, igual longitud; conectividad conservada por ID de instancia",
+    "reemplazos": {
+      "ROOT.DSN": 1,
+      "ROOT.CDB": 2
+    },
+    "SHA256_antes": "68e9a83a5c7281ab405314a9473380c2bcea493ef5d19d949c4f236db9251bf2",
+    "SHA256_despues": "d14411b260b15f21a8871c8e350fa1541f5b593974167f688e1f5b8ae537f72e"
+  },
+  "P6_sombreado_parcial_PSC": {
+    "referencia_ESP32": "ESP6",
+    "cambio": "Solo designador, igual longitud; conectividad conservada por ID de instancia",
+    "reemplazos": {
+      "ROOT.DSN": 1,
+      "ROOT.CDB": 2
+    },
+    "SHA256_antes": "1d4266cfa8dc86ba8e721dacde806adc3b42c74d215edb7e07f81aa7237a29bf",
+    "SHA256_despues": "1da4b5fde05ac49c0a9ac60733565d4eafa97426b432e784193ba5553d26ff25"
+  }
+}

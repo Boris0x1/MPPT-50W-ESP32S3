@@ -1,0 +1,24 @@
+{
+  "fuentes_SHA256": {
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_unificado_50w.c": "992bc18eb9ab85a80df59dcded676805b8a57f78ccdbcc87d33ff72577908f3a",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_extendido_50w.c": "aa389b6b40a530183e58210bc89857c81514ac617d2e02c009be0a1ee196fdb1",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_combinacion_mejorada_50w.c": "23877ed6cc593f22b62ca34ee4f2be02c59dd1c6a7df125cf9e9e4068c0054b6",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference.c": "ee92d3389bc98709bb949306e1afdaa57189ec10c791977356b08dee4ad69daa",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference_initialize.c": "db1f355acac41bdee40f5498016d17f083fc323f664af6ac256435296ab5e25e",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference_types.h": "d4a90ed7edf651203a355f15d470c02798644dd3d77262047e87e03949b41a3f"
+  },
+  "funciones_traducidas": [
+    "localArticle_init",
+    "quietWindow",
+    "fastLocal_init",
+    "fastRule_init",
+    "fastRule",
+    "b_fastRule_init",
+    "c_mppt_combinacion_mejorada_50w",
+    "mppt_combinacion_mejorada_50w",
+    "mppt_reference",
+    "mppt_reference_initialize"
+  ],
+  "modulo_sha256": "cee4138ff4e8407d7d146a3e6e561f6a2fc82a5b3b1b774137ac10a3eefaae25",
+  "significado": "Traducción C, índices enteros del anillo como quiet_window.c y emisor native MicroPython solo en quietWindow; cotejo independiente obligatorio"
+}

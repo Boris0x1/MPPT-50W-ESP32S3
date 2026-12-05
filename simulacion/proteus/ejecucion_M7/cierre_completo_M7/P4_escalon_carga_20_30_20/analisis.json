@@ -1,0 +1,125 @@
+{
+  "ejecutada": true,
+  "n_tramas": 71,
+  "t_ms": [
+    17.998,
+    1417.997
+  ],
+  "estados": {
+    "0": 1,
+    "4": 13,
+    "3": 51,
+    "5": 6
+  },
+  "eventos_sondeo_max": 0,
+  "retencion_tramas": 51,
+  "periodo_actualizacion_us": [
+    1111,
+    2890
+  ],
+  "compute_max_us": 1892,
+  "status": {
+    "0": 71
+  },
+  "arranque_comun_58_278ms": {
+    "n": 12,
+    "disponible": true,
+    "t_ms": [
+      57.998,
+      277.998
+    ],
+    "P_media_integrada_W": 49.93503214784091,
+    "eta_energetica_modelo_pct": 99.85673092274573,
+    "P_min_W": 49.71958,
+    "P_max_W": 50.01378,
+    "P_desv_W": 0.06940520091382793,
+    "V_pv_V": 18.353710833333334,
+    "I_pv_A": 2.720883333333333,
+    "duty_applied": 0.3621050833333333
+  },
+  "regimen_comun_218_278ms": {
+    "n": 4,
+    "disponible": true,
+    "t_ms": [
+      217.998,
+      277.998
+    ],
+    "P_media_integrada_W": 49.955183240916675,
+    "eta_energetica_modelo_pct": 99.8970277282651,
+    "P_min_W": 49.94964,
+    "P_max_W": 49.96073,
+    "P_desv_W": 0.004027967074094719,
+    "V_pv_V": 18.3719575,
+    "I_pv_A": 2.71915,
+    "duty_applied": 0.36202608
+  },
+  "ultimos_100ms": {
+    "n": 6,
+    "disponible": true,
+    "t_ms": [
+      1317.997,
+      1417.997
+    ],
+    "P_media_integrada_W": 50.001674890050005,
+    "eta_energetica_modelo_pct": 99.9899986125917,
+    "P_min_W": 49.97931,
+    "P_max_W": 50.01962,
+    "P_desv_W": 0.01252618812284538,
+    "V_pv_V": 18.2887,
+    "I_pv_A": 2.734,
+    "duty_applied": 0.36512536
+  },
+  "sha256_log": "45970e4839fa6f5671fe742cada2e88b73fefc8ce17c121e4717686d598c5f7b",
+  "sha256_csv": "79d7183feb0805aadb73a6f4fb1120788166051a5540045d58ced43d70c1d171",
+  "ciclo_carga": {
+    "antes_20ohm": {
+      "n": 5,
+      "disponible": true,
+      "t_ms": [
+        477.998,
+        557.999
+      ],
+      "P_media_integrada_W": 49.94552254846815,
+      "eta_energetica_modelo_pct": 99.87770892291209,
+      "P_min_W": 49.92418,
+      "P_max_W": 49.95703,
+      "P_desv_W": 0.012024324346923576,
+      "V_pv_V": 18.370332,
+      "I_pv_A": 2.7186399999999997,
+      "duty_applied": 0.36202608
+    },
+    "carga_30ohm": {
+      "n": 10,
+      "disponible": true,
+      "t_ms": [
+        877.997,
+        1057.998
+      ],
+      "P_media_integrada_W": 50.00579343273093,
+      "eta_energetica_modelo_pct": 99.99823459824333,
+      "P_min_W": 49.97966,
+      "P_max_W": 50.03101,
+      "P_desv_W": 0.014603660123407216,
+      "V_pv_V": 18.274417,
+      "I_pv_A": 2.73634,
+      "duty_applied": 0.467908
+    },
+    "retorno_20ohm": {
+      "n": 7,
+      "disponible": true,
+      "t_ms": [
+        1297.997,
+        1417.997
+      ],
+      "P_media_integrada_W": 50.00099907504167,
+      "eta_energetica_modelo_pct": 99.98864716302738,
+      "P_min_W": 49.97931,
+      "P_max_W": 50.01962,
+      "P_desv_W": 0.011596996972299795,
+      "V_pv_V": 18.2887,
+      "I_pv_A": 2.734,
+      "duty_applied": 0.36512536
+    },
+    "nota": "Ventanas alejadas de bordes 1.2 y 1.7 s; reloj externo de recepción UART, no instante exacto de adquisición."
+  }
+}

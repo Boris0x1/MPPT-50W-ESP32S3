@@ -1,0 +1,13 @@
+{
+  "tool": "sim_pause",
+  "error": false,
+  "result": [
+    {
+      "ok": true,
+      "status": {
+        "state": "paused",
+        "simulation_seconds": null
+      }
+    }
+  ]
+}

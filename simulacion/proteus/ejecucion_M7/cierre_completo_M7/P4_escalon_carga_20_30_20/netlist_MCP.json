@@ -1,0 +1,1031 @@
+{
+  "parts": {
+    "$IOSCILLOSCOPE#000D": {
+      "device": "$IOSCILLOSCOPE",
+      "value": "",
+      "properties": {
+        "CHAACDC": "1",
+        "CHAINV": "FALSE",
+        "CHAPOS": "120",
+        "CHASUM": "FALSE",
+        "CHAVAL": "5.",
+        "CHBACDC": "1",
+        "CHBINV": "FALSE",
+        "CHBPOS": "40",
+        "CHBVAL": "5.",
+        "CHCACDC": "1",
+        "CHCINV": "FALSE",
+        "CHCPOS": "-302",
+        "CHCSUM": "FALSE",
+        "CHCVAL": "5.",
+        "CHDACDC": "1",
+        "CHDINV": "FALSE",
+        "CHDPOS": "-120",
+        "CHDVAL": "5.",
+        "EID": "E",
+        "HORIZPOS": "0",
+        "HORIZSRC": "0",
+        "HORIZVAL": "1.9999999999999999e-006",
+        "MODDLL": "DSO.DLL",
+        "PACKAGE": "NULL",
+        "TRIGACDC": "1",
+        "TRIGAUTO": "TRUE",
+        "TRIGCURSORS": "TRUE",
+        "TRIGDELAY": "0",
+        "TRIGEDGE": "0",
+        "TRIGLEVEL": "12",
+        "TRIGONESHOT": "FALSE",
+        "TRIGSRC": "1"
+      }
+    },
+    "$IVIRTUAL TERMINAL#000E": {
+      "device": "$IVIRTUAL TERMINAL",
+      "value": "",
+      "properties": {
+        "BAUDRATE": "115200",
+        "CTLPOL": "0",
+        "DATABITS": "8",
+        "EID": "F",
+        "MODDLL": "VTERM.DLL",
+        "PACKAGE": "NULL",
+        "PARITY": "NONE",
+        "SIGPOL": "0",
+        "STOPBITS": "1",
+        "TRACE": "1",
+        "XONXOFF": "0"
+      }
+    },
+    "C1": {
+      "device": "CAPACITOR",
+      "value": "1000uF",
+      "properties": {
+        "EID": "B"
+      }
+    },
+    "C2": {
+      "device": "CAPACITOR",
+      "value": "110uF",
+      "properties": {
+        "EID": "4"
+      }
+    },
+    "D1": {
+      "device": "6TQ045",
+      "value": "6TQ045",
+      "properties": {
+        "EID": "A",
+        "PACKAGE": "DO220",
+        "SPICELIB": "IRDIODE",
+        "SPICEMODEL": "6tq045"
+      }
+    },
+    "ESP4": {
+      "device": "ESP32 DEVKIT C",
+      "value": "ESP32 DEVKIT C",
+      "properties": {
+        "ADCFS": "3.3",
+        "BLEPC": "0",
+        "BTPORT": "1235",
+        "CLOCK": "NONE",
+        "DEVELOPER": "USMAN",
+        "DISTRIBUTION": "ELECTRONICSTREE.COM",
+        "EID": "10",
+        "ESPNOWPORT": "1234",
+        "ICOUNT": "2",
+        "ITFMOD": "ESP32",
+        "LOGUART": "1",
+        "MODDLL": "ESP32DevKitCv4.DLL",
+        "PACKAGE": "NULL",
+        "PHONE": "0",
+        "POWERCHECK": "1",
+        "PROGRAM": "ESP32_mppt_po_promediado.merged.bin",
+        "SLICE_US": "10",
+        "TRACE": "2",
+        "WIFI": "NO",
+        "WIFIPORT": "0",
+        "WIFISSID": "ELECTRONICSTREE.COM"
+      }
+    },
+    "L1": {
+      "device": "INDUCTOR",
+      "value": "220uH",
+      "properties": {
+        "EID": "3"
+      }
+    },
+    "PV1": {
+      "device": "ZY50M2C-36",
+      "value": "ZY50M2C-36",
+      "properties": {
+        "EID": "1",
+        "SPICEFILE": "ZY50M2C-36.lib",
+        "SPICEMODEL": "ZY50M2C36",
+        "SPICEPINS": "K,A"
+      }
+    },
+    "Q1": {
+      "device": "IRF540N",
+      "value": "IRF540N",
+      "properties": {
+        "EID": "2",
+        "PACKAGE": "TO220",
+        "SPICELIB": "IRPOWER",
+        "SPICEMODEL": "irf540n",
+        "SPICEPINS": "D,G,S"
+      }
+    },
+    "R1": {
+      "device": "RESISTOR",
+      "value": "60R",
+      "properties": {
+        "EID": "7"
+      }
+    },
+    "R2": {
+      "device": "10WATT1R",
+      "value": "10R",
+      "properties": {
+        "EID": "6",
+        "PACKAGE": "RES180",
+        "PRIMTYPE": "RESISTOR"
+      }
+    },
+    "R3": {
+      "device": "RESISTOR",
+      "value": "0.05R",
+      "properties": {
+        "EID": "8"
+      }
+    },
+    "R4": {
+      "device": "RESISTOR",
+      "value": "4.7k",
+      "properties": {
+        "EID": "9"
+      }
+    },
+    "R5": {
+      "device": "RESISTOR",
+      "value": "4.7k",
+      "properties": {
+        "EID": "D"
+      }
+    },
+    "S1": {
+      "device": "VCR",
+      "value": "VCR",
+      "properties": {
+        "EID": "11",
+        "ROFF": "30",
+        "RON": "60",
+        "VOFF": "0",
+        "VON": "5"
+      }
+    },
+    "U1": {
+      "device": "IR2101",
+      "value": "IR2101",
+      "properties": {
+        "EID": "5",
+        "PACKAGE": "DIL08"
+      }
+    },
+    "U2": {
+      "device": "INA219AID",
+      "value": "INA219AID",
+      "properties": {
+        "EID": "C",
+        "ITFMOD": "INA219ITF",
+        "PACKAGE": "SOIC127P600X175-8",
+        "TRACE": "1",
+        "TRACE_RD": "1",
+        "TRACE_WR": "1"
+      }
+    }
+  },
+  "nets": [
+    {
+      "name": "#00001",
+      "pins": [
+        {
+          "ref": "Q1",
+          "kind": "PS",
+          "pin": "D"
+        },
+        {
+          "ref": "D1",
+          "kind": "PS",
+          "pin": "A"
+        },
+        {
+          "ref": "L1",
+          "kind": "PS",
+          "pin": "1"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00002",
+      "pins": [
+        {
+          "ref": "Q1",
+          "kind": "PS",
+          "pin": "G"
+        },
+        {
+          "ref": "R2",
+          "kind": "PS",
+          "pin": "2"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00003",
+      "pins": [
+        {
+          "ref": "L1",
+          "kind": "PS",
+          "pin": "2"
+        },
+        {
+          "ref": "C1",
+          "kind": "PS",
+          "pin": "1"
+        },
+        {
+          "ref": "U2",
+          "kind": "PS",
+          "pin": "IN-"
+        },
+        {
+          "ref": "R3",
+          "kind": "PS",
+          "pin": "2"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00004",
+      "pins": [
+        {
+          "ref": "C2",
+          "kind": "PS",
+          "pin": "1"
+        },
+        {
+          "ref": "D1",
+          "kind": "PS",
+          "pin": "K"
+        },
+        {
+          "ref": "$IOSCILLOSCOPE#000D",
+          "kind": "IP",
+          "pin": "C"
+        },
+        {
+          "ref": "R1",
+          "kind": "PS",
+          "pin": "1"
+        },
+        {
+          "ref": "S1",
+          "kind": "PS",
+          "pin": "+"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00005",
+      "pins": [
+        {
+          "ref": "PV1",
+          "kind": "PS",
+          "pin": "K"
+        },
+        {
+          "ref": "U2",
+          "kind": "PS",
+          "pin": "IN+"
+        },
+        {
+          "ref": "R3",
+          "kind": "PS",
+          "pin": "1"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00006",
+      "pins": [
+        {
+          "ref": "ESP4",
+          "kind": "PP",
+          "pin": "GND2"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00008",
+      "pins": [
+        {
+          "ref": "ESP4",
+          "kind": "IO",
+          "pin": "IO0"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00009",
+      "pins": [
+        {
+          "ref": "ESP4",
+          "kind": "IO",
+          "pin": "IO15"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00010",
+      "pins": [
+        {
+          "ref": "ESP4",
+          "kind": "IO",
+          "pin": "IO16"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00011",
+      "pins": [
+        {
+          "ref": "ESP4",
+          "kind": "IO",
+          "pin": "IO17"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00012",
+      "pins": [
+        {
+          "ref": "ESP4",
+          "kind": "IO",
+          "pin": "IO18"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00013",
+      "pins": [
+        {
+          "ref": "ESP4",
+          "kind": "IO",
+          "pin": "IO19"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00014",
+      "pins": [
+        {
+          "ref": "ESP4",
+          "kind": "IO",
+          "pin": "IO2"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00015",
+      "pins": [
+        {
+          "ref": "ESP4",
+          "kind": "IO",
+          "pin": "IO21"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00016",
+      "pins": [
+        {
+          "ref": "ESP4",
+          "kind": "IO",
+          "pin": "IO22"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00017",
+      "pins": [
+        {
+          "ref": "ESP4",
+          "kind": "IO",
+          "pin": "IO23"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00018",
+      "pins": [
+        {
+          "ref": "ESP4",
+          "kind": "IO",
+          "pin": "IO4"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00019",
+      "pins": [
+        {
+          "ref": "ESP4",
+          "kind": "IO",
+          "pin": "IO5"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00020",
+      "pins": [
+        {
+          "ref": "ESP4",
+          "kind": "IP",
+          "pin": "RX0"
+        },
+        {
+          "ref": "$IVIRTUAL TERMINAL#000E",
+          "kind": "OP",
+          "pin": "TXD"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00021",
+      "pins": [
+        {
+          "ref": "ESP4",
+          "kind": "IO",
+          "pin": "SD0"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00022",
+      "pins": [
+        {
+          "ref": "ESP4",
+          "kind": "IO",
+          "pin": "SD1"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00023",
+      "pins": [
+        {
+          "ref": "ESP4",
+          "kind": "OP",
+          "pin": "TX0"
+        },
+        {
+          "ref": "$IVIRTUAL TERMINAL#000E",
+          "kind": "IP",
+          "pin": "RXD"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00024",
+      "pins": [
+        {
+          "ref": "ESP4",
+          "kind": "IP",
+          "pin": "CLK"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00025",
+      "pins": [
+        {
+          "ref": "ESP4",
+          "kind": "PP",
+          "pin": "3V3"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00026",
+      "pins": [
+        {
+          "ref": "ESP4",
+          "kind": "IO",
+          "pin": "CMD"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00027",
+      "pins": [
+        {
+          "ref": "ESP4",
+          "kind": "IP",
+          "pin": "EN"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00029",
+      "pins": [
+        {
+          "ref": "ESP4",
+          "kind": "PP",
+          "pin": "GND1"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00030",
+      "pins": [
+        {
+          "ref": "ESP4",
+          "kind": "IO",
+          "pin": "IO12"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00031",
+      "pins": [
+        {
+          "ref": "ESP4",
+          "kind": "IO",
+          "pin": "IO13"
+        },
+        {
+          "ref": "U1",
+          "kind": "IP",
+          "pin": "LIN"
+        },
+        {
+          "ref": "$IOSCILLOSCOPE#000D",
+          "kind": "IP",
+          "pin": "B"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00032",
+      "pins": [
+        {
+          "ref": "ESP4",
+          "kind": "IO",
+          "pin": "IO14"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00033",
+      "pins": [
+        {
+          "ref": "ESP4",
+          "kind": "IO",
+          "pin": "IO25"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00034",
+      "pins": [
+        {
+          "ref": "ESP4",
+          "kind": "IO",
+          "pin": "IO26"
+        },
+        {
+          "ref": "U2",
+          "kind": "IO",
+          "pin": "SDA"
+        },
+        {
+          "ref": "R5",
+          "kind": "PS",
+          "pin": "2"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00035",
+      "pins": [
+        {
+          "ref": "ESP4",
+          "kind": "IO",
+          "pin": "IO27"
+        },
+        {
+          "ref": "U2",
+          "kind": "IP",
+          "pin": "SCL"
+        },
+        {
+          "ref": "R4",
+          "kind": "PS",
+          "pin": "2"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00036",
+      "pins": [
+        {
+          "ref": "ESP4",
+          "kind": "IO",
+          "pin": "IO32"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00037",
+      "pins": [
+        {
+          "ref": "ESP4",
+          "kind": "IO",
+          "pin": "IO33"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00038",
+      "pins": [
+        {
+          "ref": "ESP4",
+          "kind": "IO",
+          "pin": "IO34"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00039",
+      "pins": [
+        {
+          "ref": "ESP4",
+          "kind": "IO",
+          "pin": "IO35"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00040",
+      "pins": [
+        {
+          "ref": "ESP4",
+          "kind": "IO",
+          "pin": "SD2"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00041",
+      "pins": [
+        {
+          "ref": "ESP4",
+          "kind": "IO",
+          "pin": "SD3"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00042",
+      "pins": [
+        {
+          "ref": "ESP4",
+          "kind": "IP",
+          "pin": "VN"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00043",
+      "pins": [
+        {
+          "ref": "ESP4",
+          "kind": "IP",
+          "pin": "VP"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00046",
+      "pins": [
+        {
+          "ref": "U1",
+          "kind": "PS",
+          "pin": "HO"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00047",
+      "pins": [
+        {
+          "ref": "U1",
+          "kind": "PS",
+          "pin": "LO"
+        },
+        {
+          "ref": "R2",
+          "kind": "PS",
+          "pin": "1"
+        },
+        {
+          "ref": "$IOSCILLOSCOPE#000D",
+          "kind": "IP",
+          "pin": "A"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00050",
+      "pins": [
+        {
+          "ref": "$IVIRTUAL TERMINAL#000E",
+          "kind": "OP",
+          "pin": "RTS"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00051",
+      "pins": [
+        {
+          "ref": "$IVIRTUAL TERMINAL#000E",
+          "kind": "IP",
+          "pin": "CTS"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "#00052",
+      "pins": [
+        {
+          "ref": "S1",
+          "kind": "PS",
+          "pin": "P"
+        }
+      ],
+      "terminals": [],
+      "properties": {}
+    },
+    {
+      "name": "+3.3V",
+      "pins": [
+        {
+          "ref": "U2",
+          "kind": "PP",
+          "pin": "VS"
+        },
+        {
+          "ref": "R4",
+          "kind": "PS",
+          "pin": "1"
+        },
+        {
+          "ref": "R5",
+          "kind": "PS",
+          "pin": "1"
+        }
+      ],
+      "terminals": [
+        {
+          "name": "+3.3V",
+          "kind": "PR"
+        }
+      ],
+      "properties": {
+        "CLASS": "POWER"
+      }
+    },
+    {
+      "name": "+5V",
+      "pins": [
+        {
+          "ref": "ESP4",
+          "kind": "PP",
+          "pin": "5V"
+        }
+      ],
+      "terminals": [
+        {
+          "name": "+5V",
+          "kind": "PR"
+        }
+      ],
+      "properties": {
+        "CLASS": "POWER"
+      }
+    },
+    {
+      "name": "+12V",
+      "pins": [
+        {
+          "ref": "U1",
+          "kind": "PP",
+          "pin": "V+"
+        },
+        {
+          "ref": "U1",
+          "kind": "PS",
+          "pin": "VB"
+        },
+        {
+          "ref": "$IOSCILLOSCOPE#000D",
+          "kind": "IP",
+          "pin": "D"
+        }
+      ],
+      "terminals": [
+        {
+          "name": "+12V",
+          "kind": "PR"
+        }
+      ],
+      "properties": {
+        "CLASS": "POWER"
+      }
+    },
+    {
+      "name": "GND",
+      "pins": [
+        {
+          "ref": "U2",
+          "kind": "PP",
+          "pin": "GND"
+        },
+        {
+          "ref": "U2",
+          "kind": "IP",
+          "pin": "A0"
+        },
+        {
+          "ref": "U2",
+          "kind": "IP",
+          "pin": "A1"
+        },
+        {
+          "ref": "U1",
+          "kind": "PP",
+          "pin": "COM"
+        },
+        {
+          "ref": "ESP4",
+          "kind": "PP",
+          "pin": "GND3"
+        },
+        {
+          "ref": "PV1",
+          "kind": "PS",
+          "pin": "A"
+        },
+        {
+          "ref": "C1",
+          "kind": "PS",
+          "pin": "2"
+        },
+        {
+          "ref": "Q1",
+          "kind": "PS",
+          "pin": "S"
+        },
+        {
+          "ref": "C2",
+          "kind": "PS",
+          "pin": "2"
+        },
+        {
+          "ref": "R1",
+          "kind": "PS",
+          "pin": "2"
+        },
+        {
+          "ref": "S1",
+          "kind": "PS",
+          "pin": "-"
+        },
+        {
+          "ref": "S1",
+          "kind": "PS",
+          "pin": "N"
+        },
+        {
+          "ref": "U1",
+          "kind": "PS",
+          "pin": "VS"
+        },
+        {
+          "ref": "U1",
+          "kind": "IP",
+          "pin": "HIN"
+        }
+      ],
+      "terminals": [
+        {
+          "name": "GND",
+          "kind": "PR"
+        }
+      ],
+      "properties": {
+        "CLASS": "POWER"
+      }
+    }
+  ]
+}

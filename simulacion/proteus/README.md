@@ -2,6 +2,8 @@
 
 La [ejecución documentada de M7](ejecucion_M7/) reúne los proyectos corregidos de Proteus 8.13, fuentes, binarios, registros UART, capturas y huellas. El ZIP de esta página corresponde al montaje recibido antes de esas correcciones.
 
+La [ampliación vigente](ejecucion_M7/cierre_completo_M7/README.md) incorpora tres controladores cotejados con el C congelado, seis ejecuciones reales, supervisor completo, carga 20-30-20 ohm, calendario emulado de 2 ms y una planta multipico auxiliar. Las instrucciones siguientes describen el ZIP histórico, no la configuración de esas pruebas nuevas.
+
 [Descargar el ZIP original](Boost_ESP32_DevKitC_Compartir.zip). Su SHA-256 es `9b6ff85cf5a2b781c038f358d2d5648092d554629fed7df37421ca0a15c5f968`. La [captura de partida](../../figuras/modelo_proteus/Proteus_Boost_ESP32_DevKitC.png) conserva ese diseño. El Apéndice F del [manuscrito](../../docs/manuscrito/main.pdf) muestra el esquema ordenado con IR2101 y los resultados en lazo cerrado. La [comparación complementaria](ejecucion_M7/comparacion_adaptive_meng/) añade la regla local de Adaptive Meng al mismo circuito.
 
 | Archivo del ZIP | Función |

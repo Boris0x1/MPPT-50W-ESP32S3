@@ -101,6 +101,11 @@ del firmware. Sus fuentes no equivalen a una lectura del binario grabado en cada
 
 La observación 7 cuenta con la documentación eléctrica y la ejecución en Proteus 8.13
 con equivalentes funcionales. F27 reúne configuración, proyecto editable y telemetría en
-simulacion/proteus/ejecucion_M7/. La prueba cubre P&O con carga e irradiancia fijas.
+simulacion/proteus/ejecucion_M7/. La ampliación cierre_completo_M7/ conserva seis
+ejecuciones reales: P&O corregido, Adaptive Meng local, supervisor completo,
+ciclo 20-30-20 ohm, calendario emulado de 2 ms y planta multipico auxiliar.
+Los tres controladores tienen cotejo C/CPython de 20 008 entradas sin discrepancias;
+la auditoría final verifica sus huellas y declara el bloqueo de otra carga nativa
+por Windows, sin presentarla como una ejecución C nueva. No se certifica WCET físico.
 Los siete modos y la prueba de 40 ms en MATLAB/Simulink documentan el lazo numérico.
 La ficha técnica del panel no forma parte de esta entrega por indicación del autor.

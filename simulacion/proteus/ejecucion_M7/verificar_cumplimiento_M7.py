@@ -1,10 +1,10 @@
 """Auditoría reproducible M7.a--M7.c, seis ejes, sin modificar evidencias.
 
-Requiere Python 3, NumPy, SciPy, littlefs-python==0.19.1 y GCC con soporte DLL.
+Requiere Python 3, NumPy, SciPy, Matplotlib, littlefs-python==0.19.1 y GCC.
 Relee registros existentes: no ejecuta Proteus ni crea mediciones de banco.
 Compila el C archivado en una carpeta temporal y reproduce entradas existentes.
-Solo escribe matriz_verificacion_M7_6_ejes.csv, informe_verificacion_M7.json e
-INFORME_VERIFICACION_M7.md junto a este script. Código 0 = criterios conciliados
+Regenera derivados de cierre_completo_M7, el manifiesto consolidado, matrices
+e informes junto a este script. Código 0 = criterios conciliados
 con sus límites explícitos, no identidad de todos los modelos ni WCET físico.
 """
 from pathlib import Path, PureWindowsPath
@@ -195,17 +195,23 @@ def replay_host(trace_rows, python_program, po_program):
     cc = shutil.which('gcc')
     if cc is None:
         raise RuntimeError('GCC no localizado: se requiere para el cotejo del C real')
-    with tempfile.TemporaryDirectory(prefix='mppt_M7_', ignore_cleanup_errors=True) as td:
+    build_root = R/'.build_M7_reference'
+    build_root.mkdir(exist_ok=True)
+    with tempfile.TemporaryDirectory(prefix='mppt_M7_', dir=build_root, ignore_cleanup_errors=True) as td:
         dll = Path(td)/('audit.dll' if os.name == 'nt' else 'audit.so')
         cmd = [cc,'-shared','-std=c11','-O2','-fno-fast-math','-ffp-contract=off',
                '-I'+str(kernel/'include'), '-I'+str(kernel/'generated'), '-I'+str(FW/'main'),
                *[str(p) for p in files], '-Wl,--wrap=quietWindow', '-lm', '-o', str(dll)]
         if os.name != 'nt':
             cmd.insert(2,'-fPIC')
-        built = subprocess.run(cmd, capture_output=True, text=True)
-        if built.returncode:
-            raise RuntimeError(built.stderr)
-        lib = ctypes.CDLL(str(dll))
+        if os.name == 'nt':
+            from cierre_completo_M7.referencia_c_proceso import compile_reference
+            lib = compile_reference(Path(td), R, files, cc)
+        else:
+            built = subprocess.run(cmd, capture_output=True, text=True)
+            if built.returncode:
+                raise RuntimeError(built.stderr)
+            lib = ctypes.CDLL(str(dll))
         lib.review_reset.argtypes = [ctypes.c_int]
         lib.review_step.argtypes = [ctypes.c_int,ctypes.c_double,ctypes.c_double,ctypes.c_double,ctypes.POINTER(ctypes.c_double)]
         out = (ctypes.c_double*9)()
@@ -237,8 +243,7 @@ def replay_host(trace_rows, python_program, po_program):
                                         diferencia_max_duty=max(errors),violaciones_limite=violations))
         compiler = subprocess.check_output([cc,'--version'],text=True).splitlines()[0]
         if os.name == 'nt':
-            import _ctypes
-            _ctypes.FreeLibrary(lib._handle)
+            lib.close()
         return dict(alcance='Reproducción host del C sin modificar y de decisiones Python aisladas por AST; no compilación ESP32 ni simulación electrónica nueva',
                     inicio_comparacion_C_s=.02,fuente_entradas='F03: CSV3, ocho trazas existentes de repetición 3',
                     compilador=compiler,resultados=results)
@@ -337,6 +342,10 @@ def main():
     # Los diagnósticos antiguos se conservan aun cuando el driver no funcionaba.
     telemetry_ranges={}
     for p in sorted(H.rglob('*.csv')):
+        # Nuevos esquemas duty_applied/duty_next se auditan por separado en
+        # cierre_completo_M7; aquí se preservan las comprobaciones históricas.
+        if 'cierre_completo_M7' in p.relative_to(H).parts:
+            continue
         if p.name.startswith('telemetria'):
             data=rows(p)
             values=[float(q['duty']) for q in data]
@@ -453,7 +462,19 @@ def main():
                   ('P&O paso 0,004',constants(programs['PO20'])[1]['PERTURBATION']==.004 and 'b_direction * 0.004' in kernel and '0.0040000000000000001' in matlab_po)]
     for name,ok in param_checks:
         check(6,'Parámetro '+name,ok)
-    replay=replay_host(f03,programs['AM20'],programs['PO20'])
+    diagnostic=H/'cierre_completo_M7/diagnostico_revalidacion_C.json'
+    if diagnostic.exists() and json.loads(diagnostic.read_text(encoding='utf-8')).get('modo')=='REVALIDACION_CRIPTOGRAFICA_DE_COTEJO_EJECUTADO':
+        # Preserve the historical replay only after checking every immutable
+        # source used in that archived audit; never label it a fresh run.
+        archive=js(H/'cierre_completo_M7/auditoria_previa/informe_verificacion_M7.json')
+        mutable={str((H/n).relative_to(R)).replace('\\','/') for n in [*OUT,'verificar_cumplimiento_M7.py','verificacion_proteus_M7.json','README.md']}
+        for path,digest in archive['sha256_entradas'].items():
+            if path not in mutable:
+                assert sha(source(path))==digest,path
+        replay=archive['reproduccion_host']
+        replay['modo_esta_auditoria']='Revalidación SHA-256 del replay histórico; Windows 4551 impidió una nueva carga nativa.'
+    else:
+        replay=replay_host(f03,programs['AM20'],programs['PO20'])
     class_dump=lambda tag: ast.dump(next(n for n in ast.parse(programs[tag]).body if isinstance(n,ast.ClassDef) and n.name=='AdaptiveMeng'),include_attributes=False)
     replay['clase_AdaptiveMeng_igual_en_tres_casos']=all(class_dump(tag)==class_dump('AM20') for tag in ['AM2','CARGA'])
     am=[q for q in replay['resultados'] if q['algoritmo']=='AdaptiveMeng']
@@ -579,4 +600,9 @@ def main():
 
 
 if __name__ == '__main__':
-    raise SystemExit(main())
+    from cierre_completo_M7.actualizar_auditoria_M7 import preparar, consolidar
+    ampliacion = preparar()
+    code = main()
+    if code == 0:
+        consolidar(*ampliacion)
+    raise SystemExit(code)

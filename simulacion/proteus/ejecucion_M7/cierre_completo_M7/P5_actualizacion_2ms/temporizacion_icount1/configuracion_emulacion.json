@@ -1,0 +1,12 @@
+{
+  "ICOUNT": 1,
+  "SLICE_US": 10,
+  "periodo_control_us": 2000,
+  "referencia_ESP32": "ESP7",
+  "cambio": "Velocidad de instrucciones QEMU: ICOUNT 2 a 1; mismos periféricos, planta y núcleo; GC explícito antes de esperar periodo",
+  "limite": "El ajuste del ritmo de instrucciones del emulador no reproduce la velocidad de CPU ni el WCET físico del ESP32-S3",
+  "reemplazos": {
+    "ROOT.DSN": 2,
+    "ROOT.CDB": 1
+  }
+}

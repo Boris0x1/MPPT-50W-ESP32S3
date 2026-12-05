@@ -1,0 +1,10 @@
+* RenePV ZY50M2C-36, 50 W, STC (1000 W/m2, 25 C)
+* Single diode, fitted to Voc 22.56 V, Isc 2.79 A, Vm 18.25 V, Im 2.74 A.
+* Positive node first. Fixed irradiance. Run ProSPICE at the default 27 C simulator temperature (curve represents 25 C cell).
+.SUBCKT ZY50M2C36 P M
+IPH M J DC 2.790788858
+DREC J M DPV
+RSH J M 4237.037905
+RS J P 1.19799991
+.MODEL DPV D (IS=1.795409681e-39 N=9.665873936 TNOM=27)
+.ENDS ZY50M2C36

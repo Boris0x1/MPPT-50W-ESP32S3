@@ -1,0 +1,25 @@
+controlador,perfil,canal,entradas,discrepancias,max_error_salida,max_error_memoria,estados
+POController,X1,V_PO_004_V,2001,0,0.0,0.0,{4: 2001}
+POController,X1,V_MengVI_Plus_V,2001,0,0.0,0.0,{4: 2001}
+POController,X1,V_Comb_Plus_V,2001,0,0.0,0.0,{4: 2001}
+POController,X1,V_Comb_Plus_SinSondeo_V,2001,0,0.0,0.0,{4: 2001}
+POController,X3,V_PO_004_V,3001,0,0.0,0.0,{4: 3001}
+POController,X3,V_MengVI_Plus_V,3001,0,0.0,0.0,{4: 3001}
+POController,X3,V_Comb_Plus_V,3001,0,0.0,0.0,{4: 3001}
+POController,X3,V_Comb_Plus_SinSondeo_V,3001,0,0.0,0.0,{4: 3001}
+AdaptiveMengController,X1,V_PO_004_V,2001,0,0.0,0.0,{4: 2001}
+AdaptiveMengController,X1,V_MengVI_Plus_V,2001,0,0.0,0.0,{4: 2001}
+AdaptiveMengController,X1,V_Comb_Plus_V,2001,0,0.0,0.0,{4: 2001}
+AdaptiveMengController,X1,V_Comb_Plus_SinSondeo_V,2001,0,0.0,0.0,{4: 2001}
+AdaptiveMengController,X3,V_PO_004_V,3001,0,0.0,0.0,{4: 3001}
+AdaptiveMengController,X3,V_MengVI_Plus_V,3001,0,0.0,0.0,{4: 3001}
+AdaptiveMengController,X3,V_Comb_Plus_V,3001,0,0.0,0.0,{4: 3001}
+AdaptiveMengController,X3,V_Comb_Plus_SinSondeo_V,3001,0,0.0,0.0,{4: 3001}
+AdaptiveMengProbingController,X1,V_PO_004_V,2001,0,0.0,0.0,"{4: 491, 3: 1160, 1: 133, 2: 175, 5: 42}"
+AdaptiveMengProbingController,X1,V_MengVI_Plus_V,2001,0,0.0,0.0,"{4: 485, 3: 1157, 1: 116, 2: 243}"
+AdaptiveMengProbingController,X1,V_Comb_Plus_V,2001,0,0.0,0.0,"{4: 363, 3: 1501, 1: 74, 2: 63}"
+AdaptiveMengProbingController,X1,V_Comb_Plus_SinSondeo_V,2001,0,0.0,0.0,"{4: 491, 3: 1116, 1: 103, 2: 291}"
+AdaptiveMengProbingController,X3,V_PO_004_V,3001,0,0.0,0.0,"{4: 277, 3: 2484, 1: 129, 2: 70, 5: 41}"
+AdaptiveMengProbingController,X3,V_MengVI_Plus_V,3001,0,0.0,0.0,"{4: 257, 3: 2418, 1: 98, 2: 187, 5: 41}"
+AdaptiveMengProbingController,X3,V_Comb_Plus_V,3001,0,0.0,0.0,"{4: 159, 3: 2590, 1: 116, 2: 95, 5: 41}"
+AdaptiveMengProbingController,X3,V_Comb_Plus_SinSondeo_V,3001,0,0.0,0.0,"{4: 271, 3: 2428, 1: 84, 2: 177, 5: 41}"

@@ -1,0 +1,486 @@
+{
+  "correcta": true,
+  "resultado": "CONCILIADO",
+  "controladores": [
+    {
+      "controlador": "POController",
+      "entradas": 20008,
+      "discrepancias": 0,
+      "max_error_salida": 0.0,
+      "max_error_memoria": 0.0,
+      "estados_C": {
+        "4": 20008
+      },
+      "banderas_C": {
+        "(0, 0, 0)": 20008
+      },
+      "primeras_discrepancias": []
+    },
+    {
+      "controlador": "AdaptiveMengController",
+      "entradas": 20008,
+      "discrepancias": 0,
+      "max_error_salida": 0.0,
+      "max_error_memoria": 0.0,
+      "estados_C": {
+        "4": 20008
+      },
+      "banderas_C": {
+        "(0, 0, 0)": 17064,
+        "(1, 0, 0)": 2944
+      },
+      "primeras_discrepancias": []
+    },
+    {
+      "controlador": "AdaptiveMengProbingController",
+      "entradas": 20008,
+      "discrepancias": 0,
+      "max_error_salida": 0.0,
+      "max_error_memoria": 0.0,
+      "estados_C": {
+        "4": 2794,
+        "3": 14854,
+        "1": 853,
+        "2": 1301,
+        "5": 206
+      },
+      "banderas_C": {
+        "(0, 0, 0)": 2436,
+        "(1, 0, 0)": 14854,
+        "(0, 1, 1)": 444,
+        "(0, 0, 1)": 1337,
+        "(0, 1, 2)": 172,
+        "(0, 0, 2)": 231,
+        "(0, 1, 3)": 237,
+        "(0, 0, 3)": 297
+      },
+      "primeras_discrepancias": []
+    }
+  ],
+  "casos": [
+    {
+      "controlador": "POController",
+      "perfil": "X1",
+      "canal": "V_PO_004_V",
+      "entradas": 2001,
+      "discrepancias": 0,
+      "max_error_salida": 0.0,
+      "max_error_memoria": 0.0,
+      "estados": {
+        "4": 2001
+      }
+    },
+    {
+      "controlador": "POController",
+      "perfil": "X1",
+      "canal": "V_MengVI_Plus_V",
+      "entradas": 2001,
+      "discrepancias": 0,
+      "max_error_salida": 0.0,
+      "max_error_memoria": 0.0,
+      "estados": {
+        "4": 2001
+      }
+    },
+    {
+      "controlador": "POController",
+      "perfil": "X1",
+      "canal": "V_Comb_Plus_V",
+      "entradas": 2001,
+      "discrepancias": 0,
+      "max_error_salida": 0.0,
+      "max_error_memoria": 0.0,
+      "estados": {
+        "4": 2001
+      }
+    },
+    {
+      "controlador": "POController",
+      "perfil": "X1",
+      "canal": "V_Comb_Plus_SinSondeo_V",
+      "entradas": 2001,
+      "discrepancias": 0,
+      "max_error_salida": 0.0,
+      "max_error_memoria": 0.0,
+      "estados": {
+        "4": 2001
+      }
+    },
+    {
+      "controlador": "POController",
+      "perfil": "X3",
+      "canal": "V_PO_004_V",
+      "entradas": 3001,
+      "discrepancias": 0,
+      "max_error_salida": 0.0,
+      "max_error_memoria": 0.0,
+      "estados": {
+        "4": 3001
+      }
+    },
+    {
+      "controlador": "POController",
+      "perfil": "X3",
+      "canal": "V_MengVI_Plus_V",
+      "entradas": 3001,
+      "discrepancias": 0,
+      "max_error_salida": 0.0,
+      "max_error_memoria": 0.0,
+      "estados": {
+        "4": 3001
+      }
+    },
+    {
+      "controlador": "POController",
+      "perfil": "X3",
+      "canal": "V_Comb_Plus_V",
+      "entradas": 3001,
+      "discrepancias": 0,
+      "max_error_salida": 0.0,
+      "max_error_memoria": 0.0,
+      "estados": {
+        "4": 3001
+      }
+    },
+    {
+      "controlador": "POController",
+      "perfil": "X3",
+      "canal": "V_Comb_Plus_SinSondeo_V",
+      "entradas": 3001,
+      "discrepancias": 0,
+      "max_error_salida": 0.0,
+      "max_error_memoria": 0.0,
+      "estados": {
+        "4": 3001
+      }
+    },
+    {
+      "controlador": "AdaptiveMengController",
+      "perfil": "X1",
+      "canal": "V_PO_004_V",
+      "entradas": 2001,
+      "discrepancias": 0,
+      "max_error_salida": 0.0,
+      "max_error_memoria": 0.0,
+      "estados": {
+        "4": 2001
+      }
+    },
+    {
+      "controlador": "AdaptiveMengController",
+      "perfil": "X1",
+      "canal": "V_MengVI_Plus_V",
+      "entradas": 2001,
+      "discrepancias": 0,
+      "max_error_salida": 0.0,
+      "max_error_memoria": 0.0,
+      "estados": {
+        "4": 2001
+      }
+    },
+    {
+      "controlador": "AdaptiveMengController",
+      "perfil": "X1",
+      "canal": "V_Comb_Plus_V",
+      "entradas": 2001,
+      "discrepancias": 0,
+      "max_error_salida": 0.0,
+      "max_error_memoria": 0.0,
+      "estados": {
+        "4": 2001
+      }
+    },
+    {
+      "controlador": "AdaptiveMengController",
+      "perfil": "X1",
+      "canal": "V_Comb_Plus_SinSondeo_V",
+      "entradas": 2001,
+      "discrepancias": 0,
+      "max_error_salida": 0.0,
+      "max_error_memoria": 0.0,
+      "estados": {
+        "4": 2001
+      }
+    },
+    {
+      "controlador": "AdaptiveMengController",
+      "perfil": "X3",
+      "canal": "V_PO_004_V",
+      "entradas": 3001,
+      "discrepancias": 0,
+      "max_error_salida": 0.0,
+      "max_error_memoria": 0.0,
+      "estados": {
+        "4": 3001
+      }
+    },
+    {
+      "controlador": "AdaptiveMengController",
+      "perfil": "X3",
+      "canal": "V_MengVI_Plus_V",
+      "entradas": 3001,
+      "discrepancias": 0,
+      "max_error_salida": 0.0,
+      "max_error_memoria": 0.0,
+      "estados": {
+        "4": 3001
+      }
+    },
+    {
+      "controlador": "AdaptiveMengController",
+      "perfil": "X3",
+      "canal": "V_Comb_Plus_V",
+      "entradas": 3001,
+      "discrepancias": 0,
+      "max_error_salida": 0.0,
+      "max_error_memoria": 0.0,
+      "estados": {
+        "4": 3001
+      }
+    },
+    {
+      "controlador": "AdaptiveMengController",
+      "perfil": "X3",
+      "canal": "V_Comb_Plus_SinSondeo_V",
+      "entradas": 3001,
+      "discrepancias": 0,
+      "max_error_salida": 0.0,
+      "max_error_memoria": 0.0,
+      "estados": {
+        "4": 3001
+      }
+    },
+    {
+      "controlador": "AdaptiveMengProbingController",
+      "perfil": "X1",
+      "canal": "V_PO_004_V",
+      "entradas": 2001,
+      "discrepancias": 0,
+      "max_error_salida": 0.0,
+      "max_error_memoria": 0.0,
+      "estados": {
+        "4": 491,
+        "3": 1160,
+        "1": 133,
+        "2": 175,
+        "5": 42
+      }
+    },
+    {
+      "controlador": "AdaptiveMengProbingController",
+      "perfil": "X1",
+      "canal": "V_MengVI_Plus_V",
+      "entradas": 2001,
+      "discrepancias": 0,
+      "max_error_salida": 0.0,
+      "max_error_memoria": 0.0,
+      "estados": {
+        "4": 485,
+        "3": 1157,
+        "1": 116,
+        "2": 243
+      }
+    },
+    {
+      "controlador": "AdaptiveMengProbingController",
+      "perfil": "X1",
+      "canal": "V_Comb_Plus_V",
+      "entradas": 2001,
+      "discrepancias": 0,
+      "max_error_salida": 0.0,
+      "max_error_memoria": 0.0,
+      "estados": {
+        "4": 363,
+        "3": 1501,
+        "1": 74,
+        "2": 63
+      }
+    },
+    {
+      "controlador": "AdaptiveMengProbingController",
+      "perfil": "X1",
+      "canal": "V_Comb_Plus_SinSondeo_V",
+      "entradas": 2001,
+      "discrepancias": 0,
+      "max_error_salida": 0.0,
+      "max_error_memoria": 0.0,
+      "estados": {
+        "4": 491,
+        "3": 1116,
+        "1": 103,
+        "2": 291
+      }
+    },
+    {
+      "controlador": "AdaptiveMengProbingController",
+      "perfil": "X3",
+      "canal": "V_PO_004_V",
+      "entradas": 3001,
+      "discrepancias": 0,
+      "max_error_salida": 0.0,
+      "max_error_memoria": 0.0,
+      "estados": {
+        "4": 277,
+        "3": 2484,
+        "1": 129,
+        "2": 70,
+        "5": 41
+      }
+    },
+    {
+      "controlador": "AdaptiveMengProbingController",
+      "perfil": "X3",
+      "canal": "V_MengVI_Plus_V",
+      "entradas": 3001,
+      "discrepancias": 0,
+      "max_error_salida": 0.0,
+      "max_error_memoria": 0.0,
+      "estados": {
+        "4": 257,
+        "3": 2418,
+        "1": 98,
+        "2": 187,
+        "5": 41
+      }
+    },
+    {
+      "controlador": "AdaptiveMengProbingController",
+      "perfil": "X3",
+      "canal": "V_Comb_Plus_V",
+      "entradas": 3001,
+      "discrepancias": 0,
+      "max_error_salida": 0.0,
+      "max_error_memoria": 0.0,
+      "estados": {
+        "4": 159,
+        "3": 2590,
+        "1": 116,
+        "2": 95,
+        "5": 41
+      }
+    },
+    {
+      "controlador": "AdaptiveMengProbingController",
+      "perfil": "X3",
+      "canal": "V_Comb_Plus_SinSondeo_V",
+      "entradas": 3001,
+      "discrepancias": 0,
+      "max_error_salida": 0.0,
+      "max_error_memoria": 0.0,
+      "estados": {
+        "4": 271,
+        "3": 2428,
+        "1": 84,
+        "2": 177,
+        "5": 41
+      }
+    }
+  ],
+  "fronteras": [
+    {
+      "controlador": "POController",
+      "casos": 10,
+      "correcta": true
+    },
+    {
+      "controlador": "AdaptiveMengController",
+      "casos": 10,
+      "correcta": true
+    },
+    {
+      "controlador": "AdaptiveMengProbingController",
+      "casos": 10,
+      "correcta": true
+    }
+  ],
+  "cobertura": {
+    "entradas_por_controlador": 20008,
+    "trazas": 8,
+    "filas_F03": 5002,
+    "repeticion": 3,
+    "perfiles": [
+      "X1",
+      "X3"
+    ],
+    "tiempo_C_s": "t_rel_s + 0.020; mismo alineamiento del cotejo anterior",
+    "salidas": 9,
+    "campos_memoria": 158,
+    "comparacion": "duty, paso/dirección, hold, seis diagnósticos, estado interno S0..S5 y memoria completa",
+    "nota": "No afirma cobertura de todos los estados solo por número de entradas; los estados realmente recorridos se listan por controlador."
+  },
+  "tolerancia": {
+    "continua_absoluta": 1e-11,
+    "continua_relativa": 1e-12,
+    "categorica": 0
+  },
+  "compilador": "gcc.EXE (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r8) 13.2.0",
+  "sha256_modulo": "cee4138ff4e8407d7d146a3e6e561f6a2fc82a5b3b1b774137ac10a3eefaae25",
+  "sha256_script": "d345d4cb0cceb5203628e2b251141b25727ce7655ad318538d4c144e387d53b4",
+  "fuentes_sha256": {
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_unificado_50w.c": "992bc18eb9ab85a80df59dcded676805b8a57f78ccdbcc87d33ff72577908f3a",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_extendido_50w.c": "aa389b6b40a530183e58210bc89857c81514ac617d2e02c009be0a1ee196fdb1",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_combinacion_mejorada_50w.c": "23877ed6cc593f22b62ca34ee4f2be02c59dd1c6a7df125cf9e9e4068c0054b6",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference.c": "ee92d3389bc98709bb949306e1afdaa57189ec10c791977356b08dee4ad69daa",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference_initialize.c": "db1f355acac41bdee40f5498016d17f083fc323f664af6ac256435296ab5e25e",
+    "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference_types.h": "d4a90ed7edf651203a355f15d470c02798644dd3d77262047e87e03949b41a3f"
+  },
+  "integridad": {
+    "antes": {
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/minOrMax.c": "07ff3a76e31cf698afa41511aef7851e18299429b9741138844a4c1c80eebf43",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mod.c": "47c8e47cac38985d5d5529c8c764f2d13dbeef5f7690d2dd0065f89e0f162fa8",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_combinacion_mejorada_50w.c": "23877ed6cc593f22b62ca34ee4f2be02c59dd1c6a7df125cf9e9e4068c0054b6",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_extendido_50w.c": "aa389b6b40a530183e58210bc89857c81514ac617d2e02c009be0a1ee196fdb1",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference.c": "ee92d3389bc98709bb949306e1afdaa57189ec10c791977356b08dee4ad69daa",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference_initialize.c": "db1f355acac41bdee40f5498016d17f083fc323f664af6ac256435296ab5e25e",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference_terminate.c": "d24f16c65107276efa11f051c88839f788afa22ea3bed1a32f3bbd0d3c324c4c",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_unificado_50w.c": "992bc18eb9ab85a80df59dcded676805b8a57f78ccdbcc87d33ff72577908f3a",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/rt_nonfinite.c": "7fda6e8b4236508cf7c7034a57f5ed0e03d0fabbc2c3454bcbb9a538045e107a",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/rtGetInf.c": "402b754dbea1989471eda8a5ce182442067d3015985d43d51592be9751771b9c",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/rtGetNaN.c": "d40a6b01d58d454358031b8b59ebf2600342758bd679e41cde223932e7c10be1",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/adaptive_meng_mppt.c": "68ff043fe6364f363a73b6d1db3cbcafcef4282aa81f8398799ced345a009cd5",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/adaptive_meng_with_probing_mppt.c": "8201d445bbbd0d8ace3834ffaf112c9a54d6e7df5bc03abbcd066468d268f9c2",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/adaptive_meng_without_probing_mppt.c": "f35f0c8b052b1269eaf549d201c7a7981573a5613fa00a1e098127593d9e5e26",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/ina226_port.c": "689c4e770552c81f5b3113721f4abfa569a553d50e7dd5321fe96c5cbf7cab9c",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/inc_mppt.c": "f2e76e72fe9c5ce23fe3cc5ed448c8af109744722fc15ecbab7b54d4ce862d30",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/local_article.c": "c08e6302dec5a114f8f342010e614eeb53be24853945f6bcfd959c2aec9c225f",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/meng_vi_mppt.c": "afd2be2d5bd126bc45b57a8df1ee474c649dc0aa9e706c1248f8114b859dcb48",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/model_output.c": "df3badc64794751e53f5d6b3b393f3f18b70cf2c9615a08863cdc45465adec17",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/mppt.c": "74ebe076f71973aa37076d3d6ae5f7c215cde8de59c07d1595c96a58610e5068",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/po_mppt.c": "66e9a1138af9dc37bc0d8fcb5523821e852a103713ee178c23f175fca1294fc7",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/po_with_probing_mppt.c": "4c5f1cab540a908629b83ac503e747b888e8c0cb9ff9887a206a8e5148007809",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/pwm_mapping.c": "3e9a7e225e9c60960573bd84846eb2871399237e31b36b5fd90094328a2e4013",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/main/mppt_control.c": "e85f5bb1461c534f911e6e283e87bf42a0ee5b4cbbbefc974b13cb26f438d6c7",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/main/quiet_window.c": "7d79d7e996b7e22e7581e4a4af2f92fb2f10a0dce71480f711e4a01e61e59ad7",
+      "validacion_experimental/campana_175_revision/datos/3_Trazas_X1_X3_5002_Muestras.csv": "48cd5569ba9bf3793f17ed317cf3751f7f991b1a630ea50939f5bfa61bd463b1"
+    },
+    "despues": {
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/minOrMax.c": "07ff3a76e31cf698afa41511aef7851e18299429b9741138844a4c1c80eebf43",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mod.c": "47c8e47cac38985d5d5529c8c764f2d13dbeef5f7690d2dd0065f89e0f162fa8",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_combinacion_mejorada_50w.c": "23877ed6cc593f22b62ca34ee4f2be02c59dd1c6a7df125cf9e9e4068c0054b6",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_extendido_50w.c": "aa389b6b40a530183e58210bc89857c81514ac617d2e02c009be0a1ee196fdb1",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference.c": "ee92d3389bc98709bb949306e1afdaa57189ec10c791977356b08dee4ad69daa",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference_initialize.c": "db1f355acac41bdee40f5498016d17f083fc323f664af6ac256435296ab5e25e",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_reference_terminate.c": "d24f16c65107276efa11f051c88839f788afa22ea3bed1a32f3bbd0d3c324c4c",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/mppt_unificado_50w.c": "992bc18eb9ab85a80df59dcded676805b8a57f78ccdbcc87d33ff72577908f3a",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/rt_nonfinite.c": "7fda6e8b4236508cf7c7034a57f5ed0e03d0fabbc2c3454bcbb9a538045e107a",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/rtGetInf.c": "402b754dbea1989471eda8a5ce182442067d3015985d43d51592be9751771b9c",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/generated/rtGetNaN.c": "d40a6b01d58d454358031b8b59ebf2600342758bd679e41cde223932e7c10be1",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/adaptive_meng_mppt.c": "68ff043fe6364f363a73b6d1db3cbcafcef4282aa81f8398799ced345a009cd5",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/adaptive_meng_with_probing_mppt.c": "8201d445bbbd0d8ace3834ffaf112c9a54d6e7df5bc03abbcd066468d268f9c2",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/adaptive_meng_without_probing_mppt.c": "f35f0c8b052b1269eaf549d201c7a7981573a5613fa00a1e098127593d9e5e26",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/ina226_port.c": "689c4e770552c81f5b3113721f4abfa569a553d50e7dd5321fe96c5cbf7cab9c",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/inc_mppt.c": "f2e76e72fe9c5ce23fe3cc5ed448c8af109744722fc15ecbab7b54d4ce862d30",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/local_article.c": "c08e6302dec5a114f8f342010e614eeb53be24853945f6bcfd959c2aec9c225f",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/meng_vi_mppt.c": "afd2be2d5bd126bc45b57a8df1ee474c649dc0aa9e706c1248f8114b859dcb48",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/model_output.c": "df3badc64794751e53f5d6b3b393f3f18b70cf2c9615a08863cdc45465adec17",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/mppt.c": "74ebe076f71973aa37076d3d6ae5f7c215cde8de59c07d1595c96a58610e5068",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/po_mppt.c": "66e9a1138af9dc37bc0d8fcb5523821e852a103713ee178c23f175fca1294fc7",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/po_with_probing_mppt.c": "4c5f1cab540a908629b83ac503e747b888e8c0cb9ff9887a206a8e5148007809",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/components/mppt/src/pwm_mapping.c": "3e9a7e225e9c60960573bd84846eb2871399237e31b36b5fd90094328a2e4013",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/main/mppt_control.c": "e85f5bb1461c534f911e6e283e87bf42a0ee5b4cbbbefc974b13cb26f438d6c7",
+      "firmware/MPPT_ESP32-S3_7_algoritmos/main/quiet_window.c": "7d79d7e996b7e22e7581e4a4af2f92fb2f10a0dce71480f711e4a01e61e59ad7",
+      "validacion_experimental/campana_175_revision/datos/3_Trazas_X1_X3_5002_Muestras.csv": "48cd5569ba9bf3793f17ed317cf3751f7f991b1a630ea50939f5bfa61bd463b1"
+    },
+    "alterados": []
+  }
+}

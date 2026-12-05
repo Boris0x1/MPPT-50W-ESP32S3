@@ -373,93 +373,7 @@ M6
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/manuscrito/main.pdf
 
 M7
-- simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/README.md
-  Justificación, condiciones y pasos para repetir la comparación a carga fija.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/README.md
-- simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/comparacion_M7.json
-  Potencia, seguimiento energético, ventanas comunes, parámetros y huellas.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/comparacion_M7.json
-- simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/AdaptiveMeng/Boost_Adaptive_Meng.pdsprj
-  Proyecto Proteus ejecutado con la regla local de Adaptive Meng.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/AdaptiveMeng/Boost_Adaptive_Meng.pdsprj
-- simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/AdaptiveMeng/telemetria_adaptive_meng.csv
-  Veintitrés tramas válidas de tensión, corriente, potencia y duty de Adaptive Meng.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/AdaptiveMeng/telemetria_adaptive_meng.csv
-- simulacion/proteus/ejecucion_M7/README.md
-  Dependencias, conexiones y procedimiento para repetir los ensayos.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/README.md
-- simulacion/proteus/ejecucion_M7/verificacion_proteus_M7.json
-  Configuración, estadísticas de telemetría y huellas SHA-256.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/verificacion_proteus_M7.json
-- figuras/modelo_proteus/Proteus_M7_Boost_IR2101.pdf
-  Esquema ordenado exportado desde el proyecto Proteus con IR2101.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/figuras/modelo_proteus/Proteus_M7_Boost_IR2101.pdf
-- figuras/modelo_proteus/Proteus_M7_Telemetria.pdf
-  Potencia y duty del lazo corregido y del diagnóstico inicial.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/figuras/modelo_proteus/Proteus_M7_Telemetria.pdf
-- figuras/modelo_proteus/Proteus_M7_Boost_Instrumentado.pdf
-  Esquema exportado desde el proyecto Proteus ejecutado con E1.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/figuras/modelo_proteus/Proteus_M7_Boost_Instrumentado.pdf
-- simulacion/proteus/ejecucion_M7/ir2101_corregido/Boost_ESP32_DevKitC.pdsprj
-  Circuito editable ejecutado en Proteus 8.13.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/ir2101_corregido/Boost_ESP32_DevKitC.pdsprj
-- simulacion/proteus/ejecucion_M7/ir2101_corregido/Boost_ESP32_DevKitC_corrida.pdsprj
-  Copia de la ejecución archivada antes de ordenar los tramos.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/ir2101_corregido/Boost_ESP32_DevKitC_corrida.pdsprj
-- simulacion/proteus/ejecucion_M7/ir2101_corregido/telemetria.csv
-  Tramas UART0 con tiempo, medidas del INA219AID y duty.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/ir2101_corregido/telemetria.csv
-- simulacion/proteus/ejecucion_M7/ir2101_corregido/telemetria_ordenado.csv
-  Tramas UART0 de la segunda ejecución, con cableado ordenado.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/ir2101_corregido/telemetria_ordenado.csv
-- simulacion/proteus/ejecucion_M7/ir2101_corregido/esp32model_ESP1.log
-  Registro UART0 del modelo ESP32 durante la ejecución.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/ir2101_corregido/esp32model_ESP1.log
-- simulacion/proteus/ejecucion_M7/ir2101_corregido/osciloscopio_LO.jpg
-  PWM y nivel alto de LO del IR2101 en la corrida corregida.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/ir2101_corregido/osciloscopio_LO.jpg
-- simulacion/proteus/ejecucion_M7/ir2101_corregido/osciloscopio_Vout.jpg
-  Señales LIN, LO, Vout y alimentación del montaje corregido.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/ir2101_corregido/osciloscopio_Vout.jpg
-- simulacion/proteus/ejecucion_M7/ir2101_corregido/netlist_verificada.json
-  Netlist inicial, de la corrida y del circuito ordenado, compiladas por Proteus.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/ir2101_corregido/netlist_verificada.json
-- simulacion/proteus/ejecucion_M7/ir2101/Boost_ESP32_DevKitC.pdsprj
-  Circuito editable ejecutado en Proteus 8.13.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/ir2101/Boost_ESP32_DevKitC.pdsprj
-- simulacion/proteus/ejecucion_M7/ir2101/telemetria.csv
-  Tramas UART0 con tiempo, medidas del INA219AID y duty.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/ir2101/telemetria.csv
-- simulacion/proteus/ejecucion_M7/ir2101/esp32model_ESP1.log
-  Registro UART0 del modelo ESP32 durante la ejecución.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/ir2101/esp32model_ESP1.log
-- simulacion/proteus/ejecucion_M7/ir2101/osciloscopio.jpg
-  Captura de las señales eléctricas del circuito auxiliar.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/ir2101/osciloscopio.jpg
-- simulacion/proteus/ejecucion_M7/driver_ideal/Boost_ESP32_DevKitC.pdsprj
-  Circuito editable ejecutado en Proteus 8.13.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/driver_ideal/Boost_ESP32_DevKitC.pdsprj
-- simulacion/proteus/ejecucion_M7/driver_ideal/telemetria.csv
-  Tramas UART0 con tiempo, medidas del INA219AID y duty.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/driver_ideal/telemetria.csv
-- simulacion/proteus/ejecucion_M7/driver_ideal/esp32model_ESP1.log
-  Registro UART0 del modelo ESP32 durante la ejecución.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/driver_ideal/esp32model_ESP1.log
-- simulacion/proteus/ejecucion_M7/driver_ideal/osciloscopio.jpg
-  Captura de las señales eléctricas del circuito auxiliar.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/driver_ideal/osciloscopio.jpg
-- simulacion/proteus/ejecucion_M7/driver_ideal_promediado/Boost_ESP32_DevKitC.pdsprj
-  Circuito editable ejecutado en Proteus 8.13.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/driver_ideal_promediado/Boost_ESP32_DevKitC.pdsprj
-- simulacion/proteus/ejecucion_M7/driver_ideal_promediado/telemetria.csv
-  Tramas UART0 con tiempo, medidas del INA219AID y duty.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/driver_ideal_promediado/telemetria.csv
-- simulacion/proteus/ejecucion_M7/driver_ideal_promediado/esp32model_ESP1.log
-  Registro UART0 del modelo ESP32 durante la ejecución.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/driver_ideal_promediado/esp32model_ESP1.log
-- simulacion/proteus/ejecucion_M7/driver_ideal_promediado/osciloscopio.jpg
-  Captura de las señales eléctricas del circuito auxiliar.
-  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/driver_ideal_promediado/osciloscopio.jpg
+AMPLIACIÓN VIGENTE: tres controladores cotejados y seis ejecuciones reales. Los casos anteriores se conservan como históricos.
 - simulacion/proteus/Boost_ESP32_DevKitC_Compartir.zip
   Proyecto auxiliar de Proteus 8.13 con binario MicroPython y bibliotecas del panel.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/Boost_ESP32_DevKitC_Compartir.zip
@@ -541,6 +455,129 @@ M7
 - docs/manuscrito/main.pdf
   Abra el manuscrito y contraste las secciones, ecuaciones, tablas o figuras indicadas en la ubicación de esta respuesta.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/manuscrito/main.pdf
+- figuras/Arquitectura_electrica_MPPT/Version_simplificada/MPPT_Illustrated_Electrical_Architecture_Simplified.pdf
+  Interconexiones de potencia, adquisición I²C y accionamiento de compuerta del prototipo (M7.a).
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/figuras/Arquitectura_electrica_MPPT/Version_simplificada/MPPT_Illustrated_Electrical_Architecture_Simplified.pdf
+- figuras/Arquitectura_electrica_MPPT/Version_simplificada/MPPT_Illustrated_Electrical_Architecture_Simplified.svg
+  Fuente vectorial editable de la figura de interconexiones.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/figuras/Arquitectura_electrica_MPPT/Version_simplificada/MPPT_Illustrated_Electrical_Architecture_Simplified.svg
+- simulacion/proteus/ejecucion_M7/README.md
+  Dependencias, conexiones y procedimiento para repetir los ensayos.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/README.md
+- simulacion/proteus/ejecucion_M7/verificacion_proteus_M7.json
+  Configuración, estadísticas de telemetría y huellas SHA-256.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/verificacion_proteus_M7.json
+- figuras/modelo_proteus/Proteus_M7_Boost_IR2101.pdf
+  Esquema ordenado exportado desde el proyecto Proteus con IR2101.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/figuras/modelo_proteus/Proteus_M7_Boost_IR2101.pdf
+- figuras/modelo_proteus/Proteus_M7_Telemetria.pdf
+  Potencia y duty del lazo corregido y del diagnóstico inicial.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/figuras/modelo_proteus/Proteus_M7_Telemetria.pdf
+- figuras/modelo_proteus/Proteus_M7_Boost_Instrumentado.pdf
+  Esquema exportado desde el proyecto Proteus ejecutado con E1.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/figuras/modelo_proteus/Proteus_M7_Boost_Instrumentado.pdf
+- simulacion/proteus/ejecucion_M7/ir2101_corregido/Boost_ESP32_DevKitC.pdsprj
+  Circuito editable ejecutado en Proteus 8.13.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/ir2101_corregido/Boost_ESP32_DevKitC.pdsprj
+- simulacion/proteus/ejecucion_M7/ir2101_corregido/Boost_ESP32_DevKitC_corrida.pdsprj
+  Copia de la ejecución archivada antes de ordenar los tramos.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/ir2101_corregido/Boost_ESP32_DevKitC_corrida.pdsprj
+- simulacion/proteus/ejecucion_M7/ir2101_corregido/telemetria.csv
+  Tramas UART0 con tiempo, medidas del INA219AID y duty.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/ir2101_corregido/telemetria.csv
+- simulacion/proteus/ejecucion_M7/ir2101_corregido/telemetria_ordenado.csv
+  Tramas UART0 de la segunda ejecución, con cableado ordenado.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/ir2101_corregido/telemetria_ordenado.csv
+- simulacion/proteus/ejecucion_M7/ir2101_corregido/esp32model_ESP1.log
+  Registro UART0 del modelo ESP32 durante la ejecución.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/ir2101_corregido/esp32model_ESP1.log
+- simulacion/proteus/ejecucion_M7/ir2101_corregido/osciloscopio_LO.jpg
+  PWM y nivel alto de LO del IR2101 en la corrida corregida.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/ir2101_corregido/osciloscopio_LO.jpg
+- simulacion/proteus/ejecucion_M7/ir2101_corregido/osciloscopio_Vout.jpg
+  Señales LIN, LO, Vout y alimentación del montaje corregido.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/ir2101_corregido/osciloscopio_Vout.jpg
+- simulacion/proteus/ejecucion_M7/ir2101_corregido/netlist_verificada.json
+  Netlist inicial, de la corrida y del circuito ordenado, compiladas por Proteus.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/ir2101_corregido/netlist_verificada.json
+- simulacion/proteus/ejecucion_M7/ir2101/Boost_ESP32_DevKitC.pdsprj
+  Circuito editable ejecutado en Proteus 8.13.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/ir2101/Boost_ESP32_DevKitC.pdsprj
+- simulacion/proteus/ejecucion_M7/ir2101/telemetria.csv
+  Tramas UART0 con tiempo, medidas del INA219AID y duty.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/ir2101/telemetria.csv
+- simulacion/proteus/ejecucion_M7/ir2101/esp32model_ESP1.log
+  Registro UART0 del modelo ESP32 durante la ejecución.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/ir2101/esp32model_ESP1.log
+- simulacion/proteus/ejecucion_M7/ir2101/osciloscopio.jpg
+  Captura de las señales eléctricas del circuito auxiliar.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/ir2101/osciloscopio.jpg
+- simulacion/proteus/ejecucion_M7/driver_ideal/Boost_ESP32_DevKitC.pdsprj
+  Circuito editable ejecutado en Proteus 8.13.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/driver_ideal/Boost_ESP32_DevKitC.pdsprj
+- simulacion/proteus/ejecucion_M7/driver_ideal/telemetria.csv
+  Tramas UART0 con tiempo, medidas del INA219AID y duty.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/driver_ideal/telemetria.csv
+- simulacion/proteus/ejecucion_M7/driver_ideal/esp32model_ESP1.log
+  Registro UART0 del modelo ESP32 durante la ejecución.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/driver_ideal/esp32model_ESP1.log
+- simulacion/proteus/ejecucion_M7/driver_ideal/osciloscopio.jpg
+  Captura de las señales eléctricas del circuito auxiliar.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/driver_ideal/osciloscopio.jpg
+- simulacion/proteus/ejecucion_M7/driver_ideal_promediado/Boost_ESP32_DevKitC.pdsprj
+  Circuito editable ejecutado en Proteus 8.13.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/driver_ideal_promediado/Boost_ESP32_DevKitC.pdsprj
+- simulacion/proteus/ejecucion_M7/driver_ideal_promediado/telemetria.csv
+  Tramas UART0 con tiempo, medidas del INA219AID y duty.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/driver_ideal_promediado/telemetria.csv
+- simulacion/proteus/ejecucion_M7/driver_ideal_promediado/esp32model_ESP1.log
+  Registro UART0 del modelo ESP32 durante la ejecución.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/driver_ideal_promediado/esp32model_ESP1.log
+- simulacion/proteus/ejecucion_M7/driver_ideal_promediado/osciloscopio.jpg
+  Captura de las señales eléctricas del circuito auxiliar.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/driver_ideal_promediado/osciloscopio.jpg
+- simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/README.md
+  Justificación, condiciones y pasos para repetir la comparación a carga fija.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/README.md
+- simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/comparacion_M7.json
+  Potencia, seguimiento energético, ventanas comunes, parámetros y huellas.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/comparacion_M7.json
+- simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/comparar_corridas_M7.py
+  Reconstruye los resultados a partir de las tramas UART0 archivadas.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/comparar_corridas_M7.py
+- simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/procedencia_captura.json
+  Fecha, revisión de partida y huellas de los registros antes y después de enmascarar rutas locales.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/procedencia_captura.json
+- simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/AdaptiveMeng/Boost_Adaptive_Meng.pdsprj
+  Proyecto Proteus ejecutado con la regla local de Adaptive Meng.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/AdaptiveMeng/Boost_Adaptive_Meng.pdsprj
+- simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/AdaptiveMeng/ESP32_mppt_po_promediado.merged.bin
+  Binario de Adaptive Meng con el nombre que el esquema carga de forma relativa.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/AdaptiveMeng/ESP32_mppt_po_promediado.merged.bin
+- simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/AdaptiveMeng/main.py
+  Implementación de la regla local de Adaptive Meng para el montaje auxiliar.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/AdaptiveMeng/main.py
+- simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/AdaptiveMeng/esp32model_ESP1.log
+  Tramas UART0 de la ejecución de Adaptive Meng en Proteus.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/AdaptiveMeng/esp32model_ESP1.log
+- simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/AdaptiveMeng/etree-esp32_ESP1.log
+  Arranque del emulador y frecuencia PWM registrada en GPIO13.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/AdaptiveMeng/etree-esp32_ESP1.log
+- simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/AdaptiveMeng/telemetria_adaptive_meng.csv
+  Veintitrés tramas válidas de tensión, corriente, potencia y duty de Adaptive Meng.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/comparacion_adaptive_meng/AdaptiveMeng/telemetria_adaptive_meng.csv
+- simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/README.md
+  Procedimiento, condiciones y límites de las pruebas focalizadas de F27.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/README.md
+- simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/matriz_equivalencia_M7b.csv
+  Cinco interfaces cotejadas con el prototipo y el alcance de cada evidencia.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/matriz_equivalencia_M7b.csv
+- simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/comparacion_temporizacion_M7b.json
+  Cadencia observada, potencia media y dispersión de telemetría en ventanas comunes.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/comparacion_temporizacion_M7b.json
+- simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/comparacion_escalon_M7b.json
+  Resultados de Adaptive Meng local ante el escalón de carga a STC.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/pruebas_focalizadas_M7b/comparacion_escalon_M7b.json
 - simulacion/proteus/ejecucion_M7/verificar_cumplimiento_M7.py
   Auditor de seis ejes: UART/CSV, binarios LittleFS/fuentes, configuración física, redes/BOM y reproducción host; no nuevas medidas físicas ni ejecución Proteus.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/verificar_cumplimiento_M7.py
@@ -548,11 +585,38 @@ M7
   Seis ejes con evidencia emulada, código/netlists físicos y mediciones de banco no archivadas; equivalencia funcional y diferencias explícitas.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/matriz_verificacion_M7_6_ejes.csv
 - simulacion/proteus/ejecucion_M7/informe_verificacion_M7.json
-  345/345 criterios; 424 archivos originales intactos, SHA-256, métricas reintegradas; AM local Python/C en 20008 entradas sin discrepancias. P&O auxiliar no idéntico; F20 archivado separado.
+  F27: 428/428 criterios; tres cotejos C/CPython de 20008 entradas, sin discrepancias; seis ejecuciones reales Proteus, supervisor completo, 20–30–20 ohm y patrón PSC auxiliar. P5 final: 180 actualizaciones en 1998–2002 us con ICOUNT1. Sin WCET ni osciloscopio físicos, sin identidad de plataformas. Históricos y discrepancia D1 conservados.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/informe_verificacion_M7.json
 - simulacion/proteus/ejecucion_M7/INFORME_VERIFICACION_M7.md
-  Informe autocontenido M7.a–M7.c: reproducción y límites; sin WCET físico, sin osciloscopio físico ni identidad de plataformas; discrepancia nominal/MPN de D1 conservada.
+  F27: 428/428 criterios; tres cotejos C/CPython de 20008 entradas, sin discrepancias; seis ejecuciones reales Proteus, supervisor completo, 20–30–20 ohm y patrón PSC auxiliar. P5 final: 180 actualizaciones en 1998–2002 us con ICOUNT1. Sin WCET ni osciloscopio físicos, sin identidad de plataformas. Históricos y discrepancia D1 conservados.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/INFORME_VERIFICACION_M7.md
+- simulacion/proteus/ejecucion_M7/matriz_equivalencia_M7b.csv
+  F27: 428/428 criterios; tres cotejos C/CPython de 20008 entradas, sin discrepancias; seis ejecuciones reales Proteus, supervisor completo, 20–30–20 ohm y patrón PSC auxiliar. P5 final: 180 actualizaciones en 1998–2002 us con ICOUNT1. Sin WCET ni osciloscopio físicos, sin identidad de plataformas. Históricos y discrepancia D1 conservados.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/matriz_equivalencia_M7b.csv
+- simulacion/proteus/ejecucion_M7/cierre_completo_M7/README.md
+  F27: 428/428 criterios; tres cotejos C/CPython de 20008 entradas, sin discrepancias; seis ejecuciones reales Proteus, supervisor completo, 20–30–20 ohm y patrón PSC auxiliar. P5 final: 180 actualizaciones en 1998–2002 us con ICOUNT1. Sin WCET ni osciloscopio físicos, sin identidad de plataformas. Históricos y discrepancia D1 conservados.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/cierre_completo_M7/README.md
+- simulacion/proteus/ejecucion_M7/cierre_completo_M7/cotejar_micropython_vs_c.py
+  F27: 428/428 criterios; tres cotejos C/CPython de 20008 entradas, sin discrepancias; seis ejecuciones reales Proteus, supervisor completo, 20–30–20 ohm y patrón PSC auxiliar. P5 final: 180 actualizaciones en 1998–2002 us con ICOUNT1. Sin WCET ni osciloscopio físicos, sin identidad de plataformas. Históricos y discrepancia D1 conservados.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/cierre_completo_M7/cotejar_micropython_vs_c.py
+- simulacion/proteus/ejecucion_M7/cierre_completo_M7/cotejo_micropython_vs_c.json
+  Tres controladores C/CPython, 0/20008 discrepancias por controlador; nueve salidas y memoria completa. No certifica aritmética MicroPython bit a bit.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/cierre_completo_M7/cotejo_micropython_vs_c.json
+- simulacion/proteus/ejecucion_M7/cierre_completo_M7/resultados_pruebas_Proteus.json
+  F27: 428/428 criterios; tres cotejos C/CPython de 20008 entradas, sin discrepancias; seis ejecuciones reales Proteus, supervisor completo, 20–30–20 ohm y patrón PSC auxiliar. P5 final: 180 actualizaciones en 1998–2002 us con ICOUNT1. Sin WCET ni osciloscopio físicos, sin identidad de plataformas. Históricos y discrepancia D1 conservados.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/cierre_completo_M7/resultados_pruebas_Proteus.json
+- simulacion/proteus/ejecucion_M7/cierre_completo_M7/auditoria_nuevas_pruebas.json
+  F27: 428/428 criterios; tres cotejos C/CPython de 20008 entradas, sin discrepancias; seis ejecuciones reales Proteus, supervisor completo, 20–30–20 ohm y patrón PSC auxiliar. P5 final: 180 actualizaciones en 1998–2002 us con ICOUNT1. Sin WCET ni osciloscopio físicos, sin identidad de plataformas. Históricos y discrepancia D1 conservados.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/cierre_completo_M7/auditoria_nuevas_pruebas.json
+- simulacion/proteus/ejecucion_M7/cierre_completo_M7/manifest_ejecuciones.json
+  Huellas congeladas de los artefactos originales de las seis ejecuciones.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/cierre_completo_M7/manifest_ejecuciones.json
+- simulacion/proteus/ejecucion_M7/cierre_completo_M7/Proteus_M7_Ciclo_Carga.pdf
+  F27: 428/428 criterios; tres cotejos C/CPython de 20008 entradas, sin discrepancias; seis ejecuciones reales Proteus, supervisor completo, 20–30–20 ohm y patrón PSC auxiliar. P5 final: 180 actualizaciones en 1998–2002 us con ICOUNT1. Sin WCET ni osciloscopio físicos, sin identidad de plataformas. Históricos y discrepancia D1 conservados.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/cierre_completo_M7/Proteus_M7_Ciclo_Carga.pdf
+- simulacion/proteus/ejecucion_M7/cierre_completo_M7/Proteus_M7_Sombreado_Parcial.pdf
+  F27: 428/428 criterios; tres cotejos C/CPython de 20008 entradas, sin discrepancias; seis ejecuciones reales Proteus, supervisor completo, 20–30–20 ohm y patrón PSC auxiliar. P5 final: 180 actualizaciones en 1998–2002 us con ICOUNT1. Sin WCET ni osciloscopio físicos, sin identidad de plataformas. Históricos y discrepancia D1 conservados.
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/simulacion/proteus/ejecucion_M7/cierre_completo_M7/Proteus_M7_Sombreado_Parcial.pdf
 
 M8
 - docs/diagramas/Diagramas_MPPT.pdf
