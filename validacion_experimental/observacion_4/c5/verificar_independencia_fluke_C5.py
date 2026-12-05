@@ -199,7 +199,7 @@ def verify():
         },
         "reclamo_exactitud_absoluta_certificada":False,
         "estado_cierre_C5_NEW1":"Cerrada en el alcance metodologico declarado (comprobacion funcional sin reclamo de calibracion acreditada)",
-        "elementos_pendientes_verificacion":[],
+        "elementos_por_verificar":[],
         "sha256_fuentes_verificacion":{p.as_posix():digest(ROOT/p) for p in [*files.values(),paired_rel,*audited]},
     }
 

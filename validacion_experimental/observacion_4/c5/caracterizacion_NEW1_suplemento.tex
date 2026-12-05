@@ -1,0 +1,32 @@
+\subsubsection{Caracterización complementaria posterior y sensibilidad NEW-1}\label{sec:s3_NEW1}
+El CSV 17 incorpora 90 lecturas declaradas del 4 de diciembre de 2026: nueve consignas de tensión entre 0 y 25 V y nueve de corriente entre 0 y 2,75 A, con cinco repeticiones por punto. Se trata de una caracterización posterior frente a un Fluke 87V sin certificado acreditado ni número de serie archivados. La adquisición declarada corresponde a ESP32-S3 e INA226, dirección \texttt{0x40}, configuración \texttt{0x4003} y shunt R010. Los rangos de referencia son 60 V DC y 10 A DC Hi-Res. El registro no acredita retrospectivamente el estado metrológico de la campaña histórica.
+
+Se ajusta cada canal mediante mínimos cuadrados ordinarios (OLS), $y_{\mathrm{INA}}=a x_F+b$, sobre sus 45 lecturas, con 43 grados de libertad. Se conservan la matriz de covarianza de $(a,b)$, los residuos y la repetibilidad de los 18 puntos. Las identidades de cuenta nativa son $V=\mathrm{raw}\,1{,}25$ mV e $I=\mathrm{raw}\,0{,}25$ mA. La columna denominada \texttt{error\_absoluto} contiene diferencias con signo; el error relativo se deja indefinido a referencia cero. Su redondeo a cuatro decimales se verifica sin cambiar las celdas originales.
+\input{validacion_experimental/observacion_4/c5/tabla_ajustes_NEW1}
+
+Los errores estándar OLS son condicionales a tratar $x_F$ como fijo: no constituyen una incertidumbre de calibración de la referencia. La desviación de ganancia de corriente del 0,1223\% se compara con el conjunto INA226--R010, que incluye la tolerancia nominal del shunt del 1\%; no se atribuye íntegramente a la ganancia del CI del 0,1\%. Los offsets ajustados son compatibles con los límites nominales de 7,5 mV y 1 mA. Los máximos errores absolutos entre lecturas son 7,500 mV y 3,000 mA, y los relativos no nulos alcanzan 0,1992\% y 0,9804\%. Estos resultados no certifican un error relativo uniforme en todo el dominio.
+
+Para cada punto se calcula $E_{n,\mathrm{esp}}=|\overline{y-x}|/[2\sqrt{(B_{\mathrm{INA}}^2+B_F^2)/3}]$, con la misma convención de semianchos nominales sumados por instrumento que el contraste anterior. Los 18 puntos cumplen $E_{n,\mathrm{esp}}\le1$, con máximo 0,209728. Es un chequeo funcional condicionado a las especificaciones del manual, no un $E_n$ obtenido de certificados de calibración. Se conserva el término absoluto de 0,020 A del Fluke en Hi-Res. La dispersión Tipo A de cada punto se informa por separado, sin añadirla de nuevo a este cociente de especificaciones. Al no registrarse simultáneamente el bus en el ensayo de corriente, el término de rechazo de modo común se acota suponiendo el dominio 0--25 V, sin inventar una lectura de bus.
+
+El nuevo registro no sustituye los cuatro puntos del CSV 5: allí siguen cumpliéndose 4/4 límites aditivos, pero solo 3/4 pares tienen ambos $E_n\le1$, con $E_{n,V}=1{,}194$ a 5,01 V bajo carga. El ensayo nuevo de tensión se declaró a corriente nula; el CSV 17 no incluye una medida simultánea de corriente que permita comprobar esa condición. Por ello no se atribuye una causa demostrada a la diferencia histórica ni se elimina ese resultado adverso.
+
+\paragraph{Presupuesto consolidado sin doble cómputo.}
+\path{presupuesto_incertidumbre_NEW1.csv} individualiza las contribuciones de fabricante, cuantización, tolerancia del shunt, envolvente térmica del CSV 6, repetibilidad por punto y parámetros OLS. Conserva separados el presupuesto primario INA226--R010, la alternativa de inversión OLS y la convención GMPP. En la alternativa, para $x=(y-b)/a$, las sensibilidades son $c_a=-(y-b)/a^2$ y $c_b=-1/a$; se propaga $c_a^2u_a^2+c_b^2u_b^2+2c_ac_b\operatorname{Cov}(a,b)$, sin omitir la covarianza negativa del ajuste. El término $s_{yx}/a$ representa dispersión de una lectura nueva: no se le suman otra vez la misma repetibilidad y cuantización. Los límites persistentes del Fluke se mantienen, sin dividirlos por $\sqrt{45}$. La alternativa no suma de nuevo las ganancias de fabricante y la tolerancia fija del shunt absorbidas por el ajuste.
+\input{validacion_experimental/observacion_4/c5/tabla_presupuesto_NEW1}
+
+\paragraph{Alcance de la comprobación de robustez.}
+La inversión de las ganancias comunes mantiene las 175 eficiencias, 35 medias, 20 contrastes pareados y 20 razones $E_A/E_B$ a menos de $10^{-12}$, también al explorar 441 pares de ganancias entre 0,95 y 1,05 por canal. Los 20 signos y clasificaciones de IC95 permanecen invariantes. Esta propiedad exige un factor fijo común a numerador y denominador; no implica cancelación de offsets.
+
+Para offsets constantes, la energía corregida requeriría
+\[
+E_{\mathrm{corr}}=
+\frac{E-b_I\int V\,dt-b_V\int I\,dt+b_Vb_I T}{a_Va_I}.
+\]
+Las integrales adicionales solo pueden reconstruirse para las ocho trazas completas. Como sensibilidad condicional a transferir los coeficientes posteriores, se transforman esas trazas y los puntos de las 15 curvas originales de referencia, recalculando sus máximos discretos. No se generan mediciones ni curvas experimentales nuevas. El cambio máximo es 0,005041 pp en $\eta_E$ y 0,003283 pp en cuatro diferencias de repetición 3, cuyos signos se conservan. No hay extrapolación del ajuste en las muestras de las ocho trazas ni en los 15 puntos de máxima potencia. Los otros 167 resúmenes no identifican el efecto afín; un único par por contraste disponible en repetición 3 no permite recomputar los 20 IC95 con cinco bloques. Los originales permanecen intactos.
+
+\begin{figure}[H]\centering
+\includegraphics[width=.98\linewidth]{../../validacion_experimental/observacion_4/c5/fig_caracterizacion_NEW1.pdf}
+\caption{Lecturas de la caracterización posterior y residuos respecto al ajuste OLS por canal. La recta de identidad se muestra como referencia; las incertidumbres persistentes del Fluke no se deducen del tamaño de los residuos.}\label{fig:s3_NEW1}
+\end{figure}
+
+F30 archiva las lecturas, el análisis, la auditoría independiente y las huellas SHA-256 en \path{validacion_experimental/observacion_4/c5/}. El presupuesto primario histórico y las comparaciones relativas publicadas siguen siendo independientes del CSV 5 y del ajuste del CSV 17; no se aplica corrección a la campaña ni se reclama trazabilidad metrológica acreditada.

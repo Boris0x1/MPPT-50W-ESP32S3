@@ -3,11 +3,17 @@
   "tipo_fuente": "Descripción metodológica aportada durante la revisión; no es una bitácora contemporánea de adquisición",
   "illumination_tex": "Banco LED de tres zonas con control separado, una por cada grupo de 11 celdas, con drivers atenuables programados: escalones comunes en E1, rampas en U2 y niveles distintos por zona en X1/X3/X5. Cada condición se caracteriza por barridos I--V; no se calibró la iluminación en W/m$^2$.",
   "load_tex": "En CN2, resistencia de 20 $\\Omega$ en serie con 10 $\\Omega$ puenteados por MOSFET. Puente cerrado: 20 $\\Omega$ en perfiles fijos; en X1 se abre en 1,67 s (30 $\\Omega$) y se cierra en 3,17 s (20 $\\Omega$).",
-  "calibration_traceability_tex": "Los registros archivados no incluyen las fechas de contrastación y caracterización térmica, el número de serie ni el certificado del Fluke 87V.",
+  "calibration_traceability_tex": "Los registros históricos no incluyen las fechas de contraste y caracterización térmica, el número de serie ni el certificado del Fluke. CSV 17 aporta lecturas posteriores fechadas, sin calibración acreditada archivada.",
   "calibration_dates_recorded": false,
   "fluke_serial_recorded": false,
   "fluke_calibration_certificate_available": false,
   "radiometric_calibration_performed": false,
   "independent_LED_response_time_record_available": false,
-  "independent_LED_thermal_effect_record_available": false
+  "independent_LED_thermal_effect_record_available": false,
+  "caracterizacion_complementaria_NEW1": {
+    "archivo": "17_Caracterizacion_Instrumental_NEW1.csv",
+    "naturaleza": "Caracterización complementaria posterior, no calibración contemporánea acreditada.",
+    "corriente_nula_en_ensayo_tension": "Condición declarada por el usuario; no hay lectura simultánea del otro canal en CSV 17.",
+    "alcance_afine": "Ganancias comunes: 175 corridas y 20 contrastes; offsets afines: ocho trazas, sin inferir 20 IC95 con cinco bloques."
+  }
 }

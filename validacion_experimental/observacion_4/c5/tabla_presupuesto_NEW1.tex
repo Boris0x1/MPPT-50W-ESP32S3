@@ -1,0 +1,11 @@
+\begin{table}[H]\centering\small
+\caption{Modelos separados del presupuesto complementario NEW-1. Las escalas de potencia corresponden al ejemplo de 18,25 V y 2,74 A, $k=2$. Las filas no se suman entre sí.}\label{tab:s3_NEW1_presupuesto}
+\begin{tabular}{@{}p{5.0cm}p{3.1cm}p{6.5cm}@{}}\toprule
+Modelo / magnitud & Resultado & Interpretación\\\midrule
+Primario INA226--R010; potencia & $1{,}1695\%$ & Límites nominales y envolvente térmica; sin Fluke ni ajuste OLS.\\[3pt]
+Alternativo OLS/Fluke; potencia & $1{,}0813\%$ / $1{,}1979\%$ & $\rho_{VI}=0$ / cota $\rho_{VI}=1$; condicionado al manual y a la transferencia posterior.\\[3pt]
+Convención GMPP relativa & $0{,}30\%$ & Hipótesis metodológica; separada de los modelos absolutos.\\[3pt]
+Ganancias fijas comunes; $\eta_E$ & $<10^{-12}$ pp & 175 eficiencias y 20 contrastes invariantes; no incluye offsets.\\[3pt]
+Sensibilidad afín; ocho trazas & $0{,}005041$ pp & Cambio máximo de $\eta_E$, condicionado a transferir los coeficientes posteriores.\\[3pt]
+Sensibilidad afín; cuatro pares & $0{,}003283$ pp & Cambio máximo de $\Delta\eta_E$ en repetición 3; sin IC95 afín con $n=5$.\\
+\bottomrule\end{tabular}\end{table}

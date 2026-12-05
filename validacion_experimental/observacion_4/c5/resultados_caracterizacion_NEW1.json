@@ -1,0 +1,177 @@
+{
+  "naturaleza": "Caracterización instrumental complementaria posterior; no calibración contemporánea acreditada.",
+  "fecha_mediciones_declarada": [
+    "2026-12-04 16:42:29-05:00",
+    "2026-12-04 17:12:01-05:00"
+  ],
+  "certificado_acreditado_fluke_archivado": false,
+  "serie_fluke_archivada": false,
+  "filas": 90,
+  "puntos_nominales": 18,
+  "repeticiones_por_punto": 5,
+  "ajustes": {
+    "V": {
+      "canal": "V",
+      "unidad": "V",
+      "n": 45,
+      "a": 1.0001659052955474,
+      "b": -0.002041364769512393,
+      "se_a": 3.9308127267077895e-05,
+      "se_b": 0.0006174870354880174,
+      "cov_a_b": -2.030539687567317e-08,
+      "R2": 0.9999999335815032,
+      "s_yx": 0.002269373967516869,
+      "residuo_linealidad_max_abs": 0.006289820761179676,
+      "error_lectura_max_abs": 0.007499999999999396,
+      "error_lectura_max_rel_pct": 0.19920318725099181,
+      "x_min": 0.0,
+      "x_max": 25.0,
+      "lsb": 0.00125,
+      "error_cuantizacion_max": 3.552713678800501e-15,
+      "error_identidad_diferencia_max": 2.557849765327802e-15,
+      "error_identidad_relativo_max": 4.931506848692129e-05,
+      "entradas_ols": "Referencia tratada como fija; errores estándar condicionales, sin acreditar la referencia."
+    },
+    "I": {
+      "canal": "I",
+      "unidad": "A",
+      "n": 45,
+      "a": 1.001222978898251,
+      "b": -0.00045202484903012494,
+      "se_a": 6.211184758717242e-05,
+      "se_b": 9.574304099253469e-05,
+      "cov_a_b": -4.545356113717474e-09,
+      "R2": 0.9999998345161323,
+      "s_yx": 0.0004141408089517759,
+      "residuo_linealidad_max_abs": 0.0010048440736301067,
+      "error_lectura_max_abs": 0.0030000000000001137,
+      "error_lectura_max_rel_pct": 0.9803921568627324,
+      "x_min": 0.0,
+      "x_max": 2.748,
+      "lsb": 0.00025,
+      "error_cuantizacion_max": 4.440892098500626e-16,
+      "error_identidad_diferencia_max": 3.5865407865820487e-16,
+      "error_identidad_relativo_max": 4.997501248256431e-05,
+      "entradas_ols": "Referencia tratada como fija; errores estándar condicionales, sin acreditar la referencia."
+    }
+  },
+  "puntos_En_menor_igual_uno": 18,
+  "E_n_max": 0.2097282853800485,
+  "E_n_modelo": "Cociente con k=2 calculado bajo límites nominales rectangulares, no En de certificados de calibración.",
+  "termica": {
+    "max_6s_pct": 0.016,
+    "max_60s_pct": 0.0499,
+    "envolvente_adoptada_pct": 0.051
+  },
+  "historico": [
+    {
+      "punto": "Baja Tensión",
+      "V_F": 5.01,
+      "I_F": 2.703,
+      "diferencia_abs_V": 0.024999999999999467,
+      "diferencia_abs_I": 0.00649999999999995,
+      "E_n_V": 1.1938136984624215,
+      "E_n_I": 0.13903623952368127,
+      "dentro_suma_limites": true
+    },
+    {
+      "punto": "Tensión Media",
+      "V_F": 12.0,
+      "I_F": 2.002,
+      "diferencia_abs_V": 0.019999999999999574,
+      "diferencia_abs_I": 0.002500000000000391,
+      "E_n_V": 0.673681722325089,
+      "E_n_I": 0.06461137092195594,
+      "dentro_suma_limites": true
+    },
+    {
+      "punto": "Tensión Nominal",
+      "V_F": 18.0,
+      "I_F": 2.496,
+      "diferencia_abs_V": 0.009000000000000341,
+      "diferencia_abs_I": 0.0040000000000000036,
+      "E_n_V": 0.24128129935592996,
+      "E_n_I": 0.0901764317965139,
+      "dentro_suma_limites": true
+    },
+    {
+      "punto": "Tensión Voc",
+      "V_F": 21.99,
+      "I_F": 0.099,
+      "diferencia_abs_V": 0.0010000000000012221,
+      "diferencia_abs_I": 0.0005000000000000004,
+      "E_n_V": 0.023590301628240645,
+      "E_n_I": 0.021243517757404358,
+      "dentro_suma_limites": true
+    }
+  ],
+  "ganancias": {
+    "ganancias_por_canal": [
+      0.95,
+      1.05
+    ],
+    "pares_ganancias": 441,
+    "eficiencias": 175,
+    "grupos": 35,
+    "contrastes": 20,
+    "razones_energia": 20,
+    "error_max_eta_pp": 2.842170943040401e-14,
+    "error_max_media_pp": 4.263256414560601e-14,
+    "error_max_diferencia_pp": 2.0039525594484076e-14,
+    "error_max_razon_pct": 2.3092638912203256e-14,
+    "signo_y_IC95_invariantes": true,
+    "contraste_solo_ganancias_invariantes": 20,
+    "ganancia_inversa_OLS_comun": 0.9986128397938635,
+    "hipotesis": "El mismo factor fijo multiplica numerador y denominador de cada cociente; no incluye offsets ni derivas variables."
+  },
+  "presupuesto_primario_ejemplo": {
+    "V_operacion": 18.25,
+    "I_operacion": 2.74,
+    "P_operacion_W": 50.005,
+    "U_abs_potencia_k2_pct": 1.1694928195887189,
+    "cov_V_I_primario": 0,
+    "alcance": "Ejemplo nominal; independencia entre fuentes declarada; sistemáticos persistentes, sin reducción por N."
+  },
+  "presupuesto_alternativo_OLS_ejemplo": {
+    "uV": 0.011279403405411155,
+    "uI": 0.014717147024094088,
+    "U_abs_potencia_k2_pct_rho0": 1.0813326229405922,
+    "U_abs_potencia_k2_pct_cota_rho1": 1.1978542086613084,
+    "alcance": "Escenario alternativo condicionado a exactitud nominal del Fluke y transferibilidad del ajuste posterior. No sustituye al primario ni certifica cobertura."
+  },
+  "sensibilidad_afin": {
+    "trazas_completas": 8,
+    "corridas_resumidas_no_identificables": 167,
+    "curvas_referencia_evaluadas": 15,
+    "pares_rep3_evaluables": 4,
+    "pares_rep3_con_signo_invariante": 4,
+    "max_desplazamiento_eta_pp": 0.0050405693406077035,
+    "max_desplazamiento_delta_pp_rep3": 0.0032828683076928655,
+    "IC95_afin_20_contrastes_no_identificable": true,
+    "muestras_fuera_dominio_fit": 0,
+    "picos_fuera_dominio_I": 0,
+    "formula": "E_corr=(E-b_I*integral(V dt)-b_V*integral(I dt)+b_V*b_I*T)/(a_V*a_I)",
+    "alcance": "Solo ocho trazas y quince curvas originales; coeficientes posteriores supuestos transferibles. Cuatro diferencias de repetición 3 no permiten IC95 pareado con n=5."
+  },
+  "condiciones_y_limites": [
+    "Las columnas error_absoluto contienen diferencias con signo; el error relativo es indefinido en referencia cero.",
+    "OLS trata x como fijo; se conservan se_a, se_b y cov(a,b). La incertidumbre del Fluke no desaparece al aumentar repeticiones.",
+    "Especificaciones Fluke condicionales al manual (incluido estado de calibración no acreditado en el archivo). No se demuestra cobertura física ni trazabilidad acreditada.",
+    "La condición de corriente nula del barrido de tensión fue declarada por el usuario y no medida simultáneamente en CSV 17. No se establece la causa del punto histórico de 5,01 V.",
+    "El presupuesto físico histórico INA226–R010 no usa CSV 5 ni CSV 17. El escenario OLS se muestra separado, sin sumar de nuevo tolerancias ya absorbidas por el ajuste.",
+    "Las ganancias fijas comunes se cancelan; los offsets no. No se afirma invariancia afín de los veinte IC95 históricos."
+  ],
+  "fuentes_sha256": {
+    "validacion_experimental/observacion_4/c5/17_Caracterizacion_Instrumental_NEW1.csv": "02bfb5fd4d2306b326b103afc966be0cd933b8284fb96111f8cc24cd1ff81a32",
+    "datos/1_Campana_175_Corridas.csv": "17c0c88359884c29fdc54aa8f327a7456aa54a32094e5718ee1a9f5bdc3f2849",
+    "datos/2_Tabla_Estadistica.csv": "11fbb8c9a6e4d470ad9a98bcfb27ff26ada8d6c17ac8133ab6e6c3def2fd74b4",
+    "datos/3_Trazas_X1_X3_5002_Muestras.csv": "48cd5569ba9bf3793f17ed317cf3751f7f991b1a630ea50939f5bfa61bd463b1",
+    "datos/4_Curvas_IV_1500_Puntos.csv": "fbfc1fbef67af5b97c09de3e293af47829ea47dd46679c40a6c10dc0d8f08f65",
+    "datos/5_Registros_Contrastacion_Fluke87V_vs_INA226.csv": "10f5c942b691b299e4a88a2e047242a3785fa162134fb815b5ee9503b4477ca8",
+    "datos/6_Caracterizacion_Termica_Shunt_R010.csv": "462e2d38dd0820a6078678e4cf513d8643b5d8dd86150b1ab242bf35e74171bd",
+    "datos/7_Registro_Procedimiento_Barridos_GMPP_por_Bloque.csv": "98abef58a73f058ef096636675b12152001ecf21bec296acbacef799aece0a85",
+    "datos/8_Bitacora_Ejecucion_Firmware_175_Corridas-v2.csv": "3b5f65241f57d9f859fd43df8509667c9332dbe62043d0583f8408ecf7017579",
+    "validacion_experimental/observacion_4/c5/procedencia_NEW1.json": "9353b661c001d7b2a2ef2112cc595efca3399c457abdf5651954d72b3dcfaf8d"
+  },
+  "originales_modificados": 0
+}

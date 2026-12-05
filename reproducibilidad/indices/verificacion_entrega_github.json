@@ -1,56 +1,56 @@
 {
   "fecha": "2026-12-04",
   "repositorio": "https://github.com/Boris0x1/MPPT-50W-ESP32S3",
-  "alcance": "F29: campaña posterior de 60 barridos/6000 puntos, 15 ventanas y cuatro bloques; factores ajustados por media de 15 razones. Error ajustado 0,178179%; LOO 60/60, máximo 0,190934%; anclaje 56/56, máximo 0,183291%. Auditoría 139/139; impacto ponderado con 480/480 clasificaciones invariantes en 24 escenarios, cambio máximo 0,004291 pp. No reemplaza barridos históricos ni certifica cobertura k=2 o calibración acreditada. F27: 428/428 criterios; tres cotejos C/CPython de 20008 entradas, sin discrepancias; seis ejecuciones reales Proteus, supervisor completo, 20–30–20 ohm y patrón PSC auxiliar. P5 final: 180 actualizaciones en 1998–2002 us con ICOUNT1. Sin WCET ni osciloscopio físicos, sin identidad de plataformas. Históricos y discrepancia D1 conservados. M5 y A8.4 incorporan la reejecución consolidada F28: 462 comprobaciones, contribuciones individuales, covarianzas y escenarios con cobertura y limitaciones explícitas. M3 incorpora la matriz individual de los dos requisitos experimentales y el cotejo integral de 175 registros (F13), con diagnóstico de redondeo y límites temporales/causales conservados. M2 incorpora la auditoría automática del ajuste escalar común, selección congelada y casos adversos (F10). C5 incorpora la solicitud de aceptación del alcance metrológico y la verificación del contraste funcional (F25). M5 y M6 incluyen la validación de hipótesis, escalado y sensibilidad archivada en F28. M7 incluye la matriz de equivalencia funcional y las pruebas focalizadas de F27. La carta contiene la enmienda editorial de M7.",
+  "alcance": "F30: caracterización instrumental posterior NEW-1 con 90 lecturas, OLS por canal y 18 compatibilidades nominales; presupuesto primario separado de OLS/Fluke, ganancia común invariante en 20 contrastes y sensibilidad afín limitada a ocho trazas y cuatro pares de repetición 3. Sin certificado acreditado ni inferencia afín sobre 167 resúmenes. F29: campaña posterior de 60 barridos/6000 puntos, 15 ventanas y cuatro bloques; factores ajustados por media de 15 razones. Error ajustado 0,178179%; LOO 60/60, máximo 0,190934%; anclaje 56/56, máximo 0,183291%. Auditoría 139/139; impacto ponderado con 480/480 clasificaciones invariantes en 24 escenarios, cambio máximo 0,004291 pp. No reemplaza barridos históricos ni certifica cobertura k=2 o calibración acreditada. F27: 428/428 criterios; tres cotejos C/CPython de 20008 entradas, sin discrepancias; seis ejecuciones reales Proteus, supervisor completo, 20–30–20 ohm y patrón PSC auxiliar. P5 final: 180 actualizaciones en 1998–2002 us con ICOUNT1. Sin WCET ni osciloscopio físicos, sin identidad de plataformas. Históricos y discrepancia D1 conservados. M5 y A8.4 incorporan la reejecución consolidada F28: 462 comprobaciones, contribuciones individuales, covarianzas y escenarios con cobertura y limitaciones explícitas. M3 incorpora la matriz individual de los dos requisitos experimentales y el cotejo integral de 175 registros (F13), con diagnóstico de redondeo y límites temporales/causales conservados. M2 incorpora la auditoría automática del ajuste escalar común, selección congelada y casos adversos (F10). C5 incorpora la solicitud de aceptación del alcance metrológico y la verificación del contraste funcional (F25). M5 y M6 incluyen la validación de hipótesis, escalado y sensibilidad archivada en F28. M7 incluye la matriz de equivalencia funcional y las pruebas focalizadas de F27. La carta contiene la enmienda editorial de M7.",
   "documentos": {
     "main": {
       "ruta_pdf": "docs/manuscrito/main.pdf",
       "ruta_fuente": "docs/fuentes_latex/main.tex",
       "paginas": 47,
-      "bytes": 8099048,
-      "sha256": "acf62d3c780fee161d26e8b6a5eaabfd604d68147b9419fa6a2196d6acb986ad"
+      "bytes": 8101419,
+      "sha256": "de7a092a766d1ef82d0c985c10f8867bdf50dfc7082714f27b429bb719941748"
     },
     "Respuestas_observaciones": {
       "ruta_pdf": "docs/respuestas/Respuestas_observaciones.pdf",
       "ruta_fuente": "docs/fuentes_latex/Respuestas_observaciones.tex",
-      "paginas": 44,
-      "bytes": 608582,
-      "sha256": "38afee9dd9a3345f051f79449a1eabab9cea798a80127fc9d7469ebf8caa89a0"
+      "paginas": 45,
+      "bytes": 617867,
+      "sha256": "3a5f8bcd9c23a6c1c82226acae876da3108d884e3798560632c3a1aa625046fe"
     },
     "Suplemento_R9": {
       "ruta_pdf": "docs/suplementos/Suplemento_R9.pdf",
       "ruta_fuente": "docs/fuentes_latex/Suplemento_R9.tex",
       "paginas": 2,
       "bytes": 312996,
-      "sha256": "ba3a42d5138f39d234cea93828d530f737fc5fe9cbbf376ad5f1a018069bb6ce"
+      "sha256": "c1f312756bd14442edb18c9ced45781ed74a80eacb5975b2029a9b1ff3601970"
     },
     "Suplemento_Campana_175": {
       "ruta_pdf": "docs/suplementos/Suplemento_Campana_175.pdf",
       "ruta_fuente": "docs/fuentes_latex/Suplemento_Campana_175.tex",
       "paginas": 8,
       "bytes": 1276087,
-      "sha256": "55d9f11134abc308f859cfe462b9e83237e707671ea31a3e682506ca012441d5"
+      "sha256": "dcdf905f09575aa9d5c1e700d883750692a74eac73ab126a83bf5f3757666da5"
     },
     "Suplemento_Incertidumbre": {
       "ruta_pdf": "docs/suplementos/Suplemento_Incertidumbre.pdf",
       "ruta_fuente": "docs/fuentes_latex/Suplemento_Incertidumbre.tex",
-      "paginas": 21,
-      "bytes": 488692,
-      "sha256": "7bd144bd9018a5323ce367217d7adfa5630f00adabf73bc9c4139b972398e9a0"
+      "paginas": 23,
+      "bytes": 528814,
+      "sha256": "94035349296b81f5f2db4e26160286d55dac6421f076321ec39617d74f346906"
     },
     "Suplemento_Presupuesto_Conservador": {
       "ruta_pdf": "docs/suplementos/Suplemento_Presupuesto_Conservador.pdf",
       "ruta_fuente": "docs/fuentes_latex/Suplemento_Presupuesto_Conservador.tex",
       "paginas": 3,
       "bytes": 283253,
-      "sha256": "47dc4a91fc3886fb57e385fcbf4f0ddee118d09e689543b44425ee18627ac938"
+      "sha256": "98bdc2710f292b5925ea52f541f52b9c3692478ec4908b3a4aa0b2d876623edd"
     },
     "Informe_Verificacion_Campana_175": {
       "ruta_pdf": "docs/verificacion/Informe_Verificacion_Campana_175.pdf",
       "ruta_fuente": "docs/fuentes_latex/Informe_Verificacion_Campana_175.tex",
       "paginas": 2,
       "bytes": 136918,
-      "sha256": "3fbd6c75732c7e9bfcee21583113d1e0c55d4b2fc7a7719571c5e1d2911b3d17"
+      "sha256": "b2938787a2a9ab108bcc4558b23d0562b7b104872f495ac2c5a145c2c4616a92"
     }
   },
   "paginas_guias": {
@@ -71,88 +71,88 @@
       "finconsulta": 12
     },
     "C5": {
-      "consulta": 13,
-      "finconsulta": 14
+      "consulta": 14,
+      "finconsulta": 15
     },
     "M5": {
-      "consulta": 18,
-      "finconsulta": 19
+      "consulta": 19,
+      "finconsulta": 20
     },
     "M6": {
-      "consulta": 22,
-      "finconsulta": 23
+      "consulta": 23,
+      "finconsulta": 24
     },
     "M7": {
-      "consulta": 26,
-      "finconsulta": 28
+      "consulta": 27,
+      "finconsulta": 29
     },
     "M8": {
-      "consulta": 30,
-      "finconsulta": 31
-    },
-    "m1": {
-      "consulta": 32,
+      "consulta": 31,
       "finconsulta": 32
     },
-    "m2": {
-      "consulta": 32,
-      "finconsulta": 33
-    },
-    "m3": {
+    "m1": {
       "consulta": 33,
       "finconsulta": 33
     },
-    "m4": {
+    "m2": {
+      "consulta": 33,
+      "finconsulta": 34
+    },
+    "m3": {
       "consulta": 34,
       "finconsulta": 34
     },
-    "m5": {
-      "consulta": 34,
+    "m4": {
+      "consulta": 35,
       "finconsulta": 35
     },
-    "m6": {
+    "m5": {
       "consulta": 35,
       "finconsulta": 36
     },
-    "3c": {
-      "consulta": 37,
+    "m6": {
+      "consulta": 36,
       "finconsulta": 37
     },
+    "3c": {
+      "consulta": 38,
+      "finconsulta": 38
+    },
     "3d": {
-      "consulta": 38,
-      "finconsulta": 38
-    },
-    "3e": {
-      "consulta": 38,
-      "finconsulta": 38
-    },
-    "3f": {
       "consulta": 39,
       "finconsulta": 39
     },
-    "A8.1": {
+    "3e": {
       "consulta": 39,
-      "finconsulta": 40
+      "finconsulta": 39
     },
-    "A8.2": {
+    "3f": {
       "consulta": 40,
       "finconsulta": 40
     },
-    "A8.3": {
+    "A8.1": {
+      "consulta": 40,
+      "finconsulta": 41
+    },
+    "A8.2": {
       "consulta": 41,
       "finconsulta": 41
     },
-    "A8.4": {
-      "consulta": 41,
+    "A8.3": {
+      "consulta": 42,
       "finconsulta": 42
     },
-    "A8.5": {
+    "A8.4": {
       "consulta": 42,
       "finconsulta": 43
     },
-    "A8.6": {
+    "A8.5": {
       "consulta": 43,
-      "finconsulta": 43
+      "finconsulta": 44
+    },
+    "A8.6": {
+      "consulta": 44,
+      "finconsulta": 44
     }
   },
   "paginas_respuestas": {
@@ -161,28 +161,28 @@
     "M3": 6,
     "M4": 10,
     "C5": 13,
-    "M5": 15,
-    "M6": 20,
-    "M7": 24,
-    "M8": 29,
-    "m1": 32,
-    "m2": 32,
-    "m3": 33,
-    "m4": 33,
-    "m5": 34,
-    "m6": 35,
-    "3c": 37,
-    "3d": 37,
-    "3e": 38,
-    "3f": 38,
-    "A8.1": 39,
-    "A8.2": 40,
-    "A8.3": 40,
-    "A8.4": 41,
-    "A8.5": 42,
-    "A8.6": 43
+    "M5": 16,
+    "M6": 21,
+    "M7": 25,
+    "M8": 30,
+    "m1": 33,
+    "m2": 33,
+    "m3": 34,
+    "m4": 34,
+    "m5": 35,
+    "m6": 36,
+    "3c": 38,
+    "3d": 38,
+    "3e": 39,
+    "3f": 39,
+    "A8.1": 40,
+    "A8.2": 41,
+    "A8.3": 41,
+    "A8.4": 42,
+    "A8.5": 43,
+    "A8.6": 44
   },
-  "referencias_de_consulta": 313,
-  "rutas_distintas": 233,
-  "archivos_catalogados": 400
+  "referencias_de_consulta": 338,
+  "rutas_distintas": 258,
+  "archivos_catalogados": 425
 }

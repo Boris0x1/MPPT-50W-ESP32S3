@@ -918,3 +918,33 @@ A8.6
 - docs/manuscrito/main.pdf
   Abra el manuscrito y contraste las secciones, ecuaciones, tablas o figuras indicadas en la ubicación de esta respuesta.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/manuscrito/main.pdf
+
+
+F30 - CARACTERIZACION COMPLEMENTARIA POSTERIOR NEW-1
+En validacion_experimental/observacion_4/c5/ consultar:
+ - 17_Caracterizacion_Instrumental_NEW1.csv
+ - ajustes_lineales_NEW1.csv
+ - analizar_caracterizacion_NEW1.py
+ - caracterizacion_NEW1_suplemento.tex
+ - compatibilidad_4_puntos_historicos_NEW1.csv
+ - fig_caracterizacion_NEW1.pdf
+ - fig_caracterizacion_NEW1.png
+ - informe_verificacion_NEW1.json
+ - INFORME_VERIFICACION_NEW1.md
+ - integridad_fuentes_NEW1.json
+ - matriz_cumplimiento_NEW1.csv
+ - presupuesto_incertidumbre_NEW1.csv
+ - procedencia_NEW1.json
+ - repetibilidad_18_puntos_NEW1.csv
+ - respuesta_NEW1.tex
+ - resultados_caracterizacion_NEW1.json
+ - sensibilidad_afin_15_picos_NEW1.csv
+ - sensibilidad_afin_4_pares_rep3_NEW1.csv
+ - sensibilidad_afin_8_trazas_NEW1.csv
+ - sensibilidad_ganancias_20_contrastes_NEW1.csv
+ - SHA256_entrega_NEW1.txt
+ - tabla_ajustes_NEW1.tex
+ - tabla_presupuesto_NEW1.tex
+ - verificacion_entrega_NEW1.json
+ - verificar_cumplimiento_NEW1.py
+Ganancias comunes: 20/20 contrastes invariantes; correccion afin condicional: ocho trazas y cuatro pares Rep. 3. No inferir IC95 afines para los otros 167 resumenes. Sin calibracion acreditada.

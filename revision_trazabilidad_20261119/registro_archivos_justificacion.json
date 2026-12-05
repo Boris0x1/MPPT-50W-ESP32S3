@@ -806,7 +806,7 @@
     "Observaciones": "M4; M5; C5",
     "Ruta_relativa_proyecto": "validacion_experimental/observacion_4/c5/tabla_C5_configuracion_contrastacion.csv",
     "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_4/c5/tabla_C5_configuracion_contrastacion.csv",
-    "SHA256": "c7c21cdaef98f6d7ce1dbbc8a64303008660949dae244b4c5fc8f4952769b459",
+    "SHA256": "5ea2ba9335cf9fdccb0d45b880aea95e0ea7448e6159f8d1545d5542f5f70160",
     "Alcance": "Tabla consolidada de configuración y contraste. Distingue 75 ventanas registradas y 15 curvas completas."
   },
   {
@@ -815,7 +815,7 @@
     "Observaciones": "M4; M5; C5",
     "Ruta_relativa_proyecto": "validacion_experimental/observacion_4/c5/generar_tabla_c5.py",
     "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_4/c5/generar_tabla_c5.py",
-    "SHA256": "f1bec8a6d7f7d260b32023024974a8e0b1b724352f06290624b38b297b127238",
+    "SHA256": "726780f50f6e7566120486c4b0621ac582f1d7626c25fefeead5b14231739b8b",
     "Alcance": "Generador de la tabla experimental a partir de sus fuentes."
   },
   {
@@ -824,7 +824,7 @@
     "Observaciones": "M4; M5; C5",
     "Ruta_relativa_proyecto": "validacion_experimental/observacion_4/c5/verificacion_tabla_C5.json",
     "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_4/c5/verificacion_tabla_C5.json",
-    "SHA256": "ec9db801e65a7a39d8ee8e8f10fd0c03177277aa5eb5f2e3c2654b72d3d16c10",
+    "SHA256": "83a7e86535302bc7fb7e85b5f2bf3a184a81fbcc2d469b738205df0f5e6cc0f4",
     "Alcance": "Reproducción de la campaña y de S3 sin CSV 5, prueba de ganancias comunes y alcance de la contrastación."
   },
   {
@@ -860,7 +860,7 @@
     "Observaciones": "C5",
     "Ruta_relativa_proyecto": "validacion_experimental/observacion_4/c5/verificar_independencia_fluke_C5.py",
     "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_4/c5/verificar_independencia_fluke_C5.py",
-    "SHA256": "66eaba810cf1a00180f0b1dc168be5b9b4fa37b7d2d74c9dc103b5c0e50f6ef9",
+    "SHA256": "13c8ec03cd0611bc3a4ba3199c17fe77f7fd737627ab4585311c845778a4b2df",
     "Alcance": "Cotejo de campaña, propagación GUM e invariancia por ganancias comunes en ausencia del CSV 5."
   },
   {
@@ -3598,5 +3598,230 @@
     "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/reproducibilidad/indices/SHA256_Cierre_M6_F29.txt",
     "SHA256": "2f7b6a1b72623df854bc2954c349e01bcd2802d4c9c4d7777ffafc9a1ba1ea56",
     "Alcance": "Huellas de originales complementarios, validador recibido/ampliado, auditoría independiente, pruebas fuera de muestra, figura y PDF."
+  },
+  {
+    "ID": "F30",
+    "Asunto": "Caracterización instrumental complementaria posterior",
+    "Observaciones": "C5; NEW-1; M5",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_4/c5/17_Caracterizacion_Instrumental_NEW1.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_4/c5/17_Caracterizacion_Instrumental_NEW1.csv",
+    "SHA256": "02bfb5fd4d2306b326b103afc966be0cd933b8284fb96111f8cc24cd1ff81a32",
+    "Alcance": "90 lecturas; OLS/En nominal, presupuesto sin doble cómputo. Ganancias comunes: 20 contrastes. Afín: ocho trazas; 167 resúmenes no identificables. Sin calibración acreditada."
+  },
+  {
+    "ID": "F30",
+    "Asunto": "Caracterización instrumental complementaria posterior",
+    "Observaciones": "C5; NEW-1; M5",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_4/c5/ajustes_lineales_NEW1.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_4/c5/ajustes_lineales_NEW1.csv",
+    "SHA256": "b400b6c379f96aebcf007dbd7005a2a7fde11f23abdd37446373fb35c229fe9b",
+    "Alcance": "90 lecturas; OLS/En nominal, presupuesto sin doble cómputo. Ganancias comunes: 20 contrastes. Afín: ocho trazas; 167 resúmenes no identificables. Sin calibración acreditada."
+  },
+  {
+    "ID": "F30",
+    "Asunto": "Caracterización instrumental complementaria posterior",
+    "Observaciones": "C5; NEW-1; M5",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_4/c5/analizar_caracterizacion_NEW1.py",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_4/c5/analizar_caracterizacion_NEW1.py",
+    "SHA256": "2493f543a3d2730bf85203881a3baa9dbb18558f598cab6eed5eb1135d9b8fbe",
+    "Alcance": "90 lecturas; OLS/En nominal, presupuesto sin doble cómputo. Ganancias comunes: 20 contrastes. Afín: ocho trazas; 167 resúmenes no identificables. Sin calibración acreditada."
+  },
+  {
+    "ID": "F30",
+    "Asunto": "Caracterización instrumental complementaria posterior",
+    "Observaciones": "C5; NEW-1; M5",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_4/c5/caracterizacion_NEW1_suplemento.tex",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_4/c5/caracterizacion_NEW1_suplemento.tex",
+    "SHA256": "3362967eb1fdfffa2632fdce37fcd47d57e4387819690456cdd3d045a630d578",
+    "Alcance": "90 lecturas; OLS/En nominal, presupuesto sin doble cómputo. Ganancias comunes: 20 contrastes. Afín: ocho trazas; 167 resúmenes no identificables. Sin calibración acreditada."
+  },
+  {
+    "ID": "F30",
+    "Asunto": "Caracterización instrumental complementaria posterior",
+    "Observaciones": "C5; NEW-1; M5",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_4/c5/compatibilidad_4_puntos_historicos_NEW1.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_4/c5/compatibilidad_4_puntos_historicos_NEW1.csv",
+    "SHA256": "4f5ccd7ec47633c17e85c1233430bc98c68e5035c35225cceaf2d3d37a0afc6f",
+    "Alcance": "90 lecturas; OLS/En nominal, presupuesto sin doble cómputo. Ganancias comunes: 20 contrastes. Afín: ocho trazas; 167 resúmenes no identificables. Sin calibración acreditada."
+  },
+  {
+    "ID": "F30",
+    "Asunto": "Caracterización instrumental complementaria posterior",
+    "Observaciones": "C5; NEW-1; M5",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_4/c5/fig_caracterizacion_NEW1.pdf",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_4/c5/fig_caracterizacion_NEW1.pdf",
+    "SHA256": "da4405d7083da203fdab33aed29aa66892ca5f302ba60a130022296fe7f4bd7b",
+    "Alcance": "90 lecturas; OLS/En nominal, presupuesto sin doble cómputo. Ganancias comunes: 20 contrastes. Afín: ocho trazas; 167 resúmenes no identificables. Sin calibración acreditada."
+  },
+  {
+    "ID": "F30",
+    "Asunto": "Caracterización instrumental complementaria posterior",
+    "Observaciones": "C5; NEW-1; M5",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_4/c5/fig_caracterizacion_NEW1.png",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_4/c5/fig_caracterizacion_NEW1.png",
+    "SHA256": "7e11ae33b35afbd9888d778354d5eb867a422f068ab79c5c6612bfb9de8224ba",
+    "Alcance": "90 lecturas; OLS/En nominal, presupuesto sin doble cómputo. Ganancias comunes: 20 contrastes. Afín: ocho trazas; 167 resúmenes no identificables. Sin calibración acreditada."
+  },
+  {
+    "ID": "F30",
+    "Asunto": "Caracterización instrumental complementaria posterior",
+    "Observaciones": "C5; NEW-1; M5",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_4/c5/informe_verificacion_NEW1.json",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_4/c5/informe_verificacion_NEW1.json",
+    "SHA256": "485f3ba95a68188d9a28d346647f9f735b85c1195bae10be8a4d356464bcee41",
+    "Alcance": "90 lecturas; OLS/En nominal, presupuesto sin doble cómputo. Ganancias comunes: 20 contrastes. Afín: ocho trazas; 167 resúmenes no identificables. Sin calibración acreditada."
+  },
+  {
+    "ID": "F30",
+    "Asunto": "Caracterización instrumental complementaria posterior",
+    "Observaciones": "C5; NEW-1; M5",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_4/c5/INFORME_VERIFICACION_NEW1.md",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_4/c5/INFORME_VERIFICACION_NEW1.md",
+    "SHA256": "5359bacf2c22cc92d9530201aa49f638d6a48029a415b12ec13302649d15f027",
+    "Alcance": "90 lecturas; OLS/En nominal, presupuesto sin doble cómputo. Ganancias comunes: 20 contrastes. Afín: ocho trazas; 167 resúmenes no identificables. Sin calibración acreditada."
+  },
+  {
+    "ID": "F30",
+    "Asunto": "Caracterización instrumental complementaria posterior",
+    "Observaciones": "C5; NEW-1; M5",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_4/c5/integridad_fuentes_NEW1.json",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_4/c5/integridad_fuentes_NEW1.json",
+    "SHA256": "4e0247c2b48dc3c20f1dcf75288476e8584c525a117dca337eace1b425bc2563",
+    "Alcance": "90 lecturas; OLS/En nominal, presupuesto sin doble cómputo. Ganancias comunes: 20 contrastes. Afín: ocho trazas; 167 resúmenes no identificables. Sin calibración acreditada."
+  },
+  {
+    "ID": "F30",
+    "Asunto": "Caracterización instrumental complementaria posterior",
+    "Observaciones": "C5; NEW-1; M5",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_4/c5/matriz_cumplimiento_NEW1.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_4/c5/matriz_cumplimiento_NEW1.csv",
+    "SHA256": "5baa8b30f2f08aaf2dfca65ba139a11c90bc9d05860faf0f23e9afa3eeae95d4",
+    "Alcance": "90 lecturas; OLS/En nominal, presupuesto sin doble cómputo. Ganancias comunes: 20 contrastes. Afín: ocho trazas; 167 resúmenes no identificables. Sin calibración acreditada."
+  },
+  {
+    "ID": "F30",
+    "Asunto": "Caracterización instrumental complementaria posterior",
+    "Observaciones": "C5; NEW-1; M5",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_4/c5/presupuesto_incertidumbre_NEW1.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_4/c5/presupuesto_incertidumbre_NEW1.csv",
+    "SHA256": "80fd4df24feabcd9ffdfc0838ab64f159e60637d1f200715aac98c6c8929dfa4",
+    "Alcance": "90 lecturas; OLS/En nominal, presupuesto sin doble cómputo. Ganancias comunes: 20 contrastes. Afín: ocho trazas; 167 resúmenes no identificables. Sin calibración acreditada."
+  },
+  {
+    "ID": "F30",
+    "Asunto": "Caracterización instrumental complementaria posterior",
+    "Observaciones": "C5; NEW-1; M5",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_4/c5/procedencia_NEW1.json",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_4/c5/procedencia_NEW1.json",
+    "SHA256": "9353b661c001d7b2a2ef2112cc595efca3399c457abdf5651954d72b3dcfaf8d",
+    "Alcance": "90 lecturas; OLS/En nominal, presupuesto sin doble cómputo. Ganancias comunes: 20 contrastes. Afín: ocho trazas; 167 resúmenes no identificables. Sin calibración acreditada."
+  },
+  {
+    "ID": "F30",
+    "Asunto": "Caracterización instrumental complementaria posterior",
+    "Observaciones": "C5; NEW-1; M5",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_4/c5/repetibilidad_18_puntos_NEW1.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_4/c5/repetibilidad_18_puntos_NEW1.csv",
+    "SHA256": "5446fb2f3f8c038d767ccf35e73122c853f56a9177e247d8882c4fcdbfd6729e",
+    "Alcance": "90 lecturas; OLS/En nominal, presupuesto sin doble cómputo. Ganancias comunes: 20 contrastes. Afín: ocho trazas; 167 resúmenes no identificables. Sin calibración acreditada."
+  },
+  {
+    "ID": "F30",
+    "Asunto": "Caracterización instrumental complementaria posterior",
+    "Observaciones": "C5; NEW-1; M5",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_4/c5/respuesta_NEW1.tex",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_4/c5/respuesta_NEW1.tex",
+    "SHA256": "47a0ce845ae28894e4f0885b63c81a857286ea70e7e36a91ca2234c0324aa5d9",
+    "Alcance": "90 lecturas; OLS/En nominal, presupuesto sin doble cómputo. Ganancias comunes: 20 contrastes. Afín: ocho trazas; 167 resúmenes no identificables. Sin calibración acreditada."
+  },
+  {
+    "ID": "F30",
+    "Asunto": "Caracterización instrumental complementaria posterior",
+    "Observaciones": "C5; NEW-1; M5",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_4/c5/resultados_caracterizacion_NEW1.json",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_4/c5/resultados_caracterizacion_NEW1.json",
+    "SHA256": "956840194d807819094d93f734d0cb5ff77750882898f034421c0b21f30e59c5",
+    "Alcance": "90 lecturas; OLS/En nominal, presupuesto sin doble cómputo. Ganancias comunes: 20 contrastes. Afín: ocho trazas; 167 resúmenes no identificables. Sin calibración acreditada."
+  },
+  {
+    "ID": "F30",
+    "Asunto": "Caracterización instrumental complementaria posterior",
+    "Observaciones": "C5; NEW-1; M5",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_4/c5/sensibilidad_afin_15_picos_NEW1.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_4/c5/sensibilidad_afin_15_picos_NEW1.csv",
+    "SHA256": "8c459364117069e2bdb597bed5aa8e99dbedad1bde30d0c7810f7d7a4789d972",
+    "Alcance": "90 lecturas; OLS/En nominal, presupuesto sin doble cómputo. Ganancias comunes: 20 contrastes. Afín: ocho trazas; 167 resúmenes no identificables. Sin calibración acreditada."
+  },
+  {
+    "ID": "F30",
+    "Asunto": "Caracterización instrumental complementaria posterior",
+    "Observaciones": "C5; NEW-1; M5",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_4/c5/sensibilidad_afin_4_pares_rep3_NEW1.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_4/c5/sensibilidad_afin_4_pares_rep3_NEW1.csv",
+    "SHA256": "1f70718b17fa1df19e0ed2bc36dc72fe2af3843ec5f3b9d526f455a369055413",
+    "Alcance": "90 lecturas; OLS/En nominal, presupuesto sin doble cómputo. Ganancias comunes: 20 contrastes. Afín: ocho trazas; 167 resúmenes no identificables. Sin calibración acreditada."
+  },
+  {
+    "ID": "F30",
+    "Asunto": "Caracterización instrumental complementaria posterior",
+    "Observaciones": "C5; NEW-1; M5",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_4/c5/sensibilidad_afin_8_trazas_NEW1.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_4/c5/sensibilidad_afin_8_trazas_NEW1.csv",
+    "SHA256": "e82e9af4eb25217d4305e650a60f80380efc4bb862c1d74e7c1217c9c6fcce04",
+    "Alcance": "90 lecturas; OLS/En nominal, presupuesto sin doble cómputo. Ganancias comunes: 20 contrastes. Afín: ocho trazas; 167 resúmenes no identificables. Sin calibración acreditada."
+  },
+  {
+    "ID": "F30",
+    "Asunto": "Caracterización instrumental complementaria posterior",
+    "Observaciones": "C5; NEW-1; M5",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_4/c5/sensibilidad_ganancias_20_contrastes_NEW1.csv",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_4/c5/sensibilidad_ganancias_20_contrastes_NEW1.csv",
+    "SHA256": "d89bc12b1d860729c4f8aff898d856511da117b232cc2db81fdf9982d1c5d86f",
+    "Alcance": "90 lecturas; OLS/En nominal, presupuesto sin doble cómputo. Ganancias comunes: 20 contrastes. Afín: ocho trazas; 167 resúmenes no identificables. Sin calibración acreditada."
+  },
+  {
+    "ID": "F30",
+    "Asunto": "Caracterización instrumental complementaria posterior",
+    "Observaciones": "C5; NEW-1; M5",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_4/c5/tabla_ajustes_NEW1.tex",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_4/c5/tabla_ajustes_NEW1.tex",
+    "SHA256": "127e87b3c7f0ad5cddd4000d438da40cd018dfb60700c1f466795d268cc239b9",
+    "Alcance": "90 lecturas; OLS/En nominal, presupuesto sin doble cómputo. Ganancias comunes: 20 contrastes. Afín: ocho trazas; 167 resúmenes no identificables. Sin calibración acreditada."
+  },
+  {
+    "ID": "F30",
+    "Asunto": "Caracterización instrumental complementaria posterior",
+    "Observaciones": "C5; NEW-1; M5",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_4/c5/tabla_presupuesto_NEW1.tex",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_4/c5/tabla_presupuesto_NEW1.tex",
+    "SHA256": "c59cec57ec73a77291f86f31913b309a5bb96bda28df722973e6aa7349ec13d5",
+    "Alcance": "90 lecturas; OLS/En nominal, presupuesto sin doble cómputo. Ganancias comunes: 20 contrastes. Afín: ocho trazas; 167 resúmenes no identificables. Sin calibración acreditada."
+  },
+  {
+    "ID": "F30",
+    "Asunto": "Caracterización instrumental complementaria posterior",
+    "Observaciones": "C5; NEW-1; M5",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_4/c5/verificar_cumplimiento_NEW1.py",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_4/c5/verificar_cumplimiento_NEW1.py",
+    "SHA256": "02c3793c11250e4a94e3863b1a5b10980d696a51280025860b4d3044f90ebe4c",
+    "Alcance": "90 lecturas; OLS/En nominal, presupuesto sin doble cómputo. Ganancias comunes: 20 contrastes. Afín: ocho trazas; 167 resúmenes no identificables. Sin calibración acreditada."
+  },
+  {
+    "ID": "F30",
+    "Asunto": "Caracterización instrumental complementaria posterior",
+    "Observaciones": "C5; NEW-1; M5",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_4/c5/SHA256_entrega_NEW1.txt",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_4/c5/SHA256_entrega_NEW1.txt",
+    "SHA256": "bdc1db3b6aadeace44e545a39ae142cf99febe03b50f6ee27688ebd1a994d5df",
+    "Alcance": "90 lecturas; OLS/En nominal, presupuesto sin doble cómputo. Ganancias comunes: 20 contrastes. Afín: ocho trazas; 167 resúmenes no identificables. Sin calibración acreditada."
+  },
+  {
+    "ID": "F30",
+    "Asunto": "Caracterización instrumental complementaria posterior",
+    "Observaciones": "C5; NEW-1; M5",
+    "Ruta_relativa_proyecto": "validacion_experimental/observacion_4/c5/verificacion_entrega_NEW1.json",
+    "URL_GitHub": "https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_4/c5/verificacion_entrega_NEW1.json",
+    "SHA256": "a34e06842919d8fd273d76ba31e80dcaf91064a3fb579c0084b4594686d2afe1",
+    "Alcance": "90 lecturas; OLS/En nominal, presupuesto sin doble cómputo. Ganancias comunes: 20 contrastes. Afín: ocho trazas; 167 resúmenes no identificables. Sin calibración acreditada."
   }
 ]

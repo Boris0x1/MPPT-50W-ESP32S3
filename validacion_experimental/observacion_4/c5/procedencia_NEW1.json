@@ -1,0 +1,14 @@
+{
+  "archivo_recibido": "NEW1_17_Caracterizacion_Instrumental_NEW1.csv",
+  "archivo_repositorio": "validacion_experimental/observacion_4/c5/17_Caracterizacion_Instrumental_NEW1.csv",
+  "sha256": "02bfb5fd4d2306b326b103afc966be0cd933b8284fb96111f8cc24cd1ff81a32",
+  "bytes": 25943,
+  "filas": 90,
+  "fecha_primera_medicion_declarada_csv": "2026-12-04 16:42:29-05:00",
+  "fecha_ultima_medicion_declarada_csv": "2026-12-04 17:12:01-05:00",
+  "tipo": "Caracterización instrumental complementaria posterior; no es calibración contemporánea acreditada de la campaña histórica.",
+  "certificado_fluke_acreditado_archivado": false,
+  "serie_fluke_archivada": false,
+  "procedimiento_declarado_por_usuario": "La caracterización de tensión en banco se declara a corriente nula; el CSV no incluye una lectura simultánea del otro canal que permita verificar esa condición.",
+  "autorizacion_alcance": "Usar los registros disponibles: invariancia de ganancias en 20 contrastes y corrección afín condicional en las ocho trazas; no atribuir reconstrucción afín a las otras 167 corridas."
+}

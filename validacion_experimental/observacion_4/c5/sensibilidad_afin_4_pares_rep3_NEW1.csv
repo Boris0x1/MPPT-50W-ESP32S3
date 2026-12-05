@@ -1,0 +1,5 @@
+perfil,A,B,repeticion,n_pares_disponibles,delta_original_pp,delta_afin_pp,desplazamiento_delta_pp,signo_invariante,IC95_afin_n5_evaluable
+X1,Combinación+ final,P&O ajustado (h=0.004),3,1,6.6230576416241576,6.619774773316465,-0.0032828683076928655,True,False
+X1,Combinación+ final,Combinación+ sin sondeo,3,1,6.486648308664243,6.4854528014174235,-0.0011955072468197159,True,False
+X3,Combinación+ final,P&O ajustado (h=0.004),3,1,7.776832036072378,7.775604333732019,-0.0012277023403584053,True,False
+X3,Combinación+ final,Combinación+ sin sondeo,3,1,8.671299449673555,8.66850555189616,-0.0027938977773942497,True,False

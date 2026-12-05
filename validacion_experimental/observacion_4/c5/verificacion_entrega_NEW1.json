@@ -1,0 +1,126 @@
+{
+  "documentos": {
+    "main": {
+      "ruta": "docs/manuscrito/main.pdf",
+      "paginas": 47,
+      "bytes": 8101419,
+      "SHA256": "de7a092a766d1ef82d0c985c10f8867bdf50dfc7082714f27b429bb719941748",
+      "errores_latex": 0,
+      "referencias_indefinidas": 0,
+      "referencias_interrogadas": 0,
+      "desbordamientos": 0,
+      "enlaces_GitHub_con_destino_local_existente": 6,
+      "enlaces_Drive": 0
+    },
+    "Respuestas_observaciones": {
+      "ruta": "docs/respuestas/Respuestas_observaciones.pdf",
+      "paginas": 45,
+      "bytes": 617867,
+      "SHA256": "3a5f8bcd9c23a6c1c82226acae876da3108d884e3798560632c3a1aa625046fe",
+      "errores_latex": 0,
+      "referencias_indefinidas": 0,
+      "referencias_interrogadas": 0,
+      "desbordamientos": 0,
+      "enlaces_GitHub_con_destino_local_existente": 30,
+      "enlaces_Drive": 0
+    },
+    "Suplemento_Incertidumbre": {
+      "ruta": "docs/suplementos/Suplemento_Incertidumbre.pdf",
+      "paginas": 23,
+      "bytes": 528814,
+      "SHA256": "94035349296b81f5f2db4e26160286d55dac6421f076321ec39617d74f346906",
+      "errores_latex": 0,
+      "referencias_indefinidas": 0,
+      "referencias_interrogadas": 0,
+      "desbordamientos": 0,
+      "enlaces_GitHub_con_destino_local_existente": 4,
+      "enlaces_Drive": 0
+    },
+    "Suplemento_R9": {
+      "ruta": "docs/suplementos/Suplemento_R9.pdf",
+      "paginas": 2,
+      "bytes": 312996,
+      "SHA256": "c1f312756bd14442edb18c9ced45781ed74a80eacb5975b2029a9b1ff3601970",
+      "errores_latex": 0,
+      "referencias_indefinidas": 0,
+      "referencias_interrogadas": 0,
+      "desbordamientos": 0,
+      "enlaces_GitHub_con_destino_local_existente": 0,
+      "enlaces_Drive": 0
+    },
+    "Suplemento_Campana_175": {
+      "ruta": "docs/suplementos/Suplemento_Campana_175.pdf",
+      "paginas": 8,
+      "bytes": 1276087,
+      "SHA256": "dcdf905f09575aa9d5c1e700d883750692a74eac73ab126a83bf5f3757666da5",
+      "errores_latex": 0,
+      "referencias_indefinidas": 0,
+      "referencias_interrogadas": 0,
+      "desbordamientos": 0,
+      "enlaces_GitHub_con_destino_local_existente": 0,
+      "enlaces_Drive": 0
+    },
+    "Suplemento_Presupuesto_Conservador": {
+      "ruta": "docs/suplementos/Suplemento_Presupuesto_Conservador.pdf",
+      "paginas": 3,
+      "bytes": 283253,
+      "SHA256": "98bdc2710f292b5925ea52f541f52b9c3692478ec4908b3a4aa0b2d876623edd",
+      "errores_latex": 0,
+      "referencias_indefinidas": 0,
+      "referencias_interrogadas": 0,
+      "desbordamientos": 0,
+      "enlaces_GitHub_con_destino_local_existente": 0,
+      "enlaces_Drive": 0
+    },
+    "Informe_Verificacion_Campana_175": {
+      "ruta": "docs/verificacion/Informe_Verificacion_Campana_175.pdf",
+      "paginas": 2,
+      "bytes": 136918,
+      "SHA256": "b2938787a2a9ab108bcc4558b23d0562b7b104872f495ac2c5a145c2c4616a92",
+      "errores_latex": 0,
+      "referencias_indefinidas": 0,
+      "referencias_interrogadas": 0,
+      "desbordamientos": 0,
+      "enlaces_GitHub_con_destino_local_existente": 0,
+      "enlaces_Drive": 0
+    }
+  },
+  "originales_modificados": [],
+  "enlaces_locales_inexistentes": [],
+  "siete_enlaces_NEW1_en_respuestas": {
+    "17_Caracterizacion_Instrumental_NEW1.csv": true,
+    "analizar_caracterizacion_NEW1.py": true,
+    "presupuesto_incertidumbre_NEW1.csv": true,
+    "verificar_cumplimiento_NEW1.py": true,
+    "informe_verificacion_NEW1.json": true,
+    "matriz_cumplimiento_NEW1.csv": true,
+    "INFORME_VERIFICACION_NEW1.md": true
+  },
+  "archivos_protegidos_verificados": 598,
+  "auditoria_NEW1": {
+    "comprobaciones": 1058,
+    "aprobadas": 1058,
+    "fallidas": 0,
+    "codigo_salida": 0
+  },
+  "paginas_revision_visual": {
+    "main": [
+      14,
+      19,
+      40
+    ],
+    "Respuestas_observaciones": [
+      5,
+      8,
+      13,
+      14,
+      17
+    ],
+    "Suplemento_Incertidumbre": [
+      11,
+      12,
+      13
+    ]
+  },
+  "revision_visual_realizada": true
+}

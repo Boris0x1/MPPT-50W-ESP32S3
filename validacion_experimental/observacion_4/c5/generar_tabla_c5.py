@@ -48,6 +48,8 @@ di=max(abs(float(q['I_INA226_ESP32_A'])-float(q['I_Multimetro_Fluke87V_A'])) for
 freq=160000000/2133
 clarifications_path=H/'aclaraciones_metodo.json'
 clarifications=json.loads(clarifications_path.read_text(encoding='utf-8')) if clarifications_path.exists() else {}
+complement_path=H/'resultados_caracterizacion_NEW1.json'
+complement=json.loads(complement_path.read_text(encoding='utf-8')) if complement_path.exists() else None
 sources={
  'F1':[p.relative_to(R).as_posix() for p in [F/'mppt_config.h',F/'acquisition_worker.c',F/'mosfet_pwm.c']],
  'F2':[(D/'1_Campana_175_Corridas.csv').relative_to(R).as_posix()],
@@ -59,6 +61,10 @@ sources={
  'F8':['figuras/SCH_MPPT_ESP32-S3_2026-11-14.pdf'],
  'F9':[(H/'protocolo_banco_declarado.md').relative_to(R).as_posix(),(H/'aclaraciones_metodo.json').relative_to(R).as_posix()],
  'F10':[(H/'verificar_independencia_fluke_C5.py').relative_to(R).as_posix()]}
+if complement:
+    sources['F11']=[(H/n).relative_to(R).as_posix() for n in [
+        '17_Caracterizacion_Instrumental_NEW1.csv','resultados_caracterizacion_NEW1.json',
+        'analizar_caracterizacion_NEW1.py','verificar_cumplimiento_NEW1.py']]
 rows=[]
 def row(item,value,evidence,kind):rows.append({'item':item,'value':value,'evidence':evidence,'classification':kind})
 row('Plataforma y etapa de potencia',r'ESP32-S3, INA226--R010, MCPWM e IR2110; Boost con $L=220\,\mu$H y $C_{in}=1000\,\mu$F nominales. La Tabla~\ref{tab:componentes_prototipo} identifica los componentes.', 'F1, F8','Diseño nominal y código suministrado')
@@ -71,6 +77,15 @@ row('Repeticiones y temperatura',r'175 corridas: siete estrategias, cinco perfil
 row('Referencia GMPP',f'CSV 7 registra {window_count} ventanas en {len(blocks)} bloques (200 ms nominales por barrido). CSV 4 conserva {len(curve_points)} curvas de {len(iv)//len(curve_points)} puntos de la repetición 3. Las otras {scaled_windows} ventanas figuran como escaladas.','F3, F6','Curvas completas de la repetición 3 y asignaciones de referencia por bloque')
 row('Referencia de contraste',r'Fluke 87V: rangos comunicados de 60 V DC y 10 A DC, corriente en Hi-Res. Cuatro puntos registrados: 5,01--21,99 V y 0,099--2,703 A; resolución comunicada de 0,01 V y 0,001 A.','F4, F7','Rangos declarados y lecturas conservadas; no certificado individual')
 row('Contraste estático y correcciones',r'Máximos observados $|V_{INA}-V_F|='+dec(dv*1000,0)+r'$ mV y $|I_{INA}-I_F|='+dec(di*1000,1)+r'$ mA. No se aplicaron correcciones empíricas de ganancia u offset a la campaña; el contraste no certifica el 0,3\%.','F4, F7','Mediciones y alcance de la contrastación')
+if complement:
+    cv,ci=complement['ajustes']['V'],complement['ajustes']['I']
+    row('Caracterización posterior (F30)',
+        r'CSV 17: 90 lecturas (9 puntos por canal, 5 repeticiones). OLS: $a_V='+dec(cv['a'],7)+
+        r'$, $b_V='+dec(1000*cv['b'],3)+r'$ mV; $a_I='+dec(ci['a'],7)+r'$, $b_I='+
+        dec(1000*ci['b'],3)+r'$ mA. $R^2>0{,}9999998$; $s_{yx}='+
+        dec(1000*cv['s_yx'],3)+r'$ mV / $'+dec(1000*ci['s_yx'],3)+
+        r'$ mA. 18/18 puntos con $E_{n,\mathrm{esp}}\le0{,}210$; sin certificado acreditado archivado.',
+        'F11','Caracterización complementaria posterior; OLS y compatibilidad nominal, sin calibración histórica acreditada')
 row('Shunt y comprobación térmica',r'$R=0{,}01\,\Omega\pm1\%$ nominal. Cinco condiciones de 0,5--2,79 A, durante 6 o 60 s. La envolvente relativa del 0,051\% se adopta a partir del registro térmico para el dominio documentado.','F1, F5, F7','Especificación nominal, registro térmico y envolvente adoptada')
 row('Incertidumbre y trazabilidad',r'El presupuesto Tipo B de S3 usa INA226--R010, caracterización térmica y deriva pre/post. CSV 5 sirve de contraste estático sin ajuste. '+clarifications['calibration_traceability_tex']+r' El estudio se limita a comparaciones relativas, sin reclamo de exactitud absoluta certificada ni trazabilidad acreditada.','F4--F7, F9, F10','Cierre metodológico con verificación del cálculo sin CSV 5')
 
@@ -83,7 +98,7 @@ tex=[r'\begin{table*}[!t]\centering\small',
  r'Aspecto & Configuración, resultado y alcance & Evidencia\\\midrule']
 for q in rows:tex.append(q['item']+' & '+q['value']+' & '+q['evidence']+r'\\[2pt]')
 tex += [r'\bottomrule\end{tabular}',r'\par\smallskip\begin{minipage}{.99\linewidth}\footnotesize',
- r'F1: firmware identificado en la sección~\ref{sec:disponibilidad}; F2: campaña (CSV 1); F3: curvas I--V (CSV 4); F4: contraste Fluke (CSV 5); F5: caracterización del shunt (CSV 6); F6: barridos por bloque (CSV 7); F7: análisis metrológico de S3; F8: esquemático del apéndice A; F9: método del banco; F10: verificación de C5 sin CSV 5. La bitácora de ejecución se identifica aparte como F26. El inventario identifica las rutas y huellas de las fuentes.',
+ r'F1--F11 son claves locales: firmware, campaña, curvas I--V, contraste histórico, shunt, barridos por bloque, S3, esquema, método del banco, independencia del Fluke y caracterización posterior, respectivamente. F11 corresponde a la evidencia F30 del apéndice D. El inventario identifica las rutas y huellas.',
  r'\end{minipage}',r'\end{table*}']
 (H/'tabla_C5.tex').write_text('\n'.join(tex)+'\n',encoding='utf-8')
 report={'date':'2026-11-18','source_files':{n:sha(R/n) for names in sources.values() for n in names},'evidence_map':sources,
@@ -92,7 +107,8 @@ report={'date':'2026-11-18','source_files':{n:sha(R/n) for names in sources.valu
  'row_count':len(rows),'missing_method_fields':[k for k in ['illumination_tex','load_tex','calibration_traceability_tex'] if k not in clarifications],
  'calibration_traceability_documented':False,'contrast_scope':'Verificación funcional de rango; sin calibración certificada',
  'contemporaneous_LED_or_load_log_provided':False,
- 'source_csvs_modified':False,'new_experiments':False,'new_simulations':False}
+ 'source_csvs_modified':False,'new_experiments_performed_by_generator':False,'new_simulations':False,
+ 'caracterizacion_complementaria_posterior':complement}
 assert {p.relative_to(R).as_posix(): sha(p) for p in original_paths.values()} == original_hashes
 report.update(independence, sha256_csv_originales=original_hashes, originales_modificados=0)
 (H/'verificacion_tabla_C5.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
