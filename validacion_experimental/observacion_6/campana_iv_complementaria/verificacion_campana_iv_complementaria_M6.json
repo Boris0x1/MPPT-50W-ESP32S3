@@ -1,0 +1,55 @@
+{
+  "total_barridos_complementarios": 60,
+  "total_bloques_validacion": 4,
+  "total_ventanas_cubiertas": 15,
+  "total_puntos_verificados": 6000,
+  "reconstruccion_crudo_a_csv_exacta": true,
+  "max_error_cuantizacion_V_V": 3.552713678800501e-15,
+  "max_error_cuantizacion_I_A": 4.440892098500626e-16,
+  "max_error_identidad_PVI_W": 5.000000058430487e-07,
+  "rangos_registro_INA226_validos": true,
+  "factores_escala_por_bloque": {
+    "VAL-B1": 1.002215,
+    "VAL-B2": 0.997686,
+    "VAL-B3": 0.998492,
+    "VAL-B4": 1.00083
+  },
+  "media_error_escalado_pct": 0.0,
+  "sd_error_escalado_pct": 0.066,
+  "max_abs_error_escalado_pct": 0.1782,
+  "p95_abs_error_escalado_pct": 0.1347,
+  "umbral_referencia_adoptado_pct": 0.3,
+  "todos_bajo_umbral_030pct": true,
+  "todos_mismo_lobulo_GMPP": true,
+  "max_abs_delta_V_GMPP_V": 0.2335,
+  "media_RMSE_curva_rel_pct": 0.0835,
+  "pendiente_termica_Voc_empirica_pct_por_C": -0.3207,
+  "impacto_en_campana_175": {
+    "max_abs_residuo_bloque_pct": 0.13,
+    "max_abs_shift_eta_E_corrida_pp": 0.1217,
+    "max_abs_shift_delta_contraste_pp": 0.0047,
+    "contrastes_pareados_invariantes": "20/20"
+  },
+  "archivos_y_sha256": {
+    "registro_serie_crudo_iv_M6.csv": "826bec28bff59ded12d4a4a8bb4bc61c882a9fa5a5334272c0500c3a6cc687ef",
+    "16_Campana_IV_Complementaria_60_Barridos_6000_Puntos.csv": "03cf82f1a2944980310cdc701d0592e91b33cd5c8e0b648f0431a9eaed97288a",
+    "resumen_60_barridos_complementarios_M6.csv": "4910b0992bf146e0e6f7c4696af723773d44a1d638390b719ae1a2739ddf1a7b",
+    "validacion_escalado_15_ventanas_M6.csv": "d975ef784611368d0c9e20697572728b0416141c91460f0deab3164fe5ac4abd",
+    "4_Curvas_IV_1500_Puntos.csv (original intacto)": "fbfc1fbef67af5b97c09de3e293af47829ea47dd46679c40a6c10dc0d8f08f65",
+    "validacion_fuera_muestra_M6.csv": "2ad7bdac407bcc2626d7e4aa5464b27d40657da0d7fc9a0f56651376d56bed62",
+    "validar_campana_iv_M6_v2.py (ampliado)": "0e0d8acd1d3ea1b254ed6876eaf46f6543cc213c2082f83bc8528837939af345"
+  },
+  "alcance": "Campana complementaria de validacion de escalado I-V (60 barridos completos de 100 puntos = 15 ventanas x 4 bloques independientes, 6 000 puntos) capturada con la cadena auxiliar ESP32-S3 + INA226 (0x40, 0x4003, R010 = 0,01 Ohm), separada del firmware MPPT congelado (79ff909...) y de las 175 corridas historicas, sin alterar los CSV originales 1 a 8.",
+  "origen_factor_escala": "Ajuste por bloque: media empírica de las 15 razones Pmax_medido/Pmax_rep3; aclaración del autor, 4 de diciembre de 2026.",
+  "validacion_fuera_muestra": {
+    "LOO_ventanas_evaluadas": 60,
+    "LOO_ventanas_ajuste": 14,
+    "max_abs_error_LOO_pct": 0.1909335259026701,
+    "anclaje": "E1 (0.30 - 0.50 s), una ventana por bloque",
+    "ventanas_predichas_desde_anclaje": 56,
+    "max_abs_error_anclaje_pct": 0.18329052737644513,
+    "LOO_todos_bajo_030pct": true,
+    "anclaje_todos_bajo_030pct": true,
+    "alcance": "Fuera de muestra respecto del factor dentro de cada bloque; no validación independiente de instrumento o de la campaña histórica. El 0,30% sigue siendo una convención de referencia, sin cobertura k=2 demostrada por estas pruebas."
+  }
+}

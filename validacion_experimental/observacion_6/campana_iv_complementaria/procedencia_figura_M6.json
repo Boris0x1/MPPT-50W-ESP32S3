@@ -1,0 +1,11 @@
+{
+  "fuentes": {
+    "16_Campana_IV_Complementaria_60_Barridos_6000_Puntos.csv": "03cf82f1a2944980310cdc701d0592e91b33cd5c8e0b648f0431a9eaed97288a",
+    "resumen_60_barridos_complementarios_M6.csv": "4910b0992bf146e0e6f7c4696af723773d44a1d638390b719ae1a2739ddf1a7b",
+    "4_Curvas_IV_1500_Puntos.csv": "fbfc1fbef67af5b97c09de3e293af47829ea47dd46679c40a6c10dc0d8f08f65",
+    "validacion_fuera_muestra_M6.csv": "2ad7bdac407bcc2626d7e4aa5464b27d40657da0d7fc9a0f56651376d56bed62"
+  },
+  "normalizacion": "P/factor ajustado solo en (a); (b) máximo error absoluto entre cuatro bloques, con ajuste, 60 LOO y 56 predicciones por anclaje. Anclaje excluido de su propia evaluación.",
+  "curvas_sinteticas_generadas": 0,
+  "PNG_dpi": 300
+}

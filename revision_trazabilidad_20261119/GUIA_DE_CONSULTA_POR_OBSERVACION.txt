@@ -311,66 +311,81 @@ M5
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/tabla_consolidacion_M5.tex
 
 M6
+F29: campaña posterior de 60 barridos/6000 puntos, 15 ventanas y cuatro bloques; factores ajustados por media de 15 razones. Error ajustado 0,178179%; LOO 60/60, máximo 0,190934%; anclaje 56/56, máximo 0,183291%. Auditoría 139/139; impacto ponderado con 480/480 clasificaciones invariantes en 24 escenarios, cambio máximo 0,004291 pp. No reemplaza barridos históricos ni certifica cobertura k=2 o calibración acreditada.
 - validacion_experimental/observacion_6/verificar_suficiencia_escalado_fisico_M6.py
-  Reconstruye el modelo de un diodo con tres grupos y bypass y calcula sensibilidad de escala y temperatura.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/verificar_suficiencia_escalado_fisico_M6.py
 - validacion_experimental/observacion_6/suficiencia_escalado_fisico_M6.csv
-  Error de escalado, desplazamiento del GMPP y sensibilidad térmica por perfil. Resultados del modelo.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/suficiencia_escalado_fisico_M6.csv
 - validacion_experimental/observacion_6/verificacion_suficiencia_escalado_M6.json
-  Parámetros, malla, resultados y huellas SHA-256 de fuentes, originales y salidas del modelo.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/verificacion_suficiencia_escalado_M6.json
 - validacion_experimental/observacion_5/validar_hipotesis_M5_M6.py
-  Cálculo reproducible desde seis CSV originales. Requiere Python y SciPy.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/validar_hipotesis_M5_M6.py
 - validacion_experimental/observacion_5/validacion_hipotesis_M5_M6.json
-  Hipótesis, 25 registros de escala, resultados y huellas SHA-256.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/validacion_hipotesis_M5_M6.json
 - validacion_experimental/observacion_5/descomposicion_cancelacion_vs_03pct_M5_M6.csv
-  Presupuestos absoluto y residual, covarianzas e incrementos locales de malla.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/descomposicion_cancelacion_vs_03pct_M5_M6.csv
 - validacion_experimental/observacion_5/validacion_libre_denominador_y_rep3_M6.csv
-  Razones directas, IC95, contraste con la repetición 3 y factores archivados.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/validacion_libre_denominador_y_rep3_M6.csv
 - validacion_experimental/observacion_5/sensibilidad_estres_GMPP_M6.csv
-  Sesgos comunes hasta ±1,5 % sobre 35 medias, 20 contrastes y 8 trazas.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/sensibilidad_estres_GMPP_M6.csv
 - validacion_experimental/campana_175_revision/datos/4_Curvas_IV_1500_Puntos.csv
-  Revise los cien puntos por curva y sus máximos de potencia muestreados.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/campana_175_revision/datos/4_Curvas_IV_1500_Puntos.csv
 - validacion_experimental/campana_175_revision/datos/3_Trazas_X1_X3_5002_Muestras.csv
-  Revise las referencias de potencia y las muestras usadas para estudiar la eficiencia instantánea.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/campana_175_revision/datos/3_Trazas_X1_X3_5002_Muestras.csv
 - validacion_experimental/observacion_5/7_Registro_Procedimiento_Barridos_GMPP_por_Bloque.csv
-  Compruebe cómo se asignan las referencias por perfil y bloque.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/7_Registro_Procedimiento_Barridos_GMPP_por_Bloque.csv
 - validacion_experimental/observacion_6/referencias_GMPP_15_ventanas.csv
-  Reúne los quince máximos, sus incertidumbres y la cobertura documentada.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/referencias_GMPP_15_ventanas.csv
 - validacion_experimental/observacion_6/sensibilidad_eta_E_35_grupos.csv
-  Muestra el efecto de variar la referencia sobre las medias energéticas.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/sensibilidad_eta_E_35_grupos.csv
 - validacion_experimental/observacion_6/sensibilidad_diferencias_20_contrastes.csv
-  Muestra el efecto sobre las diferencias entre controladores, en puntos porcentuales.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/sensibilidad_diferencias_20_contrastes.csv
 - validacion_experimental/observacion_6/sensibilidad_instantanea_8_trazas.csv
-  Contiene el análisis del cociente instantáneo y de la eficiencia final de las trazas disponibles.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/sensibilidad_instantanea_8_trazas.csv
 - validacion_experimental/observacion_6/excesos_simulados_publicados.csv
-  Conserva los dos valores simulados superiores al 100 % y sus residuos de referencia.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/excesos_simulados_publicados.csv
 - validacion_experimental/observacion_6/analizar_referencia_gmpp.py
-  Genera los resultados de referencia y sensibilidad a partir de las fuentes identificadas.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/analizar_referencia_gmpp.py
 - validacion_experimental/observacion_6/verificacion_referencia_GMPP.json
-  Registra las entradas, sus huellas y las comprobaciones de identificación.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/verificacion_referencia_GMPP.json
 - docs/suplementos/Suplemento_Incertidumbre.pdf
-  La sección 8 desarrolla la sensibilidad por ventanas y distingue la referencia adoptada del presupuesto instrumental.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/suplementos/Suplemento_Incertidumbre.pdf
 - docs/manuscrito/main.pdf
-  Abra el manuscrito y contraste las secciones, ecuaciones, tablas o figuras indicadas en la ubicación de esta respuesta.
   https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/docs/manuscrito/main.pdf
+- validacion_experimental/observacion_6/campana_iv_complementaria/16_Campana_IV_Complementaria_60_Barridos_6000_Puntos.csv
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/campana_iv_complementaria/16_Campana_IV_Complementaria_60_Barridos_6000_Puntos.csv
+- validacion_experimental/observacion_6/campana_iv_complementaria/auditar_validacion_complementaria_M6.py
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/campana_iv_complementaria/auditar_validacion_complementaria_M6.py
+- validacion_experimental/observacion_6/campana_iv_complementaria/auditoria_independiente_campana_M6.json
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/campana_iv_complementaria/auditoria_independiente_campana_M6.json
+- validacion_experimental/observacion_6/campana_iv_complementaria/fig_validacion_barridos_iv_M6.pdf
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/campana_iv_complementaria/fig_validacion_barridos_iv_M6.pdf
+- validacion_experimental/observacion_6/campana_iv_complementaria/fig_validacion_barridos_iv_M6.png
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/campana_iv_complementaria/fig_validacion_barridos_iv_M6.png
+- validacion_experimental/observacion_6/campana_iv_complementaria/generar_figura_validacion_M6.py
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/campana_iv_complementaria/generar_figura_validacion_M6.py
+- validacion_experimental/observacion_6/campana_iv_complementaria/impacto_20_contrastes_ponderado_M6.csv
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/campana_iv_complementaria/impacto_20_contrastes_ponderado_M6.csv
+- validacion_experimental/observacion_6/campana_iv_complementaria/procedencia_figura_M6.json
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/campana_iv_complementaria/procedencia_figura_M6.json
+- validacion_experimental/observacion_6/campana_iv_complementaria/procedencia_registros_M6.json
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/campana_iv_complementaria/procedencia_registros_M6.json
+- validacion_experimental/observacion_6/campana_iv_complementaria/README.md
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/campana_iv_complementaria/README.md
+- validacion_experimental/observacion_6/campana_iv_complementaria/registro_serie_crudo_iv_M6.csv
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/campana_iv_complementaria/registro_serie_crudo_iv_M6.csv
+- validacion_experimental/observacion_6/campana_iv_complementaria/resumen_60_barridos_complementarios_M6.csv
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/campana_iv_complementaria/resumen_60_barridos_complementarios_M6.csv
+- validacion_experimental/observacion_6/campana_iv_complementaria/sensibilidad_24_asignaciones_M6.csv
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/campana_iv_complementaria/sensibilidad_24_asignaciones_M6.csv
+- validacion_experimental/observacion_6/campana_iv_complementaria/validacion_escalado_15_ventanas_M6.csv
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/campana_iv_complementaria/validacion_escalado_15_ventanas_M6.csv
+- validacion_experimental/observacion_6/campana_iv_complementaria/validacion_fuera_muestra_M6.csv
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/campana_iv_complementaria/validacion_fuera_muestra_M6.csv
+- validacion_experimental/observacion_6/campana_iv_complementaria/validar_campana_iv_M6_v2.py
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/campana_iv_complementaria/validar_campana_iv_M6_v2.py
+- validacion_experimental/observacion_6/campana_iv_complementaria/verificacion_campana_iv_complementaria_M6.json
+  https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_6/campana_iv_complementaria/verificacion_campana_iv_complementaria_M6.json
 
 M7
 AMPLIACIÓN VIGENTE: tres controladores cotejados y seis ejecuciones reales. Los casos anteriores se conservan como históricos.

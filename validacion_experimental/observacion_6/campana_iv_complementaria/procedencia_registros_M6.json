@@ -1,0 +1,22 @@
+{
+  "procedencia_declarada": "El autor informa una campaña complementaria de laboratorio; el CSV la fecha el 4 de diciembre de 2026, 15:12:28–15:40:09 UTC-5. No es la campaña histórica de 175 corridas.",
+  "origen_factor_aclarado_por_autor": "Media empírica de las 15 razones de máximos medidos/Rep.3 de cada bloque. Es un ajuste dentro de muestra.",
+  "extension_autorizada": "Se conserva el validador recibido intacto y se amplía su copia operativa con LOO de 14 ventanas y anclaje uniforme E1; no se cambia ningún CSV recibido.",
+  "archivos": [
+    {
+      "archivo_entregado": "entrega_M6_16_Campana_IV_Complementaria_60_Barridos_6000_Puntos.csv",
+      "ruta_incorporada": "16_Campana_IV_Complementaria_60_Barridos_6000_Puntos.csv",
+      "SHA256": "03cf82f1a2944980310cdc701d0592e91b33cd5c8e0b648f0431a9eaed97288a"
+    },
+    {
+      "archivo_entregado": "m6_real_build_validacion_experimental_observacion_6_campana_iv_complementaria_registro_serie_crudo_iv_M6.csv",
+      "ruta_incorporada": "registro_serie_crudo_iv_M6.csv",
+      "SHA256": "826bec28bff59ded12d4a4a8bb4bc61c882a9fa5a5334272c0500c3a6cc687ef"
+    },
+    {
+      "archivo_entregado": "entrega_M6_validar_campana_iv_M6_v2.py",
+      "ruta_incorporada": "validador_recibido/validar_campana_iv_M6_v2.py",
+      "SHA256": "3a6e3d4820d7e69f9135d943470ff265b0166ef31e0fa97e012ecee0f21af571"
+    }
+  ]
+}

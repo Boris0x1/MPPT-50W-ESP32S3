@@ -91,7 +91,7 @@ La Observación mayor 5 se registra como \textbf{corregida mediante repetibilida
 
 La evaluación cubre las magnitudes y condiciones declaradas. La transferencia de la envolvente térmica, la variación dentro del bloque y la diferencia entre máximo discreto y continuo se tratan mediante hipótesis explícitas. Las secciones 8 y 9 desarrollan la sensibilidad de la referencia y las validaciones adicionales.
 
-La reproducción comienza ejecutando \path{validacion_experimental/observacion_5/verificar_incertidumbre.py} con Python 3 y NumPy desde el proyecto. El script comprueba los SHA-256 de las copias y de los originales de Descargas, genera tablas CSV/LaTeX y \path{verificacion.json}, y deja intactos los cuatro originales. No depende de datos nuevos o simulaciones. Los contrastes emplean el cálculo t de Welch ya disponible en \path{comparar_ablacion_campana.py}. La convención revisada se reproduce con \path{adoptar_referencia_k2.py}, usando las tablas derivadas ya verificadas, sin repetir estadísticas. La clasificación de cobertura y el análisis de correlación se reproducen con \path{aclarar_cobertura_correlacion.py}: genera solo escenarios analíticos y el registro de búsqueda, sin repetir las estadísticas de las 175 corridas.
+La reproducción comienza ejecutando \path{validacion_experimental/observacion_5/verificar_incertidumbre.py} con Python 3 y NumPy desde el proyecto. El script comprueba los SHA-256 de las copias y de los originales de Descargas, genera tablas CSV/LaTeX y \path{verificacion.json}, y deja intactos los cuatro originales. Ese análisis original no depende de datos nuevos o simulaciones. Los contrastes emplean el cálculo t de Welch ya disponible en \path{comparar_ablacion_campana.py}. La convención revisada se reproduce con \path{adoptar_referencia_k2.py}, usando las tablas derivadas ya verificadas, sin repetir estadísticas. La clasificación de cobertura y el análisis de correlación se reproducen con \path{aclarar_cobertura_correlacion.py}: genera solo escenarios analíticos y el registro de búsqueda, sin repetir las estadísticas de las 175 corridas.
 La contrastación estática adicional se reproduce con \path{validacion_experimental/observacion_5/analizar_contrastacion_fluke.py}. Conserva el quinto CSV, verifica su SHA-256 y genera las dos tablas de contraste, los escenarios de referencia y el registro de verificación, sin recalcular las estadísticas de la campaña.
 La reconstrucción de covarianzas se ejecuta con \path{validacion_experimental/observacion_5/propagar_gum_trazas.py}. Genera dos CSV, dos tablas y \path{propagacion_gum_verificacion.json}. Comprueba el sexto original, los identificadores, el redondeo, los Jacobianos por diferencias finitas y las identidades de propagación con covarianzas. No repite la estadística de la campaña.
 La comprobación integral se reproduce con \path{validacion_experimental/observacion_5/auditoria_integral.py}, que contrasta de forma independiente la estadística, los valores de las figuras y las relaciones numéricas, sin sobrescribir tablas ni mediciones.
@@ -186,6 +186,33 @@ Los cuatro contrastes que conservan separación en los cinco escenarios son Fina
 El escenario de referencia parte de $U_{\eta}/\eta=0{,}003\sqrt{2(1-\rho_E)}$, con máximo 0,006 para $\rho_E=-1$. Una combinación adversa entre controladores aporta $0{,}006(\eta_A+\eta_B)$ y se aplica después un factor común $1/(1\pm0{,}015)$. Solo este último factor conserva algebraicamente los signos. Este ensayo se mantiene separado del presupuesto físico. El intervalo completo del CI ($165$ K) no se atribuye a la temperatura medida del panel. La envolvente empírica del shunt y la estabilidad de las ganancias siguen siendo hipótesis con el dominio declarado. Se conservan los límites de $E_n$, la prueba exacta de cinco bloques y la falta de calibración acreditada descritos anteriormente.
 
 El \href{https://github.com/Boris0x1/MPPT-50W-ESP32S3/blob/main/validacion_experimental/observacion_5/INFORME_VERIFICACION_M5.md}{informe de cumplimiento M5/A8.4} y \path{informe_verificacion_M5.json}, en esa misma carpeta, registran cada comprobación y las huellas de originales, MAT, firmware y resultados previos. El código cero certifica conciliación computacional y conservación de archivos, dentro de las hipótesis y límites explícitos.
+
+
+\section{Campaña complementaria de validación del escalado (F29)}\label{sec:s3_complementaria_M6}
+El archivo fechado el 4 de diciembre de 2026 reúne cuatro bloques de validación y 15 ventanas: 60 curvas completas de cien puntos. La cadena declarada es ESP32-S3 con INA226 (0x40, configuración 0x4003) y R010 de 0,01 $\Omega$, mediante una utilidad auxiliar I--V separada del firmware MPPT congelado. Los datos crudos contienen identificador, índice, microsegundos y registros ADC. Los 6000 puntos se cotejan exactamente en los enteros ADC, y las conversiones de 1,25 mV y 0,25 mA y la identidad $P=VI$ concilian con error de potencia de hasta $5{,}0\,10^{-7}$ W. Estos barridos posteriores no son los 60 barridos históricos ausentes ni repeticiones adicionales de energía.
+
+El factor fuente es un ajuste: media de las 15 razones $P_{\max,med}/P_{\max,Rep.3}$ de cada bloque, según aclaración del autor. Sus valores redondeados van de 0,997686 a 1,002215. El máximo error ajustado es 0,178179\%. Para impedir que el máximo evaluado estime su propio factor se calcularon: (i) LOO, media de las otras 14 ventanas, con 60 errores y máximo absoluto de 0,190934\%; y (ii) anclaje exclusivo en E1 (0,30--0,50 s), con 56 predicciones y máximo de 0,183291\%. Las cuatro curvas de anclaje se excluyen del segundo recuento. La figura de validación complementaria del manuscrito muestra las diferencias entre ajuste y predicción.
+
+\begin{table}[H]\centering\small
+\caption{Campaña complementaria por perfil. Error del máximo discreto tras ajuste de 15 ventanas por bloque; el RMSE se normaliza por el máximo escalado. Las pruebas LOO y de anclaje se reportan separadamente.}\label{tab:s3_complementaria_M6}
+\begin{tabular}{lrrr}\toprule Perfil & Barridos & Máx. error ajustado (\%) & Máx. RMSE (\%)\\\midrule
+E1 & 12 & 0,141291 & 0,137304\\
+U2 & 16 & 0,141507 & 0,138861\\
+X1 & 12 & 0,178179 & 0,095176\\
+X3 & 8 & 0,133590 & 0,124823\\
+X5 & 12 & 0,068615 & 0,180908\\\bottomrule
+\end{tabular}\end{table}
+
+Los errores discretos observados están por debajo del umbral de 0,30\%, pero no demuestran una cobertura metrológica $k=2$. La escala \path{env_empirica_k2_pct} del v2 es el resumen descriptivo $2\sqrt{\bar e^2+s_e^2}$ de cuatro curvas por ventana, sin cobertura certificada. El RMSE máximo es 0,180908\% y el residuo puntual máximo, 0,821131\% del máximo escalado; el umbral no se atribuye a todos los puntos. El criterio del v2 para conservar el lóbulo es $|\Delta V_{\max}|<0{,}50$ V (máximo observado 0,2335 V), no una prueba de exactitud del máximo continuo. La pendiente descriptiva de $V_{oc}$ con temperatura no se interpreta como una calibración térmica: ventana e irradiancia son posibles factores de confusión.
+
+Para evaluar el efecto energético se forma
+\[
+r_{p,b}=\frac{\sum_j P_{\max,med,p,b,j}\Delta t_{p,j}}{\sum_j f_bP_{\max,Rep.3,p,j}\Delta t_{p,j}},\qquad
+\eta_{E,esc}=\eta_{E,orig}/r_{p,b}.
+\]
+Se mantienen las energías capturadas y solo se explora una perturbación de referencia. VAL-B1--B4 no se vinculan por observación a las repeticiones históricas 1, 2, 4 y 5: se evalúan las 24 asignaciones posibles, con repetición 3 sin perturbación. Los 20 contrastes conservan signo y clasificación del IC95 en 480/480 evaluaciones. El cambio máximo del contraste medio es 0,004291 pp; el de una eficiencia individual, 0,123880 pp. La asignación del v2 da 0,004245 pp al ponderar, frente a 0,0047 pp de su suma no ponderada de potencias. Ambos métodos y sus diferencias permanecen identificados. No se sustituyen denominadores ni tablas históricos.
+
+El directorio \path{validacion_experimental/observacion_6/campana_iv_complementaria/} conserva los originales nuevos, el validador recibido, su copia ampliada, los CSV de resumen, los dos JSON de verificación, las dos tablas de sensibilidad y la figura. \path{auditar_validacion_complementaria_M6.py} concilia 139/139 criterios, incluidas conversiones, LOO/anclaje y SHA-256 de los originales 1--8. La campaña apoya el escalado en las condiciones complementarias estudiadas y conserva las limitaciones absolutas, instrumentales y de máximo continuo de este suplemento.
 
 \bibliographystyle{plain}\bibliography{referencias_vi}
 \end{document}

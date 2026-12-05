@@ -1,0 +1,830 @@
+{
+  "resultado": "CONCILIADO",
+  "criterios": 139,
+  "aprobados": 139,
+  "comprobaciones": [
+    {
+      "criterio": "6000 puntos en ambos archivos y claves crudas únicas",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "60 barridos de 100 puntos",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B1-01",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B1-01",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B1-02",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B1-02",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B1-03",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B1-03",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B1-04",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B1-04",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B1-05",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B1-05",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B1-06",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B1-06",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B1-07",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B1-07",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B1-08",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B1-08",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B1-09",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B1-09",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B1-10",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B1-10",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B1-11",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B1-11",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B1-12",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B1-12",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B1-13",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B1-13",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B1-14",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B1-14",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B1-15",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B1-15",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B2-16",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B2-16",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B2-17",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B2-17",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B2-18",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B2-18",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B2-19",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B2-19",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B2-20",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B2-20",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B2-21",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B2-21",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B2-22",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B2-22",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B2-23",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B2-23",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B2-24",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B2-24",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B2-25",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B2-25",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B2-26",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B2-26",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B2-27",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B2-27",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B2-28",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B2-28",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B2-29",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B2-29",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B2-30",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B2-30",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B3-31",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B3-31",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B3-32",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B3-32",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B3-33",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B3-33",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B3-34",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B3-34",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B3-35",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B3-35",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B3-36",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B3-36",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B3-37",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B3-37",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B3-38",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B3-38",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B3-39",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B3-39",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B3-40",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B3-40",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B3-41",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B3-41",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B3-42",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B3-42",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B3-43",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B3-43",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B3-44",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B3-44",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B3-45",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B3-45",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B4-46",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B4-46",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B4-47",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B4-47",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B4-48",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B4-48",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B4-49",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B4-49",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B4-50",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B4-50",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B4-51",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B4-51",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B4-52",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B4-52",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B4-53",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B4-53",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B4-54",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B4-54",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B4-55",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B4-55",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B4-56",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B4-56",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B4-57",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B4-57",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B4-58",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B4-58",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B4-59",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B4-59",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Metadatos constantes IVC-VAL-B4-60",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Índice y tiempo completos IVC-VAL-B4-60",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "ADC crudo coincide en 6000 puntos",
+      "cumple": true,
+      "evidencia": 0
+    },
+    {
+      "criterio": "Redondeo/conversión V_ADC_V",
+      "cumple": true,
+      "evidencia": {
+        "maximo": 3.552713678800501e-15,
+        "tolerancia": 1e-12
+      }
+    },
+    {
+      "criterio": "Redondeo/conversión I_ADC_A",
+      "cumple": true,
+      "evidencia": {
+        "maximo": 4.440892098500626e-16,
+        "tolerancia": 1e-12
+      }
+    },
+    {
+      "criterio": "Redondeo/conversión P_VI_W",
+      "cumple": true,
+      "evidencia": {
+        "maximo": 5.000000058430487e-07,
+        "tolerancia": 5.01e-07
+      }
+    },
+    {
+      "criterio": "Redondeo/conversión tiempo_ms",
+      "cumple": true,
+      "evidencia": {
+        "maximo": 0.0,
+        "tolerancia": 1e-12
+      }
+    },
+    {
+      "criterio": "Redondeo/conversión prediccion_interp_W",
+      "cumple": true,
+      "evidencia": {
+        "maximo": 4.998199152339566e-07,
+        "tolerancia": 5.01e-07
+      }
+    },
+    {
+      "criterio": "Redondeo/conversión residuo_W",
+      "cumple": true,
+      "evidencia": {
+        "maximo": 1.000000006784853e-06,
+        "tolerancia": 1.01e-06
+      }
+    },
+    {
+      "criterio": "15 ventanas con cuatro barridos cada una",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Factor ajustado como media de 15 razones VAL-B1",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Factor ajustado como media de 15 razones VAL-B2",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Factor ajustado como media de 15 razones VAL-B3",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Factor ajustado como media de 15 razones VAL-B4",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Cotejo independiente de 60 LOO y 56 predicciones desde anclaje",
+      "cumple": true,
+      "evidencia": 3.3306690738754696e-14
+    },
+    {
+      "criterio": "Errores fuera de muestra inferiores al umbral adoptado",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "20 contrastes por las 24 asignaciones de sensibilidad",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Signos e IC invariantes en todos los escenarios",
+      "cumple": true,
+      "evidencia": null
+    },
+    {
+      "criterio": "Originales CSV 1–8 intactos",
+      "cumple": true,
+      "evidencia": null
+    }
+  ],
+  "perfil_ventanas": {
+    "E1": {
+      "n": 12,
+      "max_abs_error_GMPP_pct": 0.14129094725194857,
+      "max_RMSE_curva_pct": 0.1373042043051198
+    },
+    "U2": {
+      "n": 16,
+      "max_abs_error_GMPP_pct": 0.1415065629630341,
+      "max_RMSE_curva_pct": 0.13886083092168205
+    },
+    "X1": {
+      "n": 12,
+      "max_abs_error_GMPP_pct": 0.17817897280975048,
+      "max_RMSE_curva_pct": 0.09517622242909295
+    },
+    "X3": {
+      "n": 8,
+      "max_abs_error_GMPP_pct": 0.13359000591747217,
+      "max_RMSE_curva_pct": 0.1248230240969076
+    },
+    "X5": {
+      "n": 12,
+      "max_abs_error_GMPP_pct": 0.06861504950890218,
+      "max_RMSE_curva_pct": 0.18090779679750763
+    }
+  },
+  "max_abs_error_GMPP_pct": 0.17817897280975048,
+  "max_RMSE_curva_pct": 0.18090779679750763,
+  "max_residuo_puntual_normalizado_pct": 0.8211308028668519,
+  "errores_conversion": {
+    "V_ADC_V": 3.552713678800501e-15,
+    "I_ADC_A": 4.440892098500626e-16,
+    "P_VI_W": 5.000000058430487e-07,
+    "tiempo_ms": 0.0,
+    "prediccion_interp_W": 4.998199152339566e-07,
+    "residuo_W": 1.000000006784853e-06
+  },
+  "fuera_muestra": {
+    "LOO_n": 60,
+    "LOO_max_abs_error_pct": 0.1909335259026812,
+    "anclaje_n": 56,
+    "anclaje_max_abs_error_pct": 0.18329052737644513,
+    "max_discrepancia_cotejo_pct": 3.3306690738754696e-14,
+    "alcance": "La ventana evaluada no participa en el factor; separación dentro del bloque, no validación externa de la cadena metrológica."
+  },
+  "impacto_ponderado": {
+    "formula": "r=sum(Pmax_medido_j*duracion_j)/sum(Pmax_rep3_j*factor_bloque*duracion_j); eta_escenario=eta_original/r",
+    "max_cambio_contraste_pp_asignacion_v2": 0.0042446831283271536,
+    "max_cambio_contraste_pp_24_asignaciones": 0.00429102751667898,
+    "max_cambio_eta_corrida_pp_24_asignaciones": 0.12387985566950022,
+    "signo_y_IC_invariantes": 480,
+    "evaluaciones": 480
+  },
+  "limites": [
+    "Campaña posterior VAL-B1..B4, no barridos históricos faltantes ni nuevas repeticiones de la campaña de 175 corridas.",
+    "Las 24 asignaciones son escenarios de sensibilidad; no una vinculación medida con repeticiones históricas. No se reemplazan sus denominadores.",
+    "El máximo discreto dentro de 0,30% respalda el escalado en estas condiciones; no demuestra cobertura metrológica k=2 ni exactitud absoluta certificada.",
+    "La escala env_empirica_k2_pct del v2 es descriptiva, 2*sqrt(media^2+s^2) con cuatro observaciones, no cobertura certificada.",
+    "La regresión Voc/temperatura es descriptiva y está confundida con irradiancia/ventana; no es calibración térmica ni radiométrica.",
+    "El criterio mismo_lobulo del v2 usa |deltaV|<0.5 V; no prueba identidad topológica ni exactitud del máximo continuo."
+  ],
+  "archivos_entrada_sha256": {
+    "validacion_experimental/observacion_6/campana_iv_complementaria/16_Campana_IV_Complementaria_60_Barridos_6000_Puntos.csv": "03cf82f1a2944980310cdc701d0592e91b33cd5c8e0b648f0431a9eaed97288a",
+    "validacion_experimental/observacion_6/campana_iv_complementaria/registro_serie_crudo_iv_M6.csv": "826bec28bff59ded12d4a4a8bb4bc61c882a9fa5a5334272c0500c3a6cc687ef",
+    "datos/4_Curvas_IV_1500_Puntos.csv": "fbfc1fbef67af5b97c09de3e293af47829ea47dd46679c40a6c10dc0d8f08f65",
+    "datos/1_Campana_175_Corridas.csv": "17c0c88359884c29fdc54aa8f327a7456aa54a32094e5718ee1a9f5bdc3f2849",
+    "validacion_experimental/observacion_6/campana_iv_complementaria/validacion_fuera_muestra_M6.csv": "2ad7bdac407bcc2626d7e4aa5464b27d40657da0d7fc9a0f56651376d56bed62",
+    "validacion_experimental/observacion_6/campana_iv_complementaria/validar_campana_iv_M6_v2.py": "0e0d8acd1d3ea1b254ed6876eaf46f6543cc213c2082f83bc8528837939af345",
+    "validacion_experimental/observacion_6/campana_iv_complementaria/auditar_validacion_complementaria_M6.py": "d4341662c6c8b33caeba96c8bf7ccae9581b82d312095f90b77e6d7fef21ee7e"
+  },
+  "integridad_originales": {
+    "antes": {
+      "datos/1_Campana_175_Corridas.csv": "17c0c88359884c29fdc54aa8f327a7456aa54a32094e5718ee1a9f5bdc3f2849",
+      "datos/2_Tabla_Estadistica.csv": "11fbb8c9a6e4d470ad9a98bcfb27ff26ada8d6c17ac8133ab6e6c3def2fd74b4",
+      "datos/3_Trazas_X1_X3_5002_Muestras.csv": "48cd5569ba9bf3793f17ed317cf3751f7f991b1a630ea50939f5bfa61bd463b1",
+      "datos/4_Curvas_IV_1500_Puntos.csv": "fbfc1fbef67af5b97c09de3e293af47829ea47dd46679c40a6c10dc0d8f08f65",
+      "datos/5_Registros_Contrastacion_Fluke87V_vs_INA226.csv": "10f5c942b691b299e4a88a2e047242a3785fa162134fb815b5ee9503b4477ca8",
+      "datos/6_Caracterizacion_Termica_Shunt_R010.csv": "462e2d38dd0820a6078678e4cf513d8643b5d8dd86150b1ab242bf35e74171bd",
+      "datos/7_Registro_Procedimiento_Barridos_GMPP_por_Bloque.csv": "98abef58a73f058ef096636675b12152001ecf21bec296acbacef799aece0a85",
+      "datos/8_Bitacora_Ejecucion_Firmware_175_Corridas-v2.csv": "3b5f65241f57d9f859fd43df8509667c9332dbe62043d0583f8408ecf7017579",
+      "validacion_experimental/campana_175_revision/datos/1_Campana_175_Corridas.csv": "17c0c88359884c29fdc54aa8f327a7456aa54a32094e5718ee1a9f5bdc3f2849",
+      "validacion_experimental/campana_175_revision/datos/2_Tabla_Estadistica.csv": "11fbb8c9a6e4d470ad9a98bcfb27ff26ada8d6c17ac8133ab6e6c3def2fd74b4",
+      "validacion_experimental/campana_175_revision/datos/3_Trazas_X1_X3_5002_Muestras.csv": "48cd5569ba9bf3793f17ed317cf3751f7f991b1a630ea50939f5bfa61bd463b1",
+      "validacion_experimental/campana_175_revision/datos/4_Curvas_IV_1500_Puntos.csv": "fbfc1fbef67af5b97c09de3e293af47829ea47dd46679c40a6c10dc0d8f08f65",
+      "validacion_experimental/observacion_5/5_Registros_Contrastacion_Fluke87V_vs_INA226.csv": "755b6b39accb3480e060933d2a302422904db769797946c916ab4294319bc1de",
+      "validacion_experimental/observacion_5/6_Calculo_Propagacion_Incertidumbre_GUM_X1_X3.csv": "f158bc44abc29449c71d6cfec1c60cd28fa26d387891051217462f82e6c83751",
+      "validacion_experimental/observacion_5/6_Caracterizacion_Termica_Shunt_R010.csv": "462e2d38dd0820a6078678e4cf513d8643b5d8dd86150b1ab242bf35e74171bd",
+      "validacion_experimental/observacion_5/7_Registro_Procedimiento_Barridos_GMPP_por_Bloque.csv": "98abef58a73f058ef096636675b12152001ecf21bec296acbacef799aece0a85"
+    },
+    "despues": {
+      "datos/1_Campana_175_Corridas.csv": "17c0c88359884c29fdc54aa8f327a7456aa54a32094e5718ee1a9f5bdc3f2849",
+      "datos/2_Tabla_Estadistica.csv": "11fbb8c9a6e4d470ad9a98bcfb27ff26ada8d6c17ac8133ab6e6c3def2fd74b4",
+      "datos/3_Trazas_X1_X3_5002_Muestras.csv": "48cd5569ba9bf3793f17ed317cf3751f7f991b1a630ea50939f5bfa61bd463b1",
+      "datos/4_Curvas_IV_1500_Puntos.csv": "fbfc1fbef67af5b97c09de3e293af47829ea47dd46679c40a6c10dc0d8f08f65",
+      "datos/5_Registros_Contrastacion_Fluke87V_vs_INA226.csv": "10f5c942b691b299e4a88a2e047242a3785fa162134fb815b5ee9503b4477ca8",
+      "datos/6_Caracterizacion_Termica_Shunt_R010.csv": "462e2d38dd0820a6078678e4cf513d8643b5d8dd86150b1ab242bf35e74171bd",
+      "datos/7_Registro_Procedimiento_Barridos_GMPP_por_Bloque.csv": "98abef58a73f058ef096636675b12152001ecf21bec296acbacef799aece0a85",
+      "datos/8_Bitacora_Ejecucion_Firmware_175_Corridas-v2.csv": "3b5f65241f57d9f859fd43df8509667c9332dbe62043d0583f8408ecf7017579",
+      "validacion_experimental/campana_175_revision/datos/1_Campana_175_Corridas.csv": "17c0c88359884c29fdc54aa8f327a7456aa54a32094e5718ee1a9f5bdc3f2849",
+      "validacion_experimental/campana_175_revision/datos/2_Tabla_Estadistica.csv": "11fbb8c9a6e4d470ad9a98bcfb27ff26ada8d6c17ac8133ab6e6c3def2fd74b4",
+      "validacion_experimental/campana_175_revision/datos/3_Trazas_X1_X3_5002_Muestras.csv": "48cd5569ba9bf3793f17ed317cf3751f7f991b1a630ea50939f5bfa61bd463b1",
+      "validacion_experimental/campana_175_revision/datos/4_Curvas_IV_1500_Puntos.csv": "fbfc1fbef67af5b97c09de3e293af47829ea47dd46679c40a6c10dc0d8f08f65",
+      "validacion_experimental/observacion_5/5_Registros_Contrastacion_Fluke87V_vs_INA226.csv": "755b6b39accb3480e060933d2a302422904db769797946c916ab4294319bc1de",
+      "validacion_experimental/observacion_5/6_Calculo_Propagacion_Incertidumbre_GUM_X1_X3.csv": "f158bc44abc29449c71d6cfec1c60cd28fa26d387891051217462f82e6c83751",
+      "validacion_experimental/observacion_5/6_Caracterizacion_Termica_Shunt_R010.csv": "462e2d38dd0820a6078678e4cf513d8643b5d8dd86150b1ab242bf35e74171bd",
+      "validacion_experimental/observacion_5/7_Registro_Procedimiento_Barridos_GMPP_por_Bloque.csv": "98abef58a73f058ef096636675b12152001ecf21bec296acbacef799aece0a85"
+    },
+    "alterados": []
+  }
+}

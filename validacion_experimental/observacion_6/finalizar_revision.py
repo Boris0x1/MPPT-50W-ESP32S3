@@ -52,6 +52,10 @@ def locators():
     lines.append(f'\\item Suplemento S3, tabla {n}, página {p}: ajuste local y escenarios combinados con la escala residual de F28.')
     n, p = label('Suplemento_Incertidumbre', 'tab:s3_escalado_fisico')
     lines.append(f'\\item Suplemento S3, tabla {n}, página {p}: verificación físico-analítica del escalado de M6.')
+    n,p=label('main','fig:validacion_complementaria_M6')
+    lines.append(f'\\item Manuscrito, figura {n}, página {p}: ajuste y predicción fuera de muestra de F29; paquete de 60 barridos posteriores, 6000 puntos y auditoría ponderada.')
+    n,p=label('Suplemento_Incertidumbre','sec:s3_complementaria_M6')
+    lines.append(f'\\item Suplemento S3, sección {n}, página {p}: factores ajustados, 60 LOO, 56 predicciones por anclaje y 24 asignaciones de sensibilidad, con límites de cobertura.')
     lines.append(r'\end{itemize}')
     (H / 'localizadores_respuesta_6.tex').write_text('\n'.join(lines) + '\n', encoding='utf-8')
     # Update the end locator of section 5.6, keeping the Observation 5 body intact.
